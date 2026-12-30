@@ -9,6 +9,7 @@ from pathlib import Path
 import numpy as np
 
 from terra.output import save_json, sha256
+from tools.beam_cycle_energy import phase_checks
 from tools.beam_growth import decision
 from tools.beam_replay import _record
 from tools.beam_study import STARTS, case, history, summarize, window
@@ -96,6 +97,7 @@ def checks(h, rec, peak, index):
             tip_relative_error=w["fits"]["tip_z_m"] and w["fits"]["tip_z_m"]["relative_fit_error"],
             energy_balance=w["work"]["exterior_estimate"]["relative_balance_error"],
         )
+        row["same_phase"] = phase_checks(h, rec, w["start_s"], w["end_s"], row["twist_Hz"])
     return data
 
 
@@ -146,7 +148,13 @@ def analyze(root, speeds, level):
         common=common,
         analysis_sha256={
             k: sha256(src / k)
-            for k in ("beam_duration.py", "beam_study.py", "beam_growth.py", "beam_replay.py")
+            for k in (
+                "beam_duration.py",
+                "beam_study.py",
+                "beam_growth.py",
+                "beam_replay.py",
+                "beam_cycle_energy.py",
+            )
         },
     )
 

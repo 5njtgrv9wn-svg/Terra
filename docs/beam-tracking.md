@@ -103,15 +103,28 @@ These are different speeds and aerodynamic models. The measured 7.8 Hz was a poo
 
 ## Matching grids at the same speed
 
-Use the 90% release on the uniform 16-cell grid as the reference for a separate comparison. The two uniform grids are U16 and U24. The optional B16, B24 and B32 runs keep a fine grid around the wing and coarsen the exterior by 2:1, with the exact bounds in [the grid controls](../tools/beam_grid.py). After those histories are complete, run
+**At 24.96312 m/s, changing the uniform grid from 16 to 24 cells per chord reverses the sign of both the tracked rate and its fitted work in all 18 comparisons.** Every selected pole is the reciprocal best match. A swap to another fitted pole looks unlikely, but the mode shape changes appreciably. The speed trend at 16 cells per chord is insufficient to predict stability on a finer grid.
+
+The [grid report](studies/beam-tracking-grids.json) compares two uniform grids, U16 and U24, and a fine box at 16 cells per chord with a 2:1 coarser exterior, B16. Each row uses the same rank-6 fit over 0.55–1.50 s. Phase is nose-up twist relative to downward tip-axis displacement.
+
+| Grid | Step (µs) | Hz | Rate (s⁻¹) | Work rate (s⁻¹) | Dry 1 | Phase | Twist (µrad) | Residual |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| U16 | 45.79 | 9.952 | −0.220 | −0.213 | 16.9% | −137.9° | 12.6 | 1.46% |
+| U24 | 30.53 | 9.407 | +2.172 | +2.172 | 38.6% | −70.3° | 171.7 | 0.10% |
+| B16 | 45.79 | 9.928 | −0.221 | −0.209 | 17.0% | −137.7° | 99.1 | 6.17% |
+
+Twist is the amplitude of the selected exponential at 1.025 s. For the archived complex beam coordinates $A$, the four [twist shape functions](../terra/flutter.py) give $|A_5-A_6+A_7-A_8|$ radians at the tip. The total motion also contains other poles and a trend.
+
+- **Uniform refinement.** The U16 to U24 dry-mass MAC spans 0.9336–0.9348, well below the minimum of 0.9845 between adjacent speeds on U16. Competing shapes score at most 0.3325 forward and 0.5742 in reverse. Stiffness MAC stays above 0.9875. The first dry mode gains substantial weight, and the relative bending and twist phase changes by 67.6°. The rate difference spans +2.326 to +2.393 s⁻¹, with U24 rates of +2.142 to +2.182 s⁻¹. All three direct grid pairings agree on the selected poles across all 18 fits.
+- **Changing the exterior.** U16 and B16 agree closely on shape, with dry-mass MAC above 0.99994. Both tracked rates stay negative. Yet the B16 component has 7.9 times the U16 twist amplitude at the fit midpoint. The rate difference spans −0.006 to +0.113 s⁻¹, with the largest shift at rank 4. The box calculation changes the response, even where the fitted rates nearly agree. Both combined screens remain uncertain.
+
+See the [grid study](beam-grid.md) for the independent checks on the full histories. To reproduce the comparison, use the same U16, U24 and B16 histories and run
 
 ~~~sh
 python -m tools.beam_tracking runs --grids runs/beam-tracking.json \
-  --out runs/beam-tracking-uniform.json
-python -m tools.beam_tracking runs --grids runs/beam-tracking.json \
-  --boxes 16 24 32 --out runs/beam-tracking-boxes.json
+  --boxes 16 --out runs/beam-tracking-grids.json
 ~~~
 
-Give the tool the speed report produced from the **same** U16 trajectory. It checks all six U16 file digests, its candidate frequencies and rates, the declared input and box bounds, the common Terra and ASTRA source and build identities, and each dry operator. The optional refinement driver has its own digest. The separate [grid diagnostics](../tools/beam_grid.py) cover pilot agreement, interface fluxes and inlet comparisons.
+Omit `--boxes` to compare the uniform pair alone. Supply `--boxes 16 24 32` to include all three local grids once those runs finish. Give the tool the speed report produced from the **same** U16 trajectory. It checks all six U16 file digests, its candidate frequencies and rates, the declared input and box bounds, the common Terra and ASTRA source and build identities, and each dry operator. The optional refinement driver has its own digest. The separate [grid diagnostics](../tools/beam_grid.py) cover pilot agreement, interface fluxes and inlet comparisons.
 
 For each rank and interval, start from the U16 pole selected in the speed sweep. Compare each other grid directly with U16, then require every pair of grids to select the same poles reciprocally. A pair can disagree even if both match U16. Report all links and compute rate differences only for consistent pairs, second grid minus first. Each exponential fit uses the grid's native clock and its own $D$. No force or motion is interpolated between grids. Thin-wing resolution, wall alignment, time step and the placement of the coarse interface can all affect the result.

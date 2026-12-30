@@ -5,6 +5,8 @@ aerodynamic loads diverge. Here all three moving walls follow **exactly
 the same motion**. Only the fluid evolves freely. Positive work adds
 energy to the wing. A positive value here cannot locate a flutter speed.
 
+The [matched outer-grid test](orbit-refinement.md) compares identical displacements on a uniform lattice and with a coarser exterior. Both configurations reverse work sign when the wall grid changes from 16 to 24 cells per chord.
+
 The [neutral reference](neutral-mode.md) comes from a 12 × 24 unsteady
 vortex lattice with 20 chords of wake. At 26.9922 m/s and 7.12054 Hz
 its bending and torsion work cancel at +14.4571 and −14.4571 μJ per

@@ -2,7 +2,7 @@
 
 The [comparison plan](protocol.md) defines the reference problems, quantities and checks. Some studies were added after a discrepancy appeared. Those additions and the results that motivated them are described in their own reports.
 
-**The strongest evidence for Terra is in elasticity and simple coupled flows.** The 3-D wing runs demonstrate physical-time load transfer, deformation and feedback. The magnitude of the computed vibration changes with the fluid grid. Use the direct aeroelastic results as numerical experiments. No flight limit, structural allowable or validated LES flutter boundary follows from these calculations.
+**The strongest evidence for Terra is in elasticity and simple coupled flows.** The 3-D wing runs demonstrate physical-time load transfer, deformation and feedback. Refinement can change even the sign of the [fitted growth rate](beam-growth.md). Use the direct aeroelastic results as numerical experiments. No flight limit, structural allowable or validated LES flutter boundary follows from these calculations.
 
 ![Pressure cylinder, two-fluid time stepping, measured dry wing frequencies and Wing II flutter](figures/verification.png)
 
@@ -12,6 +12,7 @@ The [comparison plan](protocol.md) defines the reference problems, quantities an
 
 | Question | Evidence | Limits |
 | --- | --- | --- |
+| Does flutter onset persist when the moving wall is refined? | At 24.963 m/s, last-window [cantilever twist](beam-wing.md) changes from −0.226 s⁻¹ at 16 cells per chord to +2.169 s⁻¹ at 24. | The 16-cell tip fit is inconclusive. Both runs use a thin, poorly resolved section and neither has any solid-site transitions. |
 | Does a lighter hollow wing retain clearance with three active fluid grids? | [The automatic three-spar wing](enclosed.md#how-the-rebuilt-wings-performed) completed 40,000 coupled steps with 16.21% less mass, 18.46% less peak tip motion and a minimum local gap ratio of 0.9874. | Peak stress rose from 37.40 to 74.83 kPa. Startup and the coarse chamber grids limit physical interpretation. |
 | Can the stress increase be repaired at fixed mass budget? | [Six forward cells and redistribution elsewhere](sealed-feedback.md) cut 74.83 kPa to 37.06 kPa with three active fluids. Another run added five air volumes, shifting the maximum to a different cell at 34.84 kPa. | Tip motion increased slightly after repair. The two viscous grids remain coarse and some high acoustic modes are unresolved. |
 | Does load selection affect the redesign? | [Including the largest startup stress event](peak-design.md) lowered the coupled peak by 43.66% relative to using only later loads. | Tip motion increased by 10.87%. [Chamber refinement](trapped-resolution.md) separately shifts the critical point between opposite skins. |

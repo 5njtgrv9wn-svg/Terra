@@ -21,6 +21,7 @@ Each numeric column below is a rate in s⁻¹ on the **last** window only. Joint
 | roma | 16 | 22.189 | +0.633 | +0.757 | — | +0.687 | +0.742 | uncertain | uncertain |
 | roma | 16 | 24.963 | +3.274 | +2.517 | — | +3.232 | +2.271 | uncertain | uncertain |
 | roma | 16 | 27.737 | +4.520 | +4.395 | +4.483 | +4.489 | +4.155 | growth | growth |
+| roma | 16 | 30.510 | +5.648 | +5.437 | +5.294 | +5.151 | +5.927 | growth | growth |
 | sharp | 16 | 19.416 | -1.590 | -1.481 | — | -0.976 | -1.623 | uncertain | uncertain |
 | sharp | 16 | 22.189 | -1.061 | -1.107 | -1.090 | -1.300 | -1.127 | decay | uncertain |
 | sharp | 16 | 24.963 | -0.226 | -0.216 | -0.208 | -0.198 | -0.181 | decay | uncertain |
@@ -33,9 +34,13 @@ Each numeric column below is a rate in s⁻¹ on the **last** window only. Joint
 | bao5 | 16 | 22.189 | +2.474 | +1.883 | — | +2.470 | +0.040 | uncertain | uncertain |
 | bao5 | 16 | 24.963 | +1.473 | +1.761 | — | +1.261 | +1.516 | uncertain | uncertain |
 | bao5 | 16 | 27.737 | +5.723 | +5.554 | +5.790 | +5.744 | +4.588 | growth | uncertain |
+| roma | 24 | 27.737 | +8.529 | +7.822 | +8.387 | +8.641 | +9.033 | uncertain | uncertain |
+| sharp | 24 | 24.963 | +2.169 | +2.156 | +2.172 | +2.185 | +2.100 | growth | growth |
 <!-- /beam-growth -->
 
-For example, the sharp runs at 24.963 and 25.240 m/s have earliest tip residuals of 24.65% and 21.11%. At the latter speed the last-window twist rate is −0.100 s⁻¹, but the energy rate is only −0.018 s⁻¹. At 25.518, 26.350 and 26.905 m/s the combined test finds growth, with last-window twist rates +0.036, +0.509 and +0.883 s⁻¹. There is no adjacent pair with both **combined** directions established. Keeping the original thresholds protects against accepting a weak decay by choosing a convenient portion of the motion. The small Bao 5 release at 27.737 m/s exceeds the rotation limit. No interpolation through these responses is a measured flutter boundary.
+**Refinement reverses the twist direction at 24.963 m/s.** The 24/c sharp run passes the combined growth test across all windows and remains below 0.000440 rad. The 16/c sharp run gives twist decay and an uncertain combined direction. Both keep the same set of solid sites throughout their own histories. Do not transfer a speed bracket from one resolution to the other.
+
+At 16/c, the sharp runs at 24.963 and 25.240 m/s have earliest tip residuals of 24.65% and 21.11%. At the latter speed the last-window twist rate is −0.100 s⁻¹, but the energy rate is only −0.018 s⁻¹. At 25.518, 26.350 and 26.905 m/s the combined test finds growth, with last-window twist rates +0.036, +0.509 and +0.883 s⁻¹. There is no adjacent pair with both **combined** directions established. Keeping the original thresholds protects against accepting a weak decay by choosing a convenient portion of the motion. The small 16/c Bao 5 release at 27.737 m/s exceeds the rotation limit. No interpolation through these responses is a measured flutter boundary.
 
 [Follow the fitted mode across speeds](beam-tracking.md) to check whether a change of sign accompanies a change of shape. The [grid study](beam-grid.md) tests the same free response with a coarser exterior.
 

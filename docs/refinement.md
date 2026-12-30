@@ -6,6 +6,8 @@ uses twice the spacing and twice the time step. This reduces memory for a
 large exterior. It also changes the flow arriving at the wing. Start with a
 uniform case and check both the incoming wave and the structural response.
 
+The [prescribed cantilever](orbit-refinement.md) isolates how the grid affects the loads on an identical motion. The [free cantilever](beam-grid.md) also allows the wing to respond.
+
 ## Specify a box
 
 Use the [LES build](../README.md#add-astra-for-physical-time-flow).

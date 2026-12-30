@@ -203,7 +203,10 @@ does not extend the small-angle range or establish a physical instability.
 | Bao 5 | 16 | 27.737 | 0 | 0.008263 | 0.01228 | — | — | — | — |
 | Roma | 16 | 27.737 | 0 | 0.001856 | 0.003455 | — | — | — | — |
 | Sharp | 16 | 27.737 | 0 | 2.069e−08 | 1.396e−08 | — | — | — | — |
+| Roma | 16 | 30.510 | 0.0002 | 2.998 | 2.013 | — | 9.151 | +5.648 | 3.0% |
+| Sharp | 24 | 24.963 | 0.0002 | 0.01535 | 0.02519 | — | 9.407 | +2.178 | 1.6% |
 | Roma | 24 | 27.737 | 0.02 | 44.24 | 55.57 | 0.553 | 9.466 | +1.513 | 30.0% † |
+| Roma | 24 | 27.737 | 0.0002 | 35.71 | 30.11 | 1.228 | 9.491 | +6.957 | 10.8% † |
 <!-- /beam-study -->
 
 With the 0.02 m/s pulse at 27.7368 m/s, the wider Bao 5 kernel crosses
@@ -241,6 +244,19 @@ below 0.000171 rad. This sign change concerns the specific numerical
 wall, flow and structural model. Between those runs the last-window twist
 rate passes from −0.100 s⁻¹ at 25.240 m/s to +0.036 s⁻¹ at 25.518 m/s.
 The earlier translation fit at 25.240 m/s misses the combined test.
+
+At 24.963 m/s a uniform 24/c grid gives **growth** in all three
+windows, +2.169 to +2.178 s⁻¹ at about 9.407 Hz. Peak twist changes
+from 0.001062° at 16/c to 0.02519° at 24/c. Neither calculation has
+a single site transition or fallback link. The crossing of grid sites
+seen in [larger imposed motion](orbit-refinement.md) cannot account for
+this change of sign. Resolution changes wall geometry, streaming,
+time step and numerical dissipation together. The [grid checks](beam-grid.md)
+control the exterior resolution separately.
+
+With Roma at 24/c, even the 0.0002 m/s pulse at 27.737 m/s reaches
+30.11° and crosses 0.05 rad at 1.228 s. A strong vibration alone cannot
+qualify a run for the [linear growth screen](beam-growth.md).
 
 The 16/c sharp run at 27.737 m/s has zero changes of solid sites for the smaller amplitude. With a 100-fold larger gust the sharp wing covers 921 sites and releases 863 over the trajectory. Its single-tone fit from 0.35 s misses the residual criterion. The wall treatment and excitation amplitude both matter.
 
