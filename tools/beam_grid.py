@@ -62,6 +62,11 @@ def differences(x, y):
     for k in ("inlet_m_s", "gust_m_s"):
         if not np.array_equal(x[k], y[k]):
             raise ValueError("unmatched inlet")
+    return difference_windows(x, y)
+
+
+def difference_windows(x, y):
+    """Measure paired signals after the caller checks both time and inlet histories."""
     out = []
     time = x["time_s"]
     for start, end in ((0, 0.25), (0.25, 0.8), (0.8, 1.5)):
@@ -82,7 +87,11 @@ def differences(x, y):
 
 
 def one(root, speed, level, variant):
-    key, pilot, cfg = inputs(level, speed, variant)
+    return measure(root, *inputs(level, speed, variant))
+
+
+def measure(root, key, pilot, cfg):
+    """Apply identical prefix, physical and directional checks to a generated release."""
     folder = root / key
     prefix_check = prefix(root / ("pilot-" + key), folder, (pilot, cfg))
     r = summarize(folder)

@@ -117,6 +117,8 @@ The mesh sets the layer thickness. The layup or cell axes set its orientation. A
 
 For a linear wing run, [`terra ply`](ply.md) reports local stresses, mass and elastic energy per computational layer. A homogenized layer yields a group response. Its internal fibers, cell walls or constituent plies remain unresolved.
 
+The [graphite/epoxy cantilever comparison](oh-panel.md) uses the same 3-D orthotropic law in two measured 12-ply panels. It checks bending and torsional frequencies against hammer tests and shows which mode a normal laser measurement can miss.
+
 ## Elastic conventions and checks
 
 The matrix acts on local strains in the order `11, 22, 33, 12, 23, 13`. Shear entries are engineering strains, twice the corresponding tensor shear. The three shear stress entries are physical shear stresses in the same order. The first subscript in `nu12` gives the uniaxial loading direction. Under loading along 1, the ratio is minus the transverse strain along 2 divided by the strain along 1.

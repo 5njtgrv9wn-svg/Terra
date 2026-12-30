@@ -128,3 +128,54 @@ python -m tools.beam_tracking runs --grids runs/beam-tracking.json \
 Omit `--boxes` to compare the uniform pair alone. Supply `--boxes 16 24 32` to include all three local grids once those runs finish. Give the tool the speed report produced from the **same** U16 trajectory. It checks all six U16 file digests, its candidate frequencies and rates, the declared input and box bounds, the common Terra and ASTRA source and build identities, and each dry operator. The optional refinement driver has its own digest. The separate [grid diagnostics](../tools/beam_grid.py) cover pilot agreement, interface fluxes and inlet comparisons.
 
 For each rank and interval, start from the U16 pole selected in the speed sweep. Compare each other grid directly with U16, then require every pair of grids to select the same poles reciprocally. A pair can disagree even if both match U16. Report all links and compute rate differences only for consistent pairs, second grid minus first. Each exponential fit uses the grid's native clock and its own $D$. No force or motion is interpolated between grids. Thin-wing resolution, wall alignment, time step and the placement of the coarse interface can all affect the result.
+
+## Where the power changes
+
+**The fitted torsional loads remove much less energy on U24.** For a common complex tip twist of +10 µrad, the U16 to U24 change in phase-averaged power is +7.49 nW. Bending accounts for −0.01 nW and torsion for +7.50 nW. Across the 18 matched fits the bending change spans −0.059 to +0.064 nW and the torsion change spans +7.484 to +7.539 nW.
+
+The [work archive](studies/beam-mode-work.json) uses the same matched poles. Refit the eight beam amplitudes $A$, velocities $V$ and exterior loads $Q$ simultaneously with all retained frequencies and trend, then multiply all three vectors by the same complex scale to set tip twist. The scale removes the large differences in release amplitude. The following powers are **at that amplitude**. They average over phase at the window midpoint and exclude all other poles and cross terms. Positive power adds energy.
+
+| Grid | Bending (nW) | Torsion (nW) | Total (nW) | Torsion phase | Total with exact pole velocity (nW) | Required by dry pole (nW) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| U16 | +9.046 | −9.683 | −0.636 | −118.9° | −0.651 | −0.659 |
+| U24 | +9.036 | −2.178 | +6.858 | −99.6° | +6.858 | +6.857 |
+| B16 | +9.028 | −9.653 | −0.624 | −118.4° | −0.616 | −0.660 |
+
+For each family of four beam coordinates, form $Z=V^H Q/2$. Its real part gives power. The angle $\phi$ gives the effective phase of that family's force relative to its velocity. For torsion, $r=|Z|$ drops from 20.044 to 13.050 nW and the angle approaches −90°. Using arithmetic means, the exact symmetric split is
+
+$$
+\Delta\operatorname{Re}Z
+= \bar r\,\Delta\cos\phi + \overline{\cos\phi}\,\Delta r .
+$$
+
+The phase term contributes +5.232 nW and the magnitude term +2.273 nW. Both terms include the structural motion. Dividing each family's power by twice **total** dry energy removes the arbitrary amplitude scale. From U16 to U24 the bending contribution changes by −0.160 s⁻¹ and torsion by +2.545 s⁻¹.
+
+For a second check use $V=DA$, first with the fitted force and then with the required dry load $(K+D^2M)A$. The latter balances exactly at $\operatorname{Re}D$. The offset mass couples the families. If each receives half the real cross-energy term, the required bending power contains
+
+$$
+T=-\tfrac12 |D|^2\operatorname{Im}(D)\operatorname{Im}(A_b^H M_{bt} A_t)
+$$
+
+in addition to its signed energy-growth term. Torsion contains $-T$. Here $T$ is +9.032 nW on U16 and +8.787 nW on U24. The transfer cancels in total power. This check uses equilibrium on the recorded motion. It cannot independently validate the fluid loads or identify which flow feature changed their phase.
+
+### Prescribing those shapes in the vortex lattice
+
+Apply the [exponential wake response](beam-frequency.md#growing-motion-and-periodic-motion) with each fitted $A$, complex $s$ and native $DA$, at 24.96312 m/s with an exposed root and a 20-chord wake. The periodic sensitivity repeats the lattice calculation with growth set to zero and the same frequency and shape. The [history replay](beam-replay.md) instead includes a filtered superposition of motions.
+
+| Grid motion | 12 × 24 bending (nW) | 12 × 24 torsion (nW) | Torsion phase | Total (nW) | 24 × 48 total (nW) | Periodic 12 × 24 total (nW) |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| U16 | +15.446 | −30.611 | −138.0° | −15.166 | −13.323 | −15.024 |
+| U24 | +8.771 | −25.034 | −133.4° | −16.263 | −14.347 | −17.038 |
+| B16 | +15.451 | −30.468 | −137.9° | −15.017 | −13.182 | −14.875 |
+
+The lattice removes energy on all 54 prescribed fits. On U24 its bending power is close to the fitted value, but it removes another 22.86 nW through torsion. Extending the 12 × 24 wake to 30 chords changes each reference total by less than 0.002 nW. Using the U24 clock throughout, the U16 shape with the U24 exponent gives −11.714 nW and the U24 shape with the U16 exponent gives −19.693 nW. The linear, attached-flow lattice cannot reproduce the sign reversal on these imposed motions. These work rates do not predict a free lattice pole.
+
+The [diagnostic](../tools/beam_mode_work.py) can recompute the split and panel study directly from archived complex amplitudes. Omit the second command if the raw releases are unavailable. The raw path checks all six digests per run, then verifies fitted power and velocity and load mismatches against the grid report.
+
+~~~sh
+python -m tools.beam_mode_work docs/studies/beam-mode-work.json --stored \
+  --out runs/beam-mode-replayed.json
+python -m tools.beam_mode_work runs --grids runs/beam-tracking-grids.json \
+  --out runs/beam-mode-refitted.json
+python -m pytest -q tests/test_beam_mode_work.py
+~~~

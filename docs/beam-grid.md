@@ -2,6 +2,8 @@
 
 Use a single 8 Hz gust of amplitude 0.0002 m/s and release the [cantilever](beam-wing.md) at 24.96312 m/s. This is 90% of the measured speed, where the full 16/c run shows decaying twist with an uncertain combined direction. The growing early amplitudes in the uniform 24/c calculation motivated this follow-up.
 
+The [matched-time comparison](beam-clock.md) changes lattice speed to isolate the step-size sensitivity of the uniform releases.
+
 ## Controls set before the box runs
 
 - Retain the same structural mass, stiffness, shape functions, surface mesh, sharp wall, inlet, gust, time step and physical duration within each pair. Compare the uniform lattice to a fine box around the wing with a 2:1 coarser exterior. Keep the physical outer boundaries fixed.

@@ -90,6 +90,67 @@ def trace(work, changed, lift, factor):
     )
 
 
+def mean_component(h, q, n, factor, work):
+    """Remove each cycle's mean generalized load on an exactly closed orbit.
+
+    Q is an endpoint traction. Average successive endpoints before averaging
+    over the period, exactly as for virtual work. A steady load can change the
+    phase trace but must do zero work over the complete mode orbit.
+    """
+    q = np.asarray(q)
+    if (
+        work.ndim != 2
+        or work.shape[1] != n
+        or not len(work)
+        or q.ndim != 2
+        or q.shape[0] != 1 + n * (SETTLE + len(work))
+        or not q.shape[1]
+        or not np.isfinite(q).all()
+        or not np.isfinite(factor)
+        or factor <= 0
+    ):
+        raise ValueError("expected complete closed motion and work")
+    start = SETTLE * n
+    d = q.shape[1]
+    force = np.column_stack([h[f"Q{i}_Nm"] for i in range(d)])
+    if len(force) != len(q) - 1 or not np.isfinite(force).all():
+        raise ValueError("incomplete generalized forces")
+    avg = 0.5 * (force[start - 1 : -1] + force[start:])
+    load = factor * avg.reshape(len(work), n, d)
+    motion = factor * np.diff(q[start:], axis=0).reshape(load.shape)
+    _close(
+        q[start::n],
+        np.broadcast_to(q[start], (len(work) + 1, d)),
+        "closed motion",
+        atol=1e-15,
+        rtol=0,
+    )
+    _close(
+        work, np.einsum("ijk,ijk->ij", load, motion), "reconstructed work increments", atol=2.0e-15
+    )
+    bias = load.mean(axis=1)
+    part = np.einsum("ik,ijk->ij", bias, motion)
+    centered = np.einsum("ijk,ijk->ij", load - bias[:, None, :], motion)
+    _close(centered + part, work, "mean split", atol=2.0e-15)
+    _close(np.sum(part, axis=1), np.zeros(len(work)), "closed work of mean load", atol=2.0e-15)
+    _close(centered.sum(axis=1), work.sum(axis=1), "mean-free work")
+
+    def cumulative(w):
+        return np.c_[np.zeros(len(w)), np.cumsum(w, axis=1)].mean(axis=0)
+
+    mean, zero = cumulative(part), cumulative(centered)
+    ids = np.rint(np.linspace(0, n, 257)).astype(int)
+    return dict(
+        scaled_cycle_mean_Q_Nm=bias,
+        mean_load_cumulative_J=mean[ids],
+        centered_cumulative_J=zero[ids],
+        mean_load_peak_abs_J=abs(mean).max(),
+        mean_load_peak_to_peak_J=np.ptp(mean),
+        mean_load_net_J=part.sum(axis=1),
+        centered_net_J=centered.sum(axis=1),
+    )
+
+
 def compare(base, run, factor, K):
     rows = []
     for a, b in zip(base["cycles"], run["cycles"]):
@@ -144,6 +205,8 @@ def report(paths):
         sites = orbit_sites.predict(cfg, meta["reference"])
         orbit_sites.verify(sites, h)
         event, work = increments(h, n, factor)
+        with np.load(path / "motion.npz", allow_pickle=False) as motion:
+            components = mean_component(h, motion["q"], n, factor, work)
         if not i:
             event0, work0 = event, work
         cycles = compare(full, row, factor, K)
@@ -161,6 +224,7 @@ def report(paths):
                 changed_xyz=sites["sites"],
                 comparison=partition(work0, work, event | event0),
                 display=trace(work, event, h["CL"], factor),
+                phase_work=components,
                 summary=row["summary"],
                 peak_power_error_W=row["peak_power_error_W"],
                 sha256=row["sha256"],

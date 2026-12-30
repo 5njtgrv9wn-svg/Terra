@@ -2,6 +2,20 @@
 
 For the [three-dimensional cantilever](beam-wing.md), the small gust ends before the first analysis window. At the measured speed of 27.737 m/s, both the centred sharp grid and the Roma kernel at 16 cells per chord give **growth** by several independent measures. They disagree strongly on its rate. At lower speeds the sharp grid gives twist decay in some releases, but a clean change of sign in that motion alone cannot locate flutter.
 
+## Compare two releases offline
+
+From a checkout with Terra installed, build the [standalone comparison](../tools/beam_explorer.py) using the [accepted histories](studies/beam-wing.json).
+
+```sh
+python -m tools.beam_explorer --out runs/wing-comparison.html
+```
+
+Open the HTML file locally. It contains the display samples and calculated metrics, and works without a server. Choose **Refine the grid** to compare the two sharp-wall releases at 24.963 m/s. Switch from tip twist to clamp torque and select **Divide by each peak** to compare timing at different amplitudes. The readouts keep the physical units. Each follows the nearest saved sample on its own clock. For another example, **Compare nearby speeds** shows why the tip fit can change the combined decision.
+
+The time interval selector changes the displayed rates and the shaded region. Only the three-window screen can change a direction. **Fit interval only** rescales the chart to show that part of the history. Its time axis never follows the phase of either signal. The normalized option divides by the largest magnitude across the complete stored release. The chart retains about 600 samples per signal with all global extrema. Use the original time histories to examine high-frequency content.
+
+Use `--study` for an alternative [study archive](../tools/beam_study.py) with at least two completed small-gust releases. The generator checks the grid clock, sample order, peaks and fit intervals and applies the same screen as the table below. A failed acquisition cannot establish an intervening speed. The file records the source digest. For experiments on custom beams and prescribed damping, use the [installed sweep](beam-sweep.md).
+
 ## One rule for all speeds
 
 The [test](../tools/beam_growth.py) applies to a 0.0002 m/s gust. It uses three windows ending at 1.5 s, beginning at 0.35, 0.55 and 0.75 s. These checks were developed while examining the coarse responses. Treat them as diagnostics for this study.
