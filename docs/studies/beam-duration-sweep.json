@@ -1,0 +1,2142 @@
+{
+  "kind": "beam-wing",
+  "starts_s": [
+    3.35,
+    3.55,
+    3.75
+  ],
+  "inputs": {
+    "model": {
+      "chord_m": 0.3048,
+      "span_m": 1.2192,
+      "alpha_deg": 0,
+      "material": null,
+      "shape": [
+        16,
+        32,
+        2
+      ],
+      "modes": 8,
+      "zeta_first": 0.0,
+      "rho_kg_m3": 1.225,
+      "nu_m2_s": 1.5e-05,
+      "cells_per_chord": 16,
+      "lattice_speed": 0.06,
+      "clearance": [
+        1.5,
+        3.5,
+        1.0,
+        1.5
+      ],
+      "cs": 0.16,
+      "ib_iterations": 4,
+      "controls": {
+        "rtol": 1e-05,
+        "omega": 0.9,
+        "velocity_atol": 1e-09,
+        "force_atol": 1e-10
+      },
+      "gust_amplitude_m_s": 0.0002,
+      "gust_frequency_Hz": 8.0,
+      "gust_cycles": 1,
+      "displaced_mass": false,
+      "marker_dx": 1.0,
+      "offset_dx": 0.0,
+      "cosine": 1.0,
+      "mount": null,
+      "boundary": "radiation",
+      "collision": "recursive",
+      "mechanics": "linear",
+      "enrich": 0,
+      "wall": "sharp",
+      "section_only": false,
+      "enhanced_strain": null,
+      "thickness_ratio": 0.12,
+      "marker_kernel": "roma",
+      "support_motion": "linear",
+      "skin_panels": 0,
+      "link_retry": true,
+      "track_extrema": false,
+      "fine_box": null,
+      "pockets": [],
+      "root_pulse": null,
+      "outer_time_scheme": "endpoint",
+      "sgs": "smagorinsky",
+      "cw": null,
+      "hrr": null,
+      "beam": {
+        "span": 1.2192,
+        "chord": 0.3048,
+        "axis": 0.10668,
+        "offset": 0.04572,
+        "radius": 0.071628,
+        "line_mass": 1.7857967322834642,
+        "EI": 160.8381885055291,
+        "GJ": 32.167637701105825,
+        "compression_g": 0.0
+      },
+      "modal_damping": 0.0,
+      "beam_motion": "linear"
+    },
+    "astra_sha256": {
+      "astra_les.py": "69e3a547f4e2dc26413f8dbca1334d909254c238b477f36c4ccb4d65e9c5f33a",
+      "flow.cpp": "9213440bf8fe3b1b82b64f7f8c5203cda042531d0abbb7787669699409ae5ea5",
+      "lattice.h": "06614599632666a8d01adb9fb5c624a3a5e3e4588b56b23c1461a4bdcc55a547",
+      "build/libastra_les.so": "e3ea92e0ca214681cf7136b583860594d44ce5da7d01ab8e000eff93f0f689bc",
+      "radiation.h": "293a5179fb5f9fa0b30962a11d21db2d0cd798a579b75a1eb813957e2c4243b7",
+      "refinement.h": "f6ce1c79b3d9239963fc7ecb0207944fafec9b6a62e60d3d6971ce0043856b53",
+      "reflux.h": "fb9e1832469c01180e80d02efe22d92ba2a354f5c7e50a71c29c874f687ab617",
+      "skin.h": "c6b388ae280bf695993a37ba3b0d45ceffb449b116a43e563345c62f3b1ae0c5",
+      "surface.h": "f7ad54953b2893aa6fb1936212f99cf8fdffe2d7b415cb8e88f9033db3f22485",
+      "trace.h": "506b135f7d24c385d4e835bcba10de21302516263cbc4833595c852c836681fa",
+      "wale.h": "a5d8e25efab0622675e022a55afb5dd3014d771edc313a51a6feb2f9a86f037d"
+    },
+    "source_sha256": {
+      "__init__.py": "37af4d526f6caa5db9f30cf723f1f0a74443185b28faf8c7646e41c3aa3fb354",
+      "__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "acoustics.py": "ac471d3f768982d563f5652341eec6e71f917b706d21fc42e59dfbe996ac2873",
+      "beam_wing.py": "d0ff05053ce175b7b5a44f595c971f2b6059c1c557f5eec357b4aace32172f2a",
+      "benchmark.py": "81153d4d0cca0794b704d447b433eaad3e46528cebdcce82104fc47a6cea1ca2",
+      "blade.py": "d9fc538a330fac4a79b77a7b8d1d5845b6f5e0ce6f4ac40ca6d1b00e45651162",
+      "blade_beam.py": "f9a98a090a681e66b695e9fed60a244b015afd881b91ac2d57ae67e72f451459",
+      "bore.py": "de11ddcbef871fa721974c1f30608399193c58a907689ee30d960c97b74c65ce",
+      "brace.py": "8028fbba9d804a50d6d14e2612417f9a00850212739d01f5dcfb157373bc7155",
+      "cantilever_flutter.py": "0faa1a1f34de42c254d42d5ed5544dda8b210cbe0f3f6b2db5d2b68eec2bb2c3",
+      "cavity.py": "54f0e466b1afa6d0ec74874be1fc11c60188ed53d9f60e524a84a9904d26222c",
+      "cli.py": "21d48abd526a75d97b5351d33636dc59c2ec9785dfa398e20efbd520f2a19707",
+      "coupling.py": "62de9d5ed149537b98d63cf1fbd111085beda03b93edd1c6d4c277411d532dfb",
+      "crossflow.py": "2030eb947fa4b3683c5210d8987eac3494c090947d55a2ac09f6060f0b3e5d80",
+      "custom_design.py": "0c5e1edd1906a2a05a8afdaf77f1e252bc469ae314d961193785f3498702e081",
+      "data/atomic_weights.csv": "81c06775707673117c423dd86f6a0598bc34d45a37c7f9f9129fbf42890421c9",
+      "data/crystals.csv": "7bf047032d05925bd15a8daa32a033f975a819eaf412e8f1442b2093be85b4fb",
+      "data/isotropic.csv": "381826eeb25dfabe1a087d7497fcb93b1e3fb89e36213a48b78cb1067cb13732",
+      "data/lame.csv": "d06f51fa0cedb8db1bc04022e96dc04d919f2bcc0d2ad88bd8bb744b87deb245",
+      "data/orthotropic.csv": "2b006e241cf255523d61a2fe3e7e2d8b910b9610424b459dccaca46ab0bff337",
+      "data/sources.csv": "c4b5cd2d3c10a42ec8913db90bd302b126575803da4ac4d6bee60a76b6c11722",
+      "data/transverse.csv": "28687cfe61d35e3851478be1a048f51fa8db7798be5bc5662eb5c4b1e5218c64",
+      "data/wood.csv": "758687c3e60412e1249d264e2d98fbb01857176c6c43d6e7e334859db062d12d",
+      "design.py": "9e7d3f30f40d605649ab1d6af0fb688863e71154e2af9dab809550bdb526f9e9",
+      "enclosed.py": "8ccc743525414798bed8a1813b490d04b6a52edb10f73c151eec0f670f334cae",
+      "envelope.py": "7e6f52f1bfa8c9f1c890a69dafbd4e84883182bc624baf18e4c2abfd4997a71e",
+      "evolve.py": "c69713819e319de6d4a9f7de73cc0e002df8ea908367dd0ab37f958dc21b5445",
+      "excitation.py": "1bb32539fb043549f649dc98da7724550e7d5f995ea4cf38d913286db02e72fb",
+      "finite.py": "4814e385b2fb3f1eb38c85b794dd105e4cf50e4de90021558591b60a779fb23d",
+      "finite_csm.py": "950696183ef45c3b3751d2caced4faf2d46d9f5d5d66f6c109d02088fa5d80e0",
+      "finite_dynamics.py": "5f66172dba3e9a206518f0e246b3fddb204f10e283333045c3ad491d2406f373",
+      "finite_transient.py": "1f433c1a1ddacdb19778b6649211950e081a5c78a20365e72140cc3b8f45c201",
+      "fixed.py": "660563a6ffa58ed5d1d0f7b7fe8d15f7567ff144122b27e1b5cd480e2dd70d91",
+      "flag.py": "348646f731bb42d05f92b255766f8804d6d78fe71126cd047fb1aa7485f3d11f",
+      "flag_compare.py": "754bbed40fe8398498dfffd88457816a0764551b99a44caab07daa90df25c21f",
+      "flag_diagnostics.py": "817b8564add2bdde7d676cdb6eb08d3629c0f6b66cfa63d199e7ea02fa43cc76",
+      "flag_dynamic.py": "02e6f04ecf48ee3f63c4e3595fdb3096f329970b42a380b309d092b38499b392",
+      "flag_plane.py": "06affee85f055a6a6e1ccc0b72b5b3de1db74b1aea5b2e32f9ad7fbfde7cdfbd",
+      "flapping.py": "c3aa09b46ad00cdb7b9b53abc2081de5b95701e47ac7d46920b0a3d76a0316fe",
+      "flutter.py": "61cd2ef4efb9dc7944ce4b6cdcef70f685b48d6a4a29ba94cdb94fb133f0c161",
+      "harmonic_design.py": "7f7a98d0111b1b147ed3e5b34a9045abcee9ad1ad885a0c9c1e4f27d2e5ffa98",
+      "hydrofoil.py": "e142bff00927baa9ff784d483b23359e0f9f39413f40be36f033409050f7745e",
+      "interface.py": "00f5fce1baeaac72fab5bf5c045ab1d7080dfe0afaaa04cbdea1c54bde0d7860",
+      "layup.py": "b94576d40fbe6ed3be36a7d62ddcccd0ed77b5db4bc9164db1adf4cbceb2d5b3",
+      "link_retry.py": "d0a50d658ab3b3aebcea1529f4044075b61d24225b382d61f661fc7cd0a19ec1",
+      "loads.py": "c32bf2eb2d13e5000c78cfd9cf93bce9c0652afe7881c117f75b5dc62ae59348",
+      "manifold.py": "927c4b28c29c7ae95ee1d6bab38d3cfc6df2742266b27e7d4eb875fe70af7949",
+      "materials.py": "69df2f8b9edc846b48f6d65061a0832bbed42944044242b4a662b321520d21c6",
+      "mesh.py": "f0a31a7e0f12777851d130362533ce1a83e3ae19f98c83669f1322bfab12ad78",
+      "mount.py": "0bb3717753e078c10b6f5f2e7a6db3a21da1fe113bf9df879ceeef153ce23113",
+      "output.py": "6521448e721b23ba8d9292cdf77365663c1617f57f85d63e1c7119e4c9d1aa89",
+      "panel_audit.py": "856e7c49925c9f09c33eab0bd82513594765849f1d7b494bdf73bed3eff97f06",
+      "pitch.py": "d82d693f9cc71eedce1ec2fa40cc35c416b4685ffd72ecec8bfaedc0e7879947",
+      "plunge.py": "1fefc017767f53c23f1abe113dec4a2f1e85e26644d0e7452eec43ff657313c5",
+      "plunge_added.py": "24cf41706d2f4adc60f43f411768e4d5daea20386ef92ca788755eb89b2e92ce",
+      "plunge_image.py": "fe52312c0016626646652d3edf301748260920d0ef120535733f58556bc49a08",
+      "plunge_plate.py": "f93c8f989b65bdfbe46109d1760acb1ab6f8173b7d06f7d3d34bc2a9123e8b69",
+      "plunge_response.py": "53613c079254514f185a6de0cd70bbc69d389aa70149ed026cb46885a6745a24",
+      "ply.py": "e875b0370d2674b643040c09ee8c51727207c3d15a6db4efc16a5ada85eb96ad",
+      "pockets.py": "c3b6a9c45c09e1e3a7ac24606823cd0fbef363dd010dc0ae502e80a0702a52c7",
+      "profile.py": "6b2293eba8d8ea7d124cb5b8d6d5e740b3f6b5c397de430e79635b8b005b9b15",
+      "refinement.py": "dcaaaa45787cbfb15ee016f67d4f6305425f0cd9b5a67556fec46f255eacfc86",
+      "response.py": "3f526859d0aed6bf553feb6cc63c80e5f77aa484c94d5282bb9e48fb931856dd",
+      "rotating.py": "5905bd456155507ba29f51f94aeb48f8c6fa1a59025063c7330e36d3afc740d6",
+      "sandwich.py": "9e80231a36fe72674037ce6f6a8cdec779106c1e21263963714ae170d331598a",
+      "sections.py": "eb4eb3d780730d3e8b493316d817b719c92ccbaefe42b2525e8d6bca14ed46b9",
+      "sharp.py": "e4cadb9030e39fa5f36ac77c6de18b21548035b802fb01c00c5fe958ce2ceed4",
+      "shear.py": "b1a4a011f798f431e412f7410ca50a28cf301e3e077dca546555de4f8dbec440",
+      "shell.py": "8714b45216b2977a56541a5c45fec5329097c1ee81ee8b09faf9c773e55f3902",
+      "solid.py": "949b37a074a134eb4f4d5276931977476ae707e408ea5b292c80e880be59332e",
+      "solid_agard.py": "e1efb02c56603f0def823acd61ae93bfeaa5ffd3670c22ef914b0c8d4fe3f0ec",
+      "solid_archive.py": "2de83e52bf2d49a9c30a6100ffae0ca821853e8eefdc2a79f7714f384c4d26c4",
+      "solid_hex.py": "de27caa6964070d03976cd832210f857d0e031a60b09017d18c14555df54673f",
+      "span.py": "3c1f1c2033fcc01a17b78da8b6db00980850ab5d7804b40c1e04d64373cb5156",
+      "square_flag.py": "a9b000337a9b1a392280e21bf21208590a2345f9cbb121b27666f15da3ede847",
+      "statics.py": "3c21f6d015aa29c9b0f43f9957c663612e3219e3ba16b6d37026398bb3d84010",
+      "stress_design.py": "1f5321f186e329a8b7286ea5d562262f6485c29d5ce5770c4deadce5f9fb501b",
+      "study.py": "75a7f57640857639d8d1c266b3a3f632c99b9746e449aa3c9c10a5c4e571198a",
+      "sweep.py": "1834dd1fe46c0f4357b78b08d6d451e1d790c31137d10e5bd40ec479089bc1dd",
+      "topology.py": "406b8283eb5fe321278bb28eab9347104fa0ce2382fc8facfcdaf33ee5a2a66a",
+      "tube.py": "6b0cce0f89f857830a104615df65b24bbd0ba1377b1a43529943eaa7ce9b9d40",
+      "viewer.py": "6abd9f612d574a0f7bc565983665aec9ece1fd0332c1395d78cf1b5d6ed58f1b",
+      "vortex.py": "140c818979985a466110413e6792daf6875bf1e1c9703a32b44e83607531ed5d",
+      "wake.py": "6257df5b07aef7c3d0df475265ec54b6a7d8ce27b786651cae0e65135374259f",
+      "wing.py": "de7fb92f5138487d0140e23fec32a1290d63066cba8d36770603255372b43230",
+      "wing_clearance.py": "81dee4ab72e70d2befb9b1ee4184cb7c3b595b528c7a0195bcecc337e3572bef"
+    }
+  },
+  "rows": [
+    {
+      "speed_m_s": 25.240488,
+      "dt_s": 4.52843859437266e-05,
+      "duration_s": 4.499999999999999,
+      "peak_coupling_ratio": 0.04957030239695965,
+      "peak_abs_tip_m": 2.235563526350633e-06,
+      "peak_twist_deg": 0.0011045027038521344,
+      "peak_rotation_rad": 1.928584262405202e-05,
+      "windows": [
+        {
+          "start_s": 3.3500030189590624,
+          "end_s": 4.499999999999999,
+          "samples": 25396,
+          "signals": {
+            "tip_axis_z_m": {
+              "peak": 4.221732563383301e-07,
+              "rms_about_mean": 2.8460584735781237e-07,
+              "halves": [
+                2.905604170153533e-07,
+                2.7846340018391803e-07
+              ]
+            },
+            "twist_deg": {
+              "peak": 0.000669796120011493,
+              "rms_about_mean": 0.0004505171275571628,
+              "halves": [
+                0.0004675147525455704,
+                0.00043253827407372086
+              ]
+            },
+            "clamp_flexure_Nm": {
+              "peak": 0.00014769810740281522,
+              "rms_about_mean": 9.949991531895596e-05,
+              "halves": [
+                0.00010273901971117369,
+                9.614072595651899e-05
+              ]
+            },
+            "clamp_torsion_Nm": {
+              "peak": 0.0004961853733241757,
+              "rms_about_mean": 0.0003338063477143804,
+              "halves": [
+                0.0003463262051328621,
+                0.00032058259854948745
+              ]
+            },
+            "tip_z_m": {
+              "peak": 7.203244818903151e-07,
+              "rms_about_mean": 4.856945217467006e-07,
+              "halves": [
+                5.002072838227077e-07,
+                4.707252177788018e-07
+              ]
+            },
+            "CL": {
+              "peak": 1.5754943746374206e-05,
+              "rms_about_mean": 1.0552015571283127e-05,
+              "halves": [
+                1.0947510997045073e-05,
+                1.012040398117457e-05
+              ]
+            },
+            "CD": {
+              "peak": 0.1531655939370745,
+              "rms_about_mean": 2.1154083020346924e-10,
+              "halves": [
+                2.0484536003319825e-10,
+                1.379438748949637e-10
+              ]
+            },
+            "upstream_z_m_s": {
+              "peak": 0.1578814501968968,
+              "rms_about_mean": 1.1005437695505218e-05,
+              "halves": [
+                1.1424710007916475e-05,
+                1.056068232566581e-05
+              ]
+            }
+          },
+          "fits": {
+            "tip_z_m": {
+              "frequency_Hz": 9.9001126655429,
+              "growth_per_s": -0.09412615775911974,
+              "damping_ratio": 0.0015131773381841923,
+              "cycles": 11.385099677339477,
+              "relative_fit_error": 1.089708001277283e-05,
+              "at_bound": false,
+              "descriptive": true
+            },
+            "twist_deg": {
+              "frequency_Hz": 9.90011248923533,
+              "growth_per_s": -0.09412870136569616,
+              "damping_ratio": 0.0015132182561994098,
+              "cycles": 11.385099474586303,
+              "relative_fit_error": 7.869147344840565e-06,
+              "at_bound": false,
+              "descriptive": true
+            }
+          },
+          "twist_crests": {
+            "pairs": 11,
+            "frequency_Hz": 9.900321303145784,
+            "growth_per_s": -0.0941273356704976,
+            "log_error": 5.919419665919613e-07,
+            "amplitude_deg": [
+              0.0006665501226726615,
+              0.000660243971193108,
+              0.0006539956503748225,
+              0.0006478080429914797,
+              0.0006416774299845159,
+              0.0006356067750557598,
+              0.0006295916261754404,
+              0.0006236345244210969,
+              0.0006177327563836126,
+              0.0006118877499170046,
+              0.0006060972337059185
+            ],
+            "crest_s": [
+              3.4111822243690373,
+              3.5121664050235477,
+              3.6131958700640014,
+              3.714180050718512,
+              3.815209515758966,
+              3.916193696413476,
+              4.017223161453931,
+              4.11820734210844,
+              4.219236807148895,
+              4.320220987803405,
+              4.421250452843859
+            ]
+          },
+          "modes": {
+            "block_length": 50,
+            "pole_sample_Hz": 441.6533333333335,
+            "fits": [
+              {
+                "rank": 4,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 2.5562298021070624e-05,
+                  "twist_deg": 8.589799637533238e-06,
+                  "clamp_flexure_Nm": 0.00023469216311396913,
+                  "clamp_torsion_Nm": 8.205118665050337e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.90011081794574,
+                    "growth_per_s": -0.09412868627543051,
+                    "cycles": 11.385097552608318,
+                    "damping_ratio": 0.0015132182690616907,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0006868736030832,
+                      "twist_deg": 1.000523785725246,
+                      "clamp_flexure_Nm": 1.000639197360006,
+                      "clamp_torsion_Nm": 1.0005326368772518
+                    }
+                  }
+                ]
+              },
+              {
+                "rank": 6,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 9.964760832765368e-07,
+                  "twist_deg": 3.3218611155072006e-07,
+                  "clamp_flexure_Nm": 7.78608707474111e-06,
+                  "clamp_torsion_Nm": 2.8953871347105975e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.900112524884916,
+                    "growth_per_s": -0.09412771938063007,
+                    "cycles": 11.385099515583219,
+                    "damping_ratio": 0.0015132024643399135,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.000687398819187,
+                      "twist_deg": 1.000523516666424,
+                      "clamp_flexure_Nm": 1.000632242112273,
+                      "clamp_torsion_Nm": 1.0005328637424005
+                    }
+                  },
+                  {
+                    "frequency_Hz": 20.742564453099764,
+                    "growth_per_s": -2.5146455766025935,
+                    "cycles": 23.853886500111777,
+                    "damping_ratio": 0.0192909511667214,
+                    "relative_norm": {
+                      "tip_axis_z_m": 2.517125927150244e-05,
+                      "twist_deg": 7.877900475485944e-06,
+                      "clamp_flexure_Nm": 0.00023483293415564602,
+                      "clamp_torsion_Nm": 6.73704468496753e-06
+                    }
+                  }
+                ]
+              },
+              {
+                "rank": 8,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 9.859898154352754e-07,
+                  "twist_deg": 2.2895281542296616e-07,
+                  "clamp_flexure_Nm": 4.1100777680030185e-06,
+                  "clamp_torsion_Nm": 2.884393709099225e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.900112522934217,
+                    "growth_per_s": -0.09412751553275926,
+                    "cycles": 11.38509951333992,
+                    "damping_ratio": 0.001513199187575839,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0006873987351859,
+                      "twist_deg": 1.0005235170609048,
+                      "clamp_flexure_Nm": 1.0006322500963376,
+                      "clamp_torsion_Nm": 1.0005328613902795
+                    }
+                  },
+                  {
+                    "frequency_Hz": 20.744165048406103,
+                    "growth_per_s": -2.510002029059759,
+                    "cycles": 23.855727179881935,
+                    "damping_ratio": 0.019253856524436456,
+                    "relative_norm": {
+                      "tip_axis_z_m": 2.516842772445485e-05,
+                      "twist_deg": 7.885060917186458e-06,
+                      "clamp_flexure_Nm": 0.00023471467252289693,
+                      "clamp_torsion_Nm": 6.726173897617494e-06
+                    }
+                  },
+                  {
+                    "frequency_Hz": 48.834891043250316,
+                    "growth_per_s": -2.7633161213848503,
+                    "cycles": 56.159977269200944,
+                    "damping_ratio": 0.009005397108582443,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0400810842637591e-07,
+                      "twist_deg": 2.2856963520667248e-07,
+                      "clamp_flexure_Nm": 6.6000292082256585e-06,
+                      "clamp_torsion_Nm": 2.3371691185174073e-07
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "work": {
+            "start_s": 3.3499577345731186,
+            "end_s": 4.499999999999999,
+            "steps": 25396,
+            "dt_s": 4.528438594372659e-05,
+            "raw": {
+              "total_J": -6.096233162321316e-10,
+              "bending_J": 1.3000500462862174e-08,
+              "torsion_J": -1.3610123779094306e-08,
+              "by_coordinate_J": [
+                1.3352741077630056e-08,
+                -3.5219019000699187e-10,
+                3.2045172954107353e-13,
+                -3.708764904317494e-13,
+                -1.3618197852560117e-08,
+                7.906028852611902e-12,
+                1.5727798134601814e-13,
+                1.0766631854211482e-14
+              ],
+              "absolute_step_work_J": 2.715025322876337e-08,
+              "mean_power_W": -5.300877494322764e-10,
+              "work_over_twice_integrated_energy_per_s": -0.14385526005003182,
+              "energy_change_J": -6.09623316231974e-10,
+              "peak_energy_J": 2.3714018433902786e-09,
+              "peak_balance_error_J": 2.9985297205047253e-23,
+              "relative_balance_error": 1.2644544950753147e-14
+            },
+            "exterior_estimate": {
+              "total_J": -6.096233162321316e-10,
+              "bending_J": 1.3000500462862174e-08,
+              "torsion_J": -1.3610123779094306e-08,
+              "by_coordinate_J": [
+                1.3352741077630056e-08,
+                -3.5219019000699187e-10,
+                3.2045172954107353e-13,
+                -3.708764904317494e-13,
+                -1.3618197852560117e-08,
+                7.906028852611902e-12,
+                1.5727798134601814e-13,
+                1.0766631854211482e-14
+              ],
+              "absolute_step_work_J": 2.715025322876337e-08,
+              "mean_power_W": -5.300877494322764e-10,
+              "work_over_twice_integrated_energy_per_s": -0.14385526005003182,
+              "energy_change_J": -6.09623316231974e-10,
+              "peak_energy_J": 2.3714018433902786e-09,
+              "peak_balance_error_J": 2.9985297205047253e-23,
+              "relative_balance_error": 1.2644544950753147e-14
+            },
+            "damping_J": 0.0,
+            "peak_velocity_defect_per_s": 3.729655473350135e-17,
+            "peak_momentum_defect_Nm": 3.436920886779049e-17
+          }
+        },
+        {
+          "start_s": 3.550024151672503,
+          "end_s": 4.499999999999999,
+          "samples": 20979,
+          "signals": {
+            "tip_axis_z_m": {
+              "peak": 4.1424334015560337e-07,
+              "rms_about_mean": 2.8168770844395265e-07,
+              "halves": [
+                2.8528856986665323e-07,
+                2.779250384530912e-07
+              ]
+            },
+            "twist_deg": {
+              "peak": 0.0006571804443425001,
+              "rms_about_mean": 0.000446271297148859,
+              "halves": [
+                0.00046200156344040015,
+                0.00042962996424548446
+              ]
+            },
+            "clamp_flexure_Nm": {
+              "peak": 0.0001448807274643748,
+              "rms_about_mean": 9.853046515981984e-05,
+              "halves": [
+                0.00010126331401375472,
+                9.57119439008109e-05
+              ]
+            },
+            "clamp_torsion_Nm": {
+              "peak": 0.00048683901617655145,
+              "rms_about_mean": 0.0003306547973715349,
+              "halves": [
+                0.0003421911454794906,
+                0.00031847317831811624
+              ]
+            },
+            "tip_z_m": {
+              "peak": 7.067662729168904e-07,
+              "rms_about_mean": 4.808989247768688e-07,
+              "halves": [
+                4.925100500402744e-07,
+                4.689981514058027e-07
+              ]
+            },
+            "CL": {
+              "peak": 1.5458268400104625e-05,
+              "rms_about_mean": 1.0454235890671713e-05,
+              "halves": [
+                1.0837719243517952e-05,
+                1.0030920991923575e-05
+              ]
+            },
+            "CD": {
+              "peak": 0.1531655939370745,
+              "rms_about_mean": 1.663956258010426e-10,
+              "halves": [
+                1.6480436555311248e-10,
+                1.3539841558207013e-10
+              ]
+            },
+            "upstream_z_m_s": {
+              "peak": 0.15788114157138697,
+              "rms_about_mean": 1.0902069990504152e-05,
+              "halves": [
+                1.1293128232662546e-05,
+                1.048681265674923e-05
+              ]
+            }
+          },
+          "fits": {
+            "tip_z_m": {
+              "frequency_Hz": 9.900112876103018,
+              "growth_per_s": -0.09412694489557763,
+              "damping_ratio": 0.0015131899600214769,
+              "cycles": 9.40486812801393,
+              "relative_fit_error": 7.34736183765243e-06,
+              "at_bound": false,
+              "descriptive": true
+            },
+            "twist_deg": {
+              "frequency_Hz": 9.900112335672926,
+              "growth_per_s": -0.09412842564959939,
+              "damping_ratio": 0.0015132138472538756,
+              "cycles": 9.404867614618396,
+              "relative_fit_error": 5.331470871485095e-06,
+              "at_bound": false,
+              "descriptive": true
+            }
+          },
+          "twist_crests": {
+            "pairs": 9,
+            "frequency_Hz": 9.900321303145782,
+            "growth_per_s": -0.0941278026792634,
+            "log_error": 6.122511982217621e-07,
+            "amplitude_deg": [
+              0.0006539920599364026,
+              0.0006478044870178211,
+              0.000641673906700417,
+              0.0006356032855385418,
+              0.0006295881695170939,
+              0.0006236311006489548,
+              0.0006177293647640133,
+              0.0006118843907145569,
+              0.0006060939061869822
+            ],
+            "crest_s": [
+              3.6131958700640014,
+              3.714180050718512,
+              3.815209515758966,
+              3.916193696413476,
+              4.017223161453931,
+              4.11820734210844,
+              4.219236807148895,
+              4.320220987803405,
+              4.421250452843859
+            ]
+          },
+          "modes": {
+            "block_length": 41,
+            "pole_sample_Hz": 538.6016260162605,
+            "fits": [
+              {
+                "rank": 4,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 1.9477267608644605e-05,
+                  "twist_deg": 9.895946627491828e-06,
+                  "clamp_flexure_Nm": 0.00015848595288724587,
+                  "clamp_torsion_Nm": 9.965881929240641e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.90010859526497,
+                    "growth_per_s": -0.09410900307277109,
+                    "cycles": 9.404864061321174,
+                    "damping_ratio": 0.0015129021811301423,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0010070774027102,
+                      "twist_deg": 1.0008299966813898,
+                      "clamp_flexure_Nm": 1.0010046496597649,
+                      "clamp_torsion_Nm": 1.000844677545983
+                    }
+                  }
+                ]
+              },
+              {
+                "rank": 6,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 6.909097226209709e-07,
+                  "twist_deg": 2.210389525584291e-07,
+                  "clamp_flexure_Nm": 5.334061735920398e-06,
+                  "clamp_torsion_Nm": 2.175936554903342e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.900112543252705,
+                    "growth_per_s": -0.09412765698627873,
+                    "cycles": 9.404867811814173,
+                    "damping_ratio": 0.0015132014584796863,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0010071083417067,
+                      "twist_deg": 1.0008298183651965,
+                      "clamp_flexure_Nm": 1.0010010598903782,
+                      "clamp_torsion_Nm": 1.0008448250131834
+                    }
+                  },
+                  {
+                    "frequency_Hz": 20.744935932754938,
+                    "growth_per_s": -2.51202312380201,
+                    "cycles": 19.70718811121843,
+                    "damping_ratio": 0.019268638505086064,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.7059864557306162e-05,
+                      "twist_deg": 5.355392944485103e-06,
+                      "clamp_flexure_Nm": 0.00015891390529555188,
+                      "clamp_torsion_Nm": 4.615606119018697e-06
+                    }
+                  }
+                ]
+              },
+              {
+                "rank": 8,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 6.842386514934395e-07,
+                  "twist_deg": 1.753839987554486e-07,
+                  "clamp_flexure_Nm": 3.6794790061514016e-06,
+                  "clamp_torsion_Nm": 2.1689162766721844e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.900112547005573,
+                    "growth_per_s": -0.09412747147833578,
+                    "cycles": 9.404867815379307,
+                    "damping_ratio": 0.001513198475676876,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0010071079246377,
+                      "twist_deg": 1.000829816617973,
+                      "clamp_flexure_Nm": 1.001001102550289,
+                      "clamp_torsion_Nm": 1.0008448233039464
+                    }
+                  },
+                  {
+                    "frequency_Hz": 20.74478209780654,
+                    "growth_per_s": -2.505881566118534,
+                    "cycles": 19.70704197173282,
+                    "damping_ratio": 0.019221689196393155,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.706145167865996e-05,
+                      "twist_deg": 5.355994866323409e-06,
+                      "clamp_flexure_Nm": 0.0001589594818359127,
+                      "clamp_torsion_Nm": 4.6161765274804795e-06
+                    }
+                  },
+                  {
+                    "frequency_Hz": 49.32423086038539,
+                    "growth_per_s": -4.09057614741499,
+                    "cycles": 46.856828054695875,
+                    "damping_ratio": 0.013197949558349522,
+                    "relative_norm": {
+                      "tip_axis_z_m": 8.834009725418375e-08,
+                      "twist_deg": 1.3142576621839588e-07,
+                      "clamp_flexure_Nm": 3.867948111971636e-06,
+                      "clamp_torsion_Nm": 1.6148470988082636e-07
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "work": {
+            "start_s": 3.5499788672865593,
+            "end_s": 4.499999999999999,
+            "steps": 20979,
+            "dt_s": 4.528438594372657e-05,
+            "raw": {
+              "total_J": -4.603875916874039e-10,
+              "bending_J": 1.0541721367607311e-08,
+              "torsion_J": -1.1002108959294713e-08,
+              "by_coordinate_J": [
+                1.0827551305892282e-08,
+                -2.8578796579087274e-10,
+                2.59091784602128e-13,
+                -3.010642787021754e-13,
+                -1.1008679313830263e-08,
+                6.433506532001944e-12,
+                1.2798309212943895e-13,
+                8.864911418201592e-15
+              ],
+              "absolute_step_work_J": 2.2025441445485397e-08,
+              "mean_power_W": -4.846077374852178e-10,
+              "work_over_twice_integrated_energy_per_s": -0.13407735874912624,
+              "energy_change_J": -4.6038759168732925e-10,
+              "peak_energy_J": 2.282903371564569e-09,
+              "peak_balance_error_J": 3.975636819082989e-23,
+              "relative_balance_error": 1.7414827401819988e-14
+            },
+            "exterior_estimate": {
+              "total_J": -4.603875916874039e-10,
+              "bending_J": 1.0541721367607311e-08,
+              "torsion_J": -1.1002108959294713e-08,
+              "by_coordinate_J": [
+                1.0827551305892282e-08,
+                -2.8578796579087274e-10,
+                2.59091784602128e-13,
+                -3.010642787021754e-13,
+                -1.1008679313830263e-08,
+                6.433506532001944e-12,
+                1.2798309212943895e-13,
+                8.864911418201592e-15
+              ],
+              "absolute_step_work_J": 2.2025441445485397e-08,
+              "mean_power_W": -4.846077374852178e-10,
+              "work_over_twice_integrated_energy_per_s": -0.13407735874912624,
+              "energy_change_J": -4.6038759168732925e-10,
+              "peak_energy_J": 2.282903371564569e-09,
+              "peak_balance_error_J": 3.975636819082989e-23,
+              "relative_balance_error": 1.7414827401819988e-14
+            },
+            "damping_J": 0.0,
+            "peak_velocity_defect_per_s": 3.707971429900425e-17,
+            "peak_momentum_defect_Nm": 3.415236843329339e-17
+          }
+        },
+        {
+          "start_s": 3.7499999999999996,
+          "end_s": 4.499999999999999,
+          "samples": 16563,
+          "signals": {
+            "tip_axis_z_m": {
+              "peak": 4.0644689193030607e-07,
+              "rms_about_mean": 2.7871097685701325e-07,
+              "halves": [
+                2.79410353517683e-07,
+                2.777860532590853e-07
+              ]
+            },
+            "twist_deg": {
+              "peak": 0.0006447955758375782,
+              "rms_about_mean": 0.00044193056420000724,
+              "halves": [
+                0.0004566856119220891,
+                0.0004262929127343036
+              ]
+            },
+            "clamp_flexure_Nm": {
+              "peak": 0.0001421085222602817,
+              "rms_about_mean": 9.753237403477616e-05,
+              "halves": [
+                9.970809850111006e-05,
+                9.530311752180165e-05
+              ]
+            },
+            "clamp_torsion_Nm": {
+              "peak": 0.00047767283779395,
+              "rms_about_mean": 0.000327430323292191,
+              "halves": [
+                0.00033817578969608833,
+                0.0003160710451840029
+              ]
+            },
+            "tip_z_m": {
+              "peak": 6.93463477692224e-07,
+              "rms_about_mean": 4.759628864237794e-07,
+              "halves": [
+                4.842193121698994e-07,
+                4.675566087929251e-07
+              ]
+            },
+            "CL": {
+              "peak": 1.5167133497079333e-05,
+              "rms_about_mean": 1.0356630809463337e-05,
+              "halves": [
+                1.0746049454513401e-05,
+                9.919061713475467e-06
+              ]
+            },
+            "CD": {
+              "peak": 0.1531655939370745,
+              "rms_about_mean": 1.464461102059955e-10,
+              "halves": [
+                1.4809628018877824e-10,
+                1.334676883628296e-10
+              ]
+            },
+            "upstream_z_m_s": {
+              "peak": 0.1578808394891537,
+              "rms_about_mean": 1.0796563085815877e-05,
+              "halves": [
+                1.1168018862495417e-05,
+                1.040090483059966e-05
+              ]
+            }
+          },
+          "fits": {
+            "tip_z_m": {
+              "frequency_Hz": 9.900112802605813,
+              "growth_per_s": -0.09412824097410744,
+              "damping_ratio": 0.001513210807037592,
+              "cycles": 7.425084601954356,
+              "relative_fit_error": 5.0675451881859595e-06,
+              "at_bound": false,
+              "descriptive": true
+            },
+            "twist_deg": {
+              "frequency_Hz": 9.90011236638093,
+              "growth_per_s": -0.09412735107240683,
+              "damping_ratio": 0.0015131965676366496,
+              "cycles": 7.425084274785693,
+              "relative_fit_error": 3.668091232261315e-06,
+              "at_bound": false,
+              "descriptive": true
+            }
+          },
+          "twist_crests": {
+            "pairs": 7,
+            "frequency_Hz": 9.900321303145786,
+            "growth_per_s": -0.09412867280095188,
+            "log_error": 6.002335448644661e-07,
+            "amplitude_deg": [
+              0.0006416702370784675,
+              0.0006355996510789258,
+              0.0006295845692814527,
+              0.0006236275346646169,
+              0.0006177258322720191,
+              0.0006118808919804684,
+              0.0006060904404548864
+            ],
+            "crest_s": [
+              3.815209515758966,
+              3.916193696413476,
+              4.017223161453931,
+              4.11820734210844,
+              4.219236807148895,
+              4.320220987803405,
+              4.421250452843859
+            ]
+          },
+          "modes": {
+            "block_length": 33,
+            "pole_sample_Hz": 669.1717171717175,
+            "fits": [
+              {
+                "rank": 4,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 1.3392691234604469e-05,
+                  "twist_deg": 6.608330570801119e-06,
+                  "clamp_flexure_Nm": 0.00010915122229067972,
+                  "clamp_torsion_Nm": 6.853397763986124e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.900109543961825,
+                    "growth_per_s": -0.09410889743020293,
+                    "cycles": 7.425082157971365,
+                    "damping_ratio": 0.0015129003378413005,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0015791290095712,
+                      "twist_deg": 1.00144523490249,
+                      "clamp_flexure_Nm": 1.001705250444012,
+                      "clamp_torsion_Nm": 1.0014694782303561
+                    }
+                  }
+                ]
+              },
+              {
+                "rank": 6,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 5.095897198748804e-07,
+                  "twist_deg": 1.7095596553746963e-07,
+                  "clamp_flexure_Nm": 3.734737731661512e-06,
+                  "clamp_torsion_Nm": 1.6601094517811142e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.900112562176501,
+                    "growth_per_s": -0.09412725790709212,
+                    "cycles": 7.425084421632372,
+                    "damping_ratio": 0.0015131950399827115,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0015788915753916,
+                      "twist_deg": 1.0014452289659774,
+                      "clamp_flexure_Nm": 1.001705916714941,
+                      "clamp_torsion_Nm": 1.00146948330903
+                    }
+                  },
+                  {
+                    "frequency_Hz": 20.742122190874248,
+                    "growth_per_s": -2.496018346828545,
+                    "cycles": 15.556591643155677,
+                    "damping_ratio": 0.019148514216088836,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.1745944350147668e-05,
+                      "twist_deg": 3.6769177338341654e-06,
+                      "clamp_flexure_Nm": 0.00010944097673480343,
+                      "clamp_torsion_Nm": 3.146651683093163e-06
+                    }
+                  }
+                ]
+              },
+              {
+                "rank": 8,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 5.052383174869387e-07,
+                  "twist_deg": 1.405160590702269e-07,
+                  "clamp_flexure_Nm": 2.4188012118824155e-06,
+                  "clamp_torsion_Nm": 1.6567168088683466e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.900112566056917,
+                    "growth_per_s": -0.0941272305970002,
+                    "cycles": 7.425084424542684,
+                    "damping_ratio": 0.0015131946003520528,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0015788902616607,
+                      "twist_deg": 1.001445228641728,
+                      "clamp_flexure_Nm": 1.0017059178151906,
+                      "clamp_torsion_Nm": 1.0014694848256978
+                    }
+                  },
+                  {
+                    "frequency_Hz": 20.744255726148022,
+                    "growth_per_s": -2.508806714436093,
+                    "cycles": 15.558191794611007,
+                    "damping_ratio": 0.01924460674670005,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.1745841043456769e-05,
+                      "twist_deg": 3.6772745404741384e-06,
+                      "clamp_flexure_Nm": 0.00010944041129730997,
+                      "clamp_torsion_Nm": 3.1427215388650307e-06
+                    }
+                  },
+                  {
+                    "frequency_Hz": 49.115331787787525,
+                    "growth_per_s": -3.203317977550307,
+                    "cycles": 36.83649884084062,
+                    "damping_ratio": 0.010379578189205515,
+                    "relative_norm": {
+                      "tip_axis_z_m": 6.18100008076286e-08,
+                      "twist_deg": 1.006936045875093e-07,
+                      "clamp_flexure_Nm": 2.832593435663212e-06,
+                      "clamp_torsion_Nm": 1.1020288332771899e-07
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "work": {
+            "start_s": 3.749954715614056,
+            "end_s": 4.499999999999999,
+            "steps": 16563,
+            "dt_s": 4.528438594372658e-05,
+            "raw": {
+              "total_J": -3.257178393213375e-10,
+              "bending_J": 8.172512159879536e-09,
+              "torsion_J": -8.498229999200874e-09,
+              "by_coordinate_J": [
+                8.394160068789445e-09,
+                -2.216144638388981e-10,
+                2.0013588104038546e-13,
+                -2.3358095205142745e-13,
+                -8.503339815968407e-09,
+                5.003380573495309e-12,
+                9.947038728821646e-14,
+                6.965806750247e-15
+              ],
+              "absolute_step_work_J": 1.7082845537326443e-08,
+              "mean_power_W": -4.3426423190967774e-10,
+              "work_over_twice_integrated_energy_per_s": -0.12248069240969948,
+              "energy_change_J": -3.257178393213511e-10,
+              "peak_energy_J": 2.1976941052667025e-09,
+              "peak_balance_error_J": 2.1067256225959924e-23,
+              "relative_balance_error": 9.586073046049917e-15
+            },
+            "exterior_estimate": {
+              "total_J": -3.257178393213375e-10,
+              "bending_J": 8.172512159879536e-09,
+              "torsion_J": -8.498229999200874e-09,
+              "by_coordinate_J": [
+                8.394160068789445e-09,
+                -2.216144638388981e-10,
+                2.0013588104038546e-13,
+                -2.3358095205142745e-13,
+                -8.503339815968407e-09,
+                5.003380573495309e-12,
+                9.947038728821646e-14,
+                6.965806750247e-15
+              ],
+              "absolute_step_work_J": 1.7082845537326443e-08,
+              "mean_power_W": -4.3426423190967774e-10,
+              "work_over_twice_integrated_energy_per_s": -0.12248069240969948,
+              "energy_change_J": -3.257178393213511e-10,
+              "peak_energy_J": 2.1976941052667025e-09,
+              "peak_balance_error_J": 2.1067256225959924e-23,
+              "relative_balance_error": 9.586073046049917e-15
+            },
+            "damping_J": 0.0,
+            "peak_velocity_defect_per_s": 3.707971429900425e-17,
+            "peak_momentum_defect_Nm": 3.3989738107420564e-17
+          }
+        }
+      ],
+      "consistency": {
+        "frames": 121,
+        "peak_generalized_load_error_Nm": 0.0,
+        "peak_equilibrium_error_Nm": 3.7947076036992655e-19,
+        "peak_temporal_defect_m_s": 1.8553409676658195e-17,
+        "max_energy_defect_J": 5.98878763488392e-22,
+        "peak_energy_J": 7.408514613691136e-09
+      },
+      "twist": {
+        "direction": "decay",
+        "issues": [],
+        "range_per_s": [
+          -0.09412870136569616,
+          -0.09410889743020293
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 3.35,
+          "twist_per_s": -0.09412870136569616,
+          "tip_per_s": -0.09412615775911974,
+          "crest_per_s": -0.0941273356704976,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.90011081794574,
+              "growth_per_s": -0.09412868627543051
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.900112524884916,
+              "growth_per_s": -0.09412771938063007
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.900112522934217,
+              "growth_per_s": -0.09412751553275926
+            }
+          ],
+          "energy_per_s": -0.14385526005003182,
+          "net_J": -6.096233162321316e-10
+        },
+        {
+          "start_s": 3.55,
+          "twist_per_s": -0.09412842564959939,
+          "tip_per_s": -0.09412694489557763,
+          "crest_per_s": -0.0941278026792634,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.90010859526497,
+              "growth_per_s": -0.09410900307277109
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.900112543252705,
+              "growth_per_s": -0.09412765698627873
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.900112547005573,
+              "growth_per_s": -0.09412747147833578
+            }
+          ],
+          "energy_per_s": -0.13407735874912624,
+          "net_J": -4.603875916874039e-10
+        },
+        {
+          "start_s": 3.75,
+          "twist_per_s": -0.09412735107240683,
+          "tip_per_s": -0.09412824097410744,
+          "crest_per_s": -0.09412867280095188,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.900109543961825,
+              "growth_per_s": -0.09410889743020293
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.900112562176501,
+              "growth_per_s": -0.09412725790709212
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.900112566056917,
+              "growth_per_s": -0.0941272305970002
+            }
+          ],
+          "energy_per_s": -0.12248069240969948,
+          "net_J": -3.257178393213375e-10
+        }
+      ],
+      "issues": [],
+      "direction": "decay",
+      "files": {
+        "case.json": "a9545c7c026cdaf01fb5b63becff2095cc3547d7d15c0c592d1a42aa2bd7fd12",
+        "metadata.json": "3b83327ed5c3405f6f570db396e19648e6461e315e018c41b8f62832d1535c42",
+        "summary.json": "caa6901f979b7c6f2b934565fbbb342607829a024878b9d94027e08485ee6366",
+        "history.csv": "1a42236d174767c3bcf1aed0bf55d623ec9fef1a3ae8102d49e0142dd77a9190",
+        "coordinates.npz": "38771f113877b31725e19ceae7cf1132cb31ecdee38c1ad69d19544351231346",
+        "fields.npz": "353f4246de0e3511313fdeb6554dbb23ecca0c24d37e99778dbb5faf221051e1",
+        "status.json": "076dbb3a3a6752ab2bb5b6438d7b0225735fd1e063dacf9c39f2c18b484f9ba7"
+      }
+    },
+    {
+      "speed_m_s": 25.517856,
+      "dt_s": 4.479216435738175e-05,
+      "duration_s": 4.5,
+      "peak_coupling_ratio": 0.0489818838915217,
+      "peak_abs_tip_m": 2.2955521782398586e-06,
+      "peak_twist_deg": 0.001162145266453113,
+      "peak_rotation_rad": 2.029415843675769e-05,
+      "windows": [
+        {
+          "start_s": 3.350005972288581,
+          "end_s": 4.5,
+          "samples": 25675,
+          "signals": {
+            "tip_axis_z_m": {
+              "peak": 7.025147025070191e-07,
+              "rms_about_mean": 4.830389495351682e-07,
+              "halves": [
+                4.760655817646547e-07,
+                4.881437397814382e-07
+              ]
+            },
+            "twist_deg": {
+              "peak": 0.001123930903352403,
+              "rms_about_mean": 0.0007771140824167438,
+              "halves": [
+                0.0007585431030463992,
+                0.0007941217399697558
+              ]
+            },
+            "clamp_flexure_Nm": {
+              "peak": 0.00024835636733073644,
+              "rms_about_mean": 0.00017105442212108114,
+              "halves": [
+                0.00016708055532988313,
+                0.00017448793254958134
+              ]
+            },
+            "clamp_torsion_Nm": {
+              "peak": 0.0008316358928810539,
+              "rms_about_mean": 0.0005748602453346849,
+              "halves": [
+                0.0005610604697025992,
+                0.0005874567753329427
+              ]
+            },
+            "tip_z_m": {
+              "peak": 1.1897927861390965e-06,
+              "rms_about_mean": 8.199735776441133e-07,
+              "halves": [
+                8.020842982519291e-07,
+                8.350207345302222e-07
+              ]
+            },
+            "CL": {
+              "peak": 2.637858542557947e-05,
+              "rms_about_mean": 1.8319092140558406e-05,
+              "halves": [
+                1.799222053309594e-05,
+                1.8636158443025917e-05
+              ]
+            },
+            "CD": {
+              "peak": 0.1531645547914434,
+              "rms_about_mean": 4.4100551094006824e-10,
+              "halves": [
+                4.311233171978516e-10,
+                4.35497390803411e-10
+              ]
+            },
+            "upstream_z_m_s": {
+              "peak": 0.15962896574981797,
+              "rms_about_mean": 1.923244750354239e-05,
+              "halves": [
+                1.8779106718688724e-05,
+                1.9650767573770772e-05
+              ]
+            }
+          },
+          "fits": {
+            "tip_z_m": {
+              "frequency_Hz": 9.846864264993185,
+              "growth_per_s": 0.041121978576136614,
+              "damping_ratio": -0.000664654710205689,
+              "cycles": 11.323835096427153,
+              "relative_fit_error": 5.828032199988367e-06,
+              "at_bound": false,
+              "descriptive": true
+            },
+            "twist_deg": {
+              "frequency_Hz": 9.846864031145522,
+              "growth_per_s": 0.04112192126640574,
+              "damping_ratio": -0.0006646537996931642,
+              "cycles": 11.323834827503736,
+              "relative_fit_error": 4.120458774057112e-06,
+              "at_bound": false,
+              "descriptive": true
+            }
+          },
+          "twist_crests": {
+            "pairs": 11,
+            "frequency_Hz": 9.847094801223239,
+            "growth_per_s": 0.04111268006378335,
+            "log_error": 5.212636735465216e-06,
+            "amplitude_deg": [
+              0.0010756097068528544,
+              0.0010801111715596952,
+              0.0010846307822975163,
+              0.0010891692867601584,
+              0.001093728198735018,
+              0.0010983053694108484,
+              0.001102901113306355,
+              0.0011075161720072151,
+              0.0011121520165758778,
+              0.001116806264784662,
+              0.0011214558371674917
+            ],
+            "crest_s": [
+              3.4286610129001436,
+              3.530204849498328,
+              3.6317486860965125,
+              3.733292522694697,
+              3.8348811514572385,
+              3.936424988055423,
+              4.037968824653607,
+              4.139512661251792,
+              4.241101290014334,
+              4.342645126612518,
+              4.444188963210703
+            ]
+          },
+          "modes": {
+            "block_length": 51,
+            "pole_sample_Hz": 437.75163398692814,
+            "fits": [
+              {
+                "rank": 4,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 1.3511498381293723e-05,
+                  "twist_deg": 4.336159978453438e-06,
+                  "clamp_flexure_Nm": 0.00012320475718780111,
+                  "clamp_torsion_Nm": 4.0858084705279755e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.846863895764418,
+                    "growth_per_s": 0.041125932637171465,
+                    "cycles": 11.323834671816277,
+                    "damping_ratio": -0.0006647186446073551,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0005996330164395,
+                      "twist_deg": 1.0005493213665846,
+                      "clamp_flexure_Nm": 1.0005638962290466,
+                      "clamp_torsion_Nm": 1.0005498452769812
+                    }
+                  }
+                ]
+              },
+              {
+                "rank": 6,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 5.307205880004267e-07,
+                  "twist_deg": 1.7490512004958102e-07,
+                  "clamp_flexure_Nm": 4.115185551125045e-06,
+                  "clamp_torsion_Nm": 1.4858001404806123e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.84686411602748,
+                    "growth_per_s": 0.04112199743934742,
+                    "cycles": 11.323834925117481,
+                    "damping_ratio": -0.0006646550251467637,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0005994360994435,
+                      "twist_deg": 1.0005492898521593,
+                      "clamp_flexure_Nm": 1.0005638602789475,
+                      "clamp_torsion_Nm": 1.0005498774638282
+                    }
+                  },
+                  {
+                    "frequency_Hz": 20.743861605910254,
+                    "growth_per_s": -2.550356581913063,
+                    "cycles": 23.855316958468997,
+                    "damping_ratio": 0.019563578893418043,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.3393839137642341e-05,
+                      "twist_deg": 4.125384559292042e-06,
+                      "clamp_flexure_Nm": 0.0001232669716302969,
+                      "clamp_torsion_Nm": 3.5501782896663945e-06
+                    }
+                  }
+                ]
+              },
+              {
+                "rank": 8,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 5.249884101849444e-07,
+                  "twist_deg": 1.2031553696994234e-07,
+                  "clamp_flexure_Nm": 2.169003016726576e-06,
+                  "clamp_torsion_Nm": 1.4797500908479215e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.846864125148198,
+                    "growth_per_s": 0.04112209862238528,
+                    "cycles": 11.323834935606254,
+                    "damping_ratio": -0.0006646566599522842,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0005994368583246,
+                      "twist_deg": 1.0005492900806756,
+                      "clamp_flexure_Nm": 1.0005638437041677,
+                      "clamp_torsion_Nm": 1.000549877833776
+                    }
+                  },
+                  {
+                    "frequency_Hz": 20.745364663342006,
+                    "growth_per_s": -2.5418851841938603,
+                    "cycles": 23.857045465538818,
+                    "damping_ratio": 0.019497208044463463,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.339314049012911e-05,
+                      "twist_deg": 4.128835819176462e-06,
+                      "clamp_flexure_Nm": 0.0001232023151186771,
+                      "clamp_torsion_Nm": 3.544778028626093e-06
+                    }
+                  },
+                  {
+                    "frequency_Hz": 48.807920309585946,
+                    "growth_per_s": -2.7140294099390694,
+                    "cycles": 56.12881686103871,
+                    "damping_ratio": 0.008849676009700753,
+                    "relative_norm": {
+                      "tip_axis_z_m": 5.986061852824961e-08,
+                      "twist_deg": 1.2095867730283438e-07,
+                      "clamp_flexure_Nm": 3.491324101217514e-06,
+                      "clamp_torsion_Nm": 1.2734837583149963e-07
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "work": {
+            "start_s": 3.3499611801242235,
+            "end_s": 4.5,
+            "steps": 25675,
+            "dt_s": 4.479216435738175e-05,
+            "raw": {
+              "total_J": 2.0906072172739557e-09,
+              "bending_J": 4.054581855090845e-08,
+              "torsion_J": -3.845521133363449e-08,
+              "by_coordinate_J": [
+                4.1595139755262245e-08,
+                -1.0491830776441031e-09,
+                9.78636169453834e-13,
+                -1.1167628791512738e-12,
+                -3.8481236238814615e-08,
+                2.5462073024179633e-11,
+                5.194776687551111e-13,
+                4.335448718740635e-14
+              ],
+              "absolute_step_work_J": 8.152335723373844e-08,
+              "mean_power_W": 1.817857955003446e-09,
+              "work_over_twice_integrated_energy_per_s": 0.16579738274143407,
+              "energy_change_J": 2.0906072172735404e-09,
+              "peak_energy_J": 6.69361214832618e-09,
+              "peak_balance_error_J": 1.4775513691728457e-22,
+              "relative_balance_error": 2.2074051146544627e-14
+            },
+            "exterior_estimate": {
+              "total_J": 2.0906072172739557e-09,
+              "bending_J": 4.054581855090845e-08,
+              "torsion_J": -3.845521133363449e-08,
+              "by_coordinate_J": [
+                4.1595139755262245e-08,
+                -1.0491830776441031e-09,
+                9.78636169453834e-13,
+                -1.1167628791512738e-12,
+                -3.8481236238814615e-08,
+                2.5462073024179633e-11,
+                5.194776687551111e-13,
+                4.335448718740635e-14
+              ],
+              "absolute_step_work_J": 8.152335723373844e-08,
+              "mean_power_W": 1.817857955003446e-09,
+              "work_over_twice_integrated_energy_per_s": 0.16579738274143407,
+              "energy_change_J": 2.0906072172735404e-09,
+              "peak_energy_J": 6.69361214832618e-09,
+              "peak_balance_error_J": 1.4775513691728457e-22,
+              "relative_balance_error": 2.2074051146544627e-14
+            },
+            "damping_J": 0.0,
+            "peak_velocity_defect_per_s": 7.502679033599691e-17,
+            "peak_momentum_defect_Nm": 7.356311740314148e-17
+          }
+        },
+        {
+          "start_s": 3.5500029861442908,
+          "end_s": 4.5,
+          "samples": 21210,
+          "signals": {
+            "tip_axis_z_m": {
+              "peak": 7.025147025070191e-07,
+              "rms_about_mean": 4.847778947780532e-07,
+              "halves": [
+                4.798178117848e-07,
+                4.873514195307102e-07
+              ]
+            },
+            "twist_deg": {
+              "peak": 0.001123930903352403,
+              "rms_about_mean": 0.0007792699763961697,
+              "halves": [
+                0.0007586061784444645,
+                0.0007975584761026615
+              ]
+            },
+            "clamp_flexure_Nm": {
+              "peak": 0.00024835636733073644,
+              "rms_about_mean": 0.00017152761683212077,
+              "halves": [
+                0.00016746474690043617,
+                0.00017483706900270308
+              ]
+            },
+            "clamp_torsion_Nm": {
+              "peak": 0.0008316358928810539,
+              "rms_about_mean": 0.0005764461480980378,
+              "halves": [
+                0.0005611491317919388,
+                0.0005899267863222545
+              ]
+            },
+            "tip_z_m": {
+              "peak": 1.1897927861390965e-06,
+              "rms_about_mean": 8.223430214197593e-07,
+              "halves": [
+                8.049278349063733e-07,
+                8.358922947551061e-07
+              ]
+            },
+            "CL": {
+              "peak": 2.637858542557947e-05,
+              "rms_about_mean": 1.838254365996681e-05,
+              "halves": [
+                1.8008310358696582e-05,
+                1.8739152615593108e-05
+              ]
+            },
+            "CD": {
+              "peak": 0.1531645547914434,
+              "rms_about_mean": 4.3263665635088676e-10,
+              "halves": [
+                4.250909368384033e-10,
+                4.364819708261137e-10
+              ]
+            },
+            "upstream_z_m_s": {
+              "peak": 0.15962896574981797,
+              "rms_about_mean": 1.928666363846001e-05,
+              "halves": [
+                1.8778244939719026e-05,
+                1.974099617695956e-05
+              ]
+            }
+          },
+          "fits": {
+            "tip_z_m": {
+              "frequency_Hz": 9.846864237955087,
+              "growth_per_s": 0.0411211783826264,
+              "damping_ratio": -0.000664641778505391,
+              "cycles": 9.354491621899907,
+              "relative_fit_error": 3.8627058466602255e-06,
+              "at_bound": false,
+              "descriptive": true
+            },
+            "twist_deg": {
+              "frequency_Hz": 9.84686402579467,
+              "growth_per_s": 0.041122450772056784,
+              "damping_ratio": -0.0006646623584528014,
+              "cycles": 9.354491420348143,
+              "relative_fit_error": 2.744998178033715e-06,
+              "at_bound": false,
+              "descriptive": true
+            }
+          },
+          "twist_crests": {
+            "pairs": 9,
+            "frequency_Hz": 9.846877641783363,
+            "growth_per_s": 0.04110722648228107,
+            "log_error": 5.859739145683945e-06,
+            "amplitude_deg": [
+              0.0010846279059737124,
+              0.0010891663979478831,
+              0.0010937252980145042,
+              0.0010983024565664145,
+              0.0011028981883289463,
+              0.0011075132346598233,
+              0.0011121490670157313,
+              0.0011168033029147683,
+              0.0011214512575884942
+            ],
+            "crest_s": [
+              3.6317486860965125,
+              3.733292522694697,
+              3.8348811514572385,
+              3.936424988055423,
+              4.037968824653607,
+              4.139512661251792,
+              4.241101290014334,
+              4.342645126612518,
+              4.444188963210703
+            ]
+          },
+          "modes": {
+            "block_length": 42,
+            "pole_sample_Hz": 531.5555555555558,
+            "fits": [
+              {
+                "rank": 4,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 1.0000343082521694e-05,
+                  "twist_deg": 4.924856891115528e-06,
+                  "clamp_flexure_Nm": 8.179573347926699e-05,
+                  "clamp_torsion_Nm": 4.902896241343704e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.846864974295404,
+                    "growth_per_s": 0.041136007713704924,
+                    "cycles": 9.354492321421008,
+                    "damping_ratio": -0.0006648814152205556,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0005966951851866,
+                      "twist_deg": 1.0007196993955647,
+                      "clamp_flexure_Nm": 1.000625623686855,
+                      "clamp_torsion_Nm": 1.0007126428612017
+                    }
+                  }
+                ]
+              },
+              {
+                "rank": 6,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 3.5896888281047433e-07,
+                  "twist_deg": 1.1290428021206894e-07,
+                  "clamp_flexure_Nm": 2.763405571793486e-06,
+                  "clamp_torsion_Nm": 1.0921489256881779e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.846864121757347,
+                    "growth_per_s": 0.04112203758259568,
+                    "cycles": 9.354491511512402,
+                    "damping_ratio": -0.0006646556735952134,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0005963102619064,
+                      "twist_deg": 1.000719765806129,
+                      "clamp_flexure_Nm": 1.000628110641893,
+                      "clamp_torsion_Nm": 1.0007126102810355
+                    }
+                  },
+                  {
+                    "frequency_Hz": 20.746558366659794,
+                    "growth_per_s": -2.5445118248937675,
+                    "cycles": 19.709168496109985,
+                    "damping_ratio": 0.019516225138273672,
+                    "relative_norm": {
+                      "tip_axis_z_m": 8.910164040748683e-06,
+                      "twist_deg": 2.756091313819094e-06,
+                      "clamp_flexure_Nm": 8.196977549949666e-05,
+                      "clamp_torsion_Nm": 2.3891685284621824e-06
+                    }
+                  }
+                ]
+              },
+              {
+                "rank": 8,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 3.558163906299836e-07,
+                  "twist_deg": 8.683954702469084e-08,
+                  "clamp_flexure_Nm": 1.7890338392122594e-06,
+                  "clamp_torsion_Nm": 1.08782273035349e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.846864135299812,
+                    "growth_per_s": 0.0411220476349103,
+                    "cycles": 9.354491524377702,
+                    "damping_ratio": -0.0006646558351566411,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0005963107934293,
+                      "twist_deg": 1.0007197659747928,
+                      "clamp_flexure_Nm": 1.0006280896126853,
+                      "clamp_torsion_Nm": 1.0007126103567463
+                    }
+                  },
+                  {
+                    "frequency_Hz": 20.745889504079518,
+                    "growth_per_s": -2.5389582138399973,
+                    "cycles": 19.708533078656043,
+                    "damping_ratio": 0.01947427311294117,
+                    "relative_norm": {
+                      "tip_axis_z_m": 8.910744268253826e-06,
+                      "twist_deg": 2.756284408002139e-06,
+                      "clamp_flexure_Nm": 8.199682780228975e-05,
+                      "clamp_torsion_Nm": 2.389636583445777e-06
+                    }
+                  },
+                  {
+                    "frequency_Hz": 49.16795658292576,
+                    "growth_per_s": -3.8647373461385417,
+                    "cycles": 46.709411931166635,
+                    "damping_ratio": 0.012509039822999746,
+                    "relative_norm": {
+                      "tip_axis_z_m": 4.472798984931334e-08,
+                      "twist_deg": 7.066710922133826e-08,
+                      "clamp_flexure_Nm": 2.109808215056731e-06,
+                      "clamp_torsion_Nm": 9.106544965717251e-08
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "work": {
+            "start_s": 3.549958193979933,
+            "end_s": 4.5,
+            "steps": 21210,
+            "dt_s": 4.479216435738174e-05,
+            "raw": {
+              "total_J": 1.7493836862605395e-09,
+              "bending_J": 3.3784855303111506e-08,
+              "torsion_J": -3.203547161685097e-08,
+              "by_coordinate_J": [
+                3.465552738125198e-08,
+                -8.705597646202157e-10,
+                8.141198744408013e-13,
+                -9.264333946974016e-13,
+                -3.2057016018049874e-08,
+                2.1080619794845352e-11,
+                4.28514816328345e-13,
+                3.5266587735293596e-14
+              ],
+              "absolute_step_work_J": 6.789381718235633e-08,
+              "mean_power_W": 1.8413754796634593e-09,
+              "work_over_twice_integrated_energy_per_s": 0.1666572189974966,
+              "energy_change_J": 1.7493836862602243e-09,
+              "peak_energy_J": 6.69361214832618e-09,
+              "peak_balance_error_J": 2.0989708043533077e-22,
+              "relative_balance_error": 3.1357819333439886e-14
+            },
+            "exterior_estimate": {
+              "total_J": 1.7493836862605395e-09,
+              "bending_J": 3.3784855303111506e-08,
+              "torsion_J": -3.203547161685097e-08,
+              "by_coordinate_J": [
+                3.465552738125198e-08,
+                -8.705597646202157e-10,
+                8.141198744408013e-13,
+                -9.264333946974016e-13,
+                -3.2057016018049874e-08,
+                2.1080619794845352e-11,
+                4.28514816328345e-13,
+                3.5266587735293596e-14
+              ],
+              "absolute_step_work_J": 6.789381718235633e-08,
+              "mean_power_W": 1.8413754796634593e-09,
+              "work_over_twice_integrated_energy_per_s": 0.1666572189974966,
+              "energy_change_J": 1.7493836862602243e-09,
+              "peak_energy_J": 6.69361214832618e-09,
+              "peak_balance_error_J": 2.0989708043533077e-22,
+              "relative_balance_error": 3.1357819333439886e-14
+            },
+            "damping_J": 0.0,
+            "peak_velocity_defect_per_s": 7.508100044462118e-17,
+            "peak_momentum_defect_Nm": 7.367153762039003e-17
+          }
+        },
+        {
+          "start_s": 3.75,
+          "end_s": 4.5,
+          "samples": 16745,
+          "signals": {
+            "tip_axis_z_m": {
+              "peak": 7.025147025070191e-07,
+              "rms_about_mean": 4.866708045067149e-07,
+              "halves": [
+                4.845518668408774e-07,
+                4.855035058804153e-07
+              ]
+            },
+            "twist_deg": {
+              "peak": 0.001123930903352403,
+              "rms_about_mean": 0.0007812632106164607,
+              "halves": [
+                0.0007570734840759086,
+                0.0008016224436667292
+              ]
+            },
+            "clamp_flexure_Nm": {
+              "peak": 0.00024835636733073644,
+              "rms_about_mean": 0.00017201568041107188,
+              "halves": [
+                0.00016780185021123147,
+                0.00017511146822689008
+              ]
+            },
+            "clamp_torsion_Nm": {
+              "peak": 0.0008316358928810539,
+              "rms_about_mean": 0.0005779227519348181,
+              "halves": [
+                0.0005601141204129704,
+                0.000592821058715803
+              ]
+            },
+            "tip_z_m": {
+              "peak": 1.1897927861390965e-06,
+              "rms_about_mean": 8.248540927763525e-07,
+              "halves": [
+                8.080917336593081e-07,
+                8.360068349026817e-07
+              ]
+            },
+            "CL": {
+              "peak": 2.637858542557947e-05,
+              "rms_about_mean": 1.8436329727145264e-05,
+              "halves": [
+                1.79668161715923e-05,
+                1.8871459605600756e-05
+              ]
+            },
+            "CD": {
+              "peak": 0.1531645547914434,
+              "rms_about_mean": 4.3257939062165176e-10,
+              "halves": [
+                4.267960874503223e-10,
+                4.3775580454249315e-10
+              ]
+            },
+            "upstream_z_m_s": {
+              "peak": 0.15962896574981797,
+              "rms_about_mean": 1.9335997735006116e-05,
+              "halves": [
+                1.8733734759727587e-05,
+                1.9849635581664314e-05
+              ]
+            }
+          },
+          "fits": {
+            "tip_z_m": {
+              "frequency_Hz": 9.84686411375347,
+              "growth_per_s": 0.0411212128864332,
+              "damping_ratio": -0.0006646423445736592,
+              "cycles": 7.3851480853151035,
+              "relative_fit_error": 2.6096221773936847e-06,
+              "at_bound": false,
+              "descriptive": true
+            },
+            "twist_deg": {
+              "frequency_Hz": 9.846864119478557,
+              "growth_per_s": 0.04112255440959785,
+              "damping_ratio": -0.0006646640272224416,
+              "cycles": 7.385148089608918,
+              "relative_fit_error": 1.850660580938261e-06,
+              "at_bound": false,
+              "descriptive": true
+            }
+          },
+          "twist_crests": {
+            "pairs": 7,
+            "frequency_Hz": 9.847239579504516,
+            "growth_per_s": 0.04109389857145103,
+            "log_error": 7.490228938425235e-06,
+            "amplitude_deg": [
+              0.001093716237293429,
+              0.0010982933579706615,
+              0.0011028890518350618,
+              0.0011075040595324931,
+              0.0011121398537382037,
+              0.0011167940511825861,
+              0.001121436782785158
+            ],
+            "crest_s": [
+              3.8348811514572385,
+              3.936424988055423,
+              4.037968824653607,
+              4.139512661251792,
+              4.241101290014334,
+              4.342645126612518,
+              4.444188963210703
+            ]
+          },
+          "modes": {
+            "block_length": 33,
+            "pole_sample_Hz": 676.5252525252525,
+            "fits": [
+              {
+                "rank": 4,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 6.737041541231672e-06,
+                  "twist_deg": 3.229761551728023e-06,
+                  "clamp_flexure_Nm": 5.5177562809716844e-05,
+                  "clamp_torsion_Nm": 3.3369991952223514e-06
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.846865052424914,
+                    "growth_per_s": 0.0411332444807086,
+                    "cycles": 7.385148789318685,
+                    "damping_ratio": -0.000664836747822031,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0005860403373612,
+                      "twist_deg": 1.0009334633932303,
+                      "clamp_flexure_Nm": 1.000648455663111,
+                      "clamp_torsion_Nm": 1.0009116258730895
+                    }
+                  }
+                ]
+              },
+              {
+                "rank": 6,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 2.5718590808425206e-07,
+                  "twist_deg": 8.563649228780583e-08,
+                  "clamp_flexure_Nm": 1.894166014031679e-06,
+                  "clamp_torsion_Nm": 8.176977815473598e-07
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.84686415287515,
+                    "growth_per_s": 0.04112201548335657,
+                    "cycles": 7.385148114656364,
+                    "damping_ratio": -0.000664655314304847,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0005858502548513,
+                      "twist_deg": 1.000933529563119,
+                      "clamp_flexure_Nm": 1.0006503178735742,
+                      "clamp_torsion_Nm": 1.00091159078688
+                    }
+                  },
+                  {
+                    "frequency_Hz": 20.743376859860337,
+                    "growth_per_s": -2.531026521328201,
+                    "cycles": 15.557532644895254,
+                    "damping_ratio": 0.019415809212417576,
+                    "relative_norm": {
+                      "tip_axis_z_m": 5.998853850140921e-06,
+                      "twist_deg": 1.8542404499365146e-06,
+                      "clamp_flexure_Nm": 5.529831128847077e-05,
+                      "clamp_torsion_Nm": 1.5968342866444343e-06
+                    }
+                  }
+                ]
+              },
+              {
+                "rank": 8,
+                "relative_fit_error": {
+                  "tip_axis_z_m": 2.543796367988288e-07,
+                  "twist_deg": 6.884172611111352e-08,
+                  "clamp_flexure_Nm": 1.2091363113157323e-06,
+                  "clamp_torsion_Nm": 8.158266440173519e-07
+                },
+                "oscillatory": [
+                  {
+                    "frequency_Hz": 9.846864154854348,
+                    "growth_per_s": 0.041122043678163946,
+                    "cycles": 7.385148116140761,
+                    "damping_ratio": -0.0006646557698838453,
+                    "relative_norm": {
+                      "tip_axis_z_m": 1.0005858485493013,
+                      "twist_deg": 1.0009335294122808,
+                      "clamp_flexure_Nm": 1.000650341757917,
+                      "clamp_torsion_Nm": 1.0009115898315593
+                    }
+                  },
+                  {
+                    "frequency_Hz": 20.74558674736124,
+                    "growth_per_s": -2.5402280806309987,
+                    "cycles": 15.55919006052093,
+                    "damping_ratio": 0.019484293764002892,
+                    "relative_norm": {
+                      "tip_axis_z_m": 5.99907135548625e-06,
+                      "twist_deg": 1.8540450083397063e-06,
+                      "clamp_flexure_Nm": 5.529458694206331e-05,
+                      "clamp_torsion_Nm": 1.5953639527369743e-06
+                    }
+                  },
+                  {
+                    "frequency_Hz": 49.07091709710502,
+                    "growth_per_s": -2.9933202262664884,
+                    "cycles": 36.80318782282876,
+                    "damping_ratio": 0.00970797549201056,
+                    "relative_norm": {
+                      "tip_axis_z_m": 3.448331148822444e-08,
+                      "twist_deg": 5.171545220771535e-08,
+                      "clamp_flexure_Nm": 1.4533186817336913e-06,
+                      "clamp_torsion_Nm": 5.635416801387556e-08
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          "work": {
+            "start_s": 3.749955207835643,
+            "end_s": 4.5,
+            "steps": 16745,
+            "dt_s": 4.4792164357381736e-05,
+            "raw": {
+              "total_J": 1.3396459733048935e-09,
+              "bending_J": 2.6884856883597427e-08,
+              "torsion_J": -2.5545210910292533e-08,
+              "by_coordinate_J": [
+                2.7575034973112506e-08,
+                -6.900923742370842e-10,
+                6.48289253311947e-13,
+                -7.340045313067553e-13,
+                -2.556222887295314e-08,
+                1.6653100878641953e-11,
+                3.375686978720018e-13,
+                2.729308409261987e-14
+              ],
+              "absolute_step_work_J": 5.409752058369769e-08,
+              "mean_power_W": 1.7860879607458659e-09,
+              "work_over_twice_integrated_energy_per_s": 0.1604140068284883,
+              "energy_change_J": 1.3396459733049274e-09,
+              "peak_energy_J": 6.69361214832618e-09,
+              "peak_balance_error_J": 9.765901106954183e-23,
+              "relative_balance_error": 1.4589881950952696e-14
+            },
+            "exterior_estimate": {
+              "total_J": 1.3396459733048935e-09,
+              "bending_J": 2.6884856883597427e-08,
+              "torsion_J": -2.5545210910292533e-08,
+              "by_coordinate_J": [
+                2.7575034973112506e-08,
+                -6.900923742370842e-10,
+                6.48289253311947e-13,
+                -7.340045313067553e-13,
+                -2.556222887295314e-08,
+                1.6653100878641953e-11,
+                3.375686978720018e-13,
+                2.729308409261987e-14
+              ],
+              "absolute_step_work_J": 5.409752058369769e-08,
+              "mean_power_W": 1.7860879607458659e-09,
+              "work_over_twice_integrated_energy_per_s": 0.1604140068284883,
+              "energy_change_J": 1.3396459733049274e-09,
+              "peak_energy_J": 6.69361214832618e-09,
+              "peak_balance_error_J": 9.765901106954183e-23,
+              "relative_balance_error": 1.4589881950952696e-14
+            },
+            "damping_J": 0.0,
+            "peak_velocity_defect_per_s": 7.508100044462118e-17,
+            "peak_momentum_defect_Nm": 7.367153762039003e-17
+          }
+        }
+      ],
+      "consistency": {
+        "frames": 121,
+        "peak_generalized_load_error_Nm": 0.0,
+        "peak_equilibrium_error_Nm": 4.87890977618477e-19,
+        "peak_temporal_defect_m_s": 2.088444434750203e-17,
+        "max_energy_defect_J": 5.608284553109528e-22,
+        "peak_energy_J": 7.927368223707347e-09
+      },
+      "twist": {
+        "direction": "growth",
+        "issues": [],
+        "range_per_s": [
+          0.04109389857145103,
+          0.041136007713704924
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 3.35,
+          "twist_per_s": 0.04112192126640574,
+          "tip_per_s": 0.041121978576136614,
+          "crest_per_s": 0.04111268006378335,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.846863895764418,
+              "growth_per_s": 0.041125932637171465
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.84686411602748,
+              "growth_per_s": 0.04112199743934742
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.846864125148198,
+              "growth_per_s": 0.04112209862238528
+            }
+          ],
+          "energy_per_s": 0.16579738274143407,
+          "net_J": 2.0906072172739557e-09
+        },
+        {
+          "start_s": 3.55,
+          "twist_per_s": 0.041122450772056784,
+          "tip_per_s": 0.0411211783826264,
+          "crest_per_s": 0.04110722648228107,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.846864974295404,
+              "growth_per_s": 0.041136007713704924
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.846864121757347,
+              "growth_per_s": 0.04112203758259568
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.846864135299812,
+              "growth_per_s": 0.0411220476349103
+            }
+          ],
+          "energy_per_s": 0.1666572189974966,
+          "net_J": 1.7493836862605395e-09
+        },
+        {
+          "start_s": 3.75,
+          "twist_per_s": 0.04112255440959785,
+          "tip_per_s": 0.0411212128864332,
+          "crest_per_s": 0.04109389857145103,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.846865052424914,
+              "growth_per_s": 0.0411332444807086
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.84686415287515,
+              "growth_per_s": 0.04112201548335657
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.846864154854348,
+              "growth_per_s": 0.041122043678163946
+            }
+          ],
+          "energy_per_s": 0.1604140068284883,
+          "net_J": 1.3396459733048935e-09
+        }
+      ],
+      "issues": [],
+      "direction": "growth",
+      "files": {
+        "case.json": "d79ce0e973e190628a8a7523131ead01d980151c0a9c09336baabdb519fc5931",
+        "metadata.json": "fc78b3a47eeb59e3d8e8b464fc7ccc9e302170f7afa1ed1413a576a3622acad9",
+        "summary.json": "9e4e4d641960d8012117dd3fc72745be654107684f68439ba4bbca3102bb3aa2",
+        "history.csv": "44bc09d989a01287f8415f63fd645e2d43a806d94fc018a388102dab2f29ed55",
+        "coordinates.npz": "ece7ee3c1a319879d1c2fd4848ae592fd926de9e9094689a45398f84d3bf256d",
+        "fields.npz": "16b5ba72f88a5d7d6b06cf6f80d319ec876763c991d461bde9a3ddb772cbc6ee",
+        "status.json": "1c922331b92136ec50bdc2b0baa3bb154e7a367584e53fea700daa1e11b0d68a"
+      }
+    }
+  ],
+  "adjacent": [
+    {
+      "limits_m_s": [
+        25.240488,
+        25.517856
+      ],
+      "mass_mac": [
+        0.9998208699624671,
+        0.9998208703327017,
+        0.9998208695060157
+      ],
+      "matched": true
+    }
+  ],
+  "brackets": [
+    {
+      "limits_m_s": [
+        25.240488,
+        25.517856
+      ],
+      "change": "decay to growth",
+      "window_secants_m_s": [
+        25.433524373011146,
+        25.433523445361427,
+        25.433522627412177
+      ]
+    }
+  ],
+  "interpretation": "Free response after an inlet pulse on one grid. Positive means growth. Secants only select candidate speeds for new runs. Check motion amplitude, grid placement, resolution and duration before attributing a sign to flutter."
+}

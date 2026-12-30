@@ -16,7 +16,7 @@ from . import excitation, pockets, refinement
 from .coupling import Controls, Coupled, Region
 from .interface import Interface, vectors
 from .layup import clamped_wing, material_records, material_summary, physical_density
-from .mesh import wing
+from .mesh import _section_scales, wing
 from .mount import LinearCoordinates, MountedWing, MountState, RigidVolume
 from .output import save_json, sha256, write_vtu
 from .profile import sharp_skin, wall_archive
@@ -82,7 +82,7 @@ class WingCase:
     enrich: int = 0
     wall: str = "diffuse"
     section_only: bool = False
-    enhanced_strain: Optional[bool] = None
+    enhanced_strain: Optional[Union[bool, str]] = None
     wake_interval: int = 0
     thickness_ratio: float = 0.12
     marker_kernel: str = "roma"
@@ -97,6 +97,7 @@ class WingCase:
     sgs: str = "smagorinsky"
     cw: Optional[float] = None
     hrr: Optional[str] = None
+    section_thickness_scale: Optional[tuple] = None
 
     @property
     def generalized_state(self):
@@ -156,11 +157,16 @@ class WingCase:
         ):
             raise ValueError("wake_interval needs a 3-D wing and a valid step interval")
         if self.enhanced_strain is not None and (
-            type(self.enhanced_strain) is not bool
+            not (
+                type(self.enhanced_strain) is bool
+                or (isinstance(self.enhanced_strain, str) and self.enhanced_strain == "centered")
+            )
             or self.rigid_support
             or self.mechanics != "linear"
         ):
-            raise ValueError("enhanced_strain is a boolean option for linear elastic wings")
+            raise ValueError(
+                "enhanced_strain must be boolean or 'centered' for linear elastic wings"
+            )
         if not 0 < self.thickness_ratio < 1:
             raise ValueError("thickness_ratio must lie between zero and one")
         if self.marker_kernel not in ("roma", "linear", "bao5") or (
@@ -238,6 +244,14 @@ class WingCase:
             or self.threads > 96
         ):
             raise ValueError("invalid mesh or thread count")
+        if self.section_thickness_scale is not None:
+            if self.material is None or self.generalized_state or self.section_only:
+                raise ValueError("section_thickness_scale requires a clamped 3-D elastic wing")
+            object.__setattr__(
+                self,
+                "section_thickness_scale",
+                _section_scales(self.section_thickness_scale, self.shape[1], self.thickness_ratio),
+            )
         if self.support_motion not in ("linear", "rotating") or (
             self.support_motion == "rotating" and self.mount is None
         ):
@@ -314,6 +328,7 @@ class WingCase:
             self.shape,
             cosine=self.cosine,
             thickness_ratio=self.thickness_ratio,
+            section_thickness_scale=self.section_thickness_scale,
         )
 
 
@@ -332,8 +347,12 @@ def wetted_surface(mesh, spacing):
 
 
 def _clearance(c, mesh, periodic_span=False):
+    _point_clearance(c, mesh.points, periodic_span)
+
+
+def _point_clearance(c, points, periodic_span=False):
     options = c.flow_options
-    x = (mesh.points - options["origin"]) / c.dx
+    x = (points - options["origin"]) / c.dx
     axes = [0, 2] if periodic_span else [0, 1, 2]
     if np.minimum(x, np.array(options["shape"]) - 1 - x)[:, axes].min() < 3.0:
         raise ValueError("increase clearance around wing")
@@ -363,7 +382,13 @@ def _cut_at_incidence(c, design, mesh, data):
         ):
             raise ValueError("design does not match wing geometry")
         reference = wing(
-            c.chord_m, c.span_m, angle, c.shape, cosine=c.cosine, thickness_ratio=c.thickness_ratio
+            c.chord_m,
+            c.span_m,
+            angle,
+            c.shape,
+            cosine=c.cosine,
+            thickness_ratio=c.thickness_ratio,
+            section_thickness_scale=c.section_thickness_scale,
         )
         if not np.array_equal(points, reference.points[compact.node_ids]):
             raise ValueError("design does not match wing geometry at its original incidence")
@@ -385,6 +410,9 @@ def build_wing(c, design=None):
 
     surface = SectionTransfer(c, mesh, make_surface) if c.section_only else make_surface(mesh)
     _clearance(c, mesh, periodic_span=c.section_only)
+    if c.section_thickness_scale is not None and c.skin_panels:
+        # The untrimmed profile can extend beyond a coarse structural mesh.
+        _point_clearance(c, surface.reference)
     if c.rigid_support:
         return mesh, surface, RigidVolume(mesh, c.rho_kg_m3)
     solid = clamped_wing(c, mesh)
@@ -432,6 +460,8 @@ def _signature(c, solid):
         del params["link_retry"]
     if c.thickness_ratio == 0.12:
         del params["thickness_ratio"]
+    if c.section_thickness_scale is None:
+        del params["section_thickness_scale"]
     if c.marker_kernel == "roma":
         del params["marker_kernel"]
     if c.sgs == "smagorinsky":

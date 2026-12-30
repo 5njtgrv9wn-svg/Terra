@@ -7,6 +7,7 @@ import pytest
 
 from terra.beam_wing import _stations, beam_case
 from terra.output import save_json
+from tools.beam_clock import inputs as clock_input
 from tools.beam_grid import inputs as grid_input
 from tools.beam_study import case
 from tools.beam_tracking import (
@@ -321,15 +322,18 @@ def test_grid_work_and_matching_use_distinct_native_clocks(tmp_path, monkeypatch
         (16, 90, "uniform"),
         (24, 90, "uniform"),
         (16, 90, "box"),
+        (24, 90, "box"),
     ]:
         key, _, cfg = grid_input(level, speed, variant)
         _release(tmp_path / key, cfg, growth=-0.22 if level == 24 else 0.18)
     track = tmp_path / "track.json"
     source = audit(tmp_path, partial=True)
     save_json(track, source)
-    report = grid_audit(tmp_path, track, boxes=(16,))
+    report = grid_audit(tmp_path, track, boxes=(16, 24))
     assert report["inputs"]["U24"]["dt_s"] * 1.5 == pytest.approx(report["inputs"]["U16"]["dt_s"])
-    assert len(report["pairs"]) == 3
+    assert len(report["pairs"]) == 6
+    assert report["pairs"]["B16->B24"]["growth_sign_changes"] == 18
+    assert report["pairs"]["U24->B24"]["growth_sign_changes"] == 0
     link = report["pairs"]["U16->U24"]
     assert link["matched"] == link["growth_sign_changes"] == link["work_sign_changes"] == 18
     r = next(a for a in report["sweeps"] if a["rank"] == 8)
@@ -337,6 +341,37 @@ def test_grid_work_and_matching_use_distinct_native_clocks(tmp_path, monkeypatch
     assert g["MAC_M"] > 0.999999
     assert g["delta_growth_per_s"] == pytest.approx(-0.4, abs=1e-7)
     assert abs(r["pairs"]["U16->B16"]["delta_growth_per_s"]) < 1e-10
+    # Assign a known intermediate pole to the 16/c geometry at the 24/c clock.
+    key, _, cfg = clock_input("u16-24")
+    _release(tmp_path / key, cfg, growth=0.08)
+    timing = grid_audit(tmp_path, track, clocks=("u16-24",))
+    assert timing["clock_codes"] == {"U16": "u16-16", "U16-24": "u16-24", "U24": "u24-24"}
+    assert timing["pairs"]["U16->U16-24"]["same_grid"]
+    assert not timing["pairs"]["U16->U16-24"]["same_clock"]
+    assert timing["pairs"]["U16-24->U24"]["same_clock"]
+    assert not timing["pairs"]["U16-24->U24"]["same_grid"]
+    assert timing["inputs"]["U16"]["sha256"] == report["inputs"]["U16"]["sha256"]
+    assert timing["inputs"]["U24"]["sha256"] == report["inputs"]["U24"]["sha256"]
+    changes = next(s for s in timing["sweeps"] if s["rank"] == 8)["pairs"]
+    growth = {"U16": 0.18, "U16-24": 0.08, "U24": -0.22}
+    # Work per twice the energy gives Re(D). Its difference from the fitted
+    # exponential rate is resolvable at the fixture's deliberately large dt.
+    work = {}
+    for name, rate in growth.items():
+        dt = timing["inputs"][name]["dt_s"]
+        z = np.exp((rate + 2j * np.pi * 9.2) * dt)
+        work[name] = (2 * (z - 1) / ((z + 1) * dt)).real
+    for label, record in changes.items():
+        a, b = label.split("->")
+        assert record["delta_growth_per_s"] == pytest.approx(growth[b] - growth[a], abs=1e-7)
+        assert record["delta_work_per_s"] == pytest.approx(work[b] - work[a], abs=1e-7)
+    with pytest.raises(ValueError, match="separate"):
+        grid_audit(tmp_path, track, boxes=(16,), clocks=("u16-24",))
+    with pytest.raises(ValueError, match="distinct"):
+        grid_audit(tmp_path, track, clocks=("u16-16",))
+    save_json(tmp_path / key / "case.json", dict(cfg, lattice_speed=0.06))
+    with pytest.raises(ValueError, match="unexpected grid"):
+        grid_audit(tmp_path, track, clocks=("u16-24",))
     source["inputs"][90]["sha256"]["coordinates.npz"] = "different"
     save_json(track, source)
     with pytest.raises(ValueError, match="files differ"):

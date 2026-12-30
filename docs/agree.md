@@ -71,6 +71,11 @@ only, the raw six-cycle work means are +0.214 J on the original body and
 of the recorded signed moment difference before integration. Their
 average +0.474 J cannot establish a resolution trend for the tunnel.
 
+A separate [single-foil control](agree-slip.md) enforces reflection at
+both walls at every time step. At 80 cells per chord it gives +0.324 J
+per cycle, with individual cycles ranging from −1.537 to +1.123 J.
+The wider spread on refinement precludes a claim of convergence.
+
 ### Independent static pressure measurements
 
 The static triples give lift, **pressure drag** and quarter-chord moment
@@ -102,6 +107,11 @@ The total drag falls as the grid is refined, while the pressure
 estimate stays around three times the measured 0.0141. A reduction
 in their difference does not resolve either the drag or the missing
 lift. Only this low-incidence static point was run at 80 cells/chord.
+In a [matched closure comparison](agree-closure.md), WALE raises
+the 40-cell static pressure lift to 0.1275. It fails a stress check
+during pitch startup. The last accepted wake shows loss of spanwise
+symmetry. The earlier records do not preserve spanwise velocity
+separately, so they cannot exclude this failure mode retrospectively.
 
 At 15.84° the 40-cell lift is closer to the measured value. But its
 pressure drag is over four times the reference and the magnitude of

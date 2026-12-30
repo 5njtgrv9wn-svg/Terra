@@ -44,6 +44,8 @@ For a different model, pass your own folders. The speed order on the command lin
 
 At 25.240 and 25.518 m/s, the original sharp-wall histories give final-window twist rates of −0.100 and +0.036 s⁻¹. The three shape correlations all exceed 0.9998. The lower-speed release fails the first tip-motion fit, and the higher-speed release passes the growth screen. **The bracket list is empty.** The same check on the eight recorded speeds reproduces the [common direction screen](beam-growth.md). Each reported rate is conditional on the grid, amplitude and duration.
 
+[After extending both histories to 4.5 s](beam-duration.md), the late-window check gives a bracket between 25.240 and 25.518 m/s on the 16-cell grid. The original short-time checks stand. The middle part of the higher-speed run also illustrates why endpoint energy can decrease while the amplitude grows.
+
 ## How the test works
 
 Terra requires one speed per folder and an uninterrupted history starting from rest. The [reader](../terra/beam_history.py) checks the step sequence, structural and flow clocks, dry operators, wet load projection, generalized equilibrium, section forces and Newmark energy balance. It reconstructs the work of each step. It includes the displaced-fluid inertia correction for diffuse walls. The gust, beam, wall model, discretization and builds must match. Choose step counts so that the ramp and full physical duration agree within one time step. Snapshots and checkpoint frequency can differ.

@@ -14,7 +14,7 @@ def _voigt(tensor):
     return tensor[[0, 1, 2, 0, 1, 0], [0, 1, 2, 1, 2, 2]]
 
 
-@pytest.mark.parametrize("enhanced", [False, True])
+@pytest.mark.parametrize("enhanced", [False, True, "centered"])
 def test_rigid_motion_and_warped_affine_patch(enhanced):
     mesh = block((1.0, 0.8, 1.4), (2, 2, 2))
     x = mesh.points + np.random.default_rng(43).uniform(-0.04, 0.04, mesh.points.shape)
@@ -41,7 +41,7 @@ def test_rigid_motion_and_warped_affine_patch(enhanced):
     assert_allclose(np.cross(x, internal).sum(axis=0), 0.0, atol=1.0e-5)
 
 
-@pytest.mark.parametrize("enhanced", [False, True])
+@pytest.mark.parametrize("enhanced", [False, True, "centered"])
 def test_consistent_mass_and_rank(enhanced):
     mesh = block((1.0, 2.0, 3.0), (1, 1, 1))
     s = Solid(mesh.points, mesh.cells, MAT, [], enhanced=enhanced)

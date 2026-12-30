@@ -9,6 +9,7 @@ import numpy as np
 from .materials import catalog, get_material
 from .output import sha256
 from .solid import Solid
+from .solid_hex import strain_mode
 
 
 def material_arrays(solid):
@@ -105,9 +106,9 @@ def archive_solid(data, material=None, *, old_metadata=None):
     enhanced = True
     if "enhanced" in data:
         value = np.asarray(data["enhanced"])
-        if value.shape or value.dtype != bool:
-            raise ValueError("enhanced must be a Boolean scalar")
-        enhanced = value.item()
+        if value.shape or value.dtype.kind not in "bU":
+            raise ValueError("enhanced must be a Boolean scalar or 'centered'")
+        enhanced = strain_mode(value.item())
     elif old_metadata:
         cfg = old_metadata.get("case", {})
         enhanced = cfg.get("enhanced_strain")

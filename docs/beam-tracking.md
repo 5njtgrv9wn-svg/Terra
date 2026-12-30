@@ -105,24 +105,36 @@ These are different speeds and aerodynamic models. The measured 7.8 Hz was a poo
 
 **At 24.96312 m/s, changing the uniform grid from 16 to 24 cells per chord reverses the sign of both the tracked rate and its fitted work in all 18 comparisons.** Every selected pole is the reciprocal best match. A swap to another fitted pole looks unlikely, but the mode shape changes appreciably. The speed trend at 16 cells per chord is insufficient to predict stability on a finer grid.
 
-The [grid report](studies/beam-tracking-grids.json) compares two uniform grids, U16 and U24, and a fine box at 16 cells per chord with a 2:1 coarser exterior, B16. Each row uses the same rank-6 fit over 0.55–1.50 s. Phase is nose-up twist relative to downward tip-axis displacement.
+The [grid report](studies/beam-tracking-grids.json) pairs uniform grids U16 and U24 with fine boxes B16 and B24. Each number gives the cells per chord near the wall. The box exterior is 2:1 coarser. Each row uses the same rank-6 fit over 0.55–1.50 s. Phase is nose-up twist relative to downward tip-axis displacement. A [separate comparison](#holding-the-clock-or-the-grid-fixed) shortens the step on U16.
 
 | Grid | Step (µs) | Hz | Rate (s⁻¹) | Work rate (s⁻¹) | Dry 1 | Phase | Twist (µrad) | Residual |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | U16 | 45.79 | 9.952 | −0.220 | −0.213 | 16.9% | −137.9° | 12.6 | 1.46% |
 | U24 | 30.53 | 9.407 | +2.172 | +2.172 | 38.6% | −70.3° | 171.7 | 0.10% |
 | B16 | 45.79 | 9.928 | −0.221 | −0.209 | 17.0% | −137.7° | 99.1 | 6.17% |
+| B24 | 30.53 | 9.749 | +2.419 | +2.431 | 19.3% | −129.3° | 4908.0 | 25.98% |
 
 Twist is the amplitude of the selected exponential at 1.025 s. For the archived complex beam coordinates $A$, the four [twist shape functions](../terra/flutter.py) give $|A_5-A_6+A_7-A_8|$ radians at the tip. The total motion also contains other poles and a trend.
 
-- **Uniform refinement.** The U16 to U24 dry-mass MAC spans 0.9336–0.9348, well below the minimum of 0.9845 between adjacent speeds on U16. Competing shapes score at most 0.3325 forward and 0.5742 in reverse. Stiffness MAC stays above 0.9875. The first dry mode gains substantial weight, and the relative bending and twist phase changes by 67.6°. The rate difference spans +2.326 to +2.393 s⁻¹, with U24 rates of +2.142 to +2.182 s⁻¹. All three direct grid pairings agree on the selected poles across all 18 fits.
+- **Uniform refinement.** The U16 to U24 dry-mass MAC spans 0.9336–0.9348, well below the minimum of 0.9845 between adjacent speeds on U16. Competing shapes score at most 0.3325 forward and 0.5742 in reverse. Stiffness MAC stays above 0.9875. The first dry mode gains substantial weight, and the relative bending and twist phase changes by 67.6°. The rate difference spans +2.326 to +2.393 s⁻¹, with U24 rates of +2.142 to +2.182 s⁻¹. All three pairings among U16, U24 and B16 agree on the selected poles across all 18 fits.
 - **Changing the exterior.** U16 and B16 agree closely on shape, with dry-mass MAC above 0.99994. Both tracked rates stay negative. Yet the B16 component has 7.9 times the U16 twist amplitude at the fit midpoint. The rate difference spans −0.006 to +0.113 s⁻¹, with the largest shift at rank 4. The box calculation changes the response, even where the fitted rates nearly agree. Both combined screens remain uncertain.
 
-See the [grid study](beam-grid.md) for the independent checks on the full histories. To reproduce the comparison, use the same U16, U24 and B16 histories and run
+### B24 has competing modes
+
+**The B24 result is uncertain.** The tip reaches 0.803° of twist. The [grid study](beam-grid.md) records 1,370 site coverings and 1,439 uncoverings. The joint motion and load check fails in all three windows. The quarter-chord tip residuals are 33.3%, 29.1% and 27.4%. The predetermined reference fit has a 25.98% mass-weighted residual and a dry-mass MAC of 0.8925 with U24. Its rate alone is unreliable.
+
+Two problems emerge when changing the rank and interval.
+
+1. At rank 6 over 0.75–1.25 s, U16 selects 9.748 Hz, while U24 selects a weaker 7.870 Hz component. Both shape matches are reciprocal. The U24–B24 comparison therefore has 17 consistent pairs out of 18. The archive omits differences for the inconsistent pair.
+2. At rank 8 over 0.55–1.50 s, both uniform grids select a weak 8.590 Hz pole at −0.800 s⁻¹. On U16 the MAC scores are 0.9786 for that pole and 0.9751 for a much stronger 9.762 Hz component at +2.500 s⁻¹. Stiffness MAC and twist strength select the stronger one. The weaker pole's fitted force differs from its required load by 90.6%, and its fitted work suggests +1.345 s⁻¹. A reciprocal best match can still be misleading.
+
+The 18 B24 rates span −0.800 to +2.858 s⁻¹. Fitted growth and work disagree in sign twice. No low-quality fit is silently removed, and this calculation supplies no reliable grid-converged growth rate.
+
+See the [grid study](beam-grid.md) for the independent checks on the full histories. To reproduce the comparison, use the same U16, U24, B16 and B24 histories and run
 
 ~~~sh
 python -m tools.beam_tracking runs --grids runs/beam-tracking.json \
-  --boxes 16 --out runs/beam-tracking-grids.json
+  --boxes 16 24 --out runs/beam-tracking-grids.json
 ~~~
 
 Omit `--boxes` to compare the uniform pair alone. Supply `--boxes 16 24 32` to include all three local grids once those runs finish. Give the tool the speed report produced from the **same** U16 trajectory. It checks all six U16 file digests, its candidate frequencies and rates, the declared input and box bounds, the common Terra and ASTRA source and build identities, and each dry operator. The optional refinement driver has its own digest. The separate [grid diagnostics](../tools/beam_grid.py) cover pilot agreement, interface fluxes and inlet comparisons.
@@ -140,6 +152,7 @@ The [work archive](studies/beam-mode-work.json) uses the same matched poles. Ref
 | U16 | +9.046 | −9.683 | −0.636 | −118.9° | −0.651 | −0.659 |
 | U24 | +9.036 | −2.178 | +6.858 | −99.6° | +6.858 | +6.857 |
 | B16 | +9.028 | −9.653 | −0.624 | −118.4° | −0.616 | −0.660 |
+| B24 | +14.864 | −7.411 | +7.454 | −107.9° | +7.682 | +7.398 |
 
 For each family of four beam coordinates, form $Z=V^H Q/2$. Its real part gives power. The angle $\phi$ gives the effective phase of that family's force relative to its velocity. For torsion, $r=|Z|$ drops from 20.044 to 13.050 nW and the angle approaches −90°. Using arithmetic means, the exact symmetric split is
 
@@ -167,8 +180,9 @@ Apply the [exponential wake response](beam-frequency.md#growing-motion-and-perio
 | U16 | +15.446 | −30.611 | −138.0° | −15.166 | −13.323 | −15.024 |
 | U24 | +8.771 | −25.034 | −133.4° | −16.263 | −14.347 | −17.038 |
 | B16 | +15.451 | −30.468 | −137.9° | −15.017 | −13.182 | −14.875 |
+| B24 | +23.284 | −28.556 | −137.0° | −5.272 | −3.730 | −6.980 |
 
-The lattice removes energy on all 54 prescribed fits. On U24 its bending power is close to the fitted value, but it removes another 22.86 nW through torsion. Extending the 12 × 24 wake to 30 chords changes each reference total by less than 0.002 nW. Using the U24 clock throughout, the U16 shape with the U24 exponent gives −11.714 nW and the U24 shape with the U16 exponent gives −19.693 nW. The linear, attached-flow lattice cannot reproduce the sign reversal on these imposed motions. These work rates do not predict a free lattice pole.
+The lattice removes energy on all 72 prescribed fits. On U24 its bending power is close to the fitted value, but it removes another 22.86 nW through torsion. Extending the 12 × 24 wake to 30 chords changes each reference total by less than 0.002 nW. Using the U24 clock throughout, the U16 shape with the U24 exponent gives −11.714 nW and the U24 shape with the U16 exponent gives −19.693 nW. The linear, attached-flow lattice cannot reproduce the sign reversal on these imposed motions. These work rates do not predict a free lattice pole. The B24 estimates inherit the mode ambiguity described above.
 
 The [diagnostic](../tools/beam_mode_work.py) can recompute the split and panel study directly from archived complex amplitudes. Omit the second command if the raw releases are unavailable. The raw path checks all six digests per run, then verifies fitted power and velocity and load mismatches against the grid report.
 
@@ -178,4 +192,34 @@ python -m tools.beam_mode_work docs/studies/beam-mode-work.json --stored \
 python -m tools.beam_mode_work runs --grids runs/beam-tracking-grids.json \
   --out runs/beam-mode-refitted.json
 python -m pytest -q tests/test_beam_mode_work.py
+~~~
+
+## Holding the clock or the grid fixed
+
+**The sign change persists at equal physical time step.** The [clock study](beam-clock.md) adds a release on the U16 grid with the shorter U24 step. This case, U16-24, retains the 16-cell wall placement and spatial grid. We check its complete 49,140-step record and fit the same windows and ranks as above on the original clock. We then match U16-24 directly to both uniform releases and repeat the +10 µrad power calculation.
+
+| Release | Step (µs) | Hz | Rate (s⁻¹) | Fitted work rate (s⁻¹) | Bending (nW) | Torsion (nW) | Total (nW) | Screen |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| U16 | 45.79 | 9.952 | −0.220 | −0.213 | +9.046 | −9.683 | −0.636 | uncertain |
+| U16-24 | 30.53 | 9.970 | −0.307 | −0.300 | +9.125 | −10.022 | −0.897 | decay |
+| U24 | 30.53 | 9.407 | +2.172 | +2.172 | +9.036 | −2.178 | +6.858 | growth |
+
+All 18 fits agree on the directions of both changes. Every direct match is reciprocal.
+
+- **Same spatial grid.** Shortening the U16 step by one third moves the fitted rate farther into decay, shifting it by −0.087 to −0.068 s⁻¹. Dry-mass MAC stays above 0.99947. The reference motion on U16-24 has a 1.29% displacement residual and 15.6% of its modal mass in the first dry mode. Torsional power decreases by 0.339 nW in this fit.
+- **Same clock.** Changing from U16-24 to U24 raises the rate by +2.408 to +2.480 s⁻¹ and reverses the fitted work sign in all 18 fits. Dry-mass MAC ranges from 0.9225 to 0.9237. The first dry mode gains weight and twist relative to downward motion shifts by 70.2°. At the reference fit the net power increases by 7.754 nW. Bending contributes −0.090 nW and torsion +7.844 nW. The torsional phase and magnitude terms contribute +5.311 and +2.533 nW, respectively.
+
+The small difference between Newmark velocity conventions cannot account for these changes. For each of the 54 fits hold $A$, $Q$ and $s$ fixed, normalize to 10 µrad, and evaluate $D$ at both steps. The largest change in $\operatorname{Re}D$ is below $2.3\times10^{-6}$ s⁻¹. The largest change in $\operatorname{Re}[(DA)^H Q]/2$ is below $2.6\times10^{-6}$ nW. This [archive check](../tests/test_beam_mode_work.py) isolates the conversion of a fitted pole to a velocity. It says nothing about time-discretization errors in the coupled trajectory itself.
+
+The equal-clock runs use identical sampled inlet commands. They still differ in wall resolution, placement relative to lattice links, lattice velocity and collision scaling. The two changes along this path do not uniquely identify the underlying cause or establish convergence.
+
+The [paired poles](studies/beam-tracking-clocks.json) and [paired powers](studies/beam-mode-work-clocks.json) use the same U16 and U24 files as the grid comparison. The clock labels follow the [control generator](../tools/beam_clock.py). Pass only the extra case codes. The tool includes U16 and U24 automatically.
+
+~~~sh
+python -m tools.beam_tracking runs --grids runs/beam-tracking.json \
+  --clocks u16-24 --out runs/beam-tracking-clocks.json
+python -m tools.beam_mode_work runs --grids runs/beam-tracking-clocks.json \
+  --out runs/beam-mode-work-clocks.json
+python -m tools.beam_mode_work docs/studies/beam-mode-work-clocks.json --stored \
+  --grids docs/studies/beam-tracking-clocks.json --out runs/beam-clock-replayed.json
 ~~~

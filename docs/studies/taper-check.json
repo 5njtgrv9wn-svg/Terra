@@ -1,0 +1,784 @@
+{
+  "slender": {
+    "inputs": {
+      "chord_m": 0.08,
+      "span_m": 0.8,
+      "chord_intervals": 8,
+      "through_layers": 2,
+      "material": "al-6061-t6",
+      "E_Pa": 69000000000.0,
+      "density_kg_m3": 2700.0,
+      "nu": 0.33,
+      "tip_force_N": 1.0,
+      "polygon_area_m2": 0.0005046879761575137,
+      "polygon_Ixx_m4": 2.5250106047369796e-09,
+      "tip_centroid_x_m": 0.03363223489254554,
+      "exact_uniform_tip_m": 0.0009795721043906146,
+      "exact_uniform_frequency_Hz": 9.886753298954442
+    },
+    "optimization": {
+      "shape": [
+        8,
+        8,
+        2
+      ],
+      "initial_solid_gradient_J": [
+        -0.00016283412032803095,
+        -0.00026534164347223534,
+        -0.00020264121053664653,
+        -0.0001390809938849583,
+        -8.962916521865333e-05,
+        -5.019013885004041e-05,
+        -2.2431228929963557e-05,
+        -5.625912721838634e-06,
+        -2.2922185683233432e-08
+      ],
+      "initial_beam_gradient_J": [
+        -0.0005065267864012016,
+        -0.0008466028441266543,
+        -0.0006227553124592678,
+        -0.00043334586258686377,
+        -0.00027837449450944225,
+        -0.00015784120822700336,
+        -7.174600373954698e-05,
+        -2.0088881047073153e-05,
+        -1.43492007479094e-06
+      ],
+      "history": [
+        {
+          "cycle": 1,
+          "scales": [
+            1.1,
+            1.0710585478216759,
+            1.0409782571028738,
+            1.0104854884644676,
+            0.9867611645130373,
+            0.967840443821155,
+            0.9545232139179624,
+            0.9464609283244786,
+            0.943783912068699
+          ],
+          "solid_fraction": 0.9216425609330867,
+          "beam_fraction": 0.8886915628796278
+        },
+        {
+          "cycle": 2,
+          "scales": [
+            1.2000000000000002,
+            1.1482407189056907,
+            1.0921950153720097,
+            1.029930253473837,
+            0.9778186689785882,
+            0.9336146750306126,
+            0.9009250764016865,
+            0.8804864298931947,
+            0.8735783238887614
+          ],
+          "solid_fraction": 0.8495839486021444,
+          "beam_fraction": 0.7972096547759311
+        },
+        {
+          "cycle": 3,
+          "scales": [
+            1.3,
+            1.230169348205823,
+            1.1530608221018441,
+            1.0600844416400563,
+            0.9762910941692291,
+            0.8996862327470794,
+            0.8389959574559557,
+            0.799101408719717,
+            0.7852213899205911
+          ],
+          "solid_fraction": 0.7834488149807662,
+          "beam_fraction": 0.7227907015074174
+        },
+        {
+          "cycle": 4,
+          "scales": [
+            1.3,
+            1.3,
+            1.2215522192466437,
+            1.1041817686503466,
+            0.9917054966150348,
+            0.8806655289494365,
+            0.7848462213329315,
+            0.7170487652055976,
+            0.7
+          ],
+          "solid_fraction": 0.7380674024584121,
+          "beam_fraction": 0.6764178995698585
+        },
+        {
+          "cycle": 5,
+          "scales": [
+            1.3,
+            1.3,
+            1.2690774863074203,
+            1.1349091872828854,
+            1.001901556429477,
+            0.8624124681266712,
+            0.7316993018535569,
+            0.7,
+            0.7
+          ],
+          "solid_fraction": 0.7254762467049902,
+          "beam_fraction": 0.6688049676455717
+        },
+        {
+          "cycle": 6,
+          "scales": [
+            1.3,
+            1.3,
+            1.299929924111853,
+            1.1522202283332028,
+            1.0046907234331068,
+            0.8431591241218706,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "solid_fraction": 0.7204255782211986,
+          "beam_fraction": 0.6691561457341315
+        },
+        {
+          "cycle": 7,
+          "scales": [
+            1.3,
+            1.3,
+            1.3,
+            1.164804049883144,
+            1.0068168667171047,
+            0.8283790833998202,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "solid_fraction": 0.7198489513287465,
+          "beam_fraction": 0.6700894069277827
+        },
+        {
+          "cycle": 8,
+          "scales": [
+            1.3,
+            1.3,
+            1.3,
+            1.1745510040585085,
+            1.0083675721629801,
+            0.8170814237786163,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "solid_fraction": 0.7195112286560001,
+          "beam_fraction": 0.671016817418376
+        },
+        {
+          "cycle": 9,
+          "scales": [
+            1.3,
+            1.3,
+            1.3,
+            1.1820820599972446,
+            1.0094100025601724,
+            0.808507937442724,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "solid_fraction": 0.7193145172971886,
+          "beam_fraction": 0.6718528947233121
+        },
+        {
+          "cycle": 10,
+          "scales": [
+            1.3,
+            1.3,
+            1.3,
+            1.187899230710515,
+            1.0100520156359554,
+            0.8020487536537074,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "solid_fraction": 0.7192008264673586,
+          "beam_fraction": 0.672564014908342
+        },
+        {
+          "cycle": 11,
+          "scales": [
+            1.3,
+            1.3,
+            1.3,
+            1.1923938379559682,
+            1.0103957295730792,
+            0.7972104324711674,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "solid_fraction": 0.7191354062456861,
+          "beam_fraction": 0.6731468517722333
+        },
+        {
+          "cycle": 12,
+          "scales": [
+            1.3,
+            1.3,
+            1.3,
+            1.1958695602014866,
+            1.010528019604285,
+            0.7936024201944806,
+            0.7,
+            0.7,
+            0.7
+          ],
+          "solid_fraction": 0.7190978162077137,
+          "beam_fraction": 0.673612915340648
+        }
+      ],
+      "lowest_beam_cycle": 5,
+      "continuous_beam_bound": {
+        "scale_factor": 1.4352700094407325,
+        "mass_fraction": 1.0000000000000002,
+        "compliance_fraction": 0.6672502151946031
+      }
+    },
+    "uniform": {
+      "scales": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mass_kg": 1.0901260285002297,
+      "tip_m": 0.0009795721043906148,
+      "frequency_Hz": 9.88675329895444,
+      "ritz_order_2_Hz": 9.886773893165541,
+      "ritz_order_4_Hz": 9.8867532989562,
+      "static_quadrature_relative_change": 0.0
+    },
+    "design": {
+      "scales": [
+        1.3,
+        1.3,
+        1.3,
+        1.1958695602014866,
+        1.010528019604285,
+        0.7936024201944806,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "mass_kg": 1.0901260285002636,
+      "tip_m": 0.0006598524210249357,
+      "frequency_Hz": 15.563064832438952,
+      "ritz_order_2_Hz": 15.563200450540304,
+      "ritz_order_4_Hz": 15.56306483252543,
+      "static_quadrature_relative_change": 2.220446049250313e-16
+    },
+    "span_refinement": [
+      {
+        "uniform": {
+          "shape": [
+            8,
+            8,
+            2
+          ],
+          "mass_kg": 1.090126028500229,
+          "tip_m": 0.0004694187620354214,
+          "tip_spread_fraction": 0.0018654071337118193,
+          "tip_chord_rotation_rad": -1.1148048308025656e-05,
+          "frequency_Hz": 14.32219070057152,
+          "vertical_modal_mass_fraction": 0.9999631175029258,
+          "static_residual": 1.105211608247531e-07,
+          "modal_residual": 2.275428756444934e-07,
+          "mean_section_MAC": 0.999965790408096,
+          "tip_relative_error": -0.5207920275277299,
+          "frequency_relative_error": 0.4486242619289533
+        },
+        "design": {
+          "shape": [
+            8,
+            8,
+            2
+          ],
+          "mass_kg": 1.0901260285002632,
+          "tip_m": 0.00033755800020372485,
+          "tip_spread_fraction": 0.003482696985441896,
+          "tip_chord_rotation_rad": -1.5125552756019931e-05,
+          "frequency_Hz": 20.83326522786561,
+          "vertical_modal_mass_fraction": 0.9999628960589227,
+          "static_residual": 7.416923597811634e-08,
+          "modal_residual": 2.5408280538584407e-07,
+          "mean_section_MAC": 0.999281092742002,
+          "tip_relative_error": -0.48843409609772637,
+          "frequency_relative_error": 0.3386351243902608
+        },
+        "compliance_fraction": 0.7190978024398893,
+        "frequency_fraction": 1.454614427598305
+      },
+      {
+        "uniform": {
+          "shape": [
+            8,
+            16,
+            2
+          ],
+          "mass_kg": 1.0901260285002308,
+          "tip_m": 0.000762052689758878,
+          "tip_spread_fraction": 0.0013548409298656141,
+          "tip_chord_rotation_rad": -1.3043580284532575e-05,
+          "frequency_Hz": 11.239662761302373,
+          "vertical_modal_mass_fraction": 0.9999632510741628,
+          "static_residual": 1.5019663767769262e-07,
+          "modal_residual": 4.918641558097744e-07,
+          "mean_section_MAC": 0.9999820881444017,
+          "tip_relative_error": -0.22205554206451616,
+          "frequency_relative_error": 0.1368406211259472
+        },
+        "design": {
+          "shape": [
+            8,
+            16,
+            2
+          ],
+          "mass_kg": 1.090126028500263,
+          "tip_m": 0.0005225301286724887,
+          "tip_spread_fraction": 0.002668404550391145,
+          "tip_chord_rotation_rad": -1.7811329757356494e-05,
+          "frequency_Hz": 17.179453070074434,
+          "vertical_modal_mass_fraction": 0.9999625485854629,
+          "static_residual": 9.960617858020863e-08,
+          "modal_residual": 4.5406745218586265e-07,
+          "mean_section_MAC": 0.9998912847556917,
+          "tip_relative_error": -0.20811061379322815,
+          "frequency_relative_error": 0.10386053486498081
+        },
+        "compliance_fraction": 0.6856876639826874,
+        "frequency_fraction": 1.5284669509144417
+      },
+      {
+        "uniform": {
+          "shape": [
+            8,
+            32,
+            2
+          ],
+          "mass_kg": 1.090126028500232,
+          "tip_m": 0.0009051372062955296,
+          "tip_spread_fraction": 0.0012049123368990072,
+          "tip_chord_rotation_rad": -1.3675814928691283e-05,
+          "frequency_Hz": 10.306655783551948,
+          "vertical_modal_mass_fraction": 0.9999633683175003,
+          "static_residual": 1.3655557522262238e-07,
+          "modal_residual": 4.942708193461157e-07,
+          "mean_section_MAC": 0.9999907409214268,
+          "tip_relative_error": -0.07598715578103432,
+          "frequency_relative_error": 0.04247122102681722
+        },
+        "design": {
+          "shape": [
+            8,
+            32,
+            2
+          ],
+          "mass_kg": 1.0901260285002639,
+          "tip_m": 0.0006135021066757891,
+          "tip_spread_fraction": 0.0024702329023277144,
+          "tip_chord_rotation_rad": -1.9097105207435375e-05,
+          "frequency_Hz": 16.075012069392614,
+          "vertical_modal_mass_fraction": 0.9999623109082024,
+          "static_residual": 1.0387530339590513e-07,
+          "modal_residual": 3.334490058829034e-07,
+          "mean_section_MAC": 0.9999943685982408,
+          "tip_relative_error": -0.07024345576720248,
+          "frequency_relative_error": 0.03289501409044959
+        },
+        "compliance_fraction": 0.6778001195936687,
+        "frequency_fraction": 1.5596729343621036
+      },
+      {
+        "uniform": {
+          "shape": [
+            8,
+            48,
+            2
+          ],
+          "mass_kg": 1.0901260285002317,
+          "tip_m": 0.000938531538163707,
+          "tip_spread_fraction": 0.0011739446921874273,
+          "tip_chord_rotation_rad": -1.377301693936388e-05,
+          "frequency_Hz": 10.118730557083934,
+          "vertical_modal_mass_fraction": 0.9999634146803793,
+          "static_residual": 1.0511656952470951e-07,
+          "modal_residual": 4.779229539099326e-07,
+          "mean_section_MAC": 0.9999933179870468,
+          "tip_relative_error": -0.04189642196113663,
+          "frequency_relative_error": 0.023463441547997954
+        },
+        "design": {
+          "shape": [
+            8,
+            48,
+            2
+          ],
+          "mass_kg": 1.090126028500264,
+          "tip_m": 0.0006350621537196844,
+          "tip_spread_fraction": 0.0024450230540966596,
+          "tip_chord_rotation_rad": -1.942866020640312e-05,
+          "frequency_Hz": 15.85083751071249,
+          "vertical_modal_mass_fraction": 0.9999622541222558,
+          "static_residual": 9.451737111028899e-08,
+          "modal_residual": 4.823460422009681e-07,
+          "mean_section_MAC": 0.9999965689681183,
+          "tip_relative_error": -0.037569411758382354,
+          "frequency_relative_error": 0.01849074596629041
+        },
+        "compliance_fraction": 0.6766551020354855,
+        "frequency_fraction": 1.566484789894481
+      },
+      {
+        "uniform": {
+          "shape": [
+            8,
+            64,
+            2
+          ],
+          "mass_kg": 1.0901260285002194,
+          "tip_m": 0.0009510653334148547,
+          "tip_spread_fraction": 0.0011631189659468636,
+          "tip_chord_rotation_rad": -1.380377123330181e-05,
+          "frequency_Hz": 10.050322168603268,
+          "vertical_modal_mass_fraction": 0.9999634381699205,
+          "static_residual": 8.95821956921342e-08,
+          "modal_residual": 5.360518400630008e-07,
+          "mean_section_MAC": 0.9999944577638851,
+          "tip_relative_error": -0.029101248236845123,
+          "frequency_relative_error": 0.016544245082571685
+        },
+        "design": {
+          "shape": [
+            8,
+            64,
+            2
+          ],
+          "mass_kg": 1.090126028500264,
+          "tip_m": 0.0006431599940765881,
+          "tip_spread_fraction": 0.0024410319052890206,
+          "tip_chord_rotation_rad": -1.956263287330041e-05,
+          "frequency_Hz": 15.76892344180765,
+          "vertical_modal_mass_fraction": 0.999962235429701,
+          "static_residual": 7.304533261874652e-08,
+          "modal_residual": 4.7103784284114064e-07,
+          "mean_section_MAC": 0.9999956626884117,
+          "tip_relative_error": -0.025297212553103243,
+          "frequency_relative_error": 0.01322738236877452
+        },
+        "compliance_fraction": 0.6762521684680538,
+        "frequency_fraction": 1.5689968119697717
+      }
+    ],
+    "lowest_beam_cycle_on_fine_grid": {
+      "shape": [
+        8,
+        64,
+        2
+      ],
+      "mass_kg": 1.0901260285002328,
+      "tip_m": 0.0006392299307634887,
+      "tip_spread_fraction": 0.0023365691700567466,
+      "tip_chord_rotation_rad": -1.8604658861863203e-05,
+      "frequency_Hz": 15.477478361564215,
+      "vertical_modal_mass_fraction": 0.9999623594609539,
+      "static_residual": 7.062559175978864e-08,
+      "modal_residual": 4.360806678602379e-07,
+      "mean_section_MAC": 0.9999954657083429,
+      "tip_relative_error": -0.024288996997124723,
+      "frequency_relative_error": 0.012971114336138179
+    },
+    "zero_poisson_uniform": {
+      "shape": [
+        8,
+        64,
+        2
+      ],
+      "mass_kg": 1.0901260285002194,
+      "tip_m": 0.0009589688562585471,
+      "tip_spread_fraction": 0.0008315252129406593,
+      "tip_chord_rotation_rad": -9.794795863105636e-06,
+      "frequency_Hz": 9.991951017827134,
+      "vertical_modal_mass_fraction": 0.9999636750092636,
+      "static_residual": 6.740509668869257e-08,
+      "modal_residual": 4.1376494603014e-07,
+      "mean_section_MAC": 0.999999999921079,
+      "tip_relative_error": -0.021032906143121477,
+      "frequency_relative_error": 0.010640269428369153
+    },
+    "pure_moment": [
+      {
+        "shape": [
+          8,
+          8,
+          2
+        ],
+        "enhanced": true,
+        "centered_check": false,
+        "applied_moment_Nm": 1.7422573172685158,
+        "static_residual": 3.9111306108577205e-10,
+        "predicted_extra_energy_fraction": 1.3775671317045917,
+        "extra_energy_fraction": 1.3775671317045894,
+        "moment_compliance_relative_error": -0.5782988702008398,
+        "tip_relative_error": -0.5793900323261995
+      },
+      {
+        "shape": [
+          8,
+          16,
+          2
+        ],
+        "enhanced": true,
+        "centered_check": false,
+        "applied_moment_Nm": 1.7422573172685158,
+        "static_residual": 5.165661133283126e-10,
+        "predicted_extra_energy_fraction": 0.3443917829261479,
+        "extra_energy_fraction": 0.3443917829261449,
+        "moment_compliance_relative_error": -0.2557057611896886,
+        "tip_relative_error": -0.25616588916115635
+      },
+      {
+        "shape": [
+          8,
+          32,
+          2
+        ],
+        "enhanced": true,
+        "centered_check": false,
+        "applied_moment_Nm": 1.7422573172685158,
+        "static_residual": 5.196366177045852e-10,
+        "predicted_extra_energy_fraction": 0.08609794573153698,
+        "extra_energy_fraction": 0.08609794573153717,
+        "moment_compliance_relative_error": -0.079186146567235,
+        "tip_relative_error": -0.07927210070737079
+      },
+      {
+        "shape": [
+          8,
+          48,
+          2
+        ],
+        "enhanced": true,
+        "centered_check": false,
+        "applied_moment_Nm": 1.7422573172685158,
+        "static_residual": 4.572484395326829e-10,
+        "predicted_extra_energy_fraction": 0.03826575365846087,
+        "extra_energy_fraction": 0.038265753658461854,
+        "moment_compliance_relative_error": -0.0368275525078936,
+        "tip_relative_error": -0.03685515360612179
+      },
+      {
+        "shape": [
+          8,
+          64,
+          2
+        ],
+        "enhanced": true,
+        "centered_check": false,
+        "applied_moment_Nm": 1.7422573172685158,
+        "static_residual": 3.827483524404412e-10,
+        "predicted_extra_energy_fraction": 0.021524486432884245,
+        "extra_energy_fraction": 0.021524486432882517,
+        "moment_compliance_relative_error": -0.0210588102152921,
+        "tip_relative_error": -0.021070675845731746
+      }
+    ],
+    "conventional_moment": {
+      "shape": [
+        8,
+        8,
+        2
+      ],
+      "enhanced": false,
+      "centered_check": false,
+      "applied_moment_Nm": 1.7422573172685158,
+      "static_residual": 1.2620641690440577e-11,
+      "predicted_extra_energy_fraction": 83.28149447681317,
+      "extra_energy_fraction": 83.28149447681305,
+      "moment_compliance_relative_error": -0.9879756133314168,
+      "tip_relative_error": -0.9881354192639532
+    }
+  },
+  "short": {
+    "inputs": {
+      "chord_m": 0.08,
+      "span_m": 0.16,
+      "chord_intervals": 12,
+      "through_layers": 6,
+      "material": "rohacell-31",
+      "E_Pa": 36000000.0,
+      "density_kg_m3": 31.0,
+      "nu": 0.2,
+      "tip_force_N": 0.01,
+      "polygon_area_m2": 0.0005114372031190258,
+      "polygon_Ixx_m4": 2.616000041796679e-09,
+      "tip_centroid_x_m": 0.033472687861942234,
+      "exact_uniform_tip_m": 0.00014497677874606704,
+      "exact_uniform_frequency_Hz": 53.27507100782275
+    },
+    "uniform": {
+      "scales": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "mass_kg": 0.0025367285274703684,
+      "tip_m": 0.00014497677874606704,
+      "frequency_Hz": 53.27507100782275,
+      "ritz_order_2_Hz": 53.275181980355946,
+      "ritz_order_4_Hz": 53.27507100783224,
+      "static_quadrature_relative_change": 2.220446049250313e-16
+    },
+    "design": {
+      "scales": [
+        1.3,
+        1.3,
+        1.3,
+        1.1958695602014866,
+        1.010528019604285,
+        0.7936024201944806,
+        0.7,
+        0.7,
+        0.7
+      ],
+      "mass_kg": 0.0025367285274704473,
+      "tip_m": 9.765823058783434e-05,
+      "frequency_Hz": 83.86204843760156,
+      "ritz_order_2_Hz": 83.86277921986759,
+      "ritz_order_4_Hz": 83.86204843806756,
+      "static_quadrature_relative_change": 2.220446049250313e-16
+    },
+    "solid": {
+      "uniform": {
+        "shape": [
+          12,
+          16,
+          6
+        ],
+        "mass_kg": 0.002536728527470372,
+        "tip_m": 0.00014217837050307252,
+        "tip_spread_fraction": 0.026633658081163056,
+        "tip_chord_rotation_rad": -4.4649973176322424e-05,
+        "frequency_Hz": 53.86002525826293,
+        "vertical_modal_mass_fraction": 0.99907208495796,
+        "static_residual": 2.5703483206879325e-09,
+        "modal_residual": 7.548197224310004e-09,
+        "mean_section_MAC": 0.9999930508323541,
+        "tip_relative_error": -0.019302458415744295,
+        "frequency_relative_error": 0.01097988682838702
+      },
+      "design": {
+        "shape": [
+          12,
+          16,
+          6
+        ],
+        "mass_kg": 0.0025367285274704564,
+        "tip_m": 9.637112844708861e-05,
+        "tip_spread_fraction": 0.0621440170254351,
+        "tip_chord_rotation_rad": -6.709049276945824e-05,
+        "frequency_Hz": 84.47206426640811,
+        "vertical_modal_mass_fraction": 0.9990461555046126,
+        "static_residual": 1.893149527890663e-09,
+        "modal_residual": 5.053397936949541e-09,
+        "mean_section_MAC": 0.9999921569256917,
+        "tip_relative_error": -0.013179658621687906,
+        "frequency_relative_error": 0.007274039212868066
+      },
+      "compliance_fraction": 0.6778184902956529,
+      "frequency_fraction": 1.5683628788021937
+    },
+    "pure_moment": {
+      "shape": [
+        12,
+        16,
+        6
+      ],
+      "enhanced": true,
+      "centered_check": false,
+      "applied_moment_Nm": 0.0009417600150468044,
+      "static_residual": 5.102021692822308e-11,
+      "predicted_extra_energy_fraction": 0.006092011575470976,
+      "extra_energy_fraction": 0.00609201157547079,
+      "moment_compliance_relative_error": -0.006045444098828123,
+      "tip_relative_error": -0.006057846157074831
+    },
+    "zero_poisson_uniform": {
+      "shape": [
+        12,
+        16,
+        6
+      ],
+      "mass_kg": 0.002536728527470372,
+      "tip_m": 0.00014437892988395948,
+      "tip_spread_fraction": 0.0235069132360123,
+      "tip_chord_rotation_rad": -3.822502053589527e-05,
+      "frequency_Hz": 53.32592775625282,
+      "vertical_modal_mass_fraction": 0.9990781839331893,
+      "static_residual": 2.4580200538117944e-09,
+      "modal_residual": 6.831441798555944e-09,
+      "mean_section_MAC": 0.9999997396369732,
+      "tip_relative_error": -0.004123756006158108,
+      "frequency_relative_error": 0.0009546068633601301
+    },
+    "uniform_controls": [
+      {
+        "shape": [
+          12,
+          16,
+          3
+        ],
+        "mass_kg": 0.002536728527470367,
+        "tip_m": 0.00014218308301519903,
+        "tip_spread_fraction": 0.026636755115712646,
+        "tip_chord_rotation_rad": -4.4648400187488044e-05,
+        "frequency_Hz": 53.85880642343759,
+        "vertical_modal_mass_fraction": 0.9990719051959239,
+        "static_residual": 5.655301379482483e-10,
+        "modal_residual": 1.7785997979694368e-09,
+        "mean_section_MAC": 0.999993042876984,
+        "tip_relative_error": -0.01926995312650226,
+        "frequency_relative_error": 0.010957008682900282
+      },
+      {
+        "shape": [
+          12,
+          32,
+          3
+        ],
+        "mass_kg": 0.0025367285274703714,
+        "tip_m": 0.00014305633236783943,
+        "tip_spread_fraction": 0.027028205077187128,
+        "tip_chord_rotation_rad": -4.510227311730421e-05,
+        "frequency_Hz": 53.68281158628685,
+        "vertical_modal_mass_fraction": 0.9990734733293333,
+        "static_residual": 3.9228903313687063e-10,
+        "modal_residual": 1.6962911605603408e-09,
+        "mean_section_MAC": 0.9999959901930676,
+        "tip_relative_error": -0.013246579175216322,
+        "frequency_relative_error": 0.007653496668342807
+      }
+    ]
+  }
+}

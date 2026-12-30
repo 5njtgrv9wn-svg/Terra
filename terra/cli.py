@@ -55,6 +55,7 @@ def execute(config, out, *, restart=None, source=None, design=None, seed=None):
         "solid-design",
         "wing-design",
         "wing-evolution",
+        "wing-reshape",
     ):
         raise ValueError("this case does not accept --source")
     if seed is not None and kind not in ("bracket", "solid-design", "sleeve-design", "wing-design"):
@@ -64,6 +65,10 @@ def execute(config, out, *, restart=None, source=None, design=None, seed=None):
             from .evolve import evolve
 
             summary = evolve(run, source=source, **params)
+        elif kind == "wing-reshape":
+            from .reshape import reshape
+
+            summary = reshape(run, source=source, **params)
         elif kind == "solid":
             summary = run_static(run, source=source, **params)
         elif kind == "solid-design":
@@ -153,6 +158,14 @@ def parser():
     p.add_argument("--rho", type=float, default=1.2, help="gas density in kg/m³")
     p.add_argument("--sound", type=float, default=343.0, help="sound speed in m/s")
     p.add_argument("--pressure", type=float, default=0.0, help="initial gauge pressure in Pa")
+    p = sub.add_parser(
+        "reshape", help="move the wetted wing skin at constant dry mass and repeat coupled flow"
+    )
+    p.add_argument("wing", type=Path, help="clamped elastic wing JSON case")
+    p.add_argument("design", type=Path, help="wing-shape controls JSON")
+    p.add_argument("--cycles", type=int, required=True, help="maximum accepted thickness changes")
+    p.add_argument("--out", type=Path, required=True, help="new run directory")
+    p.add_argument("--source", type=Path, help="completed full wing run to reuse at cycle zero")
     p = sub.add_parser("evolve", help="repeat a wing design and full coupled flow reanalysis")
     p.add_argument("wing", type=Path, help="clamped wing JSON case")
     p.add_argument("design", type=Path, help="wing-design JSON case")
@@ -314,6 +327,14 @@ def main(argv=None):
                 f.write(payload + "\n")
             print(args.out)
             return 0
+        elif args.cmd == "reshape":
+            config = dict(
+                kind="wing-reshape",
+                wing=read_case(args.wing),
+                design=read_case(args.design),
+                cycles=args.cycles,
+            )
+            result = execute(config, args.out, source=args.source)
         elif args.cmd == "evolve":
             config = dict(
                 kind="wing-evolution",

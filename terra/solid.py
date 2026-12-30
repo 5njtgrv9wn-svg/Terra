@@ -167,7 +167,7 @@ class Solid:
         self.fixed = _freeze(_constraints(fixed, len(x)))
         self.free = _freeze(np.flatnonzero(~self.fixed.ravel()))
         self.edofs = _freeze((3 * self.cells[:, :, None] + np.arange(3)).reshape(-1, 24))
-        self.enhanced = bool(enhanced)
+        self.enhanced = hex8.strain_mode(enhanced)
         self.materials, self.orientations, self._d, self._rho = _properties(
             material, orientations, len(c)
         )

@@ -639,6 +639,7 @@ def _report(inputs, results, mass, stiff, sweeps, full, *, neutral=None, grids=F
                 Path(__file__).with_name("beam_replay.py"),
                 Path(__file__).with_name("neutral_mode.py"),
                 Path(__file__).parents[1] / "terra/response.py",
+                Path(__file__).parents[1] / "terra/beam_history.py",
                 Path(__file__).parents[1] / "terra/beam_wing.py",
             )
         },
@@ -711,36 +712,51 @@ def _grid_match(stations, names, mass, stiff, reference):
     return links
 
 
-def grid_audit(root, track, *, boxes=(), full=False):
-    """Compare native time histories at 90% without interpolating mechanical states."""
+def _grid_plans(boxes, clocks):
+    """Preserve the two uniform references in both studies. Read only generated controls."""
     from tools.beam_grid import inputs as grid_input
-    from tools.beam_grid import match_build
 
+    if clocks:
+        from tools.beam_clock import controls
+
+        if boxes:
+            raise ValueError("use separate reports for --boxes and --clocks")
+        codes = ("u16-16", *clocks, "u24-24")
+        names = ("U16", *(code.upper() for code in clocks), "U24")
+        plans = controls(codes, 90)
+        return {name: plans[code] for name, code in zip(names, codes)}
     if len(boxes) != len(set(boxes)):
         raise ValueError("duplicate box levels")
+    specs = {"U16": (16, "uniform"), "U24": (24, "uniform")}
+    specs.update({f"B{n}": (n, "box") for n in sorted(boxes)})
+    return {name: grid_input(n, 90, variant) for name, (n, variant) in specs.items()}
+
+
+def grid_audit(root, track, *, boxes=(), clocks=(), full=False):
+    """Compare native time histories at 90% without interpolating mechanical states."""
+    from tools.beam_grid import match_build
+
+    plans = _grid_plans(boxes, clocks)
     root, track = Path(root), Path(track)
     source = json.loads(track.read_text())
     if source.get("kind") != "sharp-beam-tracking":
         raise ValueError("need the sharp speed study as the uniform 16/c anchor")
     primary = source["inputs"]["90"]
-    specs = {"U16": (16, "uniform"), "U24": (24, "uniform")}
-    specs.update({f"B{n}": (n, "box") for n in sorted(boxes)})
-    names = list(specs)
+    names = list(plans)
     inputs, results = {}, {}
     build = driver = None
     mass = np.asarray(source["dry_M"])
     stiff = np.asarray(source["K"])
     # Start with the largest allocation. Each call releases the raw arrays
     # before the next one is read. No fields or repeated flow solves.
-    for name in sorted(specs, key=specs.get, reverse=True):
-        level, variant = specs[name]
-        key, _, cfg = grid_input(level, 90, variant)
+    for name in sorted(plans, key=lambda k: plans[k][2]["steps"], reverse=True):
+        key, _, cfg = plans[name]
         folder = root / key
         stored = json.loads((folder / "case.json").read_text())
         meta = json.loads((folder / "metadata.json").read_text())
         if stored != cfg or meta["astra"].get("fine_box") != cfg.get("fine_box"):
             raise ValueError(f"unexpected grid or case for {key}")
-        common, extra = match_build(meta, variant == "box")
+        common, extra = match_build(meta, cfg.get("fine_box") is not None)
         if build is not None and build != common:
             raise ValueError("different fluid or structural builds across grids")
         if driver is not None and extra is not None and driver != extra:
@@ -754,7 +770,14 @@ def grid_audit(root, track, *, boxes=(), full=False):
             and np.allclose(stiff, K, atol=1e-13, rtol=1e-12)
         ):
             raise ValueError("inconsistent dry operators across grids")
-        row.update(folder=key, cells_per_chord=level, fine_box=cfg.get("fine_box"))
+        row.update(folder=key, cells_per_chord=cfg["cells_per_chord"], fine_box=cfg.get("fine_box"))
+        if clocks:
+            row.update(
+                offset_dx=cfg.get("offset_dx", 0.0),
+                lattice_speed=cfg["lattice_speed"],
+                steps=cfg["steps"],
+                ramp_steps=cfg["ramp_steps"],
+            )
         inputs[name], results[name] = row, fits
 
     sweeps = []
@@ -782,6 +805,11 @@ def grid_audit(root, track, *, boxes=(), full=False):
     report["analysis_sha256"]["tools/beam_grid.py"] = sha256(
         Path(__file__).with_name("beam_grid.py")
     )
+    if clocks:
+        report["analysis_sha256"]["tools/beam_clock.py"] = sha256(
+            Path(__file__).with_name("beam_clock.py")
+        )
+        report["clock_codes"] = dict(zip(names, ("u16-16", *clocks, "u24-24")))
     report.update(
         anchor=names[0],
         speed_report_sha256=sha256(track),
@@ -809,6 +837,12 @@ def grid_audit(root, track, *, boxes=(), full=False):
                 )
             },
         )
+        if clocks:
+            a, b = (inputs[key] for key in pair.split("->"))
+            report["pairs"][pair].update(
+                same_grid=all(a[k] == b[k] for k in ("cells_per_chord", "fine_box", "offset_dx")),
+                same_clock=a["dt_s"] == b["dt_s"],
+            )
     return report
 
 
@@ -966,6 +1000,11 @@ def main(argv=None):
         help="include these completed 2:1 boxes with the uniform 16/24 pair",
     )
     parser.add_argument(
+        "--clocks",
+        nargs="+",
+        help="include extra beam_clock controls (e.g. u16-24) between U16 and U24",
+    )
+    parser.add_argument(
         "--partial", action="store_true", help="retain explicit gaps except at the anchor"
     )
     parser.add_argument(
@@ -979,12 +1018,18 @@ def main(argv=None):
     try:
         if args.out.exists():
             parser.error("--out must be new")
-        if args.boxes and not args.grids:
-            parser.error("--boxes requires --grids")
+        if (args.boxes or args.clocks) and not args.grids:
+            parser.error("--boxes and --clocks require --grids")
         if args.grids:
             if args.partial or args.plot or args.orbit:
-                parser.error("--grids takes only --boxes, --full, and --out")
-            out = grid_audit(args.root, args.grids, boxes=args.boxes or (), full=args.full)
+                parser.error("--grids takes only --boxes or --clocks, --full, and --out")
+            out = grid_audit(
+                args.root,
+                args.grids,
+                boxes=args.boxes or (),
+                clocks=args.clocks or (),
+                full=args.full,
+            )
             save_json(args.out, out)
             for pair, row in out["pairs"].items():
                 print(

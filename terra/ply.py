@@ -10,7 +10,7 @@ import numpy as np
 from .materials import Material
 from .mesh import compact_mesh, wing
 from .solid import Solid
-from .solid_hex import N
+from .solid_hex import N, strain_mode
 
 _COMPONENTS = ("11", "22", "33", "12", "23", "13")
 
@@ -34,6 +34,7 @@ def _restore(case, meta, data):
         case["shape"],
         cosine=case.get("cosine", 1.0),
         thickness_ratio=case.get("thickness_ratio", 0.12),
+        section_thickness_scale=case.get("section_thickness_scale"),
     )
     mesh = compact_mesh(full, data["node_ids"], data["cell_ids"])
     points, cells = data["points"], data["cells"]
@@ -82,8 +83,12 @@ def _restore(case, meta, data):
     enhanced = case.get("enhanced_strain")
     if enhanced is None:
         enhanced = True
-    if type(enhanced) is not bool or meta.get("enhanced_strain", enhanced) is not enhanced:
-        raise ValueError("inconsistent enhanced_strain flag in wing archive")
+    try:
+        mode = strain_mode(meta.get("enhanced_strain", enhanced))
+        if mode != strain_mode(enhanced):
+            raise ValueError("mismatched mode")
+    except ValueError as exc:
+        raise ValueError("inconsistent enhanced_strain flag in wing archive") from exc
     solid = Solid(points, cells, [laws[i] for i in ids], [], orientations=axes, enhanced=enhanced)
     volume = data["volume"]
     if (

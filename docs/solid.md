@@ -70,6 +70,24 @@ $$
 
 where each $a_i$ has three components. The determinant ratio makes the added gradients integrate to zero on a warped cell. Let $H$ map their amplitudes to engineering strains. Terra eliminates these internal amplitudes by stationarity of the elastic energy within the cell. In block form, $a=-K_{aa}^{-1}K_{au}u_e$ with $K_{aa}=\int H^TDH\,dV$ and $K_{au}=\int H^TDB\,dV$. Stiffness and Gauss-point stress recovery both use the resulting $B-HK_{aa}^{-1}K_{au}$. Only nodal translations carry inertia. Set `enhanced=False` to use the conventional fully integrated compatible brick. See [Simo and Rifai](https://doi.org/10.1002/nme.1620290802) and the [linear incompatible-mode formulation](https://docs.software.vt.edu/abaqusv2025/English/SIMACAETHERefMap/simathe-c-incompatible.htm).
 
+### Centering the internal modes on a distorted cell
+
+Set `enhanced="centered"` on `Solid` or `"enhanced_strain": "centered"` in a linear elastic wing case to try a second set of nine internal modes. The [taper test](taper-check.md) exposes parasitic shear when the determinant changes across a chordwise strip. For the usual modes the strain correction in bending depends on $j_0/j$ through that strip. Even when the required correction is a pure linear function of the span coordinate, the usual modes cannot provide it exactly.
+
+The optional variant here uses the volume mean of the parent coordinates $q=(\xi,\eta,\zeta)$ at the eight integration points. For weights $w_g=\det J_g$,
+
+$$
+\bar q=\frac{\sum_g w_g q_g}{\sum_g w_g},\qquad
+\widetilde G_g=\left[a_1(\xi_g-\bar\xi)\quad
+a_2(\eta_g-\bar\eta)\quad a_3(\zeta_g-\bar\zeta)\right]J_0^{-1}.
+$$
+
+The integrated gradient vanishes by construction. A constant stress therefore does no work on these internal modes, including on a warped cell. The condensation, mass, stress recovery and boundary degrees of freedom are unchanged. An affine map gives the same internal space as the default. On a straight extrusion $j$ is independent of the span coordinate, so the centered span mode can cancel a shear strain linear in that coordinate without introducing chordwise variation. The [thickness derivative](shape-method.md) includes the change in the volume mean.
+
+In the [distortion comparison](taper-centered.md), an exact constant-curvature problem tests the stress field and compliance. Separate checks cover affine patches, proper rotations, the 24 right-handed relabellings of the eight nodes, all six rigid modes, random distorted cells, directional materials, internal work and checkpoint continuation. Passing these checks does not establish stability for every distorted mesh. Check the effect on stresses and modal frequencies under refinement. The default remains the determinant-ratio choice for linear solids. The centered option does not apply to finite-strain dynamics.
+
+For background on distortion and locking in enhanced bricks see [Simo, Armero and Taylor (1993)](https://doi.org/10.1016/0045-7825(93)90215-J). The centered variant above defines the operator implemented here.
+
 ### Material axes and load paths
 
 `material` accepts one `Material` or a sequence in cell order. `orientations` can be a single `(3,3)` matrix or an `(m,3,3)` array for `m` cells. Columns are the right-handed orthonormal material directions expressed in global coordinates. Strains are ordered $[\epsilon_{xx},\epsilon_{yy},\epsilon_{zz},\gamma_{xy},\gamma_{yz},\gamma_{xz}]$ with engineering shears. Stress uses the same order with physical shear stresses. If $T$ maps global strains to the material basis, $D_{global}=T^T D_{local} T$ preserves work. Lay up a laminate with separate through-thickness cells and the corresponding orientation of each layer. Adjacent cells share displacements, which assumes perfect bonding.

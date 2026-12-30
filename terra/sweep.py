@@ -137,6 +137,7 @@ def _signature(path):
     key = asdict(c)
     del key["wake_interval"]
     for k in (
+        "section_thickness_scale",  # absent on spring mounts
         "steps",
         "speed_m_s",
         "ramp_steps",

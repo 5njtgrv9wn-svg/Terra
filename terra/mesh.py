@@ -136,6 +136,28 @@ def chord_stations(count, *, trim=(0.0005, 0.003), cosine=1.0):
     return trim[0] + (1 - sum(trim)) * ((1 - cosine) * s + cosine * 0.5 * (1 - np.cos(s * np.pi)))
 
 
+def _section_scales(values, ns, thickness_ratio):
+    """Canonical span-station multipliers shared by the case and mesh APIs."""
+    if values is None:
+        return None
+    if (
+        not isinstance(values, (list, tuple))
+        or len(values) != ns + 1
+        or any(
+            isinstance(v, bool) or not isinstance(v, (int, float, np.integer, np.floating))
+            for v in values
+        )
+    ):
+        raise ValueError(f"section_thickness_scale needs {ns + 1} numbers from root to tip")
+    try:
+        scales = tuple(float(v) for v in values)
+    except OverflowError as e:
+        raise ValueError("section_thickness_scale needs finite numbers") from e
+    if any(not 0 < float(thickness_ratio) * v < 1 for v in scales):
+        raise ValueError("section_thickness_scale must give finite thickness ratios in (0, 1)")
+    return scales
+
+
 def wing(
     chord,
     span,
@@ -146,26 +168,36 @@ def wing(
     cosine=1.0,
     thickness_ratio=0.12,
     axis_fraction=0.25,
+    section_thickness_scale=None,
 ):
     """Finite symmetric wing. x downstream, y root to tip, z up.
 
-    Scale the sharp-edged 0012 ordinates with thickness, then rotate
+    Scale the sharp-edged 0012 ordinates with thickness and optionally
+    by one multiplier at each of the ns+1 span stations. Then rotate
     nose up about the specified axis. Trim tiny caps at both chord
     ends and close the exposed faces to avoid zero-volume hexes. Nominal
     chord and planform reference area use the untrimmed section.
     """
     nc, ns, nt = _counts(shape)
     _positive(chord, span)
+    if not (0.0 < thickness_ratio < 1 and 0 <= axis_fraction <= 1):
+        raise ValueError("invalid thickness or rotation axis")
+    scales = _section_scales(section_thickness_scale, ns, thickness_ratio)
     x = chord_stations(nc, trim=trim, cosine=cosine)
     x, y, t = np.meshgrid(
         x, np.linspace(0, span, ns + 1), np.linspace(-1, 1, nt + 1), indexing="ij"
     )
-    if not (0.0 < thickness_ratio < 1 and 0 <= axis_fraction <= 1):
-        raise ValueError("invalid thickness or rotation axis")
-    h = naca0012(x) * t * (thickness_ratio / 0.12)
+    ratio = (
+        thickness_ratio if scales is None else thickness_ratio * np.asarray(scales)[None, :, None]
+    )
+    h = naca0012(x) * t * (ratio / 0.12)
     a = np.deg2rad(alpha_deg)
     X = chord * (axis_fraction + (x - axis_fraction) * np.cos(a) + h * np.sin(a))
     Z = chord * (h * np.cos(a) - (x - axis_fraction) * np.sin(a))
+    if scales is not None and np.any(
+        np.diff(X, axis=2) * np.sin(a) + np.diff(Z, axis=2) * np.cos(a) <= 0
+    ):
+        raise ValueError("section_thickness_scale collapses a layer at this precision")
     return _assemble(
         np.stack([X, y, Z], axis=-1),
         {"nose": "i-", "trailing": "i+", "root": "j-", "tip": "j+", "lower": "k-", "upper": "k+"},

@@ -10,6 +10,8 @@ together before interpreting growth.
 
 ![Post-pulse pitch rate and near-Nyquist drag fluctuations on matched grids](figures/exterior.png)
 
+The [local stress-blending comparison](moving-stress.md) checks what happens to the pitch, drag and lift when the optional ASTRA blend suppresses high-frequency fluctuations. It uses a single 6 m/s control speed on two grids.
+
 ## Six models
 
 All six use the same recursive collision scheme, radiation outlet,

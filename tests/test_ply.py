@@ -217,11 +217,12 @@ def test_wrong_axes_fail_even_for_unloaded_frame(tmp_path):
         report(tmp_path)
 
 
-def test_compatible_bricks_and_conflicting_metadata(tmp_path):
+@pytest.mark.parametrize("mode", [False, "centered"])
+def test_compatible_bricks_and_conflicting_metadata(tmp_path, mode):
     load = [dict(material="t300-weave", angle_deg=0.0)]
-    data = _frame(tmp_path, load, lambda x: x[:, 1:2] ** 2 * [0, 0, 0.02], enhanced=False)
+    data = _frame(tmp_path, load, lambda x: x[:, 1:2] ** 2 * [0, 0, 0.02], enhanced=mode)
     frame = report(tmp_path)
-    assert frame["enhanced_strain"] is False
+    assert frame["enhanced_strain"] == mode
     assert frame["elastic_J"] == pytest.approx(data["volume"] @ data["energy_density"][-1])
     meta_path = tmp_path / "metadata.json"
     save_json(meta_path, dict(json.loads(meta_path.read_text()), enhanced_strain=True))

@@ -1557,6 +1557,21 @@ def _expand(paths):
                 yield folder / f"design-{k}"
             continue
         cfg = _read(folder, "case.json")
+        if cfg["kind"] == "wing-reshape":
+            if _read(folder, "status.json")["status"] != "complete":
+                raise ValueError(f"{folder} has no completed shape sequence")
+            if (folder / "flow-000").is_dir():
+                yield folder / "flow-000"
+            accepted = 0
+            for row in _read(folder, "summary.json")["attempts"]:
+                if not row["accepted"]:
+                    continue
+                accepted += 1
+                k = row["backtrack"]
+                if row["cycle"] != accepted or type(k) is not int or not 0 <= k <= 12:
+                    raise ValueError("invalid accepted shape sequence")
+                yield folder / f"flow-{accepted:03d}-{k:02d}"
+            continue
         if cfg["kind"] != "wing-evolution":
             yield folder
             continue

@@ -21,6 +21,7 @@ from terra.harmonic_design import tip_measurement
 from terra.layup import clamped_wing, physical_density
 from terra.mesh import skin
 from terra.output import save_json, sha256
+from terra.solid_hex import strain_mode
 from terra.wing_cut import archived_cut
 from tools.mass_budget import _json, _match, _source, audit
 
@@ -229,7 +230,8 @@ def _solve_case(c, full, source, cuts, key, loads, original, meta):
         ):
             raise ValueError("inconsistent cell material or orientation")
         if not uncut and (
-            not np.array_equal(s.fixed, z["fixed"]) or bool(z["enhanced"]) != s.enhanced
+            not np.array_equal(s.fixed, z["fixed"])
+            or strain_mode(z["enhanced"].item()) != s.enhanced
         ):
             raise ValueError("changed clamp or element formulation")
     free = _order(mesh, s)

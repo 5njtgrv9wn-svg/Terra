@@ -15,6 +15,7 @@ Start with the quantity you need. The [run guide](../README.md#run-the-solid-and
 | Where could material be removed or added? | [Bracket](../cases/bracket.json) or [wet sleeve](../cases/sleeve-design.json) | Density history, binary mesh, load check and reanalysis |
 | Can I optimize my own structure? | [Custom Hex8 design](custom-design.md) | Multiple load cases, support and attachment protection, and optional regions to keep |
 | Can viscous flow develop inside a moving wing? | [Three ASTRA grids](../cases/wing-enclosed-impulse.json) | [Independent velocities, wall work and mass balance](enclosed.md) |
+| How does changing the outside shape affect the loads? | [Wing with two chambers](../cases/wing-shape-flight.json) and [limits](../cases/wing-shape.json) | [Move the skin at constant dry mass](reshape.md) |
 | Can several fluids load one wing? | [Pressurized wing](../cases/wing-pockets.json) and [redesign](../cases/wing-pockets-design.json) | [Exterior LES and two sealed chambers](pockets.md) |
 | How does a finite wing respond to a gust? | [Flexible wing](../cases/wing.json) | Physical-time ASTRA LES, tip motion, twist, fluid loads and flow sections |
 | How much do finite rotations matter? | [Finite wing](../cases/wing-finite.json) | Green strain, current Cauchy stress, nonlinear forces and a repeat of the clamped gust |

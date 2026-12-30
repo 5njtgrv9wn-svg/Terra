@@ -58,7 +58,7 @@ def test_cantilever_three_load_planes_and_torque(beam):
             sec.detail(r, station)
 
 
-@pytest.mark.parametrize("enhanced", [False, True])
+@pytest.mark.parametrize("enhanced", [False, True, "centered"])
 def test_element_scatter_and_dynamic_balance(beam, enhanced):
     mesh, _ = beam
     rng = np.random.default_rng(321)

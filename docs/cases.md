@@ -89,6 +89,10 @@ For an archive with several independent nodal loads of shape `(cases,N,3)`, sele
 
 In the NPZ file, `pressure[frame,region,cell]` and `velocity[frame,region,face]` use the order bore, annulus. The axial velocity is positive toward the outlet. The history contains center axial pressures, radial motion of a marked bore node, energy balance and separate motion and force residuals. The [coupling notes](coupling.md) give the governing equations and limits. For a viscous shear transmission reference, use `terra run cases/sandwich.json --out runs/sandwich` with ASTRA. In `amplitudes.npz` the fluid coordinate runs from each solid face toward its own far wall, and complex phasors multiply $\exp(i\omega t)$.
 
+## Change the thickness distribution
+
+[Reshape a clamped wing](reshape.md) with a `wing-shape` control file. The resulting `wing-reshape` directory preserves the original geometry, the full coupled trials and `final-wing.json` for reuse. A supplied external baseline stays in its original directory.
+
 ## Change the internal structure
 
 [Custom design](custom-design.md) applies the same evolution to a user-supplied mesh or an analytical primitive. [`bracket.json`](../cases/bracket.json) defines a clamped block, a central load pad and several independent resultant loads. [`sleeve-design.json`](../cases/sleeve-design.json) samples multiple simultaneous inner and outer forces over each new pressure transient. [`wing-design.json`](../cases/wing-design.json) takes the nodal reaction snapshots from a clamped wing via `--source RUN`. It selects the last half of the requested time horizon by default. Set `first_step` to include a different window.

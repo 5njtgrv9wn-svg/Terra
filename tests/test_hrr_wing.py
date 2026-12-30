@@ -63,3 +63,37 @@ def test_guard_activation_and_pair_controls(tmp_path):
             del q["runs"]["a-hrr"]
         with pytest.raises(ValueError, match="unmatched"):
             summarize(q, tmp_path)
+
+
+def test_moving_stress_public_comparison():
+    import json
+    from pathlib import Path
+
+    root = Path(__file__).resolve().parents[1] / "docs"
+    result = json.loads((root / "studies" / "moving-stress.json").read_text())
+    table = (root / "moving-stress.md").read_text()
+    assert result["after_s"] == 0.3
+    assert len(result["runs"]) == 8
+    assert len(result["pairs"]) == 4
+    for name, cfg, _ in comparisons([16, 24], ["bao5", "roma"]):
+        row = result["runs"][name]
+        assert row["settings"] == cfg
+        n = cfg["cells_per_chord"]
+        wall = "Bao five-point" if "bao5" in name else "Roma"
+        blend = "On" if "hrr" in cfg else "Off"
+        line = next(r for r in table.splitlines() if r.startswith(f"| {n} | {wall} | {blend} |"))
+        if row["status"] == "failed":
+            assert "bao5" in name and "hrr" not in cfg
+            assert f"Stopped after {row['accepted']:,} of {cfg['steps']:,}" in line
+            assert "fit" not in row
+            continue
+        values = [v.strip() for v in line.split("|")[4:-1]]
+        assert float(values[0]) == pytest.approx(row["mean_CD"], abs=5e-6)
+        assert float(values[1]) == pytest.approx(
+            row["spectra"]["CD"]["rms_above_80pct_Nyquist"], rel=0.005
+        )
+        assert float(values[2]) == pytest.approx(row["rms_CL"], abs=5e-6)
+        assert float(values[3]) == pytest.approx(
+            row["fit"]["windows"]["full"]["pitch"]["growth_per_s"], abs=0.0005
+        )
+        assert values[4].lower() == row["fit"]["direction"]

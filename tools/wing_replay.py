@@ -13,7 +13,7 @@ from terra.harmonic_design import tip_measurement
 from terra.layup import clamped_wing
 from terra.mesh import compact_mesh
 from terra.output import save_json, sha256
-from terra.solid_hex import von_mises
+from terra.solid_hex import strain_mode, von_mises
 from terra.wing import WingCase
 from terra.wing_clearance import WingClearance, retained
 from terra.wing_cut import validate_topology
@@ -285,7 +285,8 @@ def _measure(path, config, mesh, digest):
         or meta["astra"] != json.loads(json.dumps(c.flow_options))
         or meta["cells"] != len(mesh.cells)
         or meta["mechanics"] != "linear"
-        or not meta["enhanced_strain"]
+        or strain_mode(meta["enhanced_strain"])
+        != (True if c.enhanced_strain is None else c.enhanced_strain)
     ):
         raise ValueError(f"wrong initial state, flow or structural operator in {path}")
     h, area_load = _history(path, c, digest is not None, summary)

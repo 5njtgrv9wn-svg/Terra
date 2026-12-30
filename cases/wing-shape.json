@@ -1,0 +1,12 @@
+{
+  "kind": "wing-shape",
+  "objective": "compliance_J",
+  "redistribution": {
+    "lower": 0.80, "upper": 1.25, "move": 0.08, "max_jump": 0.10
+  },
+  "include_global_peak": true,
+  "max_tip_ratio": 1.05,
+  "max_stress_ratio": 1.05,
+  "min_lift_ratio": 0.95,
+  "backtracks": 1
+}

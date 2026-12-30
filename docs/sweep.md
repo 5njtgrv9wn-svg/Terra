@@ -131,7 +131,9 @@ With the sharp link surface, fluid occupies only the outside of the wing.
 The solid keeps its full physical inertia. At 6 m/s the fitted pitch decays
 on both grids. At 9 m/s the 16-cell pitch fit leaves a 17.4% residual,
 above the 15% limit, and the 24-cell response passes the growth tests.
-At 32 cells per chord and 9 m/s the sign of the fitted rate reverses.
+At 32 cells per chord and 6 m/s the pitch rate remains negative in both windows.
+The single-frequency residuals of 22.4% and 30.9% keep the result uncertain.
+At 9 m/s the sign of the fitted rate reverses relative to the 24-cell grid.
 The residuals are 18.7% over the full post-pulse window and 23.8%
 over the later window. The energy falls and both pitch fits are
 uncertain. At 24 cells per chord a straight line between the 7 and 9 m/s pitch rates
@@ -151,6 +153,7 @@ interface predictions preclude quoting this as a flutter speed.
 | 24 | 6 | 15.167 | −1.548 | −1.007 | 0.084 | −0.0661 | decay |
 | 24 | 7 | 14.804 | −1.253 | −0.144 | 0.136 | −0.1683 | decay |
 | 24 | 9 | 13.975 | +0.864 | +0.778 | 0.456 | +1.7266 | growth |
+| 32 | 6 | 15.411 | −2.191 | −0.435 | 0.069 | −0.0437 | uncertain |
 | 32 | 9 | 13.807 | −1.798 | −0.685 | 0.141 | −0.1643 | uncertain |
 <!-- /sharp-baseline -->
 
@@ -179,12 +182,14 @@ for n in 16 24; do
     terra run "runs/sharp-spring-inputs/$id.json" --out "runs/$id" || echo "Check $id"
   done
 done
-python -m tools.wing_matrix --levels 32 --speeds 9 --threads 1 \
+python -m tools.wing_matrix --levels 32 --speeds 6 9 --threads 1 \
   --collision recursive --boundary radiation --wall sharp --out runs/sharp-fine-inputs
-id=sharp-rec-rad-spring-9-32
-terra run "runs/sharp-fine-inputs/$id.json" --out "runs/$id"
+for u in 6 9; do
+  id=sharp-rec-rad-spring-$u-32
+  terra run "runs/sharp-fine-inputs/$id.json" --out "runs/$id"
+done
 python -m tools.sharp_mount --runs runs --levels 16 24 --speeds 4 5 6 7 9 \
-  --also 32 9 --out runs/sharp-sweep
+  --also 32 6 --also 32 9 --out runs/sharp-sweep
 # Compare the tables above with the checked records shipped in docs/studies.
 python -m tools.sweep_tables
 ```

@@ -11,6 +11,8 @@
 
 The [imposed wing mode](beam-orbit.md) has 0.050° maximum tip twist at 7.12054 Hz and 26.9922 m/s. Positive work supplies energy to the structure. Values are means over periods 4–7 with trapezoidal endpoint loads. Harmonic force differences use the complex first harmonic in the compliance norm, relative to the uniform grid at that resolution. This is a comparison on a prescribed path. The [free cantilever test](beam-grid.md) also permits the motion to change.
 
+The [amplitude series](orbit-amplitude.md) holds the 24-cell box fixed and scales the imposed deformation. At 0.030° the moving surface leaves every lattice site on its original side and the sign returns to positive.
+
 ## The mean and oscillating part tell different stories
 
 | Cells/chord | Quantity | Uniform mean | Local mean | Relative difference | After subtracting each mean |

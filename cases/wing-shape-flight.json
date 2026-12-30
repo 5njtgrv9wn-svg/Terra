@@ -1,0 +1,87 @@
+{
+  "kind": "wing",
+  "chord_m": 0.08,
+  "span_m": 0.16,
+  "alpha_deg": 5.0,
+  "material": "rohacell-31",
+  "shape": [
+    12,
+    16,
+    6
+  ],
+  "modes": 0,
+  "zeta_first": 0.01,
+  "displaced_mass": false,
+  "rho_kg_m3": 1.2,
+  "nu_m2_s": 1.5e-05,
+  "speed_m_s": 7.5,
+  "cells_per_chord": 16,
+  "boundary": "radiation",
+  "collision": "recursive",
+  "lattice_speed": 0.06,
+  "clearance": [
+    1.5,
+    3.5,
+    1.0,
+    1.5
+  ],
+  "cs": 0.16,
+  "ib_iterations": 4,
+  "steps": 5334,
+  "ramp_steps": 400,
+  "gust_amplitude_m_s": 0.3,
+  "gust_frequency_Hz": 37.5,
+  "gust_cycles": 0,
+  "threads": 1,
+  "snapshots": 81,
+  "controls": {
+    "rtol": 1e-06,
+    "omega": 0.9,
+    "force_atol": 1e-09,
+    "velocity_atol": 1e-08,
+    "max_iter": 60
+  },
+  "checkpoint_every": 0,
+  "wake_interval": 0,
+  "wall": "sharp",
+  "track_extrema": true,
+  "link_retry": true,
+  "pockets": [
+    {
+      "name": "front",
+      "cells": [
+        [
+          2,
+          3,
+          2
+        ],
+        [
+          5,
+          10,
+          4
+        ]
+      ],
+      "rho_kg_m3": 1.2,
+      "sound_m_s": 343,
+      "initial_Pa": 60.0
+    },
+    {
+      "name": "aft",
+      "cells": [
+        [
+          6,
+          5,
+          2
+        ],
+        [
+          8,
+          11,
+          4
+        ]
+      ],
+      "rho_kg_m3": 1.2,
+      "sound_m_s": 343,
+      "initial_Pa": -30.0
+    }
+  ]
+}

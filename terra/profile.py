@@ -39,6 +39,8 @@ def _map(mesh, c, indices):
     Start from a chord interpolation along the same thickness coordinate.
     Close the ordinate gap to the exact section with the smallest equal and
     opposite changes of the upper/lower weights on the two local stations.
+    All points in a row have span index j, so the local thickness ratio
+    (including any section multiplier) cancels out of these weights.
     No division by the extrapolated height near the trailing edge is needed.
     """
     nc, _, nt = mesh.shape

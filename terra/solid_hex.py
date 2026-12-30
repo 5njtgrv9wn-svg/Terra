@@ -139,6 +139,15 @@ def _integrate(left, right, weighted_d):
     return (left.swapaxes(-1, -2) @ (weighted_d @ right)).sum(axis=1)
 
 
+def strain_mode(value):
+    """Canonical small-strain brick enhancement, shared by archives and live models."""
+    if isinstance(value, (bool, np.bool_)):
+        return bool(value)
+    if isinstance(value, str) and value == "centered":
+        return "centered"
+    raise ValueError("enhanced must be a Boolean scalar or the string 'centered'")
+
+
 def _elements(x, d, rho, enhanced, offset):
     x = x - x.mean(axis=1, keepdims=True)  # retain precision for translated grids
     jac0, samples = _check_geometry(x, offset, all_determinants=True)
@@ -148,11 +157,16 @@ def _elements(x, d, rho, enhanced, offset):
     b = _strain(_DN @ np.linalg.inv(jac))
     weighted_d = det[:, :, None, None] * d[:, None]
     if enhanced:
-        # Nine independent internal modes. The determinant ratio makes the
-        # integrated enhanced gradient zero even for a warped cell. Internal
-        # amplitudes minimize elastic energy at fixed nodal displacement.
-        grad = GAUSS[None, :, :, None] * np.linalg.inv(jac0)[:, None]
-        grad *= (det0[:, None] / det)[:, :, None, None]
+        # Both choices have zero volume-averaged strain on a distorted cell.
+        # Centering retains an unscaled linear bending mode on extrusions,
+        # even if section thickness varies across a chordwise strip.
+        if enhanced == "centered":
+            mean = (det @ GAUSS) / det.sum(axis=1, keepdims=True)
+            q = GAUSS[None] - mean[:, None]
+            grad = q[..., None] * np.linalg.inv(jac0)[:, None]
+        else:
+            grad = GAUSS[None, :, :, None] * np.linalg.inv(jac0)[:, None]
+            grad *= (det0[:, None] / det)[:, :, None, None]
         h = _strain(grad)
         internal = np.linalg.solve(_integrate(h, h, weighted_d), _integrate(h, b, weighted_d))
         b -= h @ internal[:, None]

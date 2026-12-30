@@ -143,6 +143,7 @@ def signature(path):
         "save_volume",
         "checkpoint_every",
         "wake_interval",
+        "section_thickness_scale",  # absent on beam models
     ):
         del key[k]
     return c, dict(

@@ -1,6 +1,7 @@
 """Check phase averaging, offset-inertia exchange and forced pole replay."""
 
 import json
+from pathlib import Path
 
 import numpy as np
 import pytest
@@ -189,3 +190,67 @@ def test_stored_replay_recomputes_signs_and_rejects_inconsistent_data(tmp_path, 
     save_json(source, old)
     with pytest.raises(ValueError, match="altered amplitudes"):
         audit(source, grid, stored=True)
+
+
+def test_archived_grid_and_clock_controls_share_release_and_recover_power():
+    """Check the archived cross-study links without a flow or vortex calculation."""
+    folder = Path(__file__).parents[1] / "docs/studies"
+    studies = []
+    for label, suffix in [("grids", ""), ("clocks", "-clocks")]:
+        path = folder / f"beam-tracking-{label}.json"
+        track = json.loads(path.read_text())
+        work = json.loads((folder / f"beam-mode-work{suffix}.json").read_text())
+        assert work["tracking_sha256"] == sha256(path)
+        assert work["amplitudes_sha256"] == _digest(work["amplitudes"])
+        assert track["speed_report_sha256"] == sha256(folder / "beam-tracking.json")
+        m, k = np.asarray(track["dry_M"]), np.asarray(track["K"])
+        (fit,) = [s for s in track["sweeps"] if s["nominal"]]
+        for name, values in work["grids"].items():
+            station = fit["stations"][name]
+            pole = station["poles"][station["match"]["index"]]
+            row = values["nominal"]
+            a = _shape(row)
+            v = np.array(row["velocity_real"]) + 1j * np.array(row["velocity_imag"])
+            f = np.array(row["Q_real"]) + 1j * np.array(row["Q_imag"])
+            assert a[4] - a[5] + a[6] - a[7] == pytest.approx(TIP)
+            measured = power(a, v, f, m, k)
+            assert measured["rate_per_s"] == pytest.approx(pole["work_rate_per_s"], abs=1e-10)
+            for field in ("bending_W", "torsion_W", "total_W"):
+                assert measured[field] == pytest.approx(row["fitted"][field], abs=1e-19)
+            dt = track["inputs"][name]["dt_s"]
+            z = np.exp((pole["growth_per_s"] + 2j * np.pi * pole["frequency_Hz"]) * dt)
+            assert row["required"]["rate_per_s"] == pytest.approx(
+                (2 * (z - 1) / ((z + 1) * dt)).real, abs=1e-10
+            )
+        studies.append(track)
+    grid, clock = studies
+    for name in ("U16", "U24"):
+        assert grid["inputs"][name]["sha256"] == clock["inputs"][name]["sha256"]
+    assert clock["pairs"]["U16->U16-24"]["same_grid"]
+    assert clock["pairs"]["U16-24->U24"]["same_clock"]
+
+
+def test_derivative_conversion_alone_on_frozen_amplitudes():
+    """Hold each measured shape, load and exponent fixed across both physical steps."""
+    folder = Path(__file__).parents[1] / "docs/studies"
+    track = json.loads((folder / "beam-tracking-clocks.json").read_text())
+    work = json.loads((folder / "beam-mode-work-clocks.json").read_text())
+    dt = np.array([track["inputs"][key]["dt_s"] for key in ("U16", "U24")])
+    assert dt[0] / dt[1] == pytest.approx(1.5)
+    shifts = []
+    for i, sweep in enumerate(track["sweeps"]):
+        for key in ("U16", "U16-24", "U24"):
+            fit = sweep["stations"][key]
+            p = fit["poles"][fit["match"]["index"]]
+            s = p["growth_per_s"] + 2j * np.pi * p["frequency_Hz"]
+            delta = np.diff(2 * np.tanh(s * dt / 2) / dt)[0]
+            signal = work["amplitudes"][key][str(i)]
+            q = _shape(signal)
+            force = np.array(signal["Q_real"]) + 1j * np.array(signal["Q_imag"])
+            scale = TIP / (q[4] - q[5] + q[6] - q[7])
+            delta_power = np.vdot(delta * scale * q, scale * force).real / 2
+            shifts.append((abs(delta.real), abs(delta_power)))
+    assert len(shifts) == 54
+    rate, power_W = np.max(shifts, axis=0)
+    assert rate < 2.3e-6
+    assert power_W < 2.6e-15

@@ -144,3 +144,26 @@ def test_reject_corrupt_archive(key):
         r["comparison"]["windows"][1]["mean_change_inside_J"] = 0.3
     with pytest.raises(ValueError):
         verify(study)
+
+
+def test_published_five_amplitude_series():
+    import json
+    from pathlib import Path
+
+    from tools.orbit_amplitude import table
+
+    docs = Path(__file__).parents[1] / "docs"
+    r = json.loads((docs / "studies" / "orbit-amplitude.json").read_text())
+    verify(r)
+    assert table(r) in (docs / "orbit-amplitude.md").read_text()
+    assert [x["crossing"]["changing_sites"] for x in r["runs"]] == [68, 16, 0, 0, 0]
+    work = np.array([np.mean([q["scaled"]["total_J"] for q in x["cycles"]]) for x in r["runs"]])
+    assert work[0] < 0 < work[1] < min(work[2:])
+    assert np.ptp(work[2:]) / np.mean(work[2:]) < 0.0007
+    a, b = r["runs"][-2:]
+
+    def gap(k, field):
+        return max(abs(np.asarray(a[k][field]) - b[k][field])) * 1.0e6
+
+    assert gap("display", "mean_cumulative_J") == pytest.approx(32.896, rel=2e-5)
+    assert gap("phase_work", "centered_cumulative_J") == pytest.approx(0.01255, abs=0.000005)

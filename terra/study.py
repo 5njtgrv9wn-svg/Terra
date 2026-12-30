@@ -98,7 +98,7 @@ def section_resolution(c, *, fluid=False):
             marker_support_cells=k,
             chord_fraction_thinner_than_marker_support=fraction(k),
         )
-    return dict(
+    out = dict(
         first_panel_chord_fraction=float(width[0]),
         section_area_m2=float(area * c.chord_m**2),
         relative_area_error=float(area / exact - 1),
@@ -106,6 +106,35 @@ def section_resolution(c, *, fluid=False):
         chord_fraction_thinner_than_3_cells=fraction(3),
         **transfer,
     )
+    if c.section_thickness_scale is not None:
+        scale = np.asarray(c.section_thickness_scale)
+        # Uniform span spacing, linear section ordinates between stations.
+        areas = scale * out["section_area_m2"]
+        peaks = scale * out["max_thickness_cells"]
+        out["station_areas_m2"] = areas.tolist()
+        out["section_area_m2"] = float((areas[1:] + areas[:-1]).mean() / 2)
+        if c.wall == "sharp" and (fluid or not c.skin_panels):
+            # Splitting each planform quad on 0--2 changes its mean
+            # ordinate by (h00 + h11 - h01 - h10)/12. Opposite skins
+            # double the correction, which telescopes along the span.
+            delta = (width @ np.diff(h)) * (scale[-1] - scale[0]) / (6 * c.shape[1])
+            out["triangulated_wall_volume_m3"] = float(
+                c.span_m * (out["section_area_m2"] + c.chord_m**2 * delta)
+            )
+        out["station_max_thickness_cells"] = peaks.tolist()
+        out["max_thickness_cells"] = float(peaks.max())
+        # A generous root section must not hide a poorly resolved tip.
+        limits = {"3_cells": 3}
+        if transfer:
+            limits["marker_support"] = transfer["marker_support_cells"]
+        for label, limit in limits.items():
+            name = "chord_fraction_thinner_than_" + label
+            fractions = [
+                1.0 if peak < limit else fraction(limit / s) for s, peak in zip(scale, peaks)
+            ]
+            out["station_" + name] = fractions
+            out[name] = max(fractions)
+    return out
 
 
 def _hydro_estimate(config, pilot):
@@ -317,6 +346,10 @@ def estimate(config, pilot=None):
         note="Grid and array payloads only. Budget extra for FE factors, marker scratch, "
         "Python, copies, CSV and VTU.",
     )
+    if c.section_thickness_scale is not None:
+        cells = out["thickness_cells"] * np.asarray(c.section_thickness_scale)
+        out["thickness_cells_by_station"] = cells.tolist()
+        out["thickness_cells"] = float(cells.max())
     if c.hrr is not None:
         out["hrr_checkpoint_bytes"] = blend_checkpoint
         out["field_copy_bytes"] += 8 * n
@@ -418,6 +451,7 @@ def estimate(config, pilot=None):
             or other.pockets != c.pockets
             or other.root_pulse != c.root_pulse
             or other.thickness_ratio != c.thickness_ratio
+            or other.section_thickness_scale != c.section_thickness_scale
             or base.get("pitch", {}).get("mode") != config.get("pitch", {}).get("mode")
             or other.wake_interval != c.wake_interval
             or other.mechanics != c.mechanics

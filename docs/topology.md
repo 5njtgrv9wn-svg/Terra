@@ -2,6 +2,8 @@
 
 A design step solves the solid under one or more loads, identifies where incremental stiffness matters most and moves material within a budget. The design envelope is a conforming hexahedral mesh. Cells can lose or regain material unless marked permanently solid or void. Preserve the supports, load attachments and each wetted skin if the next coupled simulation will reuse the surface maps.
 
+To change the exterior and the internal chamber geometry as well, use the [coupled thickness update](reshape.md). This separate method rebuilds the surface maps at each change and keeps the dry structural mass fixed.
+
 Choose one constraint in `design`. This page uses `volume_fraction`. For a dry structural mass limit, replace it with `mass_fraction` or `mass_limit_kg`. The [mass budget and worked composite wing](mass-budget.md) show how densities change the update, the physical cut and the interpretation of the result.
 
 ![Evolution of a clamped bracket over 50 design updates and reanalysis of the final binary mesh](figures/design.png)
