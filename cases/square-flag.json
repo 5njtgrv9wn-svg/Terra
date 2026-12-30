@@ -1,0 +1,13 @@
+{
+  "kind": "square-flag",
+  "cells_per_length": 16,
+  "plate_cells": 20,
+  "lattice_speed": 0.032,
+  "seed_m_s": 0.001,
+  "box": [2, 7, 8, 4],
+  "steps": 20000,
+  "ramp_steps": 1000,
+  "snapshots": 81,
+  "threads": 5,
+  "ib_iterations": 6
+}

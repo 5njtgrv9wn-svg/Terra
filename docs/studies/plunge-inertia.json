@@ -1,0 +1,272 @@
+[
+  {
+    "cells_per_chord": 12,
+    "grip_m": 0.0,
+    "root_image": false,
+    "reference_speed_m_s": 0.1077936111272591,
+    "shape": [
+      97,
+      72,
+      48
+    ],
+    "wall_cells": [
+      12,
+      18
+    ],
+    "offset_dx": 0.0,
+    "interacting_sites": 960,
+    "normal": {
+      "rank": 216,
+      "constraints": 216,
+      "cutoff": 1e-11,
+      "relative_velocity_defect": 1.0161941495129299e-13,
+      "condition_resolved": 70.7233276816647,
+      "first_added_over_solid": 35.24525990573522,
+      "Hz": [
+        0.7979909537879349,
+        2.808433048920635,
+        5.210989196092336
+      ],
+      "Sr_c": 0.7402952229198835
+    },
+    "no_slip": {
+      "rank": 648,
+      "constraints": 648,
+      "cutoff": 1e-11,
+      "relative_velocity_defect": 9.189637763445914e-14,
+      "condition_resolved": 605.5702763816241,
+      "first_added_over_solid": 35.29140374214892,
+      "Hz": [
+        0.7974847826637862,
+        2.8063174279938905,
+        5.20803310331417
+      ],
+      "Sr_c": 0.7398256485927451
+    }
+  },
+  {
+    "cells_per_chord": 12,
+    "grip_m": 0.0,
+    "root_image": false,
+    "reference_speed_m_s": 0.1077936111272591,
+    "shape": [
+      97,
+      72,
+      48
+    ],
+    "wall_cells": [
+      16,
+      24
+    ],
+    "offset_dx": 0.0,
+    "interacting_sites": 960,
+    "normal": {
+      "rank": 320,
+      "constraints": 384,
+      "cutoff": 1e-11,
+      "relative_velocity_defect": 0.0001611806158164018,
+      "condition_resolved": 83279.31173058382,
+      "first_added_over_solid": 42.431355530605195,
+      "Hz": [
+        0.7288395141718393,
+        2.526880447421748,
+        4.7313867094433
+      ],
+      "Sr_c": 0.6761435177372295
+    },
+    "no_slip": {
+      "rank": 960,
+      "constraints": 1152,
+      "cutoff": 1e-11,
+      "relative_velocity_defect": 0.00016118061581623175,
+      "condition_resolved": 345803.1791558356,
+      "first_added_over_solid": 42.67467376151074,
+      "Hz": [
+        0.7268201004871735,
+        2.508586498911599,
+        4.7169107667665
+      ],
+      "Sr_c": 0.6742701101543981
+    }
+  },
+  {
+    "cells_per_chord": 16,
+    "grip_m": 0.0,
+    "root_image": false,
+    "reference_speed_m_s": 0.1077936111272591,
+    "shape": [
+      129,
+      96,
+      64
+    ],
+    "wall_cells": [
+      16,
+      24
+    ],
+    "offset_dx": 0.0,
+    "interacting_sites": 1560,
+    "normal": {
+      "rank": 384,
+      "constraints": 384,
+      "cutoff": 1e-11,
+      "relative_velocity_defect": 8.580688060672603e-14,
+      "condition_resolved": 73.00805775590199,
+      "first_added_over_solid": 31.27633088113074,
+      "Hz": [
+        0.8457584323836564,
+        3.0511146204496393,
+        5.549604636120739
+      ],
+      "Sr_c": 0.7846090538567912
+    },
+    "no_slip": {
+      "rank": 1152,
+      "constraints": 1152,
+      "cutoff": 1e-11,
+      "relative_velocity_defect": 1.2368829868157637e-13,
+      "condition_resolved": 689.1958314162256,
+      "first_added_over_solid": 31.31730791057358,
+      "Hz": [
+        0.8452233995467493,
+        3.0490791165747777,
+        5.5465463635312195
+      ],
+      "Sr_c": 0.7841127045543492
+    }
+  },
+  {
+    "cells_per_chord": 16,
+    "grip_m": 0.0,
+    "root_image": false,
+    "reference_speed_m_s": 0.1077936111272591,
+    "shape": [
+      129,
+      96,
+      64
+    ],
+    "wall_cells": [
+      16,
+      24
+    ],
+    "offset_dx": 0.5,
+    "interacting_sites": 1612,
+    "normal": {
+      "rank": 384,
+      "constraints": 384,
+      "cutoff": 1e-11,
+      "relative_velocity_defect": 8.072123746305233e-14,
+      "condition_resolved": 71.88491702681148,
+      "first_added_over_solid": 31.27175576997172,
+      "Hz": [
+        0.8458173695645941,
+        3.049691829939276,
+        5.549271323807644
+      ],
+      "Sr_c": 0.7846637298068047
+    },
+    "no_slip": {
+      "rank": 1152,
+      "constraints": 1152,
+      "cutoff": 1e-11,
+      "relative_velocity_defect": 1.1756849529935146e-13,
+      "condition_resolved": 670.9784574338039,
+      "first_added_over_solid": 31.31619065598845,
+      "Hz": [
+        0.8452371392202722,
+        3.047511747839574,
+        5.545983201854621
+      ],
+      "Sr_c": 0.7841254508325184
+    }
+  },
+  {
+    "cells_per_chord": 16,
+    "grip_m": 0.006,
+    "root_image": false,
+    "reference_speed_m_s": 0.1122850115908949,
+    "shape": [
+      129,
+      96,
+      64
+    ],
+    "wall_cells": [
+      16,
+      24
+    ],
+    "offset_dx": 0.0,
+    "interacting_sites": 1560,
+    "normal": {
+      "rank": 384,
+      "constraints": 384,
+      "cutoff": 1e-11,
+      "relative_velocity_defect": 8.547591346489145e-14,
+      "condition_resolved": 73.00805775590199,
+      "first_added_over_solid": 30.936847441789087,
+      "Hz": [
+        0.9205360037994306,
+        3.2118774418999108,
+        6.06285284033363
+      ],
+      "Sr_c": 0.8198209099833909
+    },
+    "no_slip": {
+      "rank": 1152,
+      "constraints": 1152,
+      "cutoff": 1e-11,
+      "relative_velocity_defect": 1.2762856886742306e-13,
+      "condition_resolved": 689.1958314162256,
+      "first_added_over_solid": 30.97689686777197,
+      "Hz": [
+        0.9199608338605428,
+        3.2097461705781285,
+        6.059540299996939
+      ],
+      "Sr_c": 0.8193086689186767
+    }
+  },
+  {
+    "cells_per_chord": 16,
+    "grip_m": 0.006,
+    "root_image": true,
+    "reference_speed_m_s": 0.1122850115908949,
+    "shape": [
+      129,
+      96,
+      64
+    ],
+    "wall_cells": [
+      16,
+      24
+    ],
+    "offset_dx": 0.0,
+    "interacting_sites": 1560,
+    "normal": {
+      "rank": 384,
+      "constraints": 384,
+      "cutoff": 1e-11,
+      "relative_velocity_defect": 2.0653499151884358e-13,
+      "condition_resolved": 71.83276897774738,
+      "first_added_over_solid": 31.379825992272778,
+      "Hz": [
+        0.9143149262895451,
+        3.210613401363642,
+        5.964513232149046
+      ],
+      "Sr_c": 0.8142804754928541
+    },
+    "no_slip": {
+      "rank": 1152,
+      "constraints": 1152,
+      "cutoff": 1e-11,
+      "relative_velocity_defect": 1.0827742589893838e-13,
+      "condition_resolved": 743.1473064906259,
+      "first_added_over_solid": 31.421647570197678,
+      "Hz": [
+        0.9137268898836354,
+        3.2084798723622434,
+        5.961032363303546
+      ],
+      "Sr_c": 0.8137567756707866
+    }
+  }
+]

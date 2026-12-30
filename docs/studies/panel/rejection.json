@@ -1,0 +1,8 @@
+{
+  "status": "failed",
+  "samples": 312,
+  "elapsed_s": 8.842939,
+  "exception": "ValueError",
+  "error": "wing clearance lost at solid column above node (10, 11, 1) (relative separation -0.00271598)",
+  "failed_iterations": null
+}

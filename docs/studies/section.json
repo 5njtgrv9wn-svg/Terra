@@ -1,0 +1,3322 @@
+{
+  "study": "section",
+  "source": "https://doi.org/10.1017/jfm.2023.80",
+  "reference": {
+    "table": 1,
+    "fine": [
+      0.647,
+      0.2443,
+      0.0952,
+      0.0134
+    ],
+    "other": [
+      0.6447,
+      0.2427,
+      0.0943,
+      0.0135
+    ]
+  },
+  "columns": [
+    "CL",
+    "CD",
+    "rms_CL",
+    "rms_CD"
+  ],
+  "error_columns": [
+    "CL",
+    "CD",
+    "rms_CL",
+    "rms_CD"
+  ],
+  "windows": "Last and preceding quarters, means and population RMS about the mean",
+  "runs": [
+    {
+      "run": "rec-rad-section-16",
+      "method": "diffuse",
+      "surface_sha256": null,
+      "flow_sha256": "63b900dd85633032916685611aa24f9aba4ae763749ac6e3f5090b615f8d319a",
+      "n": 16,
+      "grid": [
+        145,
+        1,
+        80
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 12800,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50288,
+      "max_Mach_frames": 0.16263771,
+      "max_abs_drho_over_rho_frames": 0.085619087,
+      "late_max_abs_drho_over_rho_upper": 0.0040840613,
+      "upper_pressure_std_Pa": 1.4698338,
+      "wall": {
+        "iterations": 6,
+        "kernel": "roma",
+        "max_rms_slip_over_U": 0.0058179475,
+        "max_slip_over_U": 0.030762977
+      },
+      "diagnostics": {
+        "mean_normal": 0.55424655,
+        "mean_chordwise": 0.29490306,
+        "mean_CM_quarter": -0.0029123818,
+        "upstream_mean_w_over_U": 0.037590537,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.03125,
+          0.03125
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.46643955,
+        0.42022756,
+        0.15536762,
+        0.011101941
+      ],
+      "previous": [
+        0.48070246,
+        0.42122704,
+        0.15568317,
+        0.010903564
+      ],
+      "change": [
+        -0.01426291,
+        -0.0009994822,
+        -0.00031555111,
+        0.00019837724
+      ],
+      "signed_error": [
+        -0.18056045,
+        0.17592756,
+        0.060167618,
+        -0.0022980586
+      ],
+      "percent_error": [
+        -27.907334,
+        72.012918,
+        63.201279,
+        -17.149691
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 7,
+        "CL_Hz": 54.6875,
+        "St": 0.58333333,
+        "previous_CL_bin": 7,
+        "CD_bin": 7,
+        "wake_bin": 7,
+        "upper_pressure_bin": 7,
+        "complete": 6,
+        "St_crossing": 0.55868817,
+        "period_CV": 7.4356451e-05,
+        "whole_cycles_minus_quarter": [
+          0.0077381389,
+          0.00053352565,
+          0.0016939692,
+          9.5955518e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "frames": 25,
+        "max_nodal_force_error_N": 1.474515e-17,
+        "max_nodal_CM_error": 2.6367797e-16,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 9.9920072e-16
+      },
+      "workers": 4,
+      "elapsed_s": 2.6933571,
+      "binary_sha256": "9dbd32c2e9a511e5aacfdbd1aa991f913fe0b644a270b84903c5b62e5fd8172b",
+      "history_sha256": "9632ec872c692d54ad60a136e138d4115f8bc5d7a3ed1b6eab9734ce25d8c579"
+    },
+    {
+      "run": "rec-rad-section-32",
+      "method": "diffuse",
+      "surface_sha256": null,
+      "flow_sha256": "63b900dd85633032916685611aa24f9aba4ae763749ac6e3f5090b615f8d319a",
+      "n": 32,
+      "grid": [
+        289,
+        1,
+        160
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 25600,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50576,
+      "max_Mach_frames": 0.16424068,
+      "max_abs_drho_over_rho_frames": 0.084868774,
+      "late_max_abs_drho_over_rho_upper": 0.0029665952,
+      "upper_pressure_std_Pa": 1.5137568,
+      "wall": {
+        "iterations": 6,
+        "kernel": "roma",
+        "max_rms_slip_over_U": 0.0034090305,
+        "max_slip_over_U": 0.019301073
+      },
+      "diagnostics": {
+        "mean_normal": 0.59291719,
+        "mean_chordwise": 0.22169056,
+        "mean_CM_quarter": -0.035302794,
+        "upstream_mean_w_over_U": 0.034292834,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.015625,
+          0.015625
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.52167322,
+        0.35854505,
+        0.18072839,
+        0.014002124
+      ],
+      "previous": [
+        0.5143331,
+        0.35740725,
+        0.17781371,
+        0.013729707
+      ],
+      "change": [
+        0.0073401212,
+        0.0011377984,
+        0.0029146856,
+        0.00027241753
+      ],
+      "signed_error": [
+        -0.12532678,
+        0.11424505,
+        0.085528394,
+        0.0006021243
+      ],
+      "percent_error": [
+        -19.370445,
+        46.764245,
+        89.84075,
+        4.4934649
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 8,
+        "CL_Hz": 62.5,
+        "St": 0.66666667,
+        "previous_CL_bin": 8,
+        "CD_bin": 8,
+        "wake_bin": 8,
+        "upper_pressure_bin": 8,
+        "complete": 6,
+        "St_crossing": 0.63365778,
+        "period_CV": 1.8420597e-05,
+        "whole_cycles_minus_quarter": [
+          -0.00088033741,
+          -0.00046374436,
+          -0.0017760652,
+          -5.9509254e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "frames": 25,
+        "max_nodal_force_error_N": 1.2143064e-17,
+        "max_nodal_CM_error": 1.9428903e-16,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 2.8865799e-15
+      },
+      "workers": 4,
+      "elapsed_s": 9.2834756,
+      "binary_sha256": "9dbd32c2e9a511e5aacfdbd1aa991f913fe0b644a270b84903c5b62e5fd8172b",
+      "history_sha256": "f8fb183e6de872956c5f25e5b40b163360cb205224b0ae535690f007371d5ae7",
+      "coarser_n": 16,
+      "minus_coarser": [
+        0.05523367,
+        -0.061682509,
+        0.025360776,
+        0.0029001829
+      ]
+    },
+    {
+      "run": "rec-rad-section-64",
+      "method": "diffuse",
+      "surface_sha256": null,
+      "flow_sha256": "63b900dd85633032916685611aa24f9aba4ae763749ac6e3f5090b615f8d319a",
+      "n": 64,
+      "grid": [
+        577,
+        1,
+        320
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 51200,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.51152,
+      "max_Mach_frames": 0.16553013,
+      "max_abs_drho_over_rho_frames": 0.084466055,
+      "late_max_abs_drho_over_rho_upper": 0.0024801853,
+      "upper_pressure_std_Pa": 0.84902294,
+      "wall": {
+        "iterations": 6,
+        "kernel": "roma",
+        "max_rms_slip_over_U": 0.001705701,
+        "max_slip_over_U": 0.012921018
+      },
+      "diagnostics": {
+        "mean_normal": 0.60294853,
+        "mean_chordwise": 0.13331038,
+        "mean_CM_quarter": -0.021934437,
+        "upstream_mean_w_over_U": 0.038912479,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.0078125,
+          0.0078125
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.55278768,
+        0.27521695,
+        0.098486379,
+        0.010940662
+      ],
+      "previous": [
+        0.54873259,
+        0.27481771,
+        0.098462161,
+        0.010981294
+      ],
+      "change": [
+        0.0040550934,
+        0.00039924132,
+        2.4218466e-05,
+        -4.0632238e-05
+      ],
+      "signed_error": [
+        -0.094212318,
+        0.030916947,
+        0.0032863794,
+        -0.0024593382
+      ],
+      "percent_error": [
+        -14.561409,
+        12.65532,
+        3.4520792,
+        -18.35327
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.73149281,
+        "period_CV": 0.00020402206,
+        "whole_cycles_minus_quarter": [
+          -0.0019127891,
+          -0.00025479136,
+          -0.00033629991,
+          -1.2861651e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "frames": 25,
+        "max_nodal_force_error_N": 4.1199683e-18,
+        "max_nodal_CM_error": 1.2490009e-16,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 2.220446e-15
+      },
+      "workers": 4,
+      "elapsed_s": 62.68255,
+      "binary_sha256": "9dbd32c2e9a511e5aacfdbd1aa991f913fe0b644a270b84903c5b62e5fd8172b",
+      "history_sha256": "dfe6dc74665210bfc35c0035f299d5fb19e005b492dea10248966df24e0dabd8",
+      "coarser_n": 32,
+      "minus_coarser": [
+        0.031114461,
+        -0.083328103,
+        -0.082242015,
+        -0.0030614625
+      ]
+    },
+    {
+      "run": "link-section-16",
+      "method": "sharp",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "df93e37aed2fbbbfa566a9ee485bd2245f9e277eefe111d7196d6dcf49d2159a",
+      "n": 16,
+      "grid": [
+        145,
+        1,
+        80
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 12800,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50288,
+      "max_Mach_frames": 0.16099092,
+      "max_abs_drho_over_rho_frames": 0.086426593,
+      "late_max_abs_drho_over_rho_upper": 0.0020451752,
+      "upper_pressure_std_Pa": 0.19457666,
+      "wall": {
+        "links": 176,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.0034683522,
+        "max_mass_residual_over_throughput": 7.1803873e-19
+      },
+      "diagnostics": {
+        "mean_normal": 0.49445985,
+        "mean_chordwise": 0.13588677,
+        "mean_CM_quarter": 0.024060165,
+        "upstream_mean_w_over_U": 0.037318978,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.03125,
+          0.03125
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.44689829,
+        0.25147101,
+        0.016214351,
+        0.0019801902
+      ],
+      "previous": [
+        0.4445865,
+        0.25079505,
+        0.015447422,
+        0.0019145738
+      ],
+      "change": [
+        0.0023117955,
+        0.00067596134,
+        0.00076692903,
+        6.5616418e-05
+      ],
+      "signed_error": [
+        -0.20010171,
+        0.0071710136,
+        -0.078985649,
+        -0.01141981
+      ],
+      "percent_error": [
+        -30.927621,
+        2.935331,
+        -82.968119,
+        -85.222461
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 8,
+        "CL_Hz": 62.5,
+        "St": 0.66666667,
+        "previous_CL_bin": 8,
+        "CD_bin": 8,
+        "wake_bin": 8,
+        "upper_pressure_bin": 8,
+        "complete": 7,
+        "St_crossing": 0.68064536,
+        "period_CV": 0.00054201242,
+        "whole_cycles_minus_quarter": [
+          -0.00037571111,
+          -4.4751655e-05,
+          -7.033715e-05,
+          -1.2061991e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 2.5841486e-06,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 1.7763568e-15
+      },
+      "workers": 1,
+      "elapsed_s": 4.7478837,
+      "binary_sha256": "0fe23cafdf3193f80c705422495c1035103925c97d8f1e4c8261de7d4f16ecaf",
+      "history_sha256": "32e49c5df755f3fb32c8d10dbbc077e0be580f07458358cd30afbaa74903bb3c"
+    },
+    {
+      "run": "link-section-32",
+      "method": "sharp",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "df93e37aed2fbbbfa566a9ee485bd2245f9e277eefe111d7196d6dcf49d2159a",
+      "n": 32,
+      "grid": [
+        289,
+        1,
+        160
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 25600,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50576,
+      "max_Mach_frames": 0.16584856,
+      "max_abs_drho_over_rho_frames": 0.085371525,
+      "late_max_abs_drho_over_rho_upper": 0.0023450769,
+      "upper_pressure_std_Pa": 0.56138285,
+      "wall": {
+        "links": 364,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.0066267933,
+        "max_mass_residual_over_throughput": 1.4360775e-18
+      },
+      "diagnostics": {
+        "mean_normal": 0.54427082,
+        "mean_chordwise": 0.12488002,
+        "mean_CM_quarter": -0.0093179073,
+        "upstream_mean_w_over_U": 0.036972221,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.015625,
+          0.015625
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.49789244,
+        0.25284158,
+        0.059416608,
+        0.0084677327
+      ],
+      "previous": [
+        0.49817083,
+        0.25287566,
+        0.05910568,
+        0.0084328108
+      ],
+      "change": [
+        -0.00027838191,
+        -3.4076842e-05,
+        0.00031092802,
+        3.4921869e-05
+      ],
+      "signed_error": [
+        -0.14910756,
+        0.0085415807,
+        -0.035783392,
+        -0.0049322673
+      ],
+      "percent_error": [
+        -23.04599,
+        3.4963491,
+        -37.587597,
+        -36.807965
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.75712682,
+        "period_CV": 0.00025792127,
+        "whole_cycles_minus_quarter": [
+          0.00056168367,
+          6.5878485e-05,
+          -6.3974219e-06,
+          1.1761164e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 1.2920743e-06,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 1.4432899e-15
+      },
+      "workers": 1,
+      "elapsed_s": 31.881864,
+      "binary_sha256": "0fe23cafdf3193f80c705422495c1035103925c97d8f1e4c8261de7d4f16ecaf",
+      "history_sha256": "62d8725ba7b044a34945dc9872a2003680d773b42fa9b4a21ee068db5fc01549",
+      "coarser_n": 16,
+      "minus_coarser": [
+        0.05099415,
+        0.0013705671,
+        0.043202257,
+        0.0064875425
+      ]
+    },
+    {
+      "run": "link-section-64",
+      "method": "sharp",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "df93e37aed2fbbbfa566a9ee485bd2245f9e277eefe111d7196d6dcf49d2159a",
+      "n": 64,
+      "grid": [
+        577,
+        1,
+        320
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 51200,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.51152,
+      "max_Mach_frames": 0.16859438,
+      "max_abs_drho_over_rho_frames": 0.084344076,
+      "late_max_abs_drho_over_rho_upper": 0.0023147648,
+      "upper_pressure_std_Pa": 0.64966753,
+      "wall": {
+        "links": 726,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": -0.0004793291,
+        "max_mass_residual_over_throughput": 1.7950968e-19
+      },
+      "diagnostics": {
+        "mean_normal": 0.59345974,
+        "mean_chordwise": 0.11071865,
+        "mean_CM_quarter": -0.016432749,
+        "upstream_mean_w_over_U": 0.03938653,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.0078125,
+          0.0078125
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.54904618,
+        0.25100074,
+        0.070994321,
+        0.0088023311
+      ],
+      "previous": [
+        0.54559053,
+        0.25061688,
+        0.07074002,
+        0.0087859587
+      ],
+      "change": [
+        0.0034556467,
+        0.00038385739,
+        0.00025430127,
+        1.6372377e-05
+      ],
+      "signed_error": [
+        -0.09795382,
+        0.0067007406,
+        -0.024205679,
+        -0.0045976689
+      ],
+      "percent_error": [
+        -15.139694,
+        2.7428328,
+        -25.426133,
+        -34.310962
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.76921751,
+        "period_CV": 0.00067521818,
+        "whole_cycles_minus_quarter": [
+          -0.0017621,
+          -0.0001968112,
+          -4.9413679e-05,
+          1.7349203e-06
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 6.4603714e-07,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 1.4432899e-15
+      },
+      "workers": 1,
+      "elapsed_s": 243.60493,
+      "binary_sha256": "0fe23cafdf3193f80c705422495c1035103925c97d8f1e4c8261de7d4f16ecaf",
+      "history_sha256": "1129673d9f2f2a1716feffbcd7fe9a984123f0821a6b919282f43051ee11721c",
+      "coarser_n": 32,
+      "minus_coarser": [
+        0.051153736,
+        -0.0018408402,
+        0.011577713,
+        0.00033459842
+      ]
+    },
+    {
+      "run": "link-section-96",
+      "method": "sharp",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "df93e37aed2fbbbfa566a9ee485bd2245f9e277eefe111d7196d6dcf49d2159a",
+      "n": 96,
+      "grid": [
+        865,
+        1,
+        480
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 76800,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.51728,
+      "max_Mach_frames": 0.17041483,
+      "max_abs_drho_over_rho_frames": 0.085324514,
+      "late_max_abs_drho_over_rho_upper": 0.0022769512,
+      "upper_pressure_std_Pa": 0.52856279,
+      "wall": {
+        "links": 1082,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": -0.00086637827,
+        "max_mass_residual_over_throughput": 1.009742e-19
+      },
+      "diagnostics": {
+        "mean_normal": 0.58213609,
+        "mean_chordwise": 0.093671543,
+        "mean_CM_quarter": -0.0077528718,
+        "upstream_mean_w_over_U": 0.040087186,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.0052083333,
+          0.0052083333
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.54218296,
+        0.23172056,
+        0.053450149,
+        0.0076290947
+      ],
+      "previous": [
+        0.53992349,
+        0.23138355,
+        0.053858993,
+        0.0076811804
+      ],
+      "change": [
+        0.0022594754,
+        0.00033701889,
+        -0.00040884464,
+        -5.2085714e-05
+      ],
+      "signed_error": [
+        -0.10481704,
+        -0.012579436,
+        -0.041749851,
+        -0.0057709053
+      ],
+      "percent_error": [
+        -16.20047,
+        -5.1491756,
+        -43.854886,
+        -43.066458
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 10,
+        "CL_Hz": 78.125,
+        "St": 0.83333333,
+        "previous_CL_bin": 10,
+        "CD_bin": 10,
+        "wake_bin": 10,
+        "upper_pressure_bin": 10,
+        "complete": 9,
+        "St_crossing": 0.80220164,
+        "period_CV": 0.00060259303,
+        "whole_cycles_minus_quarter": [
+          -0.0018909812,
+          -0.00027459586,
+          9.5740772e-05,
+          1.0920718e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 4.3069143e-07,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 2.553513e-15
+      },
+      "workers": 1,
+      "elapsed_s": 720.55113,
+      "binary_sha256": "0fe23cafdf3193f80c705422495c1035103925c97d8f1e4c8261de7d4f16ecaf",
+      "history_sha256": "f57889cebc48a6eb00e9d86ac3d741028b19b1b4214ae80fa3ce007f9bd07c97",
+      "coarser_n": 64,
+      "minus_coarser": [
+        -0.0068632187,
+        -0.019280177,
+        -0.017544173,
+        -0.0011732364
+      ]
+    },
+    {
+      "run": "link-section-128",
+      "method": "sharp",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+      "n": 128,
+      "grid": [
+        1153,
+        1,
+        640
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 102400,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.52304,
+      "max_Mach_frames": 0.17102529,
+      "max_abs_drho_over_rho_frames": 0.085438909,
+      "late_max_abs_drho_over_rho_upper": 0.0022656884,
+      "upper_pressure_std_Pa": 0.54435313,
+      "wall": {
+        "links": 1448,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.00054208783,
+        "max_mass_residual_over_throughput": 0.0
+      },
+      "diagnostics": {
+        "mean_normal": 0.57691659,
+        "mean_chordwise": 0.094102497,
+        "mean_CM_quarter": -0.0075726895,
+        "upstream_mean_w_over_U": 0.039419363,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.00390625,
+          0.00390625
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.53701425,
+        0.23087601,
+        0.055862841,
+        0.0078703548
+      ],
+      "previous": [
+        0.53712136,
+        0.23086888,
+        0.055992389,
+        0.007890268
+      ],
+      "change": [
+        -0.00010710959,
+        7.1239173e-06,
+        -0.00012954741,
+        -1.9913182e-05
+      ],
+      "signed_error": [
+        -0.10998575,
+        -0.013423994,
+        -0.039337159,
+        -0.0055296452
+      ],
+      "percent_error": [
+        -16.999343,
+        -5.494881,
+        -41.320545,
+        -41.266009
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 10,
+        "CL_Hz": 78.125,
+        "St": 0.83333333,
+        "previous_CL_bin": 10,
+        "CD_bin": 10,
+        "wake_bin": 10,
+        "upper_pressure_bin": 10,
+        "complete": 9,
+        "St_crossing": 0.79835007,
+        "period_CV": 0.00047588223,
+        "whole_cycles_minus_quarter": [
+          -0.00049926925,
+          -8.2444875e-05,
+          -0.00015276329,
+          -2.0855587e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 3.2301857e-07,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 6.2172489e-15
+      },
+      "workers": 1,
+      "elapsed_s": 2655.0425,
+      "binary_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "history_sha256": "1cb085d9ccc9afffb5949242bd782c96d45e1b555d02bea57ee44d31ef6665fd",
+      "coarser_n": 96,
+      "minus_coarser": [
+        -0.005168713,
+        -0.0008445583,
+        0.0024126928,
+        0.00024126009
+      ]
+    },
+    {
+      "run": "link-section-half-dt-32",
+      "method": "sharp Ulat 0.03",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "df93e37aed2fbbbfa566a9ee485bd2245f9e277eefe111d7196d6dcf49d2159a",
+      "n": 32,
+      "grid": [
+        289,
+        1,
+        160
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 51200,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.03,
+      "Mach": 0.051961524,
+      "tau": 0.50288,
+      "max_Mach_frames": 0.082241523,
+      "max_abs_drho_over_rho_frames": 0.027115417,
+      "late_max_abs_drho_over_rho_upper": 0.00053867112,
+      "upper_pressure_std_Pa": 0.39303341,
+      "wall": {
+        "links": 364,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.0059543126,
+        "max_mass_residual_over_throughput": 1.4360775e-18
+      },
+      "diagnostics": {
+        "mean_normal": 0.54632822,
+        "mean_chordwise": 0.12088675,
+        "mean_CM_quarter": -0.0049816042,
+        "upstream_mean_w_over_U": 0.038226716,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.015625,
+          0.015625
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.50085478,
+        0.24946466,
+        0.045596349,
+        0.0064682688
+      ],
+      "previous": [
+        0.50135055,
+        0.24952108,
+        0.045622869,
+        0.0064785688
+      ],
+      "change": [
+        -0.00049577395,
+        -5.6420473e-05,
+        -2.6520651e-05,
+        -1.0299905e-05
+      ],
+      "signed_error": [
+        -0.14614522,
+        0.0051646579,
+        -0.049603651,
+        -0.0069317312
+      ],
+      "percent_error": [
+        -22.588133,
+        2.1140638,
+        -52.104676,
+        -51.729337
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.75906536,
+        "period_CV": 1.3138655e-05,
+        "whole_cycles_minus_quarter": [
+          0.00016537321,
+          1.9408815e-05,
+          0.00022711489,
+          3.3187206e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 1.2920743e-06,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 3.2196468e-15
+      },
+      "workers": 1,
+      "elapsed_s": 60.009492,
+      "binary_sha256": "0fe23cafdf3193f80c705422495c1035103925c97d8f1e4c8261de7d4f16ecaf",
+      "history_sha256": "55c6bbbcabcc1acb81d31f7f55af6e6cf1e504f744280af7667d98e62412cc1b"
+    },
+    {
+      "run": "cut-link-section-32",
+      "method": "sharp cut_volume",
+      "surface_sha256": "0820e5cc4e8309b0fb8ef87568fd8a23f5087db7a15dc442a1af445ff083b8fd",
+      "flow_sha256": "22b265e207138154f96c3356c0c7610cd169b5b7113590bff7713f4762049b3e",
+      "n": 32,
+      "grid": [
+        289,
+        1,
+        160
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 25600,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50576,
+      "max_Mach_frames": 0.1658516,
+      "max_abs_drho_over_rho_frames": 0.085373278,
+      "late_max_abs_drho_over_rho_upper": 0.0023450341,
+      "upper_pressure_std_Pa": 0.56111703,
+      "wall": {
+        "links": 364,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.0066267441,
+        "max_mass_residual_over_throughput": 1.4360775e-18
+      },
+      "diagnostics": {
+        "mean_normal": 0.54429665,
+        "mean_chordwise": 0.12487753,
+        "mean_CM_quarter": -0.009323185,
+        "upstream_mean_w_over_U": 0.036973219,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.015625,
+          0.015625
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.49791811,
+        0.25284541,
+        0.059338757,
+        0.008497196
+      ],
+      "previous": [
+        0.49819374,
+        0.25287877,
+        0.059031455,
+        0.008461258
+      ],
+      "change": [
+        -0.00027562631,
+        -3.3360356e-05,
+        0.00030730252,
+        3.5937966e-05
+      ],
+      "signed_error": [
+        -0.14908189,
+        0.0085454117,
+        -0.035861243,
+        -0.004902804
+      ],
+      "percent_error": [
+        -23.042023,
+        3.4979172,
+        -37.669373,
+        -36.588089
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.75709106,
+        "period_CV": 0.00026634815,
+        "whole_cycles_minus_quarter": [
+          0.00055480566,
+          6.791178e-05,
+          -3.0948099e-06,
+          1.0002733e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 1.2920743e-06,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 1.3877788e-15
+      },
+      "workers": 1,
+      "elapsed_s": 53.47689,
+      "binary_sha256": "97820458da5e24a8d0855993de4845de0e294f6b3892541d4f8bd85d2852ad16",
+      "history_sha256": "360a63109dd3012c4b152515edddbf240e8e472fbd518b6df67bd2368bedec04"
+    },
+    {
+      "run": "cut-link-section-tall-64",
+      "method": "sharp cut_volume tall",
+      "surface_sha256": "0820e5cc4e8309b0fb8ef87568fd8a23f5087db7a15dc442a1af445ff083b8fd",
+      "flow_sha256": "22b265e207138154f96c3356c0c7610cd169b5b7113590bff7713f4762049b3e",
+      "n": 64,
+      "grid": [
+        577,
+        1,
+        640
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 51200,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        5.0
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.51152,
+      "max_Mach_frames": 0.16977003,
+      "max_abs_drho_over_rho_frames": 0.084383764,
+      "late_max_abs_drho_over_rho_upper": 0.0025741632,
+      "upper_pressure_std_Pa": 0.9028898,
+      "wall": {
+        "links": 726,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": -0.00047742676,
+        "max_mass_residual_over_throughput": 1.7950968e-19
+      },
+      "diagnostics": {
+        "mean_normal": 0.63864393,
+        "mean_chordwise": 0.11396682,
+        "mean_CM_quarter": -0.025808884,
+        "upstream_mean_w_over_U": 0.051760085,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.0078125,
+          0.0078125
+        ],
+        "periodic_row_w_over_U": 0.053739537
+      },
+      "last": [
+        0.5921024,
+        0.26508347,
+        0.099828633,
+        0.012378681
+      ],
+      "previous": [
+        0.59106829,
+        0.26488662,
+        0.098969192,
+        0.01231006
+      ],
+      "change": [
+        0.0010341141,
+        0.00019684998,
+        0.00085944021,
+        6.8621387e-05
+      ],
+      "signed_error": [
+        -0.054897597,
+        0.020783472,
+        0.0046286327,
+        -0.0010213189
+      ],
+      "percent_error": [
+        -8.4849455,
+        8.5073566,
+        4.8620091,
+        -7.6217829
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 7,
+        "St_crossing": 0.7390508,
+        "period_CV": 0.0013478183,
+        "whole_cycles_minus_quarter": [
+          0.00039926803,
+          4.4425576e-06,
+          -0.00061209988,
+          -7.480149e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 6.4603714e-07,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 7.7715612e-16
+      },
+      "workers": 1,
+      "elapsed_s": 972.59107,
+      "binary_sha256": "97820458da5e24a8d0855993de4845de0e294f6b3892541d4f8bd85d2852ad16",
+      "history_sha256": "6d1b7672c30a3f1b10b44a0e0429c500d735d0559747880f0373da4271c772e3"
+    },
+    {
+      "run": "link-section-large-32",
+      "method": "sharp large",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "df93e37aed2fbbbfa566a9ee485bd2245f9e277eefe111d7196d6dcf49d2159a",
+      "n": 32,
+      "grid": [
+        513,
+        1,
+        320
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 25600,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        4.5,
+        10.5,
+        1.75,
+        5.0
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50576,
+      "max_Mach_frames": 0.16286248,
+      "max_abs_drho_over_rho_frames": 0.10898857,
+      "late_max_abs_drho_over_rho_upper": 0.0024671779,
+      "upper_pressure_std_Pa": 0.72825397,
+      "wall": {
+        "links": 364,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.0064542487,
+        "max_mass_residual_over_throughput": 1.4360775e-18
+      },
+      "diagnostics": {
+        "mean_normal": 0.58048526,
+        "mean_chordwise": 0.12410326,
+        "mean_CM_quarter": -0.017630126,
+        "upstream_mean_w_over_U": 0.04936494,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.015625,
+          0.015625
+        ],
+        "periodic_row_w_over_U": 0.053739537
+      },
+      "last": [
+        0.53321907,
+        0.26084896,
+        0.078454618,
+        0.010428288
+      ],
+      "previous": [
+        0.53059166,
+        0.26102456,
+        0.07983804,
+        0.01069179
+      ],
+      "change": [
+        0.0026274156,
+        -0.00017560043,
+        -0.0013834225,
+        -0.00026350205
+      ],
+      "signed_error": [
+        -0.11378093,
+        0.016548957,
+        -0.016745382,
+        -0.0029717117
+      ],
+      "percent_error": [
+        -17.585924,
+        6.7740306,
+        -17.589687,
+        -22.176953
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.72688216,
+        "period_CV": 0.0035478889,
+        "whole_cycles_minus_quarter": [
+          -0.0027425136,
+          -0.00037226064,
+          0.00028593445,
+          3.1884898e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 1.2920743e-06,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 1.831868e-15
+      },
+      "workers": 1,
+      "elapsed_s": 109.74998,
+      "binary_sha256": "0fe23cafdf3193f80c705422495c1035103925c97d8f1e4c8261de7d4f16ecaf",
+      "history_sha256": "afe65a33a764d418c35a4015667193f79bb3200560f100af3c5f5bd645810f45"
+    },
+    {
+      "run": "link-section-large-64",
+      "method": "sharp large",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "df93e37aed2fbbbfa566a9ee485bd2245f9e277eefe111d7196d6dcf49d2159a",
+      "n": 64,
+      "grid": [
+        1025,
+        1,
+        640
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 51200,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        4.5,
+        10.5,
+        1.75,
+        5.0
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.51152,
+      "max_Mach_frames": 0.16552936,
+      "max_abs_drho_over_rho_frames": 0.10828234,
+      "late_max_abs_drho_over_rho_upper": 0.0025290228,
+      "upper_pressure_std_Pa": 0.89115462,
+      "wall": {
+        "links": 726,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": -0.00046923941,
+        "max_mass_residual_over_throughput": 1.7950968e-19
+      },
+      "diagnostics": {
+        "mean_normal": 0.63447218,
+        "mean_chordwise": 0.11224266,
+        "mean_CM_quarter": -0.026740776,
+        "upstream_mean_w_over_U": 0.052755983,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.0078125,
+          0.0078125
+        ],
+        "periodic_row_w_over_U": 0.053739537
+      },
+      "last": [
+        0.58847168,
+        0.26240128,
+        0.099406483,
+        0.012017535
+      ],
+      "previous": [
+        0.58690239,
+        0.26264733,
+        0.10023404,
+        0.012199857
+      ],
+      "change": [
+        0.0015692958,
+        -0.00024604405,
+        -0.00082755447,
+        -0.00018232214
+      ],
+      "signed_error": [
+        -0.058528315,
+        0.018101282,
+        0.0042064832,
+        -0.0013824654
+      ],
+      "percent_error": [
+        -9.0461075,
+        7.4094482,
+        4.4185748,
+        -10.316906
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.73206313,
+        "period_CV": 0.0087069007,
+        "whole_cycles_minus_quarter": [
+          -0.0021035167,
+          -0.00024731033,
+          -0.00045386373,
+          -4.612997e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 6.4603714e-07,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 8.8817842e-16
+      },
+      "workers": 1,
+      "elapsed_s": 943.97703,
+      "binary_sha256": "0fe23cafdf3193f80c705422495c1035103925c97d8f1e4c8261de7d4f16ecaf",
+      "history_sha256": "ecb6eaf8d81a8c39ffbb681634f179c46441d348c561cdd22daba61597d24a3c",
+      "coarser_n": 32,
+      "minus_coarser": [
+        0.05525261,
+        0.0015523253,
+        0.020951866,
+        0.0015892463
+      ]
+    },
+    {
+      "run": "link-section-large-96",
+      "method": "sharp large",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+      "n": 96,
+      "grid": [
+        1537,
+        1,
+        960
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 76800,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        4.5,
+        10.5,
+        1.75,
+        5.0
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.51728,
+      "max_Mach_frames": 0.16672218,
+      "max_abs_drho_over_rho_frames": 0.10911629,
+      "late_max_abs_drho_over_rho_upper": 0.0024472386,
+      "upper_pressure_std_Pa": 0.751616,
+      "wall": {
+        "links": 1082,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": -0.00087238799,
+        "max_mass_residual_over_throughput": 1.009742e-19
+      },
+      "diagnostics": {
+        "mean_normal": 0.61498955,
+        "mean_chordwise": 0.092647497,
+        "mean_CM_quarter": -0.015059288,
+        "upstream_mean_w_over_U": 0.053429494,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.0052083333,
+          0.0052083333
+        ],
+        "periodic_row_w_over_U": 0.053739537
+      },
+      "last": [
+        0.57430827,
+        0.23867491,
+        0.074540345,
+        0.010228841
+      ],
+      "previous": [
+        0.57464593,
+        0.23911825,
+        0.07530905,
+        0.010272648
+      ],
+      "change": [
+        -0.00033766161,
+        -0.00044334485,
+        -0.0007687048,
+        -4.3807236e-05
+      ],
+      "signed_error": [
+        -0.07269173,
+        -0.0056250927,
+        -0.020659655,
+        -0.0031711589
+      ],
+      "percent_error": [
+        -11.235198,
+        -2.3025349,
+        -21.701318,
+        -23.665365
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.76087638,
+        "period_CV": 0.0048085955,
+        "whole_cycles_minus_quarter": [
+          0.00089690021,
+          0.00011686324,
+          5.9125104e-05,
+          8.1405582e-07
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 4.3069143e-07,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 4.773959e-15
+      },
+      "workers": 1,
+      "elapsed_s": 2739.1097,
+      "binary_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "history_sha256": "d41a607c4e6a32053c95895d9a47626e0a398976b67358d8649a559a3b43012d",
+      "coarser_n": 64,
+      "minus_coarser": [
+        -0.014163415,
+        -0.023726375,
+        -0.024866138,
+        -0.0017886935
+      ]
+    },
+    {
+      "run": "link-section-large-128",
+      "method": "sharp large",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+      "n": 128,
+      "grid": [
+        2049,
+        1,
+        1280
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 102400,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        4.5,
+        10.5,
+        1.75,
+        5.0
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.52304,
+      "max_Mach_frames": 0.16778934,
+      "max_abs_drho_over_rho_frames": 0.10929632,
+      "late_max_abs_drho_over_rho_upper": 0.0024548438,
+      "upper_pressure_std_Pa": 0.80456064,
+      "wall": {
+        "links": 1448,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.00054171608,
+        "max_mass_residual_over_throughput": 0.0
+      },
+      "diagnostics": {
+        "mean_normal": 0.61103977,
+        "mean_chordwise": 0.093583758,
+        "mean_CM_quarter": -0.015416605,
+        "upstream_mean_w_over_U": 0.052615352,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.00390625,
+          0.00390625
+        ],
+        "periodic_row_w_over_U": 0.053739537
+      },
+      "last": [
+        0.57024931,
+        0.23862782,
+        0.079428183,
+        0.010812668
+      ],
+      "previous": [
+        0.57054689,
+        0.23917049,
+        0.079242603,
+        0.010715637
+      ],
+      "change": [
+        -0.00029757549,
+        -0.0005426695,
+        0.00018557962,
+        9.7030616e-05
+      ],
+      "signed_error": [
+        -0.076750687,
+        -0.0056721812,
+        -0.015771817,
+        -0.0025873324
+      ],
+      "percent_error": [
+        -11.862548,
+        -2.3218097,
+        -16.567035,
+        -19.308451
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.75580082,
+        "period_CV": 0.010297923,
+        "whole_cycles_minus_quarter": [
+          0.00061586457,
+          0.00011294616,
+          -0.00015484032,
+          -7.8664607e-06
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 3.2301857e-07,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 3.0531133e-15
+      },
+      "workers": 1,
+      "elapsed_s": 19233.8,
+      "binary_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "history_sha256": "2fd594895a66c67f77137b18d6e83aac23dfa62de9ea94dc15b42137bf848cee",
+      "coarser_n": 96,
+      "minus_coarser": [
+        -0.004058957,
+        -4.7088468e-05,
+        0.0048878376,
+        0.00058382656
+      ]
+    },
+    {
+      "run": "link-section-large-skin-64",
+      "method": "sharp large skin 96",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+      "n": 64,
+      "grid": [
+        1025,
+        1,
+        640
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 51200,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        4.5,
+        10.5,
+        1.75,
+        5.0
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.51152,
+      "max_Mach_frames": 0.16548661,
+      "max_abs_drho_over_rho_frames": 0.1082884,
+      "late_max_abs_drho_over_rho_upper": 0.0025305201,
+      "upper_pressure_std_Pa": 0.89181799,
+      "wall": {
+        "links": 726,
+        "fallback_links": 0,
+        "skin_panels": 96,
+        "mean_mass_defect_over_throughput": -0.00044089957,
+        "max_mass_residual_over_throughput": 1.7950968e-19
+      },
+      "diagnostics": {
+        "mean_normal": 0.6345807,
+        "mean_chordwise": 0.11226826,
+        "mean_CM_quarter": -0.026799086,
+        "upstream_mean_w_over_U": 0.052748803,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.0078125,
+          0.0078125
+        ],
+        "periodic_row_w_over_U": 0.053739537
+      },
+      "last": [
+        0.58857079,
+        0.26245238,
+        0.099501818,
+        0.012030944
+      ],
+      "previous": [
+        0.58697166,
+        0.26269795,
+        0.10039456,
+        0.012218807
+      ],
+      "change": [
+        0.0015991316,
+        -0.00024556765,
+        -0.00089274379,
+        -0.00018786256
+      ],
+      "signed_error": [
+        -0.058429212,
+        0.01815238,
+        0.0043018178,
+        -0.001369056
+      ],
+      "percent_error": [
+        -9.0307901,
+        7.4303643,
+        4.5187162,
+        -10.216836
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.73198739,
+        "period_CV": 0.0086993781,
+        "whole_cycles_minus_quarter": [
+          -0.002168856,
+          -0.00025315751,
+          -0.00040714133,
+          -3.9615655e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "map_position_error_m": 0.0,
+        "map_unity_error": 8.8817842e-16,
+        "wall_volume_m3": 6.4606206e-07,
+        "frames": 25,
+        "max_nodal_force_error_N": 9.1072982e-18,
+        "max_nodal_CM_error": 2.0469737e-16,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 3.1086245e-15
+      },
+      "workers": 1,
+      "elapsed_s": 2233.4358,
+      "binary_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "history_sha256": "ffabe9c3c46a72d4320667e1bfdf40eeb2a0d1e886920336123519030f01e5f7"
+    },
+    {
+      "run": "m-band-link-section-32",
+      "method": "sharp mass band",
+      "surface_sha256": "69f95114b1a68aad8265c789e0a846b60748732d85465858869b02879526f76b",
+      "flow_sha256": "6c1ce97cf659d743f056f7d9c20841ec197760188439629250dbe710ad31718f",
+      "n": 32,
+      "grid": [
+        289,
+        1,
+        160
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 25600,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50576,
+      "max_Mach_frames": 0.16584784,
+      "max_abs_drho_over_rho_frames": 0.085173234,
+      "late_max_abs_drho_over_rho_upper": 0.0023450742,
+      "upper_pressure_std_Pa": 0.56138203,
+      "wall": {
+        "links": 364,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.0066267934,
+        "max_mass_residual_over_throughput": 1.4360775e-18
+      },
+      "diagnostics": {
+        "mean_normal": 0.54427038,
+        "mean_chordwise": 0.12488002,
+        "mean_CM_quarter": -0.0093178143,
+        "upstream_mean_w_over_U": 0.036972205,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.015625,
+          0.015625
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.49789201,
+        0.25284147,
+        0.059416495,
+        0.0084677325
+      ],
+      "previous": [
+        0.49817036,
+        0.25287555,
+        0.059105496,
+        0.0084327959
+      ],
+      "change": [
+        -0.0002783507,
+        -3.4079856e-05,
+        0.00031099902,
+        3.493667e-05
+      ],
+      "signed_error": [
+        -0.14910799,
+        0.0085414746,
+        -0.035783505,
+        -0.0049322675
+      ],
+      "percent_error": [
+        -23.046057,
+        3.4963056,
+        -37.587715,
+        -36.807966
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.75712695,
+        "period_CV": 0.00025782002,
+        "whole_cycles_minus_quarter": [
+          0.00056184768,
+          6.5906137e-05,
+          -6.5493844e-06,
+          1.1739963e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 1.2920743e-06,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 9.9920072e-16
+      },
+      "workers": 1,
+      "elapsed_s": 71.146009,
+      "binary_sha256": "55ed8c3a9eb15e124e2156b916980b57eaf8c6fd2804bfb9b71ff451b0e1b970",
+      "history_sha256": "f2f47e75194e4331e64664df5861c8e4e16cfc266b1f63043e4f7c98a40a8107"
+    },
+    {
+      "run": "m-global-link-section-32",
+      "method": "sharp mass global",
+      "surface_sha256": "9f3be264f6981bbf65e28b037ae62723d12ab6e658f3abe14db238085fd8be52",
+      "flow_sha256": "6c1ce97cf659d743f056f7d9c20841ec197760188439629250dbe710ad31718f",
+      "n": 32,
+      "grid": [
+        289,
+        1,
+        160
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 25600,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50576,
+      "max_Mach_frames": 0.16461404,
+      "max_abs_drho_over_rho_frames": 0.08536797,
+      "late_max_abs_drho_over_rho_upper": 0.0028955005,
+      "upper_pressure_std_Pa": 0.56048115,
+      "wall": {
+        "links": 364,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.006275555,
+        "max_mass_residual_over_throughput": 1.4360775e-18
+      },
+      "diagnostics": {
+        "mean_normal": 0.53778107,
+        "mean_chordwise": 0.12592319,
+        "mean_CM_quarter": -0.010758326,
+        "upstream_mean_w_over_U": 0.036336596,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.015625,
+          0.015625
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.4913431,
+        0.25228375,
+        0.059883755,
+        0.0086984134
+      ],
+      "previous": [
+        0.49136425,
+        0.25228097,
+        0.059982135,
+        0.0087096212
+      ],
+      "change": [
+        -2.1156635e-05,
+        2.7752947e-06,
+        -9.8380403e-05,
+        -1.1207827e-05
+      ],
+      "signed_error": [
+        -0.1556569,
+        0.0079837481,
+        -0.035316245,
+        -0.0047015866
+      ],
+      "percent_error": [
+        -24.058254,
+        3.2680099,
+        -37.096896,
+        -35.086467
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.74439208,
+        "period_CV": 0.00015963842,
+        "whole_cycles_minus_quarter": [
+          0.00064466923,
+          9.6865544e-05,
+          0.0002314062,
+          3.843747e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 1.2920743e-06,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 1.2767565e-15
+      },
+      "workers": 1,
+      "elapsed_s": 98.338331,
+      "binary_sha256": "873c6deda747c54fcc4d5f8b800f9299ae55530015d2d9b82dc7b5978a26cde6",
+      "history_sha256": "00c0bf4bf4aa165f4219a53296e05936559bcf7229e375ba4d7f37d8111b1f33"
+    },
+    {
+      "run": "m-local-link-section-32",
+      "method": "sharp mass local",
+      "surface_sha256": "529dd866833c9a0f64b17cebbf37c7d8a29eb5bea88e0712f6717c19061b0f75",
+      "flow_sha256": "f1c90d6a3f550daaf51a966acf92ffedb93eab19bcff582fde54d439d1f627b1",
+      "n": 32,
+      "grid": [
+        289,
+        1,
+        160
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 25600,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50576,
+      "max_Mach_frames": 0.16795148,
+      "max_abs_drho_over_rho_frames": 0.086743898,
+      "late_max_abs_drho_over_rho_upper": 0.0022763225,
+      "upper_pressure_std_Pa": 0.45711941,
+      "wall": {
+        "links": 364,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.0037801261,
+        "max_mass_residual_over_throughput": 0.0
+      },
+      "diagnostics": {
+        "mean_normal": 0.54375235,
+        "mean_chordwise": 0.11633773,
+        "mean_CM_quarter": 0.0039965177,
+        "upstream_mean_w_over_U": 0.039053692,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.015625,
+          0.015625
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.49945594,
+        0.2444276,
+        0.046649445,
+        0.0068554135
+      ],
+      "previous": [
+        0.49973932,
+        0.24446,
+        0.046127072,
+        0.0067689645
+      ],
+      "change": [
+        -0.00028338448,
+        -3.2390431e-05,
+        0.00052237332,
+        8.6449018e-05
+      ],
+      "signed_error": [
+        -0.14754406,
+        0.00012760473,
+        -0.048550555,
+        -0.0065445865
+      ],
+      "percent_error": [
+        -22.804337,
+        0.052232799,
+        -50.998482,
+        -48.840197
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.76564841,
+        "period_CV": 0.00028143248,
+        "whole_cycles_minus_quarter": [
+          0.0011943091,
+          0.00017820182,
+          -0.0002711393,
+          -4.29502e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 1.2920743e-06,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 2.1649349e-15
+      },
+      "workers": 1,
+      "elapsed_s": 59.274824,
+      "binary_sha256": "76189349f4a638d153f80d1c49f29715cef56e4aee2c8139e9ada548abc30d63",
+      "history_sha256": "44e6f4305eed8f4af6527389005b05e2ec994f55c329aea743777aa6e724cd75"
+    },
+    {
+      "run": "link-section-half-cell-32",
+      "method": "sharp offset 0.5",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "df93e37aed2fbbbfa566a9ee485bd2245f9e277eefe111d7196d6dcf49d2159a",
+      "n": 32,
+      "grid": [
+        289,
+        1,
+        160
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 25600,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0.5,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50576,
+      "max_Mach_frames": 0.16881863,
+      "max_abs_drho_over_rho_frames": 0.085228266,
+      "late_max_abs_drho_over_rho_upper": 0.0022836404,
+      "upper_pressure_std_Pa": 0.6541974,
+      "wall": {
+        "links": 358,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.0025902858,
+        "max_mass_residual_over_throughput": 0.0
+      },
+      "diagnostics": {
+        "mean_normal": 0.53971376,
+        "mean_chordwise": 0.12552813,
+        "mean_CM_quarter": -0.0060507154,
+        "upstream_mean_w_over_U": 0.034985779,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.015625,
+          0.0
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.49331395,
+        0.25236798,
+        0.069367957,
+        0.0080541261
+      ],
+      "previous": [
+        0.4929799,
+        0.25231546,
+        0.069582558,
+        0.0080879452
+      ],
+      "change": [
+        0.0003340551,
+        5.252127e-05,
+        -0.00021460067,
+        -3.381906e-05
+      ],
+      "signed_error": [
+        -0.15368605,
+        0.0080679842,
+        -0.025832043,
+        -0.0053458739
+      ],
+      "percent_error": [
+        -23.75364,
+        3.3024904,
+        -27.134499,
+        -39.894581
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.7653562,
+        "period_CV": 0.00032533548,
+        "whole_cycles_minus_quarter": [
+          0.0013680992,
+          0.00015144094,
+          -8.8829327e-06,
+          6.7302488e-06
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 1.2920743e-06,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 3.2196468e-15
+      },
+      "workers": 1,
+      "elapsed_s": 30.27983,
+      "binary_sha256": "0fe23cafdf3193f80c705422495c1035103925c97d8f1e4c8261de7d4f16ecaf",
+      "history_sha256": "f34ec19f59babb7436b53cee563865f1596cb56a67c741afb1a2faa792cd71ee"
+    },
+    {
+      "run": "link-section-half-cell-64",
+      "method": "sharp offset 0.5",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+      "n": 64,
+      "grid": [
+        577,
+        1,
+        320
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 51200,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0.5,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.51152,
+      "max_Mach_frames": 0.17067636,
+      "max_abs_drho_over_rho_frames": 0.085230042,
+      "late_max_abs_drho_over_rho_upper": 0.0022739304,
+      "upper_pressure_std_Pa": 0.54347868,
+      "wall": {
+        "links": 722,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.00011110021,
+        "max_mass_residual_over_throughput": 0.0
+      },
+      "diagnostics": {
+        "mean_normal": 0.5657658,
+        "mean_chordwise": 0.099878882,
+        "mean_CM_quarter": -0.0048348893,
+        "upstream_mean_w_over_U": 0.038409589,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.0078125,
+          0.0
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.52479725,
+        0.23378319,
+        0.056253822,
+        0.0080407656
+      ],
+      "previous": [
+        0.52947427,
+        0.2344456,
+        0.056398009,
+        0.0080727188
+      ],
+      "change": [
+        -0.0046770193,
+        -0.00066241016,
+        -0.00014418736,
+        -3.1953199e-05
+      ],
+      "signed_error": [
+        -0.12220275,
+        -0.010516813,
+        -0.038946178,
+        -0.0053592344
+      ],
+      "percent_error": [
+        -18.887597,
+        -4.3048763,
+        -40.909851,
+        -39.994286
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 10,
+        "CL_Hz": 78.125,
+        "St": 0.83333333,
+        "previous_CL_bin": 10,
+        "CD_bin": 10,
+        "wake_bin": 10,
+        "upper_pressure_bin": 10,
+        "complete": 9,
+        "St_crossing": 0.79240531,
+        "period_CV": 0.00026577864,
+        "whole_cycles_minus_quarter": [
+          0.0023544183,
+          0.00033653426,
+          0.00014698071,
+          2.9618038e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 6.4603714e-07,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 1.3322676e-15
+      },
+      "workers": 1,
+      "elapsed_s": 336.77692,
+      "binary_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "history_sha256": "c0061372f377c54ecde9087ed5839b90d1cc456551b75c0039cc77885688e14f",
+      "coarser_n": 32,
+      "minus_coarser": [
+        0.031483298,
+        -0.018584797,
+        -0.013114135,
+        -1.3360465e-05
+      ]
+    },
+    {
+      "run": "link-section-half-cell-96",
+      "method": "sharp offset 0.5",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+      "n": 96,
+      "grid": [
+        865,
+        1,
+        480
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 76800,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0.5,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.51728,
+      "max_Mach_frames": 0.17022471,
+      "max_abs_drho_over_rho_frames": 0.085162652,
+      "late_max_abs_drho_over_rho_upper": 0.0022539393,
+      "upper_pressure_std_Pa": 0.54357989,
+      "wall": {
+        "links": 1082,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": -0.00081753798,
+        "max_mass_residual_over_throughput": 1.009742e-19
+      },
+      "diagnostics": {
+        "mean_normal": 0.57232443,
+        "mean_chordwise": 0.098128637,
+        "mean_CM_quarter": -0.0053461679,
+        "upstream_mean_w_over_U": 0.038865103,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.0052083333,
+          0.0
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.53158448,
+        0.23367161,
+        0.056591048,
+        0.0079267561
+      ],
+      "previous": [
+        0.53666796,
+        0.23437657,
+        0.05673364,
+        0.0079499213
+      ],
+      "change": [
+        -0.0050834766,
+        -0.00070496394,
+        -0.00014259136,
+        -2.3165136e-05
+      ],
+      "signed_error": [
+        -0.11541552,
+        -0.010628393,
+        -0.038608952,
+        -0.0054732439
+      ],
+      "percent_error": [
+        -17.838566,
+        -4.3505497,
+        -40.555622,
+        -40.845103
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.78989161,
+        "period_CV": 0.00059816942,
+        "whole_cycles_minus_quarter": [
+          0.0026892106,
+          0.0003743586,
+          4.708892e-05,
+          1.392887e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 4.3069143e-07,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 8.8817842e-16
+      },
+      "workers": 1,
+      "elapsed_s": 1449.5804,
+      "binary_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "history_sha256": "50391b2c07b1b210c21fb307818bcd912baa9162e2c9a6007321cf0d3096bb15",
+      "coarser_n": 64,
+      "minus_coarser": [
+        0.0067872286,
+        -0.0001115803,
+        0.00033722635,
+        -0.00011400949
+      ]
+    },
+    {
+      "run": "link-section-skin-64",
+      "method": "sharp skin 96",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+      "n": 64,
+      "grid": [
+        577,
+        1,
+        320
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 51200,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.51152,
+      "max_Mach_frames": 0.16855754,
+      "max_abs_drho_over_rho_frames": 0.084349956,
+      "late_max_abs_drho_over_rho_upper": 0.0023152478,
+      "upper_pressure_std_Pa": 0.65000404,
+      "wall": {
+        "links": 726,
+        "fallback_links": 0,
+        "skin_panels": 96,
+        "mean_mass_defect_over_throughput": -0.00045017548,
+        "max_mass_residual_over_throughput": 1.7950968e-19
+      },
+      "diagnostics": {
+        "mean_normal": 0.59343021,
+        "mean_chordwise": 0.11074517,
+        "mean_CM_quarter": -0.016443109,
+        "upstream_mean_w_over_U": 0.039380035,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.0078125,
+          0.0078125
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.54901112,
+        0.25101933,
+        0.071049196,
+        0.0088071136
+      ],
+      "previous": [
+        0.54557841,
+        0.25064026,
+        0.070842017,
+        0.0087970421
+      ],
+      "change": [
+        0.0034327049,
+        0.00037906691,
+        0.00020717842,
+        1.0071514e-05
+      ],
+      "signed_error": [
+        -0.097988882,
+        0.0067193261,
+        -0.024150804,
+        -0.0045928864
+      ],
+      "percent_error": [
+        -15.145113,
+        2.7504405,
+        -25.368492,
+        -34.275271
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.76910439,
+        "period_CV": 0.00068315517,
+        "whole_cycles_minus_quarter": [
+          -0.0017191016,
+          -0.00019047494,
+          -1.9215146e-05,
+          5.8581676e-06
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "map_position_error_m": 0.0,
+        "map_unity_error": 8.8817842e-16,
+        "wall_volume_m3": 6.4606206e-07,
+        "frames": 25,
+        "max_nodal_force_error_N": 5.2041704e-18,
+        "max_nodal_CM_error": 1.4918622e-16,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 5.6621374e-15
+      },
+      "workers": 1,
+      "elapsed_s": 309.31068,
+      "binary_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "history_sha256": "0e905ab0aaa3a3a35370605d8d444506b1c3c78f5cbd2207334ad02cdc80a5eb"
+    },
+    {
+      "run": "link-section-skin-96",
+      "method": "sharp skin 96",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+      "n": 96,
+      "grid": [
+        865,
+        1,
+        480
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 76800,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.51728,
+      "max_Mach_frames": 0.17036531,
+      "max_abs_drho_over_rho_frames": 0.085323927,
+      "late_max_abs_drho_over_rho_upper": 0.0022780571,
+      "upper_pressure_std_Pa": 0.52994547,
+      "wall": {
+        "links": 1082,
+        "fallback_links": 0,
+        "skin_panels": 96,
+        "mean_mass_defect_over_throughput": -0.00080921879,
+        "max_mass_residual_over_throughput": 1.009742e-19
+      },
+      "diagnostics": {
+        "mean_normal": 0.58207657,
+        "mean_chordwise": 0.093725782,
+        "mean_CM_quarter": -0.0077989096,
+        "upstream_mean_w_over_U": 0.040070362,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.0052083333,
+          0.0052083333
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.54211209,
+        0.23175879,
+        0.053610239,
+        0.0076461928
+      ],
+      "previous": [
+        0.53994008,
+        0.23143399,
+        0.054000835,
+        0.0076959519
+      ],
+      "change": [
+        0.0021720046,
+        0.00032480031,
+        -0.00039059618,
+        -4.9759045e-05
+      ],
+      "signed_error": [
+        -0.10488791,
+        -0.012541208,
+        -0.041589761,
+        -0.0057538072
+      ],
+      "percent_error": [
+        -16.211424,
+        -5.1335277,
+        -43.686724,
+        -42.938859
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 10,
+        "CL_Hz": 78.125,
+        "St": 0.83333333,
+        "previous_CL_bin": 10,
+        "CD_bin": 10,
+        "wake_bin": 10,
+        "upper_pressure_bin": 10,
+        "complete": 9,
+        "St_crossing": 0.80201493,
+        "period_CV": 0.00059217628,
+        "whole_cycles_minus_quarter": [
+          -0.0018516222,
+          -0.00026937618,
+          7.2024276e-05,
+          7.5907041e-06
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "map_position_error_m": 0.0,
+        "map_unity_error": 8.8817842e-16,
+        "wall_volume_m3": 4.3070804e-07,
+        "frames": 25,
+        "max_nodal_force_error_N": 3.9031278e-18,
+        "max_nodal_CM_error": 1.4571677e-16,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 5.5511151e-16
+      },
+      "workers": 1,
+      "elapsed_s": 1184.876,
+      "binary_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "history_sha256": "927d57a871675f36354ce08191b82153ab175a0f19c19c72f9df278686c4c210",
+      "coarser_n": 64,
+      "minus_coarser": [
+        -0.0068990324,
+        -0.019260534,
+        -0.017438957,
+        -0.0011609208
+      ]
+    },
+    {
+      "run": "link-section-stretched-64",
+      "method": "sharp stretched",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+      "n": 64,
+      "grid": [
+        1025,
+        1,
+        320
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 51200,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        4.5,
+        10.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.51152,
+      "max_Mach_frames": 0.16490786,
+      "max_abs_drho_over_rho_frames": 0.10834154,
+      "late_max_abs_drho_over_rho_upper": 0.0023030966,
+      "upper_pressure_std_Pa": 0.66967101,
+      "wall": {
+        "links": 726,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": -0.00047672934,
+        "max_mass_residual_over_throughput": 1.7950968e-19
+      },
+      "diagnostics": {
+        "mean_normal": 0.58956188,
+        "mean_chordwise": 0.11002538,
+        "mean_CM_quarter": -0.016228318,
+        "upstream_mean_w_over_U": 0.039344636,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.0078125,
+          0.0078125
+        ],
+        "periodic_row_w_over_U": 0.041306686
+      },
+      "last": [
+        0.54543182,
+        0.24938508,
+        0.070825637,
+        0.0088720389
+      ],
+      "previous": [
+        0.54436769,
+        0.24973855,
+        0.070727555,
+        0.0088849524
+      ],
+      "change": [
+        0.0010641348,
+        -0.00035346249,
+        9.8082046e-05,
+        -1.2913492e-05
+      ],
+      "signed_error": [
+        -0.10156818,
+        0.0050850843,
+        -0.024374363,
+        -0.0045279611
+      ],
+      "percent_error": [
+        -15.698327,
+        2.0814917,
+        -25.603322,
+        -33.790755
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 8,
+        "St_crossing": 0.76554133,
+        "period_CV": 0.0014684521,
+        "whole_cycles_minus_quarter": [
+          -0.0014086002,
+          -0.0001653905,
+          4.6277942e-06,
+          7.8218145e-06
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 6.4603714e-07,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 9.9920072e-16
+      },
+      "workers": 1,
+      "elapsed_s": 664.86614,
+      "binary_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "history_sha256": "734e64800680606eafb2bedd4bc68ca55885edda738432e2e56378d212bfa496"
+    },
+    {
+      "run": "link-section-tall-64",
+      "method": "sharp tall",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+      "n": 64,
+      "grid": [
+        577,
+        1,
+        640
+      ],
+      "body": [
+        96,
+        1,
+        4
+      ],
+      "steps": 51200,
+      "transits": 48.0,
+      "ramp": 6.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        5.0
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.51152,
+      "max_Mach_frames": 0.16976887,
+      "max_abs_drho_over_rho_frames": 0.084382358,
+      "late_max_abs_drho_over_rho_upper": 0.002574092,
+      "upper_pressure_std_Pa": 0.90301228,
+      "wall": {
+        "links": 726,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": -0.00047737173,
+        "max_mass_residual_over_throughput": 1.7950968e-19
+      },
+      "diagnostics": {
+        "mean_normal": 0.63861369,
+        "mean_chordwise": 0.11396995,
+        "mean_CM_quarter": -0.025803276,
+        "upstream_mean_w_over_U": 0.051758047,
+        "upstream_probe_over_c": [
+          -0.5,
+          0.0078125,
+          0.0078125
+        ],
+        "periodic_row_w_over_U": 0.053739537
+      },
+      "last": [
+        0.59207231,
+        0.26507918,
+        0.099936224,
+        0.012295062
+      ],
+      "previous": [
+        0.59103106,
+        0.26487987,
+        0.099076502,
+        0.012231749
+      ],
+      "change": [
+        0.0010412445,
+        0.00019931479,
+        0.00085972194,
+        6.3312854e-05
+      ],
+      "signed_error": [
+        -0.054927693,
+        0.020779185,
+        0.0047362236,
+        -0.0011049377
+      ],
+      "percent_error": [
+        -8.489597,
+        8.5056017,
+        4.9750248,
+        -8.2458035
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.083333333,
+        "bin_spacing_Hz": 7.8125,
+        "CL_bin": 9,
+        "CL_Hz": 70.3125,
+        "St": 0.75,
+        "previous_CL_bin": 9,
+        "CD_bin": 9,
+        "wake_bin": 9,
+        "upper_pressure_bin": 9,
+        "complete": 7,
+        "St_crossing": 0.73903213,
+        "period_CV": 0.0013480387,
+        "whole_cycles_minus_quarter": [
+          0.00039429507,
+          -2.5434084e-06,
+          -0.00061493563,
+          -7.460442e-05
+        ],
+        "shared_peak": true
+      },
+      "checks": {
+        "wall_volume_m3": 6.4603714e-07,
+        "frames": 25,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 0.0,
+        "tip_quads": 0,
+        "thickness_over_c": 0.11896453,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 0.0,
+        "max_summary_error": 2.9976022e-15
+      },
+      "workers": 1,
+      "elapsed_s": 688.21591,
+      "binary_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "history_sha256": "7f5de1e132d1e2df14fae987fcc04f5c4672b031454a603a6e6464f74d2262a8"
+    }
+  ],
+  "paired_repeats": [
+    {
+      "run": "linkb-rec-rad-section-16",
+      "paired_with": "link-section-16",
+      "max_CL_CD_difference": 5.7731597e-15
+    },
+    {
+      "run": "linkb-rec-rad-section-32",
+      "paired_with": "link-section-32",
+      "max_CL_CD_difference": 3.8302694e-15
+    },
+    {
+      "run": "linkb-rec-rad-section-64",
+      "paired_with": "link-section-64",
+      "max_CL_CD_difference": 3.5527137e-15
+    },
+    {
+      "run": "linkb-rec-rad-section-half-cell-32",
+      "paired_with": "link-section-half-cell-32",
+      "max_CL_CD_difference": 4.1078252e-15
+    },
+    {
+      "run": "linkb-rec-rad-section-half-dt-32",
+      "paired_with": "link-section-half-dt-32",
+      "max_CL_CD_difference": 1.6819879e-14
+    },
+    {
+      "run": "linkb-rec-rad-section-large-32",
+      "paired_with": "link-section-large-32",
+      "max_CL_CD_difference": 4.3853809e-15
+    }
+  ]
+}

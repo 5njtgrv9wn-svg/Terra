@@ -1,0 +1,4400 @@
+{
+  "method": "full_linear_static",
+  "source_mechanics": "linear",
+  "source_modes": 10,
+  "dt_s": 3.9999999999999996e-05,
+  "stress_measure": "linear_von_mises_at_gauss_points",
+  "source_case_sha256": "cdb91b87ffc378f3621ba846f1985c50d90aaccc06909af2ee914f801a88b019",
+  "source_fields_sha256": "bc674ec096f26bbea862cda0e4c1271c87307a8f96836ebb836b9fa5e3cd1f2d",
+  "design_case_sha256": "b1c4d555ceb84170cd234f03d5ac05f676d7945edf138be1477fc9d5736b7681",
+  "design_binary_sha256": "c23fda30f19fc7618bde9ac0375c107c500666d98b6f023085ba83242b9a408a",
+  "source_nodes": 1911,
+  "target_nodes": 1671,
+  "target_cells": 960,
+  "uniform": {
+    "pressure_Pa": 640.0,
+    "closure_Pa": 142.80613053275627,
+    "minimum": {
+      "kind": "column",
+      "lower_ijk": [
+        10,
+        11,
+        1
+      ],
+      "node_ids": [
+        1548,
+        1552
+      ],
+      "ratio": -3.48160031794433,
+      "rest_m": 0.0010114194607454832,
+      "gap_m": -0.0035213583161065568
+    },
+    "peak_stress": {
+      "von_mises_Pa": 1850046.9382665649,
+      "cell_id": 1422,
+      "cell_ijk": [
+        11,
+        17,
+        0
+      ],
+      "gauss": 2
+    },
+    "basis": "specified"
+  },
+  "static": {
+    "minimum": {
+      "step": 800,
+      "kind": "column",
+      "lower_ijk": [
+        10,
+        11,
+        1
+      ],
+      "node_ids": [
+        1548,
+        1552
+      ],
+      "ratio": -2.9905228568422495,
+      "rest_m": 0.0010114194607454832,
+      "gap_m": -0.00302467301521443
+    },
+    "peak_stress": {
+      "step": 800,
+      "von_mises_Pa": 1668249.6684748095,
+      "cell_id": 1427,
+      "cell_ijk": [
+        11,
+        17,
+        5
+      ],
+      "gauss": 6
+    },
+    "first_nonpositive_step": 400
+  },
+  "source_motion": {
+    "minimum": {
+      "step": 2000,
+      "kind": "column",
+      "lower_ijk": [
+        4,
+        1,
+        0
+      ],
+      "node_ids": [
+        595,
+        596
+      ],
+      "ratio": 0.9998339261502872,
+      "rest_m": 0.0015715188926354862,
+      "gap_m": 0.0015712579044430898
+    },
+    "peak_stress": {
+      "step": 2000,
+      "von_mises_Pa": 22143.926326507877,
+      "cell_id": 480,
+      "cell_ijk": [
+        4,
+        0,
+        0
+      ],
+      "gauss": 3
+    },
+    "first_nonpositive_step": null
+  },
+  "positive_clearance": false,
+  "snapshots": [
+    {
+      "step": 1,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          0,
+          0
+        ],
+        "node_ids": [
+          0,
+          1
+        ],
+        "ratio": 1.0,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010474160434468694,
+        "peak_stress": {
+          "von_mises_Pa": 0.0,
+          "cell_id": 0,
+          "cell_ijk": [
+            0,
+            0,
+            0
+          ],
+          "gauss": 0
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          0,
+          0
+        ],
+        "node_ids": [
+          0,
+          1
+        ],
+        "ratio": 1.0,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010474160434468694,
+        "peak_stress": {
+          "von_mises_Pa": 0.0,
+          "cell_id": 0,
+          "cell_ijk": [
+            0,
+            0,
+            0
+          ],
+          "gauss": 0
+        }
+      }
+    },
+    {
+      "step": 100,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.9806810190522193,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.0009918798674531265,
+        "peak_stress": {
+          "von_mises_Pa": 8092.645311903234,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          1,
+          4
+        ],
+        "node_ids": [
+          11,
+          12
+        ],
+        "ratio": 0.9999985579294771,
+        "rest_m": 0.0001047416043446867,
+        "gap_m": 0.00010474145329990655,
+        "peak_stress": {
+          "von_mises_Pa": 319.4122499571805,
+          "cell_id": 1325,
+          "cell_ijk": [
+            11,
+            0,
+            5
+          ],
+          "gauss": 6
+        }
+      }
+    },
+    {
+      "step": 200,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.6924979954682147,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.0007004059491437897,
+        "peak_stress": {
+          "von_mises_Pa": 129145.24302408184,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999922711537036,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.001571506746607513,
+        "peak_stress": {
+          "von_mises_Pa": 1037.5176226892122,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 300,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.08959100605250903,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 9.0614087029274e-05,
+        "peak_stress": {
+          "von_mises_Pa": 381575.2877534711,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999762860255617,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714816256766368,
+        "peak_stress": {
+          "von_mises_Pa": 3140.073764297903,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 400,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": -0.7369710574342168,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": -0.000745386869495144,
+        "peak_stress": {
+          "von_mises_Pa": 726584.556010687,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999578295440402,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714526209672343,
+        "peak_stress": {
+          "von_mises_Pa": 5590.497648662083,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 500,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": -1.6369675844681422,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": -0.0016556608715406044,
+        "peak_stress": {
+          "von_mises_Pa": 1102280.9008130892,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999436245641932,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714302975730352,
+        "peak_stress": {
+          "von_mises_Pa": 7465.471294393462,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 600,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": -2.4225954444321145,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": -0.0024502601780119933,
+        "peak_stress": {
+          "von_mises_Pa": 1430056.2474158949,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999301451340341,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714091143938782,
+        "peak_stress": {
+          "von_mises_Pa": 9261.095106621078,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 700,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": -2.915325187382439,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": -0.0029486166289200712,
+        "peak_stress": {
+          "von_mises_Pa": 1636155.4049137905,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999122213949334,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713809468992548,
+        "peak_stress": {
+          "von_mises_Pa": 11643.181954774078,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 800,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": -2.9905228568422495,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": -0.00302467301521443,
+        "peak_stress": {
+          "von_mises_Pa": 1668249.6684748095,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998960404295968,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713555182065274,
+        "peak_stress": {
+          "von_mises_Pa": 13898.794416550285,
+          "cell_id": 485,
+          "cell_ijk": [
+            4,
+            0,
+            5
+          ],
+          "gauss": 6
+        }
+      }
+    },
+    {
+      "step": 900,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": -2.6232257197843007,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": -0.0026531815429179195,
+        "peak_stress": {
+          "von_mises_Pa": 1515086.4847984796,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998978185476747,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.00157135831255268,
+        "peak_stress": {
+          "von_mises_Pa": 13701.495393670712,
+          "cell_id": 485,
+          "cell_ijk": [
+            4,
+            0,
+            5
+          ],
+          "gauss": 6
+        }
+      }
+    },
+    {
+      "step": 1000,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": -2.1269387301939013,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": -0.0021512272235313986,
+        "peak_stress": {
+          "von_mises_Pa": 1307424.092782054,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999258554290325,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714023730414243,
+        "peak_stress": {
+          "von_mises_Pa": 9837.909299956946,
+          "cell_id": 485,
+          "cell_ijk": [
+            4,
+            0,
+            5
+          ],
+          "gauss": 6
+        }
+      }
+    },
+    {
+      "step": 1100,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": -1.6219852129167212,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": -0.0016405074093853778,
+        "peak_stress": {
+          "von_mises_Pa": 1096013.4930342727,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999519132831549,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714433234514794,
+        "peak_stress": {
+          "von_mises_Pa": 6506.50783990091,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 1200,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": -1.1575053223917418,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": -0.001170723408983482,
+        "peak_stress": {
+          "von_mises_Pa": 901386.9555184492,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999341387408048,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714153904223683,
+        "peak_stress": {
+          "von_mises_Pa": 8848.21314362028,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 1300,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": -0.753452544726239,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": -0.0007620565664843247,
+        "peak_stress": {
+          "von_mises_Pa": 733961.769671465,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998811309764579,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713320877192407,
+        "peak_stress": {
+          "von_mises_Pa": 15824.929156073738,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 1400,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": -0.41137931436563724,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": -0.0004160770442975394,
+        "peak_stress": {
+          "von_mises_Pa": 592078.0692114786,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998564475649423,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015712932972717093,
+        "peak_stress": {
+          "von_mises_Pa": 19140.199839236317,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 1500,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": -0.12372634161121776,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": -0.0001251392297124293,
+        "peak_stress": {
+          "von_mises_Pa": 469730.0953054538,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999105463975689,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713783146092514,
+        "peak_stress": {
+          "von_mises_Pa": 11886.236139502882,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 1600,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.11010880533116407,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.00011136618851137535,
+        "peak_stress": {
+          "von_mises_Pa": 370900.440212706,
+          "cell_id": 1422,
+          "cell_ijk": [
+            11,
+            17,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          6,
+          1,
+          5
+        ],
+        "node_ids": [
+          894,
+          895
+        ],
+        "ratio": 0.9999891933407069,
+        "rest_m": 0.0013938700875055618,
+        "gap_m": 0.0013938550244264273,
+        "peak_stress": {
+          "von_mises_Pa": 2266.6800061827844,
+          "cell_id": 840,
+          "cell_ijk": [
+            7,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 1700,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.2988181026502208,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.00030223044424347475,
+        "peak_stress": {
+          "von_mises_Pa": 293673.0705313214,
+          "cell_id": 1422,
+          "cell_ijk": [
+            11,
+            17,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          5,
+          1,
+          5
+        ],
+        "node_ids": [
+          747,
+          748
+        ],
+        "ratio": 0.9999527545627784,
+        "rest_m": 0.0015572392580727708,
+        "gap_m": 0.0015571656856231645,
+        "peak_stress": {
+          "von_mises_Pa": 6320.402622078397,
+          "cell_id": 600,
+          "cell_ijk": [
+            5,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 1800,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.4478315082564367,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.0004529455025855616,
+        "peak_stress": {
+          "von_mises_Pa": 230591.24508988595,
+          "cell_id": 1422,
+          "cell_ijk": [
+            11,
+            17,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          3,
+          1,
+          0
+        ],
+        "node_ids": [
+          448,
+          449
+        ],
+        "ratio": 0.9999724912931758,
+        "rest_m": 0.0014066132315995973,
+        "gap_m": 0.001406574537488594,
+        "peak_stress": {
+          "von_mises_Pa": 3838.8526007278456,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 1900,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.567395437137314,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.0005738747870588698,
+        "peak_stress": {
+          "von_mises_Pa": 182400.69684774443,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998713971714642,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713167908607958,
+        "peak_stress": {
+          "von_mises_Pa": 17122.667653536355,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 2000,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.6620322371553413,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.0006695922882997812,
+        "peak_stress": {
+          "von_mises_Pa": 143791.35097253404,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998339261502872,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015712579044430898,
+        "peak_stress": {
+          "von_mises_Pa": 22143.926326507877,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 2100,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.7401109710216414,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.0007485626392025244,
+        "peak_stress": {
+          "von_mises_Pa": 109505.44772421698,
+          "cell_id": 1422,
+          "cell_ijk": [
+            11,
+            17,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999001773835107,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713620195077608,
+        "peak_stress": {
+          "von_mises_Pa": 13269.437075542543,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 2200,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.8027244988204378,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.0008118911797241555,
+        "peak_stress": {
+          "von_mises_Pa": 86108.92746215423,
+          "cell_id": 1422,
+          "cell_ijk": [
+            11,
+            17,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          6,
+          1,
+          5
+        ],
+        "node_ids": [
+          894,
+          895
+        ],
+        "ratio": 0.9999882859005989,
+        "rest_m": 0.0013938700875055618,
+        "gap_m": 0.0013938537595728044,
+        "peak_stress": {
+          "von_mises_Pa": 2176.4663464345012,
+          "cell_id": 840,
+          "cell_ijk": [
+            7,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 2300,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.8519233499276802,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.0008616518551803398,
+        "peak_stress": {
+          "von_mises_Pa": 66712.24876673179,
+          "cell_id": 1422,
+          "cell_ijk": [
+            11,
+            17,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          5,
+          1,
+          5
+        ],
+        "node_ids": [
+          747,
+          748
+        ],
+        "ratio": 0.9999486365728845,
+        "rest_m": 0.0015572392580727708,
+        "gap_m": 0.0015571592729276373,
+        "peak_stress": {
+          "von_mises_Pa": 6761.296253571774,
+          "cell_id": 485,
+          "cell_ijk": [
+            4,
+            0,
+            5
+          ],
+          "gauss": 6
+        }
+      }
+    },
+    {
+      "step": 2400,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.8888828001700309,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.0008990333624139076,
+        "peak_stress": {
+          "von_mises_Pa": 49565.36212606994,
+          "cell_id": 1422,
+          "cell_ijk": [
+            11,
+            17,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          2,
+          1,
+          0
+        ],
+        "node_ids": [
+          301,
+          302
+        ],
+        "ratio": 0.9999861321662211,
+        "rest_m": 0.0010665853830893707,
+        "gap_m": 0.001066570591860567,
+        "peak_stress": {
+          "von_mises_Pa": 2107.5664492283536,
+          "cell_id": 240,
+          "cell_ijk": [
+            2,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 2500,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.917197042246544,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.0009276709378663517,
+        "peak_stress": {
+          "von_mises_Pa": 36267.007719008,
+          "cell_id": 1422,
+          "cell_ijk": [
+            11,
+            17,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999036200902037,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.001571367429786371,
+        "peak_stress": {
+          "von_mises_Pa": 12794.039049457891,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 2600,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.9387124562709189,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.0009494320463166008,
+        "peak_stress": {
+          "von_mises_Pa": 26666.612182100635,
+          "cell_id": 1422,
+          "cell_ijk": [
+            11,
+            17,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.999864236160256,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713055371963918,
+        "peak_stress": {
+          "von_mises_Pa": 18064.35697100515,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 2700,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.9569377703254558,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.0009678654836295576,
+        "peak_stress": {
+          "von_mises_Pa": 19800.613100463954,
+          "cell_id": 1422,
+          "cell_ijk": [
+            11,
+            17,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998940647522974,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713524133923254,
+        "peak_stress": {
+          "von_mises_Pa": 14075.51275184496,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 2800,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.9732773499546629,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.000984391652446938,
+        "peak_stress": {
+          "von_mises_Pa": 14624.05826564331,
+          "cell_id": 1422,
+          "cell_ijk": [
+            11,
+            17,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999583929087373,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714535063054993,
+        "peak_stress": {
+          "von_mises_Pa": 5591.834306056942,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 2900,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          11,
+          1
+        ],
+        "node_ids": [
+          1548,
+          1552
+        ],
+        "ratio": 0.9868968235634634,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.0009981666530999884,
+        "peak_stress": {
+          "von_mises_Pa": 10150.258626260375,
+          "cell_id": 1422,
+          "cell_ijk": [
+            11,
+            17,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          1,
+          1,
+          0
+        ],
+        "node_ids": [
+          154,
+          155
+        ],
+        "ratio": 0.9999921839123652,
+        "rest_m": 0.000588284659287459,
+        "gap_m": 0.0005882800612030079,
+        "peak_stress": {
+          "von_mises_Pa": 1775.202880514272,
+          "cell_id": 840,
+          "cell_ijk": [
+            7,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 3000,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          14,
+          1
+        ],
+        "node_ids": [
+          1569,
+          1573
+        ],
+        "ratio": 0.9953494652487711,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.001006715819395217,
+        "peak_stress": {
+          "von_mises_Pa": 6731.305564701151,
+          "cell_id": 1422,
+          "cell_ijk": [
+            11,
+            17,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          1,
+          1,
+          0
+        ],
+        "node_ids": [
+          154,
+          155
+        ],
+        "ratio": 0.9999916107424747,
+        "rest_m": 0.000588284659287459,
+        "gap_m": 0.0005882797240159541,
+        "peak_stress": {
+          "von_mises_Pa": 1680.1693279545664,
+          "cell_id": 960,
+          "cell_ijk": [
+            8,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 3100,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          10,
+          5,
+          1
+        ],
+        "node_ids": [
+          1506,
+          1510
+        ],
+        "ratio": 0.999508236768569,
+        "rest_m": 0.0010114194607454832,
+        "gap_m": 0.0010109220818431347,
+        "peak_stress": {
+          "von_mises_Pa": 5888.943152238189,
+          "cell_id": 72,
+          "cell_ijk": [
+            0,
+            12,
+            0
+          ],
+          "gauss": 0
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999624127162431,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714598235089393,
+        "peak_stress": {
+          "von_mises_Pa": 5076.825769327203,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 3200,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998490679351743,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472579547807004,
+        "peak_stress": {
+          "von_mises_Pa": 9944.496592340696,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999172615470507,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.001571388867593529,
+        "peak_stress": {
+          "von_mises_Pa": 10971.670387878365,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 3300,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998362845515798,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.0001047244565259634,
+        "peak_stress": {
+          "von_mises_Pa": 11995.271757777917,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998912880220964,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713480497083548,
+        "peak_stress": {
+          "von_mises_Pa": 14447.456775946297,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 3400,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998417835788822,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.0001047250325029054,
+        "peak_stress": {
+          "von_mises_Pa": 10441.692000040035,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999023016133682,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713653577751144,
+        "peak_stress": {
+          "von_mises_Pa": 12977.631566613843,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 3500,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998576279656234,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472669206939252,
+        "peak_stress": {
+          "von_mises_Pa": 8190.178363256132,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999473369719551,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714361316919703,
+        "peak_stress": {
+          "von_mises_Pa": 6995.073887798493,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 3600,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          4
+        ],
+        "node_ids": [
+          102,
+          103
+        ],
+        "ratio": 0.9998661424050997,
+        "rest_m": 0.0001047416043446867,
+        "gap_m": 0.00010472758388544313,
+        "peak_stress": {
+          "von_mises_Pa": 11565.895481151572,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          2,
+          1,
+          0
+        ],
+        "node_ids": [
+          301,
+          302
+        ],
+        "ratio": 0.9999909068707823,
+        "rest_m": 0.0010665853830893707,
+        "gap_m": 0.0010665756844906605,
+        "peak_stress": {
+          "von_mises_Pa": 1662.8201597471677,
+          "cell_id": 1320,
+          "cell_ijk": [
+            11,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 3700,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998679161672677,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472776967213857,
+        "peak_stress": {
+          "von_mises_Pa": 12941.177486130615,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          5,
+          1,
+          5
+        ],
+        "node_ids": [
+          747,
+          748
+        ],
+        "ratio": 0.9999821355055809,
+        "rest_m": 0.0015572392580727708,
+        "gap_m": 0.0015572114387807357,
+        "peak_stress": {
+          "von_mises_Pa": 2771.4533983900105,
+          "cell_id": 720,
+          "cell_ijk": [
+            6,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 3800,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998530142174814,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472620881801008,
+        "peak_stress": {
+          "von_mises_Pa": 11533.030268459135,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          3,
+          1,
+          0
+        ],
+        "node_ids": [
+          448,
+          449
+        ],
+        "ratio": 0.9999686449072569,
+        "rest_m": 0.0014066132315995973,
+        "gap_m": 0.0014065691271112667,
+        "peak_stress": {
+          "von_mises_Pa": 4374.259679761481,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 3900,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998327904445501,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472409054758735,
+        "peak_stress": {
+          "von_mises_Pa": 10889.806040691827,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.99990067890107,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713628076520804,
+        "peak_stress": {
+          "von_mises_Pa": 13188.052576547752,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 4000,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998208725909612,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472284225248212,
+        "peak_stress": {
+          "von_mises_Pa": 12550.77449050628,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998662795259706,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713087483842168,
+        "peak_stress": {
+          "von_mises_Pa": 17798.579047266176,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 4100,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.999835836683427,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472440961553455,
+        "peak_stress": {
+          "von_mises_Pa": 9828.043083711875,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999008125925464,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713630177507612,
+        "peak_stress": {
+          "von_mises_Pa": 13178.88023657508,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 4200,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998570766741315,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.0001047266343262372,
+        "peak_stress": {
+          "von_mises_Pa": 12995.540309558442,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          3,
+          1,
+          0
+        ],
+        "node_ids": [
+          448,
+          449
+        ],
+        "ratio": 0.9999777052659584,
+        "rest_m": 0.0014066132315995973,
+        "gap_m": 0.0014065818715316993,
+        "peak_stress": {
+          "von_mises_Pa": 3085.9505932657944,
+          "cell_id": 240,
+          "cell_ijk": [
+            2,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 4300,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          4
+        ],
+        "node_ids": [
+          102,
+          103
+        ],
+        "ratio": 0.9998672908834156,
+        "rest_m": 0.0001047416043446867,
+        "gap_m": 0.00010472770417890449,
+        "peak_stress": {
+          "von_mises_Pa": 15449.336445644229,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          5,
+          1,
+          5
+        ],
+        "node_ids": [
+          747,
+          748
+        ],
+        "ratio": 0.999964605830579,
+        "rest_m": 0.0015572392580727708,
+        "gap_m": 0.0015571841408826416,
+        "peak_stress": {
+          "von_mises_Pa": 4676.026453602709,
+          "cell_id": 600,
+          "cell_ijk": [
+            5,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 4400,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998626292695207,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472721591398655,
+        "peak_stress": {
+          "von_mises_Pa": 14488.193343517234,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          6,
+          1,
+          5
+        ],
+        "node_ids": [
+          894,
+          895
+        ],
+        "ratio": 0.999988533476782,
+        "rest_m": 0.0013938700875055618,
+        "gap_m": 0.0013938541046618405,
+        "peak_stress": {
+          "von_mises_Pa": 2149.205858856754,
+          "cell_id": 840,
+          "cell_ijk": [
+            7,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 4500,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.999842307408114,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472508736961953,
+        "peak_stress": {
+          "von_mises_Pa": 11912.115108796634,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999291480171236,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714075474058153,
+        "peak_stress": {
+          "von_mises_Pa": 9407.38564565402,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 4600,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998185220087786,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472259604873316,
+        "peak_stress": {
+          "von_mises_Pa": 12766.060913301344,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998704368967379,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713152817709215,
+        "peak_stress": {
+          "von_mises_Pa": 17238.153089670173,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 4700,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.999821707293039,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472292968051689,
+        "peak_stress": {
+          "von_mises_Pa": 11966.184527816793,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998758176949144,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.001571323737796913,
+        "peak_stress": {
+          "von_mises_Pa": 16524.730309265222,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 4800,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998437677231646,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472524032536078,
+        "peak_stress": {
+          "von_mises_Pa": 12278.031043355964,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999410227105192,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714262087108306,
+        "peak_stress": {
+          "von_mises_Pa": 7842.802057723687,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 4900,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998629348294407,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472724791882278,
+        "peak_stress": {
+          "von_mises_Pa": 15023.004431153027,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          5,
+          1,
+          5
+        ],
+        "node_ids": [
+          747,
+          748
+        ],
+        "ratio": 0.9999868274991255,
+        "rest_m": 0.0015572392580727708,
+        "gap_m": 0.001557218745337282,
+        "peak_stress": {
+          "von_mises_Pa": 2248.9322563885594,
+          "cell_id": 840,
+          "cell_ijk": [
+            7,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 5000,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          4
+        ],
+        "node_ids": [
+          102,
+          103
+        ],
+        "ratio": 0.9998649128457544,
+        "rest_m": 0.0001047416043446867,
+        "gap_m": 0.00010472745509942466,
+        "peak_stress": {
+          "von_mises_Pa": 15578.439063587477,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          5,
+          1,
+          5
+        ],
+        "node_ids": [
+          747,
+          748
+        ],
+        "ratio": 0.9999752076508592,
+        "rest_m": 0.0015572392580727708,
+        "gap_m": 0.001557200650453389,
+        "peak_stress": {
+          "von_mises_Pa": 3409.535925067212,
+          "cell_id": 720,
+          "cell_ijk": [
+            6,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 5100,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998547085824836,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472638628851876,
+        "peak_stress": {
+          "von_mises_Pa": 13741.778270632252,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.999970433486355,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714724283007037,
+        "peak_stress": {
+          "von_mises_Pa": 4109.321756436858,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 5200,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998331537391626,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472412859964792,
+        "peak_stress": {
+          "von_mises_Pa": 11466.934112647607,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999061499565728,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713714055191656,
+        "peak_stress": {
+          "von_mises_Pa": 12452.09616350953,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 5300,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998201456977973,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472276611652594,
+        "peak_stress": {
+          "von_mises_Pa": 12498.050485182743,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998761047770099,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.00157132418895185,
+        "peak_stress": {
+          "von_mises_Pa": 16478.82721824895,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 5400,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998307718067017,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472387911222053,
+        "peak_stress": {
+          "von_mises_Pa": 10859.095411339538,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999012120437543,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713636454958812,
+        "peak_stress": {
+          "von_mises_Pa": 13121.803782763509,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 5500,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998508708662471,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472598431996314,
+        "peak_stress": {
+          "von_mises_Pa": 12969.165210085468,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999606887583382,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714571142765217,
+        "peak_stress": {
+          "von_mises_Pa": 5269.2325048695775,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 5600,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          4
+        ],
+        "node_ids": [
+          102,
+          103
+        ],
+        "ratio": 0.9998624635526718,
+        "rest_m": 0.0001047416043446867,
+        "gap_m": 0.00010472719855653768,
+        "peak_stress": {
+          "von_mises_Pa": 15275.39603641856,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          5,
+          1,
+          5
+        ],
+        "node_ids": [
+          747,
+          748
+        ],
+        "ratio": 0.9999865880276253,
+        "rest_m": 0.0015572392580727708,
+        "gap_m": 0.0015572183724228607,
+        "peak_stress": {
+          "von_mises_Pa": 2208.4465680182216,
+          "cell_id": 720,
+          "cell_ijk": [
+            6,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 5700,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998635594309768,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472731334058975,
+        "peak_stress": {
+          "von_mises_Pa": 15365.465289135955,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          6,
+          1,
+          5
+        ],
+        "node_ids": [
+          894,
+          895
+        ],
+        "ratio": 0.9999877934257869,
+        "rest_m": 0.0013938700875055618,
+        "gap_m": 0.0013938530731268952,
+        "peak_stress": {
+          "von_mises_Pa": 2186.7391945639356,
+          "cell_id": 840,
+          "cell_ijk": [
+            7,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 5800,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.999848219078191,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472570656742775,
+        "peak_stress": {
+          "von_mises_Pa": 13405.710608775014,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999565117016398,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714505499530046,
+        "peak_stress": {
+          "von_mises_Pa": 5854.6045864392945,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 5900,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998286123503141,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472365292729397,
+        "peak_stress": {
+          "von_mises_Pa": 11075.519695035575,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998975633602197,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713579115207734,
+        "peak_stress": {
+          "von_mises_Pa": 13605.631237304111,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 6000,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998205935767752,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472281302808864,
+        "peak_stress": {
+          "von_mises_Pa": 12388.241472584108,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.999875742658617,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.001571323619875954,
+        "peak_stress": {
+          "von_mises_Pa": 16529.706350361903,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 6100,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998362592269455,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472445387342057,
+        "peak_stress": {
+          "von_mises_Pa": 11205.917229128136,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999110489151213,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713791043250789,
+        "peak_stress": {
+          "von_mises_Pa": 11803.261319079766,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 6200,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.999856074578953,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472652936518049,
+        "peak_stress": {
+          "von_mises_Pa": 13912.620527917612,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          3,
+          1,
+          0
+        ],
+        "node_ids": [
+          448,
+          449
+        ],
+        "ratio": 0.9999759722791899,
+        "rest_m": 0.0014066132315995973,
+        "gap_m": 0.0014065794338895805,
+        "peak_stress": {
+          "von_mises_Pa": 3320.4610485905014,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 6300,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          4
+        ],
+        "node_ids": [
+          102,
+          103
+        ],
+        "ratio": 0.9998643801935945,
+        "rest_m": 0.0001047416043446867,
+        "gap_m": 0.00010472739930858286,
+        "peak_stress": {
+          "von_mises_Pa": 15862.943586997073,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          5,
+          1,
+          5
+        ],
+        "node_ids": [
+          747,
+          748
+        ],
+        "ratio": 0.9999751153770077,
+        "rest_m": 0.0015572392580727708,
+        "gap_m": 0.0015572005067609248,
+        "peak_stress": {
+          "von_mises_Pa": 3415.9074161993776,
+          "cell_id": 720,
+          "cell_ijk": [
+            6,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 6400,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998606609868913,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472700975290614,
+        "peak_stress": {
+          "von_mises_Pa": 15004.009669646624,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          1,
+          1,
+          0
+        ],
+        "node_ids": [
+          154,
+          155
+        ],
+        "ratio": 0.9999912776736062,
+        "rest_m": 0.000588284659287459,
+        "gap_m": 0.0005882795280766483,
+        "peak_stress": {
+          "von_mises_Pa": 1832.0106467389953,
+          "cell_id": 840,
+          "cell_ijk": [
+            7,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 6500,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998417420736508,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472502815558086,
+        "peak_stress": {
+          "von_mises_Pa": 12538.443387929061,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999348965185376,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714165812843917,
+        "peak_stress": {
+          "von_mises_Pa": 8665.065267629414,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 6600,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998220676927866,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472296742936466,
+        "peak_stress": {
+          "von_mises_Pa": 12403.36879579459,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998786900934722,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713282518255139,
+        "peak_stress": {
+          "von_mises_Pa": 16137.499108147154,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 6700,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998238417652273,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472315324855833,
+        "peak_stress": {
+          "von_mises_Pa": 11835.256276529832,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.999877138366003,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713258132564799,
+        "peak_stress": {
+          "von_mises_Pa": 16352.338484435213,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 6800,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998426902114541,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472512746505553,
+        "peak_stress": {
+          "von_mises_Pa": 12170.512696281963,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999344829314003,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714159313243916,
+        "peak_stress": {
+          "von_mises_Pa": 8683.421464261502,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 6900,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998616981252251,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472711838443914,
+        "peak_stress": {
+          "von_mises_Pa": 15077.738511753996,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          1,
+          1,
+          0
+        ],
+        "node_ids": [
+          154,
+          155
+        ],
+        "ratio": 0.9999918339187711,
+        "rest_m": 0.000588284659287459,
+        "gap_m": 0.0005882798553071456,
+        "peak_stress": {
+          "von_mises_Pa": 1846.0528601607966,
+          "cell_id": 840,
+          "cell_ijk": [
+            7,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 7000,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          4
+        ],
+        "node_ids": [
+          102,
+          103
+        ],
+        "ratio": 0.9998652067592786,
+        "rest_m": 0.0001047416043446867,
+        "gap_m": 0.00010472748588439872,
+        "peak_stress": {
+          "von_mises_Pa": 15905.68064439179,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          5,
+          1,
+          5
+        ],
+        "node_ids": [
+          747,
+          748
+        ],
+        "ratio": 0.9999726787983171,
+        "rest_m": 0.0015572392580727708,
+        "gap_m": 0.0015571967124249325,
+        "peak_stress": {
+          "von_mises_Pa": 3706.6812143413345,
+          "cell_id": 720,
+          "cell_ijk": [
+            6,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 7100,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998554797620263,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.0001047264670631013,
+        "peak_stress": {
+          "von_mises_Pa": 14186.102512542282,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          3,
+          1,
+          0
+        ],
+        "node_ids": [
+          448,
+          449
+        ],
+        "ratio": 0.9999756002449167,
+        "rest_m": 0.0014066132315995973,
+        "gap_m": 0.0014065789105812494,
+        "peak_stress": {
+          "von_mises_Pa": 3395.2984802222168,
+          "cell_id": 240,
+          "cell_ijk": [
+            2,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 7200,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998337228062143,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.0001047241882046439,
+        "peak_stress": {
+          "von_mises_Pa": 11587.07374840946,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999082685680889,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713747349571895,
+        "peak_stress": {
+          "von_mises_Pa": 12168.421822657016,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 7300,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998185003258093,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472259377762417,
+        "peak_stress": {
+          "von_mises_Pa": 12627.695976808533,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998714849843443,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713169288603958,
+        "peak_stress": {
+          "von_mises_Pa": 17096.556042612414,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 7400,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998295495298788,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472375108898514,
+        "peak_stress": {
+          "von_mises_Pa": 10675.857648114916,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998955192635238,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713546991841974,
+        "peak_stress": {
+          "von_mises_Pa": 13885.49616486302,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 7500,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998505706829162,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472595287827945,
+        "peak_stress": {
+          "von_mises_Pa": 13100.373383916873,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999611699417036,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015714578704652713,
+        "peak_stress": {
+          "von_mises_Pa": 5211.115038444622,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 7600,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          4
+        ],
+        "node_ids": [
+          102,
+          103
+        ],
+        "ratio": 0.9998634662071811,
+        "rest_m": 0.0001047416043446867,
+        "gap_m": 0.00010472730357617959,
+        "peak_stress": {
+          "von_mises_Pa": 15477.913952659981,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          5,
+          1,
+          5
+        ],
+        "node_ids": [
+          747,
+          748
+        ],
+        "ratio": 0.9999810440224323,
+        "rest_m": 0.0015572392580727708,
+        "gap_m": 0.0015572097390803273,
+        "peak_stress": {
+          "von_mises_Pa": 2762.3958220377635,
+          "cell_id": 720,
+          "cell_ijk": [
+            6,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 7700,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998640847266694,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472736836090336,
+        "peak_stress": {
+          "von_mises_Pa": 15445.45676759698,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          5,
+          1,
+          5
+        ],
+        "node_ids": [
+          747,
+          748
+        ],
+        "ratio": 0.9999848360150134,
+        "rest_m": 0.0015572392580727708,
+        "gap_m": 0.001557215644120041,
+        "peak_stress": {
+          "von_mises_Pa": 2464.6719287271544,
+          "cell_id": 720,
+          "cell_ijk": [
+            6,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 7800,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998481123009119,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472569538340423,
+        "peak_stress": {
+          "von_mises_Pa": 13354.316191763075,
+          "cell_id": 1427,
+          "cell_ijk": [
+            11,
+            17,
+            5
+          ],
+          "gauss": 6
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9999537673485379,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.001571446237150257,
+        "peak_stress": {
+          "von_mises_Pa": 6207.841608118325,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      }
+    },
+    {
+      "step": 7900,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998276568769209,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.00010472355284947786,
+        "peak_stress": {
+          "von_mises_Pa": 11184.129372024023,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998932016694254,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713510570412863,
+        "peak_stress": {
+          "von_mises_Pa": 14190.609719933786,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    },
+    {
+      "step": 8000,
+      "static": {
+        "kind": "column",
+        "lower_ijk": [
+          0,
+          14,
+          0
+        ],
+        "node_ids": [
+          98,
+          99
+        ],
+        "ratio": 0.9998203822061104,
+        "rest_m": 0.00010474160434468694,
+        "gap_m": 0.0001047227908887861,
+        "peak_stress": {
+          "von_mises_Pa": 12432.529158100971,
+          "cell_id": 360,
+          "cell_ijk": [
+            3,
+            0,
+            0
+          ],
+          "gauss": 2
+        }
+      },
+      "source_motion": {
+        "kind": "column",
+        "lower_ijk": [
+          4,
+          1,
+          0
+        ],
+        "node_ids": [
+          595,
+          596
+        ],
+        "ratio": 0.9998750487773559,
+        "rest_m": 0.0015715188926354862,
+        "gap_m": 0.0015713225294284431,
+        "peak_stress": {
+          "von_mises_Pa": 16624.151894684983,
+          "cell_id": 480,
+          "cell_ijk": [
+            4,
+            0,
+            0
+          ],
+          "gauss": 3
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+key,title,url,basis
+epoc,EPOC Crafter CNC material data sheet for aluminum 6061-T6,https://www.epocrafter.com/wp-content/uploads/2026/06/EPOC_CRAFTER-Aluminum-6061-T6-CNC_Machining-MDS.pdf#page=3,supplier reference
+ismail,Ismail et al. (2014) twist morphing MAV wing,https://doi.org/10.4028/www.scientific.net/AMR.980.102,FE input
+han,Han et al. (2015) foam-reinforced sandwich beams (accepted manuscript),https://lmms.xjtu.edu.cn/__local/6/DE/8D/3AE1EFAA0D3F0F3C78696839CBC_A2D1CEA3_1C79CC.pdf#page=37,FE input
+faa,DOT/FAA/AR-MMPDS-01 (31 January 2003) historical reference,https://www.kitplanes.com/wp-content/uploads/2019/06/MMPDS.pdf,2003 handbook
+nasa-acc,NASA Advanced Composites Consortium (2017) NTRS 20170010327,https://ntrs.nasa.gov/api/citations/20170010327/downloads/20170010327.pdf#page=10,FE input
+raza,Raza et al. (2024) impact analysis of AS4/3501-6 (CC BY 4.0),https://doi.org/10.1017/aer.2023.95,FE input
+norman,Mat Norman and Mahmud (2021) Kevlar and glass hybrid plate frequencies,https://doi.nrct.go.th/admin/doc/doc_596112.pdf#page=4,FE input
+wang,Wang et al. (2019) A revised Ladevèze criteria for carbon fiber reinforced laminated plates (CC BY 4.0),https://doi.org/10.1016/j.dib.2019.104498,FE input
+manconi,"Manconi, Shahmirzaloo and Moonen (2025) flax polyester footbridge (CC BY 4.0)",https://doi.org/10.1016/j.compositesb.2024.112084,lamina estimate
+nagaz,Nagaz (2022) composite manufacturing variability dissertation at Toulouse III,https://utheme.utoulouse.fr/files/original/b4e83c3303a18251ae56ad781e43b52d3779bb3b.pdf#page=108,FE input
+blade,COMSOL 6.3 wind turbine composite blade example,https://doc.comsol.com/6.3/doc/com.comsol.help.models.compmat.wind_turbine_composite_blade/wind_turbine_composite_blade.html,FE input
+sand,Sandia National Laboratories (2019) SAND2019-14173 wind turbine reference materials,https://www.energy.gov/sites/prod/files/2019/12/f69/SAND2019-14173-Optimized.pdf#page=68,FE input
+verma,Verma et al. (2019) Comparison of numerical modelling techniques for impact investigation on a wind turbine blade,https://doi.org/10.1016/j.compstruct.2018.11.001,FE input
+usda,Senalik and Farber (2021) USDA Forest Products Laboratory FPL-GTR-282 Ch. 5,https://research.fs.usda.gov/treesearch/62244,USDA estimate
+ono-ceramics,Kanji Ono (2022) Ultrasonic Attenuation of Ceramic and Inorganic Materials Using the Through-Transmission Method (CC BY 4.0),https://doi.org/10.3390/app122413026,ultrasonic
+tib2,Ledbetter and Tanaka (2009) NIST titanium diboride elasticity,https://nvlpubs.nist.gov/nistpubs/jres/114/6/V114.N06.A03.pdf,reference
+gay,Daniel Gay (2023) Composite Materials Design and Applications 4th edition,https://api.pageplace.de/preview/DT0400.9781000634563_A43140960/preview-9781000634563_A43140960.pdf#page=41,case assumption
+blaschke,Daniel N. Blaschke (2019) Properties of Dislocation Drag from Phonon Wind at Ambient Conditions (CC BY 4.0),https://doi.org/10.3390/ma12060948,polycrystal estimate
+wang-wear,"Wang, Zhang and Wang (2017) The Wear Behavior of Textured Steel Sliding against Polymers (CC BY 4.0)",https://doi.org/10.3390/ma10040330,reference
+mallah,Mallah and Occhipinti (2024) thermal conductivity detector model (CC BY 4.0),https://doi.org/10.3390/s24144683,FE input
+cizek,Cizek et al. (2019) cold sprayed tungsten coatings (CC BY 4.0),https://doi.org/10.3390/coatings9120836,ultrasonic
+bao-si,Bao et al. (2019) piezoelectric MEMS resonator model (CC BY 4.0),https://doi.org/10.3390/mi10090626,FE input
+de-jong,de Jong et al. (2015) Dryad 2016 release via matminer 0.4.2 elastic_tensor.csv,https://doi.org/10.5061/dryad.h505v,DFT-VRH
+ciaaw,Commission on Isotopic Abundances and Atomic Weights. Abridged Standard Atomic Weights 2024. © CIAAW/IUPAC 2024,https://www.ciaaw.org/abridged-atomic-weights.htm,constant
+nist-u,Mohr et al. (2025) CODATA 2022 Table XXXII unified atomic mass unit in kg,https://physics.nist.gov/cuu/pdf/RevModPhys.97.025002.pdf#page=44,constant
+ono,Kanji Ono (2020) Dynamic Viscosity and Transverse Ultrasonic Attenuation of Engineering Materials (CC BY 4.0),https://doi.org/10.3390/app10155265,ultrasonic
+wilde,"Wilde, Golub and Eremin (2022) Elastodynamic Behaviour of Laminate Structures with Soft Thin Interlayers (CC BY 4.0)",https://doi.org/10.3390/ma15041307,FE input
+mao,Mao et al. (2021) PDMS and metal thermal stress simulation (CC BY 4.0),https://doi.org/10.3390/mi12060669,FE input
+chen,"Chen, Lei and Liu (2022) low frequency vibration model (CC BY 4.0)",https://doi.org/10.3390/ma15031246,FE input
+huang,Huang et al. (2024) impedance model for NiTi wire and nitrile rubber (CC BY 4.0),https://doi.org/10.3390/met14070822,FE input
+iddamalgoda,Iddamalgoda and Coorey (2011) University of Colombo low-density PU compression study,https://ipsl.lk/documents/TechSession/2011/ipsl11-01.pdf,compression test
+yang,Yang et al. (2023) model of bonded aluminum and rigid PU foam (CC BY 4.0),https://doi.org/10.3390/ma16072797,FE input
+yamamoto,"Yamamoto, Katsura and Kubota (2020) Transactions of JSME 86(887)",https://www.jstage.jst.go.jp/article/transjsme/86/887/86_19-00415/_pdf#page=10,FE input
+sala,"Sala, D'Urso and Giardini (2024) 3-D printing topology optimization (CC BY 4.0)",https://doi.org/10.3390/prosthesis6060109,FE input
+guessasma,"Guessasma, Belhabib and Nouri (2019) mechanical response of PETG (CC BY 4.0)",https://doi.org/10.3390/polym11071220,FE input
+wang-pla,Wang et al. (2026) model of 3-D printed PLA laminates (CC BY 4.0),https://doi.org/10.3390/ma19081502,FE input
+warfield,Warfield and Barnet (1972) Naval Ordnance Laboratory NOLTR 71-226 (public release scan),https://www.academia.edu/77017783/Elastic_constants_of_bulk_polymers,static test
+fhwa,US Federal Highway Administration FHWA-HRT-05-062 (2007) chapter 2,https://www.fhwa.dot.gov/publications/research/infrastructure/pavements/05062/chapt2c.cfm,ACI estimate
+ntnu,NTNU TMM4175 Polymer Composites teaching estimates,https://nilspv.folk.ntnu.no/TMM4175_LEGACY/material-properties.html,teaching estimate
+achache,Achache et al. (2025) sandwich panel bending model (CC BY 4.0),https://www.actamechanica.sk/pdfs/ams/2025/02/01.pdf#page=3,FE input
+nan,Nan et al. (2024) high-aspect-ratio UAV wing optimization (CC BY 4.0),https://doi.org/10.3390/machines12120907,FE input
+sun,"Sun, Li and Tie (2023) CFRP patch repair model (CC BY 4.0)",https://doi.org/10.3390/polym15061403,FE input
+gornet,"Gornet, Marguet and Marckmann (2006) Nomex honeycomb homogenization (CC BY 4.0)",https://cdn.techscience.cn/files/cmc/2006/v4n2/cmc.2006.004.063.pdf#page=5,homogenized
+kaleel,Kaleel et al. (2019) Computationally Efficient Concurrent Multiscale Framework for the Linear Analysis of Composite Structures,https://doi.org/10.2514/1.J057880,homogenized
+moura,de Moura et al. (2022) honeycomb and CFRP sandwich (CC BY 4.0),https://doi.org/10.1177/10996362221114906,FE input
+guner,Güner (2020) University of Liège AGARD wing model,https://orbi.uliege.be/bitstream/2268/245578/1/Guner20.pdf#page=107,FE input
+esmaeili,Esmaeili et al. (2024) wing with tubercled leading edge (CC BY 4.0),https://doi.org/10.3390/modelling5020030,FE input
+yong,Yong et al. (2025) auxetic sandwich vibration model (CC BY 4.0),https://doi.org/10.3390/jcs9040162,FE input

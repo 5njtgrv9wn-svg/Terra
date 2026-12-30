@@ -1,0 +1,413 @@
+{
+  "frequency_Hz": 37.5,
+  "astra_sha256": {
+    "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+    "flow.cpp": "f1c90d6a3f550daaf51a966acf92ffedb93eab19bcff582fde54d439d1f627b1",
+    "lattice.h": "adc8c27153b4ed52b60e19701711b8bb5b3c7e5d2fd2f51bdcb0cb9eadee8df7",
+    "build/libastra_les.so": "9690ed721c2051a23844fd8cdadfd98ee60392e641172c92e0c1193f03bab0e4",
+    "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+    "refinement.h": "1b828f4963af8ac9bc38a331e36f7a2e179a42a4539e4312ebc2b38ba45a5822",
+    "reflux.h": "fb9e1832469c01180e80d02efe22d92ba2a354f5c7e50a71c29c874f687ab617",
+    "skin.h": "8fea35b026e0cbdc39acfd96dab6637e7829f9db2598ae990ea04891288a3eeb",
+    "surface.h": "79162f26b0947298c8dec3bbdc1635c1aae23bde74b671f3faa672804831dd17",
+    "trace.h": "506b135f7d24c385d4e835bcba10de21302516263cbc4833595c852c836681fa"
+  },
+  "identical_cell_ids": [],
+  "runs": {
+    "clean-harmonic-n16-full": {
+      "cells": 1090,
+      "mass_kg": 0.0017222270149673717,
+      "dry_Hz": 66.85696861225826,
+      "peak_stress_Pa": 123958.44909415387,
+      "stress_cell_id": 102,
+      "stress_step": 700,
+      "peak_tip_m": 0.0009061898550082884,
+      "peak_bending_Nm": 0.009478521958890743,
+      "tip_m": 0.00035675588803034804,
+      "lift_N": 0.03982863909089939,
+      "bending_Nm": 0.003344210965874442,
+      "tip_phase_deg": 102.60429897214539,
+      "lift_phase_deg": 105.93680823958057,
+      "phase_tip_minus_lift_deg": -3.332509267435194,
+      "tip_half_windows_m": [
+        0.0003589347607003576,
+        0.0003545811981692815
+      ],
+      "tip_residual_rms_m": 6.736810278425837e-06,
+      "lift_residual_rms_N": 0.00038534791209675573,
+      "nodal_residual": 0.5511350540262743,
+      "resultant_error_N": 6.938893903907228e-18,
+      "saved_load_samples": 40,
+      "snapshot_load_difference": 0.025736423009208823,
+      "endpoint_load_samples": 4000,
+      "peak_ratio": 0.9999710789833597,
+      "peak_energy_error_J": 2.628722706090464e-15,
+      "sha256": {
+        "fields.npz": "f7adfb52a592dc20618a1acfa44f185f93523e246a0c5fff2db9ce06d6408ce3",
+        "history.csv": "f5f0cb162caa0363fcc0f4d9cbb16d803865303c89b83e76ca91d565f8ed2722",
+        "harmonic-load.npz": "b576caf642821ac25907221badf1f3edfa1c0bd98bb189fb293aa6c7f65f1689",
+        "metadata.json": "324eba84e2a2500c23df6ee79b3b66d52277cac4df0b4ed7ae488955f186103d",
+        "case.json": "e247b63a024d6a1d83919e358c9924c9df4c16ce5090989b7840887fdc013d79",
+        "modes.npz": "7df75767385a28f79eba936c7398e62b359dfdb0469f97e55994f1e43be61a61"
+      },
+      "min_separation_ratio": 0.9351918190697037,
+      "min_separation_step": 751,
+      "solved_space_residual": 1.723603601946496e-11,
+      "free_dof_residual": 1.723603601946496e-11,
+      "free_dofs": 5145,
+      "field_samples": 81,
+      "sampled_min_separation_ratio": 0.936047663412055,
+      "sampled_min_separation_step": 800,
+      "ramp": {
+        "peak_stress_Pa": 123958.44909415387,
+        "stress_cell_id": 102,
+        "stress_step": 700
+      },
+      "late": {
+        "peak_stress_Pa": 14492.58122109528,
+        "stress_cell_id": 480,
+        "stress_step": 7300
+      },
+      "design_sha256": "2a6c63e07c63a17e4fce2301c54ff5890633953d0a13795c457430eb0d4f82e5",
+      "cells_per_chord": 16,
+      "modes": 0,
+      "dt_s": 3.9999999999999996e-05,
+      "accepted_steps": 8000,
+      "stress_cell_ijk": [
+        0,
+        17,
+        0
+      ],
+      "peak_iterations": 4,
+      "mean_iterations": 3.6875,
+      "peak_upper_pressure_Pa": 573.7140979084594,
+      "peak_inlet_pressure_Pa": 609.3701170071951,
+      "mean_CL": 0.1122260572149359,
+      "amplitude_CL": 0.09219592382152636,
+      "tip_per_CL_m": 0.0038695407914232636,
+      "peak_lattice_mach": 0.14282756442864017,
+      "peak_density_departure": 0.10433606084928515,
+      "path": "replay-clean-harmonic-n16-full"
+    },
+    "clean-stress-n16-full": {
+      "cells": 1090,
+      "mass_kg": 0.0017222270149673717,
+      "dry_Hz": 65.15398535070193,
+      "peak_stress_Pa": 19408.615930366836,
+      "stress_cell_id": 12,
+      "stress_step": 700,
+      "peak_tip_m": 0.0009223927614225925,
+      "peak_bending_Nm": 0.009453704758323307,
+      "tip_m": 0.00037337733740415945,
+      "lift_N": 0.04003776045198699,
+      "bending_Nm": 0.0033695391654133535,
+      "tip_phase_deg": 101.99523575221242,
+      "lift_phase_deg": 105.60571175957516,
+      "phase_tip_minus_lift_deg": -3.6104760073627427,
+      "tip_half_windows_m": [
+        0.0003734576758893743,
+        0.0003733502722352065
+      ],
+      "tip_residual_rms_m": 1.0828912385491613e-05,
+      "lift_residual_rms_N": 0.0004892776225117393,
+      "nodal_residual": 0.5664461731384113,
+      "resultant_error_N": 7.152448122690996e-18,
+      "saved_load_samples": 40,
+      "snapshot_load_difference": 0.02499441417524216,
+      "endpoint_load_samples": 4000,
+      "peak_ratio": 0.998271478451123,
+      "peak_energy_error_J": 2.9713881908362966e-15,
+      "sha256": {
+        "fields.npz": "e83b87611fccc0bdf251aabe01936df2b2639b7238a012252ef15d7f83207dd5",
+        "history.csv": "ffbc96fb5d6e1b95960206bf8de98732014f1e4a5a978d02b2ab2c6a22d7e891",
+        "harmonic-load.npz": "974b1b1601ff32b885996024355c34a33297e27ee2e11c81100e789e88ce4bc8",
+        "metadata.json": "06013a6b62459a6c3db272fba889d28507061892674dc2f41ea1882880b8b7fc",
+        "case.json": "e247b63a024d6a1d83919e358c9924c9df4c16ce5090989b7840887fdc013d79",
+        "modes.npz": "a1bdf0bdf529719dd22902e6d350df3244acf8d6c95144560407c97b7f26c327"
+      },
+      "min_separation_ratio": 0.9974676764495611,
+      "min_separation_step": 745,
+      "solved_space_residual": 1.7587839476924276e-11,
+      "free_dof_residual": 1.7587839476924276e-11,
+      "free_dofs": 5244,
+      "field_samples": 81,
+      "sampled_min_separation_ratio": 0.9975014503440733,
+      "sampled_min_separation_step": 700,
+      "ramp": {
+        "peak_stress_Pa": 19408.615930366836,
+        "stress_cell_id": 12,
+        "stress_step": 700
+      },
+      "late": {
+        "peak_stress_Pa": 15202.58928968179,
+        "stress_cell_id": 480,
+        "stress_step": 6000
+      },
+      "design_sha256": "956637c19f4a9e12774bc5cbe6a5d6162461c812aa8541c001c362c9c601a5e3",
+      "cells_per_chord": 16,
+      "modes": 0,
+      "dt_s": 3.9999999999999996e-05,
+      "accepted_steps": 8000,
+      "stress_cell_ijk": [
+        0,
+        2,
+        0
+      ],
+      "peak_iterations": 5,
+      "mean_iterations": 3.801,
+      "peak_upper_pressure_Pa": 573.6663049751013,
+      "peak_inlet_pressure_Pa": 609.3781965335804,
+      "mean_CL": 0.11222656783539696,
+      "amplitude_CL": 0.09268000104626617,
+      "tip_per_CL_m": 0.004028672131949677,
+      "peak_lattice_mach": 0.1428303041351128,
+      "peak_density_departure": 0.10431087017709695,
+      "path": "replay-clean-stress-n16-full"
+    },
+    "clean-harmonic-n24-full": {
+      "cells": 1090,
+      "mass_kg": 0.0017222270149673717,
+      "dry_Hz": 66.85696861225826,
+      "peak_stress_Pa": 124962.81902159503,
+      "stress_cell_id": 107,
+      "stress_step": 1200,
+      "peak_tip_m": 0.0008322297515702968,
+      "peak_bending_Nm": 0.009166074909600704,
+      "tip_m": 0.00031570708726413557,
+      "lift_N": 0.03658975688752366,
+      "bending_Nm": 0.003015326648440813,
+      "tip_phase_deg": 98.70937568800589,
+      "lift_phase_deg": 100.33370388735447,
+      "phase_tip_minus_lift_deg": -1.6243281993485912,
+      "tip_half_windows_m": [
+        0.0003156030760987165,
+        0.0003158158560480582
+      ],
+      "tip_residual_rms_m": 4.744904521883794e-06,
+      "lift_residual_rms_N": 0.0005388308340773148,
+      "nodal_residual": 0.457040715548246,
+      "resultant_error_N": 9.813077866773595e-18,
+      "saved_load_samples": 40,
+      "snapshot_load_difference": 0.018968265390982175,
+      "endpoint_load_samples": 6000,
+      "peak_ratio": 0.9998792269813604,
+      "peak_energy_error_J": 2.436500437172362e-15,
+      "sha256": {
+        "fields.npz": "6a48bfc8b7c525d4e810eef1107ac836e9210de425db92e869347025a19c2b9c",
+        "history.csv": "59b8384e1885301ffe3087d5c2747112eab54626b6fabff4bbeac9a7894319ae",
+        "harmonic-load.npz": "c1782c60f8894372f0733ff1e2ab5d6ef8171e86a0c6c121e211278494374019",
+        "metadata.json": "0463ba956e7d9bec5f10958956c2f8342b45cfac420240ff074459de5cd53922",
+        "case.json": "5aa8339ea0f58a40b6fa0d6b2f1ef48fc3d806800d51951f6c1e7a7f6d396804",
+        "modes.npz": "7df75767385a28f79eba936c7398e62b359dfdb0469f97e55994f1e43be61a61"
+      },
+      "min_separation_ratio": 0.9351046893354062,
+      "min_separation_step": 1118,
+      "solved_space_residual": 1.387082616385684e-11,
+      "free_dof_residual": 1.387082616385684e-11,
+      "free_dofs": 5145,
+      "field_samples": 81,
+      "sampled_min_separation_ratio": 0.9359339257517441,
+      "sampled_min_separation_step": 1200,
+      "ramp": {
+        "peak_stress_Pa": 124962.81902159503,
+        "stress_cell_id": 107,
+        "stress_step": 1200
+      },
+      "late": {
+        "peak_stress_Pa": 12289.760835997866,
+        "stress_cell_id": 360,
+        "stress_step": 7950
+      },
+      "design_sha256": "2a6c63e07c63a17e4fce2301c54ff5890633953d0a13795c457430eb0d4f82e5",
+      "cells_per_chord": 24,
+      "modes": 0,
+      "dt_s": 2.6666666666666667e-05,
+      "accepted_steps": 12000,
+      "stress_cell_ijk": [
+        0,
+        17,
+        5
+      ],
+      "peak_iterations": 4,
+      "mean_iterations": 3.660416666666667,
+      "peak_upper_pressure_Pa": 573.336438411204,
+      "peak_inlet_pressure_Pa": 609.0742620276827,
+      "mean_CL": 0.0857874082094457,
+      "amplitude_CL": 0.08469851131371217,
+      "tip_per_CL_m": 0.003727421915301415,
+      "peak_lattice_mach": 0.141714845128544,
+      "peak_density_departure": 0.10409623883654895,
+      "recovery": {
+        "original": "replay-clean-harmonic-n24-full",
+        "identical_steps": 1919,
+        "rejected_ratio": 1093.6007603448718,
+        "rejected_sha256": "6a6d5617660eff25779f04290a6defb246adc49e57bf76f8849eac8e71528369",
+        "original_history_sha256": "18f17652385468dd7bdbd182740ea109c70ecf900e3014a918e98b3626e1b947",
+        "retries": 3,
+        "max_gap_dx": 1.0832773914871974e-06,
+        "max_gap_m": 3.6109246382906583e-09,
+        "max_moment_defect_Nm": 7.786839949130374e-12,
+        "max_location_work_bound_J": 3.687336950098242e-11,
+        "events": [
+          {
+            "step": 1920,
+            "selected": 36,
+            "gap_dx": 6.98882442022597e-07,
+            "sha256": "0c0b40aea247a7b4b83e6029c30103b3dc64a46e25445b43dfb6a4ce1dbe24e2"
+          },
+          {
+            "step": 8845,
+            "selected": 34,
+            "gap_dx": 1.3444999748951636e-07,
+            "sha256": "e95bd1031ed83cff534dc276d82d8b9efdc110714363a67dfe1c2b0c425e8068"
+          },
+          {
+            "step": 11108,
+            "selected": 33,
+            "gap_dx": 1.0832773914871974e-06,
+            "sha256": "59f28552a040671a65a1f6a6e07b1235dfb0061ac46ca1b75ef60e2d226b8871"
+          }
+        ]
+      },
+      "path": "recovered-clean-harmonic-n24-full"
+    },
+    "clean-stress-n24-full": {
+      "cells": 1090,
+      "mass_kg": 0.0017222270149673717,
+      "dry_Hz": 65.15398535070193,
+      "peak_stress_Pa": 18906.176151024756,
+      "stress_cell_id": 1379,
+      "stress_step": 1200,
+      "peak_tip_m": 0.0008528676787882674,
+      "peak_bending_Nm": 0.009160572485803736,
+      "tip_m": 0.0003301640095251093,
+      "lift_N": 0.036734270308806244,
+      "bending_Nm": 0.003031180349871791,
+      "tip_phase_deg": 98.38962688516338,
+      "lift_phase_deg": 100.15516771686936,
+      "phase_tip_minus_lift_deg": -1.7655408317059875,
+      "tip_half_windows_m": [
+        0.00033135045702663074,
+        0.00032899434946572333
+      ],
+      "tip_residual_rms_m": 4.971974714519018e-06,
+      "lift_residual_rms_N": 0.0005092121541674696,
+      "nodal_residual": 0.46775863240734983,
+      "resultant_error_N": 1.3904866443919908e-17,
+      "saved_load_samples": 40,
+      "snapshot_load_difference": 0.022752434226779826,
+      "endpoint_load_samples": 6000,
+      "peak_ratio": 0.9998864466066442,
+      "peak_energy_error_J": 2.781015841874998e-15,
+      "sha256": {
+        "fields.npz": "053889f4002cc41e9b0acbed9b4480deca614c1b0996df4d7a2a7574622e2bbe",
+        "history.csv": "d73a4f7dc1d63d8700e21bc31087c1214692b08aad4f79bcdc2909d8fc678ed8",
+        "harmonic-load.npz": "2e0159d07ad1396eafdfbd3b16e99acbaba8c74a7ca32aafa85b4de06d0c9a54",
+        "metadata.json": "3d5ebbdb55c147726fe5fc4bfc2dfb145a7d918f3082a8ba53bc4fbbf2101137",
+        "case.json": "5aa8339ea0f58a40b6fa0d6b2f1ef48fc3d806800d51951f6c1e7a7f6d396804",
+        "modes.npz": "a1bdf0bdf529719dd22902e6d350df3244acf8d6c95144560407c97b7f26c327"
+      },
+      "min_separation_ratio": 0.9974071058944994,
+      "min_separation_step": 1124,
+      "solved_space_residual": 1.4675055019576987e-11,
+      "free_dof_residual": 1.4675055019576987e-11,
+      "free_dofs": 5244,
+      "field_samples": 81,
+      "sampled_min_separation_ratio": 0.9974459572177806,
+      "sampled_min_separation_step": 1050,
+      "ramp": {
+        "peak_stress_Pa": 18906.176151024756,
+        "stress_cell_id": 1379,
+        "stress_step": 1200
+      },
+      "late": {
+        "peak_stress_Pa": 12771.27875837045,
+        "stress_cell_id": 480,
+        "stress_step": 12000
+      },
+      "design_sha256": "956637c19f4a9e12774bc5cbe6a5d6162461c812aa8541c001c362c9c601a5e3",
+      "cells_per_chord": 24,
+      "modes": 0,
+      "dt_s": 2.6666666666666667e-05,
+      "accepted_steps": 12000,
+      "stress_cell_ijk": [
+        11,
+        9,
+        5
+      ],
+      "peak_iterations": 5,
+      "mean_iterations": 3.717,
+      "peak_upper_pressure_Pa": 573.2081011796467,
+      "peak_inlet_pressure_Pa": 609.0741189537994,
+      "mean_CL": 0.08594584182134736,
+      "amplitude_CL": 0.08503303312223666,
+      "tip_per_CL_m": 0.003882773522267423,
+      "peak_lattice_mach": 0.14187866862680354,
+      "peak_density_departure": 0.10406357279945411,
+      "recovery": {
+        "original": "replay-clean-stress-n24-full",
+        "identical_steps": 2328,
+        "rejected_ratio": 3.574901415834911,
+        "rejected_sha256": "37e1a9fe4b67d199648eeedc027fe771c6d028fe3d56ae5aa273093efbcd34c4",
+        "original_history_sha256": "68f0b3a72a17a86af3f6d446487c14c262ada6d742f88b3cb94864daf9a7ee9a",
+        "retries": 3,
+        "max_gap_dx": 1.960128001576855e-06,
+        "max_gap_m": 6.533760005256185e-09,
+        "max_moment_defect_Nm": 1.1443554729310113e-12,
+        "max_location_work_bound_J": 2.706700668324052e-12,
+        "events": [
+          {
+            "step": 2329,
+            "selected": 30,
+            "gap_dx": 4.952142862446607e-09,
+            "sha256": "bef640967fe911561c4b6765628a7ef0c1c34fa9596c1b67d24df67e047b82cd"
+          },
+          {
+            "step": 7001,
+            "selected": 33,
+            "gap_dx": 9.637843773058208e-07,
+            "sha256": "269db69a5c2ac4231abbd74e5e057de8719713b56644d39648ab151398683217"
+          },
+          {
+            "step": 9066,
+            "selected": 30,
+            "gap_dx": 1.960128001576855e-06,
+            "sha256": "b15c3f63149dc90136a9ecf2b8566a2e93ba715a29a9f60d13e5ab756c57f843"
+          }
+        ]
+      },
+      "path": "recovered-clean-stress-n24-full"
+    }
+  },
+  "modal_vs_full": {},
+  "n24_vs_n16": {
+    "clean-harmonic-n24-full": {
+      "peak_stress_Pa_percent": 0.8102472520274073,
+      "tip_m_percent": -11.506131263268903,
+      "peak_tip_m_percent": -8.161656525862915,
+      "amplitude_CL_percent": -8.132043367044883,
+      "ramp_stress_percent": 0.8102472520274073,
+      "late_stress_percent": -15.199641468222435,
+      "separation_change": -8.712973429747528e-05,
+      "mean_CL_change": -0.0264386490054902,
+      "stress_cell_changed": true,
+      "tip_phase_deg_change": -3.8949232841395087,
+      "lift_phase_deg_change": -5.603104352226097,
+      "phase_tip_minus_lift_deg_change": 1.708181068086617
+    },
+    "clean-stress-n24-full": {
+      "peak_stress_Pa_percent": -2.588746055590496,
+      "tip_m_percent": -11.573634377352205,
+      "peak_tip_m_percent": -7.537470537723811,
+      "amplitude_CL_percent": -8.25093638077552,
+      "ramp_stress_percent": -2.588746055590496,
+      "late_stress_percent": -15.992739690478274,
+      "separation_change": -6.057055506170084e-05,
+      "mean_CL_change": -0.0262807260140496,
+      "stress_cell_changed": true,
+      "tip_phase_deg_change": -3.6056088670490567,
+      "lift_phase_deg_change": -5.450544042705815,
+      "phase_tip_minus_lift_deg_change": 1.844935175656758
+    }
+  }
+}

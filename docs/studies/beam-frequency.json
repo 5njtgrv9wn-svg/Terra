@@ -1,0 +1,3950 @@
+{
+  "16b": {
+    "input_sha256": {
+      "case.json": "b9a007f5178a8da883646245ef34aea678fe9dc153fcdf6f0f2951ece42a7774",
+      "coordinates.npz": "b3c9d77508ad9a776957ed96c3c88c6d88ae685c0e2cb72c8a2608e5c8529ee8",
+      "status.json": "2edd2f926d9c9237ad1df532a500142263e33b22b9a3e3917482f906a37bd0cc",
+      "metadata.json": "aec4d70b188083fb4de8394aa488a5ef050d195dfb54910014e97e0ce09ae754"
+    },
+    "source_sha256": {
+      "tools/beam_frequency.py": "2e416d7830d5bc013120cceb65d0cb39fbfa07bae0141b9d31a92b24ceee191d",
+      "tools/beam_replay.py": "9e71fcc789a65dc2651b1b34dd35a8c3e5cb19a095dde6df87fa00248a086957",
+      "terra/beam_wing.py": "26d3e253ee0999475460d79b787f76b92a50421f3ff3582d5ac9c3ce6adbb87b",
+      "terra/cantilever_flutter.py": "0faa1a1f34de42c254d42d5ed5544dda8b210cbe0f3f6b2db5d2b68eec2bb2c3",
+      "terra/response.py": "1b4a09521f372979703c71b580ea9f1be5ebb2108d5a72a457a6f3e61afbf236",
+      "terra/vortex.py": "140c818979985a466110413e6792daf6875bf1e1c9703a32b44e83607531ed5d",
+      "terra/flutter.py": "61cd2ef4efb9dc7944ce4b6cdcef70f685b48d6a4a29ba94cdb94fb133f0c161"
+    },
+    "replay_sha256": "8a3cf10e4606ad0f0b6200aa708184e4cf575232fcd3e7203c8ddb40fe63d3b8",
+    "speed_m_s": 27.7368,
+    "grid": {
+      "m": 12,
+      "n": 24,
+      "wake_chords": 20,
+      "mirror": false
+    },
+    "beam_shapes": 4,
+    "outer_time_scheme": "endpoint",
+    "wall": "diffuse",
+    "displaced_mass": true,
+    "cutoff_Hz": 182.0,
+    "earliest_s": 0.17445054945054944,
+    "peak_rotation_deg": 2.5728679991299193,
+    "native": {
+      "start_s": 0.42,
+      "end_s": 0.8485714285714285,
+      "steps": 10400,
+      "dt_s": 4.120879120879121e-05,
+      "raw": {
+        "total_J": 0.037202557414435906,
+        "bending_J": 0.06553593723211801,
+        "torsion_J": -0.028333379817682098,
+        "by_coordinate_J": [
+          0.06654619805310771,
+          -0.0010051481079213602,
+          -4.475705191229018e-06,
+          -6.37007877119695e-07,
+          -0.028391086628512727,
+          4.471384074429904e-05,
+          1.0029345095407735e-05,
+          2.9636249909205098e-06
+        ],
+        "absolute_step_work_J": 0.08789673456010358,
+        "mean_power_W": 0.08680596730035045,
+        "work_over_twice_integrated_energy_per_s": 3.5341673978090262,
+        "energy_change_J": 0.037202557414436156,
+        "peak_energy_J": 0.04657286708085784,
+        "peak_balance_error_J": 2.220446049250313e-16,
+        "relative_balance_error": 4.767681674815657e-15
+      },
+      "exterior_estimate": {
+        "total_J": 0.037337461194569065,
+        "bending_J": 0.06568347322344004,
+        "torsion_J": -0.028346012028870975,
+        "by_coordinate_J": [
+          0.06669683105490148,
+          -0.0010082356337016618,
+          -4.483019870325315e-06,
+          -6.391778894692264e-07,
+          -0.02840380403926243,
+          4.476219966900273e-05,
+          1.0059200297473426e-05,
+          2.9706104249809214e-06
+        ],
+        "absolute_step_work_J": 0.08800496600493943,
+        "mean_power_W": 0.08712074278732783,
+        "work_over_twice_integrated_energy_per_s": 3.5391395322863874,
+        "energy_change_J": 0.037337461194569134,
+        "peak_energy_J": 0.04666737308102203,
+        "peak_balance_error_J": 1.734723475976807e-16,
+        "relative_balance_error": 3.717208322321999e-15
+      },
+      "damping_J": 0.0,
+      "peak_velocity_defect_per_s": 1.6686652060116103e-13,
+      "peak_momentum_defect_Nm": 1.432187701766452e-13
+    },
+    "dry_projection": {
+      "dry_Hz": [
+        3.5105755939037175,
+        12.0717490798012,
+        21.04345067825526,
+        36.621221083728244,
+        49.71848686605798,
+        64.84288417649341,
+        87.43924193905282,
+        145.73423922670733
+      ],
+      "motion_peak_bin_Hz": [
+        9.332435983722062,
+        9.332435983722062,
+        9.332435983722062,
+        9.332435983722062,
+        9.332435983722062,
+        55.99461590233237,
+        9.332435983722062,
+        9.332435983722062
+      ],
+      "mean_energy_J": [
+        0.004283707552155968,
+        0.007645325503078739,
+        0.0003608024934096003,
+        8.112510502139096e-06,
+        9.685879983110743e-06,
+        3.793652093870853e-07,
+        1.200472423319078e-07,
+        4.805700041920913e-08
+      ],
+      "mean_energy_fraction": [
+        0.3480374077984597,
+        0.621158012649062,
+        0.029314037665876144,
+        0.0006591152854216765,
+        0.0007869464758097737,
+        3.082219840557262e-05,
+        9.753450842722113e-06,
+        3.904476122337789e-06
+      ],
+      "exterior_work_J": [
+        0.013542629568323115,
+        0.02284682655899188,
+        0.0009156084756473724,
+        1.9251718926328746e-05,
+        1.2744650717801388e-05,
+        2.9162655286036324e-07,
+        6.068965246809091e-09,
+        1.0252644433608781e-07
+      ],
+      "damping_J": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "balance_gap_J": [
+        1.5612511283791264e-16,
+        5.551115123125783e-17,
+        3.2526065174565133e-18,
+        7.657177843178875e-19,
+        1.0130514049161432e-18,
+        2.259460386800846e-19,
+        -7.957146620515105e-20,
+        -2.467645203368192e-19
+      ],
+      "first_two_fit": {
+        "frequency_Hz": 9.346040899050289,
+        "growth_per_s": 4.5060667436376285,
+        "cycles": 4.005446099592981,
+        "residual_K": 0.02413325926424264,
+        "descriptive": true,
+        "at_bound": false,
+        "converged": true,
+        "seed_Hz": 9.332435983719515,
+        "center_s": 0.6342857142857143,
+        "q_real": [
+          -0.0011050687773227034,
+          0.00012698439566122862
+        ],
+        "q_imag": [
+          0.0010753281153789867,
+          -0.0013790871983773096
+        ]
+      }
+    },
+    "work_spectrum": {
+      "rectangular": {
+        "resolution_Hz": 2.3333333333333335,
+        "nyquist_Hz": 12133.333333333334,
+        "total_J": 0.03733746119456901,
+        "parseval_error_J": -2.7755575615628914e-17,
+        "absolute_step_work_J": 0.08800496600493943,
+        "force_peaks": [
+          {
+            "bin_Hz": 9.333333333333334,
+            "force_rms_fraction": 0.9002494917810303,
+            "work_J": 0.02999758480062228
+          },
+          {
+            "bin_Hz": 56.0,
+            "force_rms_fraction": 0.04696517242211263,
+            "work_J": -8.010935167844379e-05
+          },
+          {
+            "bin_Hz": 30.333333333333336,
+            "force_rms_fraction": 0.03631389141802221,
+            "work_J": -3.051579930858471e-05
+          },
+          {
+            "bin_Hz": 49.0,
+            "force_rms_fraction": 0.019862235070118542,
+            "work_J": -1.9168837590758274e-05
+          }
+        ],
+        "above": [
+          {
+            "cut_Hz": 22.0,
+            "total_J": -0.0003763634324006781,
+            "bending_J": 0.0002197705727672217,
+            "torsion_J": -0.0005961340051678998,
+            "fraction_of_net": -0.010080048839941546,
+            "fraction_of_absolute_step_work": -0.004276615848923276,
+            "force_rms_fraction": 0.13022651966236382
+          },
+          {
+            "cut_Hz": 50.0,
+            "total_J": -0.00032823153874128445,
+            "bending_J": 2.022319506396262e-05,
+            "torsion_J": -0.0003484547338052471,
+            "fraction_of_net": -0.008790944221698387,
+            "fraction_of_absolute_step_work": -0.003729693375744977,
+            "force_rms_fraction": 0.09265235782251752
+          },
+          {
+            "cut_Hz": 100.0,
+            "total_J": -0.00013644455778102622,
+            "bending_J": 2.6389778875454598e-05,
+            "torsion_J": -0.00016283433665648082,
+            "fraction_of_net": -0.003654360886242392,
+            "fraction_of_absolute_step_work": -0.0015504188453793397,
+            "force_rms_fraction": 0.05441218460216063
+          },
+          {
+            "cut_Hz": 182.0,
+            "total_J": -7.252710982437631e-05,
+            "bending_J": 1.3687947186473988e-05,
+            "torsion_J": -8.62150570108503e-05,
+            "fraction_of_net": -0.0019424756666349297,
+            "fraction_of_absolute_step_work": -0.0008241251956202744,
+            "force_rms_fraction": 0.04014629476096212
+          },
+          {
+            "cut_Hz": 545.9999999999999,
+            "total_J": -2.487955133282576e-05,
+            "bending_J": 4.581698017055575e-06,
+            "torsion_J": -2.9461249349881334e-05,
+            "fraction_of_net": -0.000666342877550674,
+            "fraction_of_absolute_step_work": -0.00028270622059474866,
+            "force_rms_fraction": 0.022668035416855248
+          }
+        ]
+      },
+      "hann_squared": {
+        "resolution_Hz": 2.3333333333333335,
+        "nyquist_Hz": 12133.333333333334,
+        "total_J": 0.011654829583088987,
+        "parseval_error_J": -3.469446951953614e-18,
+        "absolute_step_work_J": 0.023732215042277228,
+        "force_peaks": [
+          {
+            "bin_Hz": 9.333333333333334,
+            "force_rms_fraction": 0.8040893756435413,
+            "work_J": 0.007595491912940185
+          },
+          {
+            "bin_Hz": 56.0,
+            "force_rms_fraction": 0.04041304601163942,
+            "work_J": 1.4719874391063013e-07
+          },
+          {
+            "bin_Hz": 28.0,
+            "force_rms_fraction": 0.017264814152764246,
+            "work_J": -4.2673249689499885e-08
+          },
+          {
+            "bin_Hz": 284.6666666666667,
+            "force_rms_fraction": 0.007513456227347131,
+            "work_J": -2.2361520375912128e-10
+          }
+        ],
+        "above": [
+          {
+            "cut_Hz": 22.0,
+            "total_J": 5.656971669616903e-07,
+            "bending_J": -1.4662078426201339e-05,
+            "torsion_J": 1.5227775593163031e-05,
+            "fraction_of_net": 4.853757516819549e-05,
+            "fraction_of_absolute_step_work": 2.3836677948263222e-05,
+            "force_rms_fraction": 0.05888475259991616
+          },
+          {
+            "cut_Hz": 50.0,
+            "total_J": 3.3718746735667487e-07,
+            "bending_J": -1.5019955719977314e-05,
+            "torsion_J": 1.5357143187333988e-05,
+            "fraction_of_net": 2.893113665479327e-05,
+            "fraction_of_absolute_step_work": 1.4208006574860363e-05,
+            "force_rms_fraction": 0.054259857740758415
+          },
+          {
+            "cut_Hz": 100.0,
+            "total_J": -2.427796493522491e-10,
+            "bending_J": -3.7795609453702763e-08,
+            "torsion_J": 3.755282980435051e-08,
+            "fraction_of_net": -2.083081932871153e-08,
+            "fraction_of_absolute_step_work": -1.0229961633153697e-08,
+            "force_rms_fraction": 0.010079462280481722
+          },
+          {
+            "cut_Hz": 182.0,
+            "total_J": -2.4854120048133683e-10,
+            "bending_J": -3.7685913781276396e-08,
+            "torsion_J": 3.743737258079506e-08,
+            "fraction_of_net": -2.1325168138191137e-08,
+            "fraction_of_absolute_step_work": -1.0472735058172135e-08,
+            "force_rms_fraction": 0.010070849464437218
+          },
+          {
+            "cut_Hz": 545.9999999999999,
+            "total_J": 3.039945177849167e-15,
+            "bending_J": -3.812434859513388e-13,
+            "torsion_J": 3.84283431129188e-13,
+            "fraction_of_net": 2.608313709073952e-13,
+            "fraction_of_absolute_step_work": 1.280936133619944e-13,
+            "force_rms_fraction": 3.416752475129831e-05
+          }
+        ]
+      }
+    },
+    "channels": {
+      "tip_down_m": {
+        "envelope": {
+          "frequency_Hz": 9.470869308570817,
+          "growth_per_s": 4.022567866706705,
+          "damping_ratio": -0.06744405546742255,
+          "cycles": 4.058943989387493,
+          "relative_fit_error": 0.031710166281812856,
+          "at_bound": false,
+          "descriptive": true
+        },
+        "extrema": {
+          "cutoff_Hz": 30.0,
+          "periods": 6,
+          "median_Hz": 9.475471091881746,
+          "range_Hz": [
+            9.391124871001034,
+            9.505157331244279
+          ]
+        }
+      },
+      "pitch_rad": {
+        "envelope": {
+          "frequency_Hz": 9.341760106552735,
+          "growth_per_s": 4.520826620637978,
+          "damping_ratio": -0.07679357916282753,
+          "cycles": 4.0036114742368865,
+          "relative_fit_error": 0.01524806487266373,
+          "at_bound": false,
+          "descriptive": true
+        },
+        "extrema": {
+          "cutoff_Hz": 30.0,
+          "periods": 6,
+          "median_Hz": 9.367603186571815,
+          "range_Hz": [
+            9.311844461499104,
+            9.412981639513838
+          ]
+        }
+      }
+    },
+    "pencil": {
+      "block_length": 21,
+      "pole_sample_Hz": 1155.5555555555554,
+      "fits": [
+        {
+          "rank": 4,
+          "relative_fit_error": {
+            "tip_down_m": 0.04074794176051405,
+            "pitch_rad": 0.07192761819907328
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 9.426426457553669,
+              "growth_per_s": 4.029981724718913,
+              "cycles": 4.039897053237286,
+              "damping_ratio": -0.06788489014394328,
+              "relative_norm": {
+                "tip_down_m": 0.9991743557171442,
+                "pitch_rad": 1.022888293796982
+              }
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "relative_fit_error": {
+            "tip_down_m": 0.02591248483892356,
+            "pitch_rad": 0.006663895927230125
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 9.148216396937762,
+              "growth_per_s": 9.177345720280867,
+              "cycles": 3.9206641701161837,
+              "damping_ratio": -0.1576647786263589,
+              "relative_norm": {
+                "tip_down_m": 0.13534977526778916,
+                "pitch_rad": 0.15394458493475485
+              }
+            },
+            {
+              "frequency_Hz": 9.420503911885037,
+              "growth_per_s": 4.365648209410871,
+              "cycles": 4.0373588193793015,
+              "damping_ratio": -0.0735557588090164,
+              "relative_norm": {
+                "tip_down_m": 1.1117960102842883,
+                "pitch_rad": 0.9550696759314806
+              }
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "relative_fit_error": {
+            "tip_down_m": 0.02660259500941947,
+            "pitch_rad": 0.006425286485375564
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 9.167010279179376,
+              "growth_per_s": 8.485346728657037,
+              "cycles": 3.928718691076875,
+              "damping_ratio": -0.14574700099244048,
+              "relative_norm": {
+                "tip_down_m": 0.11269055423266519,
+                "pitch_rad": 0.2023562726521478
+              }
+            },
+            {
+              "frequency_Hz": 9.436516005803748,
+              "growth_per_s": 4.287367660349209,
+              "cycles": 4.044221145344463,
+              "damping_ratio": -0.07212182814704025,
+              "relative_norm": {
+                "tip_down_m": 1.0994039605636592,
+                "pitch_rad": 0.9165429813888524
+              }
+            },
+            {
+              "frequency_Hz": 18.937665349959627,
+              "growth_per_s": -6.988861052031367,
+              "cycles": 8.11614229283984,
+              "damping_ratio": 0.058634370088317705,
+              "relative_norm": {
+                "tip_down_m": 0.006603347457288677,
+                "pitch_rad": 0.0011456677203681718
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "fit": {
+      "frequency_Hz": 9.347036838499852,
+      "growth_per_s": 4.502995309711913,
+      "cycles": 4.00587293078565,
+      "residual_K": 0.031128197189294778,
+      "descriptive": true,
+      "at_bound": false,
+      "converged": true,
+      "seed_Hz": 9.332435983719515,
+      "center_s": 0.6342857142857143,
+      "q_real": [
+        -0.004301265100443645,
+        0.0003146321959547747,
+        5.088194863142813e-07,
+        1.2434782550575024e-06,
+        -0.0027507036476617022,
+        0.0001673686221855029,
+        -1.542859388571417e-05,
+        3.828563862856494e-06
+      ],
+      "q_imag": [
+        0.0005158280446542395,
+        -0.0002889894505794684,
+        -6.533531812121791e-06,
+        -1.0306884168894823e-06,
+        0.019230131629280358,
+        -4.686889587598075e-05,
+        -3.8266149307493e-06,
+        1.2403222536192484e-06
+      ],
+      "velocity_residual_M": 0.0550343348873696,
+      "velocity_amplitude_mismatch_M": 0.012305129823054014,
+      "force_residual_dual": 0.09132879448000263,
+      "force_real_Nm": [
+        0.646161359105335,
+        0.26042098856064483,
+        -0.0011249740080777587,
+        0.036755541325439026,
+        0.05704676478273052,
+        -0.008163468614311943,
+        -0.0024929160407526677,
+        -0.0005031725399150418
+      ],
+      "force_imag_Nm": [
+        -0.8719487475602313,
+        -0.42496059419516563,
+        -0.0894813784826482,
+        -0.06076820951863872,
+        0.062316802706220475,
+        0.01044776427699422,
+        -0.009108173146446621,
+        0.004228793179692498
+      ],
+      "tip_amplitude_m": 0.001428084593353859,
+      "pitch_amplitude_rad": 0.019494494822524182,
+      "tip_chord_pitch_over_plunge": 4.1607633396217505,
+      "tip_pitch_minus_down_deg": -71.51126380498579,
+      "bending_elastic_fraction": 0.05105035239089919,
+      "phase_mean_dry_energy_J": 0.007002782384621304,
+      "required": {
+        "phase_mean_J": 0.04722216372880802,
+        "boundary_J": -0.006191682099266025,
+        "window_J": 0.04103048162954198,
+        "bending_J": 0.0665037590152385,
+        "torsion_J": -0.02547327738569652,
+        "growth_power_W": -0.004340424216000657,
+        "quadrature_power_W": 0.06740748287137634,
+        "total_power_W": 0.06306705865537568,
+        "power_over_twice_energy_per_s": 4.503000035662697,
+        "cycle_J": null,
+        "mismatch_vs_required": 0.0
+      },
+      "exterior_fit": {
+        "phase_mean_J": 0.04264606741587196,
+        "boundary_J": -0.006590671597862783,
+        "window_J": 0.036055395818009164,
+        "bending_J": 0.06450339923635358,
+        "torsion_J": -0.02844800341834443,
+        "growth_power_W": -0.004466940601434734,
+        "quadrature_power_W": 0.06142244302088294,
+        "total_power_W": 0.05695550241944821,
+        "power_over_twice_energy_per_s": 4.066633752929925,
+        "cycle_J": null,
+        "mismatch_vs_required": 0.03061369974075596
+      },
+      "vortex_exponential": {
+        "phase_mean_J": -2.3332132006725903e-05,
+        "boundary_J": -0.012004487925316202,
+        "window_J": -0.012027820057322905,
+        "bending_J": 0.06682196123495168,
+        "torsion_J": -0.07884978129227459,
+        "growth_power_W": 0.0016534404456402957,
+        "quadrature_power_W": -0.0016846030479145927,
+        "total_power_W": -3.1162602274297e-05,
+        "power_over_twice_energy_per_s": -0.002225015755361232,
+        "cycle_J": null,
+        "mismatch_vs_required": 0.15513521867202965
+      },
+      "vortex_periodic": {
+        "phase_mean_J": -0.0023777547542581726,
+        "boundary_J": -0.00011189929816849854,
+        "window_J": -0.002489654052426668,
+        "bending_J": 0.04160675642643806,
+        "torsion_J": -0.04409641047886472,
+        "growth_power_W": 0.0,
+        "quadrature_power_W": -0.005548099842622732,
+        "total_power_W": -0.005548099842622732,
+        "power_over_twice_energy_per_s": -0.3973838661216045,
+        "cycle_J": -0.0005935677732402274
+      }
+    },
+    "common": {
+      "sha256": "7cb45fbe79192fc8c27b7ea3854ef127f69f7c55846991cd6556c8475e7a5939",
+      "exterior_estimate": {
+        "rectangular": {
+          "resolution_Hz": 2.3333333333333335,
+          "nyquist_Hz": 546.0,
+          "total_J": 0.037314512830405086,
+          "parseval_error_J": 6.938893903907228e-18,
+          "absolute_step_work_J": 0.08797377329028667,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.333333333333334,
+              "force_rms_fraction": 0.9003070498461265,
+              "work_J": 0.029981911850587493
+            },
+            {
+              "bin_Hz": 56.0,
+              "force_rms_fraction": 0.046476317355871266,
+              "work_J": -7.982309801504282e-05
+            },
+            {
+              "bin_Hz": 30.333333333333336,
+              "force_rms_fraction": 0.03629774585098089,
+              "work_J": -3.0717679584164636e-05
+            },
+            {
+              "bin_Hz": 49.0,
+              "force_rms_fraction": 0.01986169558310221,
+              "work_J": -1.9295222704800152e-05
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -0.00037975297863452673,
+              "bending_J": 0.0002191844405675415,
+              "torsion_J": -0.0005989374192020681,
+              "fraction_of_net": -0.010177085263326596,
+              "fraction_of_absolute_step_work": -0.004316661255184059,
+              "force_rms_fraction": 0.12964777398079244
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -0.00032936693193473076,
+              "bending_J": 2.032143599349729e-05,
+              "torsion_J": -0.00034968836792822805,
+              "fraction_of_net": -0.008826778294860971,
+              "fraction_of_absolute_step_work": -0.003743921848707343,
+              "force_rms_fraction": 0.09178665512181293
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -0.00013595102195289416,
+              "bending_J": 2.57250075841622e-05,
+              "torsion_J": -0.00016167602953705637,
+              "fraction_of_net": -0.003643381934819657,
+              "fraction_of_absolute_step_work": -0.0015453585411676861,
+              "force_rms_fraction": 0.053167454535000394
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -6.891940452903564e-05,
+              "bending_J": 1.2508669146934405e-05,
+              "torsion_J": -8.142807367597005e-05,
+              "fraction_of_net": -0.0018469865824665911,
+              "fraction_of_absolute_step_work": -0.0007834085313315206,
+              "force_rms_fraction": 0.037581851131002396
+            }
+          ]
+        },
+        "hann_squared": {
+          "resolution_Hz": 2.3333333333333335,
+          "nyquist_Hz": 546.0,
+          "total_J": 0.011619215527617518,
+          "parseval_error_J": 6.938893903907228e-18,
+          "absolute_step_work_J": 0.023663650833989205,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.333333333333334,
+              "force_rms_fraction": 0.8033795392201122,
+              "work_J": 0.007556081133030041
+            },
+            {
+              "bin_Hz": 56.0,
+              "force_rms_fraction": 0.039876701097439654,
+              "work_J": 1.2041830284744233e-07
+            },
+            {
+              "bin_Hz": 28.0,
+              "force_rms_fraction": 0.01721689209376644,
+              "work_J": -5.661666977270382e-08
+            },
+            {
+              "bin_Hz": 44.333333333333336,
+              "force_rms_fraction": 0.0009579763359633621,
+              "work_J": -3.982459721445775e-09
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": 5.679017945383221e-07,
+              "bending_J": -1.4340543451725124e-05,
+              "torsion_J": 1.4908445246263446e-05,
+              "fraction_of_net": 4.887608747668775e-05,
+              "fraction_of_absolute_step_work": 2.3998908643573218e-05,
+              "force_rms_fraction": 0.05736189640492855
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": 3.2906170362598153e-07,
+              "bending_J": -1.4688190845823195e-05,
+              "torsion_J": 1.5017252549449175e-05,
+              "fraction_of_net": 2.8320475065105774e-05,
+              "fraction_of_absolute_step_work": 1.3905787654427983e-05,
+              "force_rms_fraction": 0.052642129534020615
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": 3.220752459157034e-12,
+              "bending_J": -6.234095857530112e-11,
+              "torsion_J": 6.556171103445814e-11,
+              "fraction_of_net": 2.771919026290272e-10,
+              "fraction_of_absolute_step_work": 1.3610547593657513e-10,
+              "force_rms_fraction": 0.0002828163793089551
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -2.312604683208316e-13,
+              "bending_J": -9.649332640919539e-14,
+              "torsion_J": -1.3476714191163618e-13,
+              "fraction_of_net": -1.990327727127125e-11,
+              "fraction_of_absolute_step_work": -9.772814429321336e-12,
+              "force_rms_fraction": 1.184982299878163e-05
+            }
+          ]
+        }
+      },
+      "uvlm": {
+        "rectangular": {
+          "resolution_Hz": 2.3333333333333335,
+          "nyquist_Hz": 546.0,
+          "total_J": -0.010132237928912657,
+          "parseval_error_J": 1.5612511283791264e-17,
+          "absolute_step_work_J": 0.13525903318548768,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.333333333333334,
+              "force_rms_fraction": 0.8805951072346849,
+              "work_J": -0.00888761918488145
+            },
+            {
+              "bin_Hz": 56.0,
+              "force_rms_fraction": 0.017056597121288174,
+              "work_J": -7.326678601943484e-05
+            },
+            {
+              "bin_Hz": 60.66666666666667,
+              "force_rms_fraction": 0.012264211056180802,
+              "work_J": -2.280387833045525e-05
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -0.0021063030965459578,
+              "bending_J": 0.00025636765810790153,
+              "torsion_J": -0.002362670754653859,
+              "fraction_of_net": 0.20788133000070527,
+              "fraction_of_absolute_step_work": -0.015572365460112937,
+              "force_rms_fraction": 0.11753778556696794
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -0.0008595177692536959,
+              "bending_J": 4.96849131021175e-05,
+              "torsion_J": -0.0009092026823558134,
+              "fraction_of_net": 0.0848300025408043,
+              "fraction_of_absolute_step_work": -0.006354605300741688,
+              "force_rms_fraction": 0.0700435357144863
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -0.00040318979890963835,
+              "bending_J": 2.4235583227080337e-05,
+              "torsion_J": -0.00042742538213671875,
+              "fraction_of_net": 0.039792768560943784,
+              "fraction_of_absolute_step_work": -0.0029808715130820386,
+              "force_rms_fraction": 0.04810924369537691
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -0.00020319787678466602,
+              "bending_J": 1.1620504061040536e-05,
+              "torsion_J": -0.00021481838084570656,
+              "fraction_of_net": 0.020054589934651475,
+              "fraction_of_absolute_step_work": -0.0015022869230923031,
+              "force_rms_fraction": 0.034038198551928654
+            }
+          ]
+        },
+        "hann_squared": {
+          "resolution_Hz": 2.3333333333333335,
+          "nyquist_Hz": 546.0,
+          "total_J": -0.0004898894436726579,
+          "parseval_error_J": -3.0357660829594124e-18,
+          "absolute_step_work_J": 0.03311779172511589,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.333333333333334,
+              "force_rms_fraction": 0.8048120155486518,
+              "work_J": -0.0002646731764498096
+            },
+            {
+              "bin_Hz": 56.0,
+              "force_rms_fraction": 0.0045386953985846685,
+              "work_J": -4.011494970714488e-06
+            },
+            {
+              "bin_Hz": 25.666666666666668,
+              "force_rms_fraction": 0.0018369548868306998,
+              "work_J": -2.8200606636670957e-07
+            },
+            {
+              "bin_Hz": 49.0,
+              "force_rms_fraction": 0.0009130897701403998,
+              "work_J": -2.449424474362156e-06
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -1.2510691825498723e-05,
+              "bending_J": 4.0143858778756074e-07,
+              "torsion_J": -1.2912130413286284e-05,
+              "fraction_of_net": 0.025537786100690896,
+              "fraction_of_absolute_step_work": -0.0003777634671218388,
+              "force_rms_fraction": 0.006990506575520297
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -7.2955804611501385e-06,
+              "bending_J": -5.053876819353004e-08,
+              "torsion_J": -7.2450416929566095e-06,
+              "fraction_of_net": 0.014892299794124693,
+              "fraction_of_absolute_step_work": -0.0002202918757900549,
+              "force_rms_fraction": 0.006015456726162892
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -1.7536879414968686e-11,
+              "bending_J": -1.6651350616477383e-12,
+              "torsion_J": -1.587174435332095e-11,
+              "fraction_of_net": 3.579762667163505e-08,
+              "fraction_of_absolute_step_work": -5.295304578435722e-10,
+              "force_rms_fraction": 2.357886068273555e-05
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -4.2381057530115394e-13,
+              "bending_J": -5.165429743377903e-15,
+              "torsion_J": -4.18645145557776e-13,
+              "fraction_of_net": 8.651147330791333e-10,
+              "fraction_of_absolute_step_work": -1.279706626633998e-11,
+              "force_rms_fraction": 2.832019711527557e-06
+            }
+          ]
+        }
+      },
+      "difference": {
+        "rectangular": {
+          "resolution_Hz": 2.3333333333333335,
+          "nyquist_Hz": 546.0,
+          "total_J": -0.047446750759317764,
+          "parseval_error_J": -2.0816681711721685e-17,
+          "absolute_step_work_J": 0.06263958664073731,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.333333333333334,
+              "force_rms_fraction": 0.7618254950028907,
+              "work_J": -0.038869531035468946
+            },
+            {
+              "bin_Hz": 56.0,
+              "force_rms_fraction": 0.22747467417582576,
+              "work_J": 6.556311995607953e-06
+            },
+            {
+              "bin_Hz": 28.0,
+              "force_rms_fraction": 0.13598468448516637,
+              "work_J": -0.0002966079331207521
+            },
+            {
+              "bin_Hz": 105.0,
+              "force_rms_fraction": 0.006885570979361756,
+              "work_J": -5.976783870039291e-06
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -0.0017265501179114337,
+              "bending_J": 3.718321754035992e-05,
+              "torsion_J": -0.0017637333354517937,
+              "fraction_of_net": 0.03638921718095455,
+              "fraction_of_absolute_step_work": -0.027563242519684533,
+              "force_rms_fraction": 0.34334841031180957
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -0.0005301508373189649,
+              "bending_J": 2.9363477108620257e-05,
+              "torsion_J": -0.0005595143144275851,
+              "fraction_of_net": 0.011173596270232523,
+              "fraction_of_absolute_step_work": -0.00846351110775345,
+              "force_rms_fraction": 0.27431999612152397
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -0.0002672387769567442,
+              "bending_J": -1.489424357081858e-06,
+              "torsion_J": -0.0002657493525996624,
+              "fraction_of_net": 0.005632393634547525,
+              "fraction_of_absolute_step_work": -0.004266292153067099,
+              "force_rms_fraction": 0.04242195783505464
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -0.00013427847225563045,
+              "bending_J": -8.881650858938765e-07,
+              "torsion_J": -0.00013339030716973658,
+              "fraction_of_net": 0.002830087837558833,
+              "fraction_of_absolute_step_work": -0.0021436679176344243,
+              "force_rms_fraction": 0.029460759815741356
+            }
+          ]
+        },
+        "hann_squared": {
+          "resolution_Hz": 2.3333333333333335,
+          "nyquist_Hz": 546.0,
+          "total_J": -0.012109104971290169,
+          "parseval_error_J": 0.0,
+          "absolute_step_work_J": 0.015877567140387606,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.333333333333334,
+              "force_rms_fraction": 0.7271215560016768,
+              "work_J": -0.007820754309479847
+            },
+            {
+              "bin_Hz": 56.0,
+              "force_rms_fraction": 0.24771914131987968,
+              "work_J": -4.131913273561936e-06
+            },
+            {
+              "bin_Hz": 28.0,
+              "force_rms_fraction": 0.10282844920051976,
+              "work_J": -3.808666094847309e-07
+            },
+            {
+              "bin_Hz": 44.333333333333336,
+              "force_rms_fraction": 0.005341743781153877,
+              "work_J": -2.4742485693675657e-08
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -1.3078593620037048e-05,
+              "bending_J": 1.4741982039512669e-05,
+              "torsion_J": -2.7820575659549717e-05,
+              "fraction_of_net": 0.001080062783421687,
+              "fraction_of_absolute_step_work": -0.0008237152143270843,
+              "force_rms_fraction": 0.3541633843844517
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -7.624642164776126e-06,
+              "bending_J": 1.4637652077629646e-05,
+              "torsion_J": -2.226229424240577e-05,
+              "fraction_of_net": 0.0006296619100134662,
+              "fraction_of_absolute_step_work": -0.0004802147644761899,
+              "force_rms_fraction": 0.32693362785525076
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -2.075763187415679e-11,
+              "bending_J": 6.067582351363653e-11,
+              "torsion_J": -8.143345538779332e-11,
+              "fraction_of_net": 1.7142168577588242e-09,
+              "fraction_of_absolute_step_work": -1.3073559501037041e-09,
+              "force_rms_fraction": 0.0017521443805335267
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -1.9255010697953004e-13,
+              "bending_J": 9.132789666539671e-14,
+              "torsion_J": -2.8387800364492674e-13,
+              "fraction_of_net": 1.590126664489677e-11,
+              "fraction_of_absolute_step_work": -1.2127179515414695e-11,
+              "force_rms_fraction": 7.061406166052585e-05
+            }
+          ]
+        }
+      }
+    }
+  },
+  "16small": {
+    "input_sha256": {
+      "case.json": "b99b65896a65d5e6847242b0083ba09a35d93d1e417d215bccbb3012117eb4d5",
+      "coordinates.npz": "6a3dd0ad6a6e0f03c71811cad88712f7a35f804eb19a3cecd80694b394bd554b",
+      "status.json": "b1be1c79918ebb2a148b8e2d309b60639a673d800780db3b5856d1b01d1a1fff",
+      "metadata.json": "6942e6c20f2f98b0ce0ebcb8329fe35b236c090fa88a8a31882459f0792cec18"
+    },
+    "source_sha256": {
+      "tools/beam_frequency.py": "2e416d7830d5bc013120cceb65d0cb39fbfa07bae0141b9d31a92b24ceee191d",
+      "tools/beam_replay.py": "9e71fcc789a65dc2651b1b34dd35a8c3e5cb19a095dde6df87fa00248a086957",
+      "terra/beam_wing.py": "26d3e253ee0999475460d79b787f76b92a50421f3ff3582d5ac9c3ce6adbb87b",
+      "terra/cantilever_flutter.py": "0faa1a1f34de42c254d42d5ed5544dda8b210cbe0f3f6b2db5d2b68eec2bb2c3",
+      "terra/response.py": "1b4a09521f372979703c71b580ea9f1be5ebb2108d5a72a457a6f3e61afbf236",
+      "terra/vortex.py": "140c818979985a466110413e6792daf6875bf1e1c9703a32b44e83607531ed5d",
+      "terra/flutter.py": "61cd2ef4efb9dc7944ce4b6cdcef70f685b48d6a4a29ba94cdb94fb133f0c161"
+    },
+    "replay_sha256": "a355e4375194875329d4d29d7a54f130d3b7f52abe945a51a06114488d7d9366",
+    "speed_m_s": 27.7368,
+    "grid": {
+      "m": 12,
+      "n": 24,
+      "wake_chords": 20,
+      "mirror": false
+    },
+    "beam_shapes": 4,
+    "outer_time_scheme": "endpoint",
+    "wall": "diffuse",
+    "displaced_mass": true,
+    "cutoff_Hz": 182.0,
+    "earliest_s": 0.17445054945054944,
+    "peak_rotation_deg": 0.45260719602947824,
+    "native": {
+      "start_s": 0.4190934065934066,
+      "end_s": 1.4740384615384616,
+      "steps": 25600,
+      "dt_s": 4.120879120879121e-05,
+      "raw": {
+        "total_J": 0.0015832043611722683,
+        "bending_J": 0.0023378644968043106,
+        "torsion_J": -0.0007546601356320425,
+        "by_coordinate_J": [
+          0.0024397365139512657,
+          -9.370920373245096e-05,
+          -8.259266839202713e-06,
+          9.64534246985648e-08,
+          -0.0008055974680972669,
+          3.8817034390284075e-05,
+          8.981570993173066e-06,
+          3.138727081767407e-06
+        ],
+        "absolute_step_work_J": 0.003919579092055245,
+        "mean_power_W": 0.001500745800694546,
+        "work_over_twice_integrated_energy_per_s": 4.573050525290205,
+        "energy_change_J": 0.001583204361172265,
+        "peak_energy_J": 0.0017773093391258217,
+        "peak_balance_error_J": 8.456776945386935e-18,
+        "relative_balance_error": 4.7581907995523395e-15
+      },
+      "exterior_estimate": {
+        "total_J": 0.0015886735882456762,
+        "bending_J": 0.0023436425891123686,
+        "torsion_J": -0.0007549690008666923,
+        "by_coordinate_J": [
+          0.002445751439455569,
+          -9.392755272773597e-05,
+          -8.278006553540386e-06,
+          9.67089380758859e-08,
+          -0.0008060253012915626,
+          3.890779201054573e-05,
+          9.00245123899508e-06,
+          3.1460571753294937e-06
+        ],
+        "absolute_step_work_J": 0.003932925605251284,
+        "mean_power_W": 0.001505930172191214,
+        "work_over_twice_integrated_energy_per_s": 4.578425773593077,
+        "energy_change_J": 0.0015886735882456719,
+        "peak_energy_J": 0.001782528622270311,
+        "peak_balance_error_J": 8.673617379884035e-18,
+        "relative_balance_error": 4.865906371162172e-15
+      },
+      "damping_J": 0.0,
+      "peak_velocity_defect_per_s": 2.0594637106796654e-14,
+      "peak_momentum_defect_Nm": 2.4966140266258208e-14
+    },
+    "dry_projection": {
+      "dry_Hz": [
+        3.5105755939037175,
+        12.0717490798012,
+        21.04345067825526,
+        36.621221083728244,
+        49.71848686605798,
+        64.84288417649341,
+        87.43924193905282,
+        145.73423922670733
+      ],
+      "motion_peak_bin_Hz": [
+        9.478796401184834,
+        9.478796401184834,
+        9.478796401184834,
+        9.478796401184834,
+        56.872778407109,
+        56.872778407109,
+        56.872778407109,
+        9.478796401184834
+      ],
+      "mean_energy_J": [
+        6.689176038030773e-05,
+        9.177263050939865e-05,
+        4.673779739479705e-06,
+        1.7454576948704875e-07,
+        6.44042710680843e-07,
+        2.976917222049593e-07,
+        4.219313311446475e-09,
+        7.146590669780787e-10
+      ],
+      "mean_energy_fraction": [
+        0.40673726500955665,
+        0.5580261085057975,
+        0.028419051579522923,
+        0.0010613305509754643,
+        0.0039161201499607196,
+        0.0018101230438132597,
+        2.5655655446337648e-05,
+        4.345504927128785e-06
+      ],
+      "exterior_work_J": [
+        0.0009396282035790766,
+        0.0006295814528634547,
+        1.8780015150995804e-05,
+        6.765384252013477e-08,
+        4.5333938696389766e-07,
+        1.6192461659842293e-07,
+        6.440905504023377e-10,
+        3.547155134432258e-10
+      ],
+      "damping_J": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "balance_gap_J": [
+        -3.2526065174565133e-19,
+        -5.421010862427522e-19,
+        8.809142651444724e-20,
+        2.0328790734103208e-20,
+        7.438008068076825e-20,
+        -2.71844636509427e-20,
+        -6.255449984855703e-21,
+        -7.326286986593882e-21
+      ],
+      "first_two_fit": {
+        "frequency_Hz": 9.444021746268357,
+        "growth_per_s": 4.521915844307443,
+        "cycles": 9.962924040019365,
+        "residual_K": 0.0117264425229415,
+        "descriptive": true,
+        "at_bound": false,
+        "converged": true,
+        "seed_Hz": 9.478796401182246,
+        "center_s": 0.9465659340659339,
+        "q_real": [
+          -3.771526874812184e-05,
+          -5.9289657846472245e-06
+        ],
+        "q_imag": [
+          6.118963900488147e-05,
+          -5.608639482635293e-05
+        ]
+      }
+    },
+    "work_spectrum": {
+      "rectangular": {
+        "resolution_Hz": 0.9479166666666666,
+        "nyquist_Hz": 12133.333333333334,
+        "total_J": 0.0015886735882456738,
+        "parseval_error_J": 2.168404344971009e-19,
+        "absolute_step_work_J": 0.003932925605251284,
+        "force_peaks": [
+          {
+            "bin_Hz": 9.479166666666666,
+            "force_rms_fraction": 0.6127674932060627,
+            "work_J": 0.0006658199302428629
+          },
+          {
+            "bin_Hz": 56.875,
+            "force_rms_fraction": 0.2712925033095211,
+            "work_J": -2.9118003857497243e-05
+          },
+          {
+            "bin_Hz": 54.979166666666664,
+            "force_rms_fraction": 0.04643206281159931,
+            "work_J": 7.747344816338116e-06
+          },
+          {
+            "bin_Hz": 284.375,
+            "force_rms_fraction": 0.0394898007742016,
+            "work_J": 3.774176336307331e-07
+          }
+        ],
+        "above": [
+          {
+            "cut_Hz": 22.0,
+            "total_J": -7.925609367812636e-05,
+            "bending_J": -9.586191083066372e-05,
+            "torsion_J": 1.660581715253735e-05,
+            "fraction_of_net": -0.04988821760777592,
+            "fraction_of_absolute_step_work": -0.020151943268975844,
+            "force_rms_fraction": 0.31373616920397235
+          },
+          {
+            "cut_Hz": 50.0,
+            "total_J": -6.250145836676603e-05,
+            "bending_J": -9.154852718495007e-05,
+            "torsion_J": 2.9047068818184046e-05,
+            "fraction_of_net": -0.03934191317159404,
+            "fraction_of_absolute_step_work": -0.01589184862365904,
+            "force_rms_fraction": 0.3069103487509814
+          },
+          {
+            "cut_Hz": 100.0,
+            "total_J": -2.0289906929832346e-05,
+            "bending_J": -7.194777842066385e-06,
+            "torsion_J": -1.3095129087765961e-05,
+            "fraction_of_net": -0.012771602096210276,
+            "fraction_of_absolute_step_work": -0.0051589856931799185,
+            "force_rms_fraction": 0.06231909505228685
+          },
+          {
+            "cut_Hz": 182.0,
+            "total_J": -1.106164424239565e-05,
+            "bending_J": -4.028359522238842e-06,
+            "torsion_J": -7.033284720156808e-06,
+            "fraction_of_net": -0.006962817487644334,
+            "fraction_of_absolute_step_work": -0.0028125739850319124,
+            "force_rms_fraction": 0.05828386793450891
+          },
+          {
+            "cut_Hz": 545.9999999999999,
+            "total_J": -3.670833121536048e-06,
+            "bending_J": -1.3301743190892352e-06,
+            "torsion_J": -2.340658802446813e-06,
+            "fraction_of_net": -0.0023106276510769233,
+            "fraction_of_absolute_step_work": -0.0009333594097571316,
+            "force_rms_fraction": 0.014162965656487416
+          }
+        ]
+      },
+      "hann_squared": {
+        "resolution_Hz": 0.9479166666666666,
+        "nyquist_Hz": 12133.333333333334,
+        "total_J": 0.00011074308769604862,
+        "parseval_error_J": 1.3552527156068805e-20,
+        "absolute_step_work_J": 0.00048570857591796567,
+        "force_peaks": [
+          {
+            "bin_Hz": 9.479166666666666,
+            "force_rms_fraction": 0.5973771784620979,
+            "work_J": 6.359030311906897e-05
+          },
+          {
+            "bin_Hz": 56.875,
+            "force_rms_fraction": 0.47450489572199644,
+            "work_J": 5.464111919886425e-07
+          },
+          {
+            "bin_Hz": 284.375,
+            "force_rms_fraction": 0.07850240755908054,
+            "work_J": 5.611740932483187e-11
+          },
+          {
+            "bin_Hz": 399.07291666666663,
+            "force_rms_fraction": 0.010831820727867194,
+            "work_J": 1.6852669304089747e-11
+          }
+        ],
+        "above": [
+          {
+            "cut_Hz": 22.0,
+            "total_J": 2.3871804680842727e-07,
+            "bending_J": -3.501356889010814e-05,
+            "torsion_J": 3.525228693691657e-05,
+            "fraction_of_net": 0.0021556022301240647,
+            "fraction_of_absolute_step_work": 0.0004914841092876767,
+            "force_rms_fraction": 0.6161901547041229
+          },
+          {
+            "cut_Hz": 50.0,
+            "total_J": 2.605943680861284e-07,
+            "bending_J": -3.506716225677101e-05,
+            "torsion_J": 3.532775662485713e-05,
+            "fraction_of_net": 0.002353143419672112,
+            "fraction_of_absolute_step_work": 0.0005365241237374031,
+            "force_rms_fraction": 0.6161786140454729
+          },
+          {
+            "cut_Hz": 100.0,
+            "total_J": -9.532267442234179e-11,
+            "bending_J": -8.308158012759274e-08,
+            "torsion_J": 8.29862574531704e-08,
+            "fraction_of_net": -8.607550719912154e-07,
+            "fraction_of_absolute_step_work": -1.9625487205406362e-07,
+            "force_rms_fraction": 0.11201532448737418
+          },
+          {
+            "cut_Hz": 182.0,
+            "total_J": -9.534761648171282e-11,
+            "bending_J": -8.286800386648139e-08,
+            "torsion_J": 8.277265624999968e-08,
+            "fraction_of_net": -8.609802965166457e-07,
+            "fraction_of_absolute_step_work": -1.9630622395643405e-07,
+            "force_rms_fraction": 0.11190234199958497
+          },
+          {
+            "cut_Hz": 545.9999999999999,
+            "total_J": 5.502374225143897e-18,
+            "bending_J": 2.0355903295803203e-13,
+            "torsion_J": -2.0355353058380688e-13,
+            "fraction_of_net": 4.9685938324620384e-14,
+            "fraction_of_absolute_step_work": 1.1328550694713753e-14,
+            "force_rms_fraction": 0.00026535161902405753
+          }
+        ]
+      }
+    },
+    "channels": {
+      "tip_down_m": {
+        "envelope": {
+          "frequency_Hz": 9.447376986795694,
+          "growth_per_s": 4.487977008919084,
+          "damping_ratio": -0.07539139051627582,
+          "cycles": 9.966463634421832,
+          "relative_fit_error": 0.006649199263584715,
+          "at_bound": false,
+          "descriptive": true
+        },
+        "extrema": {
+          "cutoff_Hz": 30.0,
+          "periods": 18,
+          "median_Hz": 9.445958219800184,
+          "range_Hz": [
+            9.347714432460196,
+            9.46807127064637
+          ]
+        }
+      },
+      "pitch_rad": {
+        "envelope": {
+          "frequency_Hz": 9.443142617984094,
+          "growth_per_s": 4.523442751239562,
+          "damping_ratio": -0.07601761112244525,
+          "cycles": 9.96199660798322,
+          "relative_fit_error": 0.0168619818084977,
+          "at_bound": false,
+          "descriptive": true
+        },
+        "extrema": {
+          "cutoff_Hz": 30.0,
+          "periods": 18,
+          "median_Hz": 9.449636552440282,
+          "range_Hz": [
+            9.412981639513838,
+            9.4828709131171
+          ]
+        }
+      }
+    },
+    "pencil": {
+      "block_length": 51,
+      "pole_sample_Hz": 475.81699346405225,
+      "fits": [
+        {
+          "rank": 4,
+          "relative_fit_error": {
+            "tip_down_m": 0.006977031407649856,
+            "pitch_rad": 0.017125809915020235
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 9.445056797071882,
+              "growth_per_s": 4.499756888327125,
+              "cycles": 9.964015961746162,
+              "damping_ratio": -0.07560660814041324,
+              "relative_norm": {
+                "tip_down_m": 1.0028110536792807,
+                "pitch_rad": 1.0094728978486773
+              }
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "relative_fit_error": {
+            "tip_down_m": 0.005506355482433354,
+            "pitch_rad": 0.008170249013094493
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 9.44530354894223,
+              "growth_per_s": 4.503825778652609,
+              "cycles": 9.964276271411583,
+              "damping_ratio": -0.07567261820464989,
+              "relative_norm": {
+                "tip_down_m": 1.0028889397136458,
+                "pitch_rad": 1.0094647057055746
+              }
+            },
+            {
+              "frequency_Hz": 56.88690504483013,
+              "growth_per_s": 0.76510368465397,
+              "cycles": 60.012559168172444,
+              "damping_ratio": -0.0021405586104501976,
+              "relative_norm": {
+                "tip_down_m": 0.004372498256624154,
+                "pitch_rad": 0.015000998568955032
+              }
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "relative_fit_error": {
+            "tip_down_m": 0.00537254348168084,
+            "pitch_rad": 0.006732830801997149
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 9.445331258245055,
+              "growth_per_s": 4.503973578758072,
+              "cycles": 9.964305503203574,
+              "damping_ratio": -0.07567486656633789,
+              "relative_norm": {
+                "tip_down_m": 1.002878172484308,
+                "pitch_rad": 1.0094684994062468
+              }
+            },
+            {
+              "frequency_Hz": 48.49976266638919,
+              "growth_per_s": 0.06102368452839568,
+              "cycles": 51.16458479091607,
+              "damping_ratio": -0.00020025295609063192,
+              "relative_norm": {
+                "tip_down_m": 0.001081943946644632,
+                "pitch_rad": 0.004636017721485723
+              }
+            },
+            {
+              "frequency_Hz": 56.917647487826386,
+              "growth_per_s": 0.7299327355694152,
+              "cycles": 60.04499075638828,
+              "damping_ratio": -0.0020410569680161693,
+              "relative_norm": {
+                "tip_down_m": 0.004405571970990428,
+                "pitch_rad": 0.01496206148171255
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "fit": {
+      "frequency_Hz": 9.4439810344155,
+      "growth_per_s": 4.521849250866971,
+      "cycles": 9.962881091251518,
+      "residual_K": 0.08170568803635847,
+      "descriptive": true,
+      "at_bound": false,
+      "converged": true,
+      "seed_Hz": 9.478796401182246,
+      "center_s": 0.9465659340659339,
+      "q_real": [
+        -0.00017705229761586885,
+        9.607761915853119e-06,
+        5.699130853929468e-09,
+        3.713021520261371e-08,
+        4.178718251693092e-05,
+        6.039110411903082e-06,
+        -6.001004179618194e-07,
+        1.2615430936131714e-07
+      ],
+      "q_imag": [
+        9.509760437567149e-05,
+        -1.5108632647682266e-05,
+        -1.8639161969350819e-07,
+        -6.029282449451669e-08,
+        0.0007973901220441295,
+        -2.6336452236944217e-06,
+        7.908043424721671e-08,
+        -2.621223021030298e-08
+      ],
+      "velocity_residual_M": 0.09774423177707733,
+      "velocity_amplitude_mismatch_M": 0.0011838959846148342,
+      "force_residual_dual": 0.3041267774867709,
+      "force_real_Nm": [
+        0.018647537221704532,
+        0.006670261854295944,
+        -0.0006098523868342268,
+        0.0009156482608194198,
+        0.0027789061925606816,
+        -0.00016622677249630643,
+        -0.0002122377941123526,
+        2.368425461997873e-05
+      ],
+      "force_imag_Nm": [
+        -0.047669200446450094,
+        -0.02023383939931423,
+        -0.0030685359117944666,
+        -0.0030462230955233087,
+        -2.2467178865895734e-05,
+        0.0011206168262229102,
+        -0.00036347846012704864,
+        0.00017580173039978626
+      ],
+      "tip_amplitude_m": 6.605892189191847e-05,
+      "pitch_amplitude_rad": 0.0008008951493426301,
+      "tip_chord_pitch_over_plunge": 3.695380344218091,
+      "tip_pitch_minus_down_deg": -61.98109059075087,
+      "bending_elastic_fraction": 0.06106236316029961,
+      "phase_mean_dry_energy_J": 1.2983659525587488e-05,
+      "required": {
+        "phase_mean_J": 0.0015313764304835163,
+        "boundary_J": 0.00011563976933634192,
+        "window_J": 0.0016470161998198582,
+        "bending_J": 0.002433197748200642,
+        "torsion_J": -0.0007861815483807838,
+        "growth_power_W": -1.663288257370712e-05,
+        "quadrature_power_W": 0.00013405331913866208,
+        "total_power_W": 0.00011742043656495496,
+        "power_over_twice_energy_per_s": 4.521854425308565,
+        "cycle_J": null,
+        "mismatch_vs_required": 0.0
+      },
+      "exterior_fit": {
+        "phase_mean_J": 0.0014707382448219553,
+        "boundary_J": 0.0001150336807040214,
+        "window_J": 0.0015857719255259767,
+        "bending_J": 0.0024191601319429328,
+        "torsion_J": -0.0008333882064169563,
+        "growth_power_W": -1.6662762664895756e-05,
+        "quadrature_power_W": 0.00012943368194961514,
+        "total_power_W": 0.00011277091928471938,
+        "power_over_twice_energy_per_s": 4.342801775665659,
+        "cycle_J": null,
+        "mismatch_vs_required": 0.005726060512638322
+      },
+      "vortex_exponential": {
+        "phase_mean_J": -0.0002485876721537888,
+        "boundary_J": -5.469922809987219e-05,
+        "window_J": -0.00030328690025366095,
+        "bending_J": 0.0018934585713851993,
+        "torsion_J": -0.0021967454716388603,
+        "growth_power_W": -1.4760877151502045e-06,
+        "quadrature_power_W": -1.7584716668283386e-05,
+        "total_power_W": -1.906080438343359e-05,
+        "power_over_twice_energy_per_s": -0.7340305075725991,
+        "cycle_J": null,
+        "mismatch_vs_required": 0.20685554810089832
+      },
+      "vortex_periodic": {
+        "phase_mean_J": -2.4986547519663242e-05,
+        "boundary_J": 1.7262661577791295e-06,
+        "window_J": -2.3260281361884113e-05,
+        "bending_J": 0.00015806386215437896,
+        "torsion_J": -0.00018132414351626307,
+        "growth_power_W": 0.0,
+        "quadrature_power_W": -2.3685188439779925e-05,
+        "total_power_W": -2.3685188439779925e-05,
+        "power_over_twice_energy_per_s": -0.9151488723238316,
+        "cycle_J": -2.507966540113433e-06
+      }
+    },
+    "common": {
+      "sha256": "974706dba10090acb5becbea023f707fcccf1f9fb96143be36c4d7b99c4ba9c8",
+      "exterior_estimate": {
+        "rectangular": {
+          "resolution_Hz": 0.9479166666666666,
+          "nyquist_Hz": 546.0,
+          "total_J": 0.0015886888190354024,
+          "parseval_error_J": -6.505213034913027e-19,
+          "absolute_step_work_J": 0.003917255672912299,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.479166666666666,
+              "force_rms_fraction": 0.6143418480303849,
+              "work_J": 0.0006656491361243531
+            },
+            {
+              "bin_Hz": 56.875,
+              "force_rms_fraction": 0.26852864319541914,
+              "work_J": -2.891895535792234e-05
+            },
+            {
+              "bin_Hz": 54.979166666666664,
+              "force_rms_fraction": 0.04589307307141827,
+              "work_J": 7.673697877171702e-06
+            },
+            {
+              "bin_Hz": 62.5625,
+              "force_rms_fraction": 0.01193963704284218,
+              "work_J": -1.2134841742028029e-06
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -7.866948582183326e-05,
+              "bending_J": -9.431394134409647e-05,
+              "torsion_J": 1.564445552226322e-05,
+              "fraction_of_net": -0.04951849907875518,
+              "fraction_of_absolute_step_work": -0.02008280602306107,
+              "force_rms_fraction": 0.3062190110209793
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -6.163119127801711e-05,
+              "bending_J": -8.988938974186234e-05,
+              "torsion_J": 2.8258198463845218e-05,
+              "fraction_of_net": -0.03879374647795245,
+              "fraction_of_absolute_step_work": -0.015733257265844267,
+              "force_rms_fraction": 0.2991982323855502
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -1.933257040620302e-05,
+              "bending_J": -6.762032790198922e-06,
+              "torsion_J": -1.2570537616004097e-05,
+              "fraction_of_net": -0.012168884286566003,
+              "fraction_of_absolute_step_work": -0.004935233239915163,
+              "force_rms_fraction": 0.03170438711164852
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -9.55869836694356e-06,
+              "bending_J": -3.383608075294334e-06,
+              "torsion_J": -6.175090291649226e-06,
+              "fraction_of_net": -0.006016721621259518,
+              "fraction_of_absolute_step_work": -0.002440151770802621,
+              "force_rms_fraction": 0.021969355862060547
+            }
+          ]
+        },
+        "hann_squared": {
+          "resolution_Hz": 0.9479166666666666,
+          "nyquist_Hz": 546.0,
+          "total_J": 0.00011043392822300985,
+          "parseval_error_J": -1.3552527156068805e-20,
+          "absolute_step_work_J": 0.0004820305801411785,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.479166666666666,
+              "force_rms_fraction": 0.6037130489603314,
+              "work_J": 6.337410445553086e-05
+            },
+            {
+              "bin_Hz": 56.875,
+              "force_rms_fraction": 0.47367036178290056,
+              "work_J": 5.31599282421226e-07
+            },
+            {
+              "bin_Hz": 170.625,
+              "force_rms_fraction": 0.0024385556154273855,
+              "work_J": 5.417675579815948e-14
+            },
+            {
+              "bin_Hz": 27.489583333333332,
+              "force_rms_fraction": 0.0002817544438705968,
+              "work_J": 1.9478081449255447e-12
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": 2.3205448581594497e-07,
+              "bending_J": -3.428587801572904e-05,
+              "torsion_J": 3.451793250154499e-05,
+              "fraction_of_net": 0.0021012970338910248,
+              "fraction_of_absolute_step_work": 0.00048141029921375565,
+              "force_rms_fraction": 0.6050334708641496
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": 2.5366076350811037e-07,
+              "bending_J": -3.433878503766114e-05,
+              "torsion_J": 3.459244580116925e-05,
+              "fraction_of_net": 0.0022969459439663212,
+              "fraction_of_absolute_step_work": 0.0005262337576877746,
+              "force_rms_fraction": 0.6050217041297652
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -3.6969278099397266e-14,
+              "bending_J": -8.908634645121389e-11,
+              "torsion_J": 8.904937717311449e-11,
+              "fraction_of_net": -3.34763769561304e-10,
+              "fraction_of_absolute_step_work": -7.669488124294852e-11,
+              "force_rms_fraction": 0.003149612981789813
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -3.097157683272319e-16,
+              "bending_J": -1.5085527225884215e-16,
+              "torsion_J": -1.5886049606838976e-16,
+              "fraction_of_net": -2.8045345602647857e-12,
+              "fraction_of_absolute_step_work": -6.425230702925973e-13,
+              "force_rms_fraction": 3.032213585470065e-06
+            }
+          ]
+        }
+      },
+      "uvlm": {
+        "rectangular": {
+          "resolution_Hz": 0.9479166666666666,
+          "nyquist_Hz": 546.0,
+          "total_J": -0.00032985133540047186,
+          "parseval_error_J": 2.168404344971009e-19,
+          "absolute_step_work_J": 0.004055803909393619,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.479166666666666,
+              "force_rms_fraction": 0.6413190065942277,
+              "work_J": -0.000123541369181493
+            },
+            {
+              "bin_Hz": 56.875,
+              "force_rms_fraction": 0.035403338651610695,
+              "work_J": -3.0223048434362493e-05
+            },
+            {
+              "bin_Hz": 54.979166666666664,
+              "force_rms_fraction": 0.012693342814962207,
+              "work_J": -2.7752281626839385e-06
+            },
+            {
+              "bin_Hz": 48.34375,
+              "force_rms_fraction": 0.009414406231296637,
+              "work_J": -2.267533118637365e-06
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -0.00017570448864148494,
+              "bending_J": -2.466689617302507e-05,
+              "torsion_J": -0.00015103759246845987,
+              "fraction_of_net": 0.5326778150773964,
+              "fraction_of_absolute_step_work": -0.0433217415256534,
+              "force_rms_fraction": 0.10040980946909771
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -9.030963553343365e-05,
+              "bending_J": -1.2748027278508788e-05,
+              "torsion_J": -7.756160825492485e-05,
+              "fraction_of_net": 0.27378890379142723,
+              "fraction_of_absolute_step_work": -0.02226676573891261,
+              "force_rms_fraction": 0.06171432766416348
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -2.7032382283910092e-05,
+              "bending_J": -5.7154005670607945e-06,
+              "torsion_J": -2.1316981716849293e-05,
+              "fraction_of_net": 0.08195322978180491,
+              "fraction_of_absolute_step_work": -0.006665110761716212,
+              "force_rms_fraction": 0.032719720927277
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -1.3856159005868503e-05,
+              "bending_J": -2.9474835848317706e-06,
+              "torsion_J": -1.090867542103673e-05,
+              "fraction_of_net": 0.042007284854692975,
+              "fraction_of_absolute_step_work": -0.003416377940209671,
+              "force_rms_fraction": 0.02326380596019025
+            }
+          ]
+        },
+        "hann_squared": {
+          "resolution_Hz": 0.9479166666666666,
+          "nyquist_Hz": 546.0,
+          "total_J": -3.3959139198539324e-05,
+          "parseval_error_J": 5.421010862427522e-20,
+          "absolute_step_work_J": 0.0002975320089991295,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.479166666666666,
+              "force_rms_fraction": 0.7550892759021247,
+              "work_J": -1.039125093786157e-05
+            },
+            {
+              "bin_Hz": 56.875,
+              "force_rms_fraction": 0.07384216091302662,
+              "work_J": -9.240364853135703e-06
+            },
+            {
+              "bin_Hz": 48.34375,
+              "force_rms_fraction": 0.002562472677916872,
+              "work_J": -1.5632640182216445e-07
+            },
+            {
+              "bin_Hz": 62.5625,
+              "force_rms_fraction": 0.0013855553013214753,
+              "work_J": -1.6832319913853263e-07
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -1.567602934064173e-05,
+              "bending_J": -1.5544147231585458e-07,
+              "torsion_J": -1.5520587868325874e-05,
+              "fraction_of_net": 0.46161444932373236,
+              "fraction_of_absolute_step_work": -0.05268686684627466,
+              "force_rms_fraction": 0.09424107082315537
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -1.5429633420914384e-05,
+              "bending_J": -2.1330242707791078e-07,
+              "torsion_J": -1.5216330993836475e-05,
+              "fraction_of_net": 0.4543587907427886,
+              "fraction_of_absolute_step_work": -0.051858734368844084,
+              "force_rms_fraction": 0.09418605458856266
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -1.931826134776577e-11,
+              "bending_J": -9.367939176127361e-12,
+              "torsion_J": -9.950322171638407e-12,
+              "fraction_of_net": 5.688678159603254e-07,
+              "fraction_of_absolute_step_work": -6.492834640800711e-08,
+              "force_rms_fraction": 0.00029135131232513084
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -5.520974630692646e-16,
+              "bending_J": -1.151158709463091e-16,
+              "torsion_J": -4.3698159212295546e-16,
+              "fraction_of_net": 1.6257698990586045e-11,
+              "fraction_of_absolute_step_work": -1.8555901428100797e-12,
+              "force_rms_fraction": 6.053594114817288e-07
+            }
+          ]
+        }
+      },
+      "difference": {
+        "rectangular": {
+          "resolution_Hz": 0.9479166666666666,
+          "nyquist_Hz": 546.0,
+          "total_J": -0.001918540154435875,
+          "parseval_error_J": 4.336808689942018e-19,
+          "absolute_step_work_J": 0.0029373520035827555,
+          "force_peaks": [
+            {
+              "bin_Hz": 56.875,
+              "force_rms_fraction": 0.7529791090611732,
+              "work_J": -1.3040930764401774e-06
+            },
+            {
+              "bin_Hz": 9.479166666666666,
+              "force_rms_fraction": 0.3549342179963546,
+              "work_J": -0.0007891905053058459
+            },
+            {
+              "bin_Hz": 54.979166666666664,
+              "force_rms_fraction": 0.14426115188037256,
+              "work_J": -1.044892603985564e-05
+            },
+            {
+              "bin_Hz": 48.34375,
+              "force_rms_fraction": 0.027191680089839965,
+              "work_J": -2.9358349783709678e-06
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -9.70350028196515e-05,
+              "bending_J": 6.964704517107132e-05,
+              "torsion_J": -0.00016668204799072283,
+              "fraction_of_net": 0.050577519889430475,
+              "fraction_of_absolute_step_work": -0.033034856803439185,
+              "force_rms_fraction": 0.8392768761018189
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -2.8678444255416497e-05,
+              "bending_J": 7.714136246335363e-05,
+              "torsion_J": -0.00010581980671877013,
+              "fraction_of_net": 0.014948055264367955,
+              "fraction_of_absolute_step_work": -0.009763366535722223,
+              "force_rms_fraction": 0.8343509431439128
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -7.699811877707087e-06,
+              "bending_J": 1.046632223138117e-06,
+              "torsion_J": -8.746444100845203e-06,
+              "fraction_of_net": 0.0040133701970762915,
+              "fraction_of_absolute_step_work": -0.0026213446220662183,
+              "force_rms_fraction": 0.022385943567340895
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -4.29746063892493e-06,
+              "bending_J": 4.361244904625724e-07,
+              "torsion_J": -4.733585129387503e-06,
+              "fraction_of_net": 0.0022399638751311665,
+              "fraction_of_absolute_step_work": -0.0014630390343694658,
+              "force_rms_fraction": 0.014538320860238573
+            }
+          ]
+        },
+        "hann_squared": {
+          "resolution_Hz": 0.9479166666666666,
+          "nyquist_Hz": 546.0,
+          "total_J": -0.00014439306742154923,
+          "parseval_error_J": 2.710505431213761e-20,
+          "absolute_step_work_J": 0.00043823821142199973,
+          "force_peaks": [
+            {
+              "bin_Hz": 56.875,
+              "force_rms_fraction": 0.7579055948155338,
+              "work_J": -9.771964135556929e-06
+            },
+            {
+              "bin_Hz": 9.479166666666666,
+              "force_rms_fraction": 0.18998977101030284,
+              "work_J": -7.376535539339246e-05
+            },
+            {
+              "bin_Hz": 170.625,
+              "force_rms_fraction": 0.0038839955799331786,
+              "work_J": -1.1655657439605126e-11
+            },
+            {
+              "bin_Hz": 48.34375,
+              "force_rms_fraction": 0.003347537636748014,
+              "work_J": -1.4974627417732366e-07
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -1.5908083826457627e-05,
+              "bending_J": 3.413043654341316e-05,
+              "torsion_J": -5.00385203698708e-05,
+              "fraction_of_net": 0.11017207481308414,
+              "fraction_of_absolute_step_work": -0.0363000838626986,
+              "force_rms_fraction": 0.9679767370310194
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -1.5683294184422454e-05,
+              "bending_J": 3.412548261058321e-05,
+              "torsion_J": -4.980877679500566e-05,
+              "fraction_of_net": 0.10861528509977394,
+              "fraction_of_absolute_step_work": -0.035787144469974774,
+              "force_rms_fraction": 0.9679598425618322
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -1.928129206966543e-11,
+              "bending_J": 7.97184072750876e-11,
+              "torsion_J": -9.899969934475303e-11,
+              "fraction_of_net": 1.3353336426723686e-07,
+              "fraction_of_absolute_step_work": -4.399728633224679e-08,
+              "force_rms_fraction": 0.005016655144329838
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -2.423816947532829e-16,
+              "bending_J": 3.5739401312981656e-17,
+              "torsion_J": -2.7812109606626455e-16,
+              "fraction_of_net": 1.6786241824592599e-12,
+              "fraction_of_absolute_step_work": -5.530820645849214e-13,
+              "force_rms_fraction": 4.808886418028838e-06
+            }
+          ]
+        }
+      }
+    }
+  },
+  "16small2": {
+    "input_sha256": {
+      "case.json": "b99b65896a65d5e6847242b0083ba09a35d93d1e417d215bccbb3012117eb4d5",
+      "coordinates.npz": "6a3dd0ad6a6e0f03c71811cad88712f7a35f804eb19a3cecd80694b394bd554b",
+      "status.json": "b1be1c79918ebb2a148b8e2d309b60639a673d800780db3b5856d1b01d1a1fff",
+      "metadata.json": "6942e6c20f2f98b0ce0ebcb8329fe35b236c090fa88a8a31882459f0792cec18"
+    },
+    "source_sha256": {
+      "tools/beam_frequency.py": "2e416d7830d5bc013120cceb65d0cb39fbfa07bae0141b9d31a92b24ceee191d",
+      "tools/beam_replay.py": "9e71fcc789a65dc2651b1b34dd35a8c3e5cb19a095dde6df87fa00248a086957",
+      "terra/beam_wing.py": "26d3e253ee0999475460d79b787f76b92a50421f3ff3582d5ac9c3ce6adbb87b",
+      "terra/cantilever_flutter.py": "0faa1a1f34de42c254d42d5ed5544dda8b210cbe0f3f6b2db5d2b68eec2bb2c3",
+      "terra/response.py": "1b4a09521f372979703c71b580ea9f1be5ebb2108d5a72a457a6f3e61afbf236",
+      "terra/vortex.py": "140c818979985a466110413e6792daf6875bf1e1c9703a32b44e83607531ed5d",
+      "terra/flutter.py": "61cd2ef4efb9dc7944ce4b6cdcef70f685b48d6a4a29ba94cdb94fb133f0c161"
+    },
+    "replay_sha256": "315c42edf5f6ca6eb0827b8349b43880e373812e11a490cdc6332ca90fa60a96",
+    "speed_m_s": 27.7368,
+    "grid": {
+      "m": 12,
+      "n": 24,
+      "wake_chords": 20,
+      "mirror": false
+    },
+    "beam_shapes": 4,
+    "outer_time_scheme": "endpoint",
+    "wall": "diffuse",
+    "displaced_mass": true,
+    "cutoff_Hz": 182.0,
+    "earliest_s": 0.17445054945054944,
+    "peak_rotation_deg": 0.28110841551318216,
+    "native": {
+      "start_s": 0.5625,
+      "end_s": 1.3537087912087913,
+      "steps": 19200,
+      "dt_s": 4.1208791208791216e-05,
+      "raw": {
+        "total_J": 0.0006035297887263662,
+        "bending_J": 0.0008012684410475889,
+        "torsion_J": -0.0001977386523212228,
+        "by_coordinate_J": [
+          0.0008681388342903559,
+          -6.007611266751002e-05,
+          -6.906273868421623e-06,
+          1.1199329316468825e-07,
+          -0.00024094789572508388,
+          3.232043985212749e-05,
+          8.081608959588277e-06,
+          2.8071945921453215e-06
+        ],
+        "absolute_step_work_J": 0.001643636929216066,
+        "mean_power_W": 0.0007627945940847128,
+        "work_over_twice_integrated_energy_per_s": 5.219172505574378,
+        "energy_change_J": 0.0006035297887263638,
+        "peak_energy_J": 0.0006040132771882274,
+        "peak_balance_error_J": 3.577867169202165e-18,
+        "relative_balance_error": 5.923490930294901e-15
+      },
+      "exterior_estimate": {
+        "total_J": 0.0006047152173274219,
+        "bending_J": 0.0008035104375484891,
+        "torsion_J": -0.0001987952202210672,
+        "by_coordinate_J": [
+          0.0008705354856019437,
+          -6.02156612551914e-05,
+          -6.921663153085017e-06,
+          1.122763548217841e-07,
+          -0.00024210575475553585,
+          3.239671269178621e-05,
+          8.100245298773919e-06,
+          2.813576543908535e-06
+        ],
+        "absolute_step_work_J": 0.0016492623394731417,
+        "mean_power_W": 0.0007642928441221582,
+        "work_over_twice_integrated_energy_per_s": 5.21797271332194,
+        "energy_change_J": 0.0006047152173274176,
+        "peak_energy_J": 0.0006051998916710549,
+        "peak_balance_error_J": 4.336808689942018e-18,
+        "relative_balance_error": 7.165911213181792e-15
+      },
+      "damping_J": 0.0,
+      "peak_velocity_defect_per_s": 1.928665560591014e-14,
+      "peak_momentum_defect_Nm": 1.6681100944992977e-14
+    },
+    "dry_projection": {
+      "dry_Hz": [
+        3.5105755939037175,
+        12.0717490798012,
+        21.04345067825526,
+        36.621221083728244,
+        49.71848686605798,
+        64.84288417649341,
+        87.43924193905282,
+        145.73423922670733
+      ],
+      "motion_peak_bin_Hz": [
+        8.846761453387021,
+        8.846761453387021,
+        8.846761453387021,
+        56.87203791463085,
+        56.87203791463085,
+        56.87203791463085,
+        56.87203791463085,
+        8.846761453387021
+      ],
+      "mean_energy_J": [
+        2.784363485947272e-05,
+        4.189682562793538e-05,
+        2.3603669159709355e-06,
+        1.1671978837560719e-07,
+        6.756953771352901e-07,
+        3.3887173423326753e-07,
+        4.0814683365391615e-09,
+        3.7388047158309003e-10
+      ],
+      "mean_energy_fraction": [
+        0.38018758923040924,
+        0.5720752054206913,
+        0.032229348359555376,
+        0.0015937364206206944,
+        0.009226201887208017,
+        0.004627083652932005,
+        5.57299223043488e-05,
+        5.10510627900812e-06
+      ],
+      "exterior_work_J": [
+        0.00027425375571802534,
+        0.000312561923950823,
+        1.5592423884859344e-05,
+        4.903322776625146e-07,
+        1.3416623361230535e-06,
+        4.7030909647991106e-07,
+        2.6018769307944738e-09,
+        2.208186515653381e-09
+      ],
+      "damping_J": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "balance_gap_J": [
+        -1.1926223897340549e-18,
+        -4.87890977618477e-19,
+        3.7269449679189215e-20,
+        7.835054762102278e-21,
+        4.658681209898652e-20,
+        -1.810532924756067e-20,
+        -5.1227295335409004e-21,
+        -2.1920286232655233e-21
+      ],
+      "first_two_fit": {
+        "frequency_Hz": 9.447309048305907,
+        "growth_per_s": 4.517218564772384,
+        "cycles": 7.474793972285992,
+        "residual_K": 0.017824619252680054,
+        "descriptive": true,
+        "at_bound": false,
+        "converged": true,
+        "seed_Hz": 8.846761453396523,
+        "center_s": 0.9581043956043956,
+        "q_real": [
+          -7.178291928778158e-05,
+          3.2316557321720966e-05
+        ],
+        "q_imag": [
+          2.5308142128274203e-05,
+          -4.9904624403870726e-05
+        ]
+      }
+    },
+    "work_spectrum": {
+      "rectangular": {
+        "resolution_Hz": 1.2638888888888888,
+        "nyquist_Hz": 12133.333333333334,
+        "total_J": 0.0006047152173274205,
+        "parseval_error_J": 1.0842021724855044e-19,
+        "absolute_step_work_J": 0.0016492623394731417,
+        "force_peaks": [
+          {
+            "bin_Hz": 8.847222222222221,
+            "force_rms_fraction": 0.5409514084278085,
+            "work_J": 0.00020158556487294088
+          },
+          {
+            "bin_Hz": 56.875,
+            "force_rms_fraction": 0.402957033416786,
+            "work_J": -1.5435058836446888e-05
+          },
+          {
+            "bin_Hz": 284.375,
+            "force_rms_fraction": 0.06510245077234217,
+            "work_J": 3.4518130779773695e-07
+          },
+          {
+            "bin_Hz": 53.08333333333333,
+            "force_rms_fraction": 0.03451642874907101,
+            "work_J": 1.106600697230019e-06
+          }
+        ],
+        "above": [
+          {
+            "cut_Hz": 22.0,
+            "total_J": 2.181992046303735e-05,
+            "bending_J": -3.257131543071545e-05,
+            "torsion_J": 5.43912358937528e-05,
+            "fraction_of_net": 0.0360829690370154,
+            "fraction_of_absolute_step_work": 0.013230108964961719,
+            "force_rms_fraction": 0.44364230721180153
+          },
+          {
+            "cut_Hz": 50.0,
+            "total_J": 5.353607694937802e-06,
+            "bending_J": -5.543909215280188e-05,
+            "torsion_J": 6.079269984773968e-05,
+            "fraction_of_net": 0.008853105629784598,
+            "fraction_of_absolute_step_work": 0.0032460619313286546,
+            "force_rms_fraction": 0.42914922474562955
+          },
+          {
+            "cut_Hz": 100.0,
+            "total_J": 6.550215594209938e-06,
+            "bending_J": 6.604206077738482e-06,
+            "torsion_J": -5.3990483528543676e-08,
+            "fraction_of_net": 0.010831901375260666,
+            "fraction_of_absolute_step_work": 0.003971603205529091,
+            "force_rms_fraction": 0.09033193447292281
+          },
+          {
+            "cut_Hz": 182.0,
+            "total_J": 3.6172466634487532e-06,
+            "bending_J": 3.6471933160830566e-06,
+            "torsion_J": -2.994665263430328e-08,
+            "fraction_of_net": 0.005981735798605199,
+            "fraction_of_absolute_step_work": 0.002193251235339725,
+            "force_rms_fraction": 0.08471900547865556
+          },
+          {
+            "cut_Hz": 545.9999999999999,
+            "total_J": 1.102886796630088e-06,
+            "bending_J": 1.1897721333520532e-06,
+            "torsion_J": -8.688533672196538e-08,
+            "fraction_of_net": 0.001823811878762321,
+            "fraction_of_absolute_step_work": 0.0006687152008712004,
+            "force_rms_fraction": 0.019297746207192483
+          }
+        ]
+      },
+      "hann_squared": {
+        "resolution_Hz": 1.2638888888888888,
+        "nyquist_Hz": 12133.333333333334,
+        "total_J": 6.38135608550113e-05,
+        "parseval_error_J": 1.3552527156068805e-20,
+        "absolute_step_work_J": 0.00032664754208757,
+        "force_peaks": [
+          {
+            "bin_Hz": 56.875,
+            "force_rms_fraction": 0.5336026175033028,
+            "work_J": 1.5704474373229782e-07
+          },
+          {
+            "bin_Hz": 8.847222222222221,
+            "force_rms_fraction": 0.510049896088312,
+            "work_J": 3.005397526278118e-05
+          },
+          {
+            "bin_Hz": 284.375,
+            "force_rms_fraction": 0.0914825603054799,
+            "work_J": -2.7582525105381156e-11
+          },
+          {
+            "bin_Hz": 398.125,
+            "force_rms_fraction": 0.012450681569394178,
+            "work_J": 5.342079884232005e-12
+          }
+        ],
+        "above": [
+          {
+            "cut_Hz": 22.0,
+            "total_J": 2.1944031309770862e-08,
+            "bending_J": -2.6790067163300277e-05,
+            "torsion_J": 2.6812011194610048e-05,
+            "fraction_of_net": 0.00034387724201175956,
+            "fraction_of_absolute_step_work": 6.717953905156878e-05,
+            "force_rms_fraction": 0.6687611160890696
+          },
+          {
+            "cut_Hz": 50.0,
+            "total_J": 3.991008749950305e-08,
+            "bending_J": -2.683355693043112e-05,
+            "torsion_J": 2.6873467017930623e-05,
+            "fraction_of_net": 0.0006254170268006428,
+            "fraction_of_absolute_step_work": 0.00012218089027837739,
+            "force_rms_fraction": 0.6687564059601558
+          },
+          {
+            "cut_Hz": 100.0,
+            "total_J": -1.779820382394257e-10,
+            "bending_J": -6.176969086113437e-08,
+            "torsion_J": 6.159170882289494e-08,
+            "fraction_of_net": -2.7890942905350935e-06,
+            "fraction_of_absolute_step_work": -5.448748737001395e-07,
+            "force_rms_fraction": 0.12020703200456082
+          },
+          {
+            "cut_Hz": 182.0,
+            "total_J": -1.781158736530854e-10,
+            "bending_J": -6.161102817700462e-08,
+            "torsion_J": 6.143291230335154e-08,
+            "fraction_of_net": -2.7911915785075318e-06,
+            "fraction_of_absolute_step_work": -5.452845979331901e-07,
+            "force_rms_fraction": 0.12008617712837724
+          },
+          {
+            "cut_Hz": 545.9999999999999,
+            "total_J": -4.168505369354477e-16,
+            "bending_J": 1.5784874102282764e-13,
+            "torsion_J": -1.5826559155976309e-13,
+            "fraction_of_net": -6.53231901417569e-12,
+            "fraction_of_absolute_step_work": -1.2761477838510582e-12,
+            "force_rms_fraction": 0.00028661536264421657
+          }
+        ]
+      }
+    },
+    "channels": {
+      "tip_down_m": {
+        "envelope": {
+          "frequency_Hz": 9.447631921200447,
+          "growth_per_s": 4.508825272314782,
+          "damping_ratio": -0.07573757412906197,
+          "cycles": 7.475049432158596,
+          "relative_fit_error": 0.009444848131579999,
+          "at_bound": false,
+          "descriptive": true
+        },
+        "extrema": {
+          "cutoff_Hz": 30.0,
+          "periods": 13,
+          "median_Hz": 9.449636552440282,
+          "range_Hz": [
+            9.347714432460196,
+            9.46807127064637
+          ]
+        }
+      },
+      "pitch_rad": {
+        "envelope": {
+          "frequency_Hz": 9.446407789028292,
+          "growth_per_s": 4.524109830530253,
+          "damping_ratio": -0.0760026290893173,
+          "cycles": 7.474080888022386,
+          "relative_fit_error": 0.025748747474074057,
+          "at_bound": false,
+          "descriptive": true
+        },
+        "extrema": {
+          "cutoff_Hz": 30.0,
+          "periods": 13,
+          "median_Hz": 9.449636552440282,
+          "range_Hz": [
+            9.442282749675739,
+            9.464378575143014
+          ]
+        }
+      }
+    },
+    "pencil": {
+      "block_length": 38,
+      "pole_sample_Hz": 638.5964912280701,
+      "fits": [
+        {
+          "rank": 4,
+          "relative_fit_error": {
+            "tip_down_m": 0.009482855950183338,
+            "pitch_rad": 0.02577085438922254
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 9.446856896691614,
+              "growth_per_s": 4.514563429115083,
+              "cycles": 7.474436225953805,
+              "damping_ratio": -0.07583959323858172,
+              "relative_norm": {
+                "tip_down_m": 1.012504150476116,
+                "pitch_rad": 1.0041333132093133
+              }
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "relative_fit_error": {
+            "tip_down_m": 0.006492629604278832,
+            "pitch_rad": 0.010066352649282365
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 9.44687664880096,
+              "growth_per_s": 4.513531742813666,
+              "cycles": 7.4744518539963645,
+              "damping_ratio": -0.07582220409399605,
+              "relative_norm": {
+                "tip_down_m": 1.0125189335858706,
+                "pitch_rad": 1.0038104076164576
+              }
+            },
+            {
+              "frequency_Hz": 56.94249953933921,
+              "growth_per_s": 0.5798982350736153,
+              "cycles": 45.05340622892773,
+              "damping_ratio": -0.001620820127644428,
+              "relative_norm": {
+                "tip_down_m": 0.006903712440644667,
+                "pitch_rad": 0.023733666703621106
+              }
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "relative_fit_error": {
+            "tip_down_m": 0.006155337802555089,
+            "pitch_rad": 0.005458529014490077
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 9.447062873790395,
+              "growth_per_s": 4.5138613346665775,
+              "cycles": 7.474599196845149,
+              "damping_ratio": -0.07582622287071533,
+              "relative_norm": {
+                "tip_down_m": 1.0125144549844594,
+                "pitch_rad": 1.0037209470784048
+              }
+            },
+            {
+              "frequency_Hz": 48.38049169025411,
+              "growth_per_s": -1.0307582388253855,
+              "cycles": 38.27907034833293,
+              "damping_ratio": 0.0033908155955639616,
+              "relative_norm": {
+                "tip_down_m": 0.002012601492707089,
+                "pitch_rad": 0.008509259287914753
+              }
+            },
+            {
+              "frequency_Hz": 56.94889213864083,
+              "growth_per_s": 0.5488473242109634,
+              "cycles": 45.058464109693844,
+              "damping_ratio": -0.0015338606004965394,
+              "relative_norm": {
+                "tip_down_m": 0.0068654705801253,
+                "pitch_rad": 0.023804214579847136
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "fit": {
+      "frequency_Hz": 9.44719759812342,
+      "growth_per_s": 4.517587670663748,
+      "cycles": 7.474705791921828,
+      "residual_K": 0.125731349016141,
+      "descriptive": true,
+      "at_bound": false,
+      "converged": true,
+      "seed_Hz": 8.846761453396523,
+      "center_s": 0.9581043956043956,
+      "q_real": [
+        -0.0002094391364886683,
+        1.788925203789988e-05,
+        9.334737274745542e-08,
+        7.443304774755971e-08,
+        -0.000494543104574929,
+        6.850899580004237e-06,
+        -6.241212741772654e-07,
+        1.939230666031576e-07
+      ],
+      "q_imag": [
+        -3.8805972304780836e-05,
+        -6.0479054449232464e-06,
+        -8.311130478464156e-08,
+        -3.116745756112351e-08,
+        0.0006813666212584747,
+        1.631447395465621e-06,
+        -2.2414723055689636e-07,
+        -4.601835705516334e-08
+      ],
+      "velocity_residual_M": 0.16110885859488536,
+      "velocity_amplitude_mismatch_M": 0.0016319138861157145,
+      "force_residual_dual": 0.43369914517100183,
+      "force_real_Nm": [
+        0.046971994513341164,
+        0.018702243108170445,
+        0.001491912956016334,
+        0.0028254697846278633,
+        0.0022312204663825154,
+        -0.00098650335775696,
+        0.00010875280273523459,
+        -6.860913794352674e-05
+      ],
+      "force_imag_Nm": [
+        -0.026584233497896858,
+        -0.011743113318538619,
+        -0.002805186655229373,
+        -0.0019347045170054306,
+        0.0019671629906603183,
+        0.0009688378965615602,
+        -0.0004957445377930037,
+        0.00014504775558637123
+      ],
+      "tip_amplitude_m": 7.00019461738367e-05,
+      "pitch_amplitude_rad": 0.0008449939165752214,
+      "tip_chord_pitch_over_plunge": 3.6792426475192572,
+      "tip_pitch_minus_down_deg": -61.747928485129165,
+      "bending_elastic_fraction": 0.06151551795016619,
+      "phase_mean_dry_energy_J": 1.4483675547584108e-05,
+      "required": {
+        "phase_mean_J": 0.0005162499693705804,
+        "boundary_J": 0.00010728114381643682,
+        "window_J": 0.000623531113187017,
+        "bending_J": 0.000878225119899524,
+        "torsion_J": -0.000254694006712507,
+        "growth_power_W": -1.8858257943366622e-05,
+        "quadrature_power_W": 0.00014972095627330942,
+        "total_power_W": 0.0001308626983299428,
+        "power_over_twice_energy_per_s": 4.517592854797511,
+        "cycle_J": null,
+        "mismatch_vs_required": 0.0
+      },
+      "exterior_fit": {
+        "phase_mean_J": 0.0004902583236792851,
+        "boundary_J": 0.00010928001215405018,
+        "window_J": 0.0005995383358333353,
+        "bending_J": 0.0008675741682937681,
+        "torsion_J": -0.00026803583246043296,
+        "growth_power_W": -1.845015241621703e-05,
+        "quadrature_power_W": 0.00014272430486588915,
+        "total_power_W": 0.00012427415244967212,
+        "power_over_twice_energy_per_s": 4.290145551845131,
+        "cycle_J": null,
+        "mismatch_vs_required": 0.0103711328456487
+      },
+      "vortex_exponential": {
+        "phase_mean_J": -8.49299818420743e-05,
+        "boundary_J": 0.00016149986711015221,
+        "window_J": 7.65698852680781e-05,
+        "bending_J": 0.000695155974868581,
+        "torsion_J": -0.0006185860896005029,
+        "growth_power_W": -1.7993655523210762e-06,
+        "quadrature_power_W": -1.9729282804522002e-05,
+        "total_power_W": -2.152864835684308e-05,
+        "power_over_twice_energy_per_s": -0.7432039017345317,
+        "cycle_J": null,
+        "mismatch_vs_required": 0.20949066288671941
+      },
+      "vortex_periodic": {
+        "phase_mean_J": -2.0970177165942707e-05,
+        "boundary_J": 2.3505840430137345e-07,
+        "window_J": -2.0735118761641387e-05,
+        "bending_J": 0.00013062385116049727,
+        "torsion_J": -0.00015135896992213865,
+        "growth_power_W": -0.0,
+        "quadrature_power_W": -2.650400034857591e-05,
+        "total_power_W": -2.650400034857591e-05,
+        "power_over_twice_energy_per_s": -0.9180029124251391,
+        "cycle_J": -2.8054880903349192e-06
+      }
+    },
+    "common": {
+      "sha256": "4422b760968463d98311d2c12580806969569c5a8e4b1ae20de2be1dc2ab5924",
+      "exterior_estimate": {
+        "rectangular": {
+          "resolution_Hz": 1.2638888888888888,
+          "nyquist_Hz": 545.9999999999999,
+          "total_J": 0.000604126365127207,
+          "parseval_error_J": -1.0842021724855044e-19,
+          "absolute_step_work_J": 0.0016371749122192874,
+          "force_peaks": [
+            {
+              "bin_Hz": 8.847222222222221,
+              "force_rms_fraction": 0.5438143426600106,
+              "work_J": 0.0002014261902044306
+            },
+            {
+              "bin_Hz": 56.875,
+              "force_rms_fraction": 0.3997649043090489,
+              "work_J": -1.5313212185469804e-05
+            },
+            {
+              "bin_Hz": 53.08333333333333,
+              "force_rms_fraction": 0.03447106865207696,
+              "work_J": 1.1035829850116394e-06
+            },
+            {
+              "bin_Hz": 163.04166666666666,
+              "force_rms_fraction": 0.003540170415084035,
+              "work_J": 3.6185018369113554e-08
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": 2.159750370315746e-05,
+              "bending_J": -3.148778695982386e-05,
+              "torsion_J": 5.3085290662981325e-05,
+              "fraction_of_net": 0.035749977074100735,
+              "fraction_of_absolute_step_work": 0.013191934192224317,
+              "force_rms_fraction": 0.4338401453389945
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": 5.06482320207878e-06,
+              "bending_J": -5.43903851406111e-05,
+              "torsion_J": 5.945520834268988e-05,
+              "fraction_of_net": 0.0083837148888748,
+              "fraction_of_absolute_step_work": 0.0030936359727215174,
+              "force_rms_fraction": 0.41882377245431324
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": 6.143177087071103e-06,
+              "bending_J": 6.376057371235806e-06,
+              "torsion_J": -2.3288028416470265e-07,
+              "fraction_of_net": 0.010168695560534877,
+              "fraction_of_absolute_step_work": 0.003752303459587994,
+              "force_rms_fraction": 0.045614242905574434
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": 3.0903077619987153e-06,
+              "bending_J": 3.2706377884251702e-06,
+              "torsion_J": -1.8033002642645508e-07,
+              "fraction_of_net": 0.005115333381200816,
+              "fraction_of_absolute_step_work": 0.001887585583515704,
+              "force_rms_fraction": 0.032513102389481796
+            }
+          ]
+        },
+        "hann_squared": {
+          "resolution_Hz": 1.2638888888888888,
+          "nyquist_Hz": 545.9999999999999,
+          "total_J": 6.363920757551374e-05,
+          "parseval_error_J": -4.0657581468206416e-20,
+          "absolute_step_work_J": 0.0003233116525899452,
+          "force_peaks": [
+            {
+              "bin_Hz": 56.875,
+              "force_rms_fraction": 0.5334476896096271,
+              "work_J": 1.524667557782145e-07
+            },
+            {
+              "bin_Hz": 8.847222222222221,
+              "force_rms_fraction": 0.5164862066085184,
+              "work_J": 2.996228244035744e-05
+            },
+            {
+              "bin_Hz": 170.625,
+              "force_rms_fraction": 0.0027278257180522354,
+              "work_J": 5.796735850327017e-14
+            },
+            {
+              "bin_Hz": 48.02777777777778,
+              "force_rms_fraction": 0.0016181082155823602,
+              "work_J": -1.1821284632118945e-08
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": 2.123965891673738e-08,
+              "bending_J": -2.6225435948102393e-05,
+              "torsion_J": 2.6246675607019127e-05,
+              "fraction_of_net": 0.00033375115319490064,
+              "fraction_of_absolute_step_work": 6.569407179293828e-05,
+              "force_rms_fraction": 0.6580090280703382
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": 3.894023068786465e-08,
+              "bending_J": -2.626829926597607e-05,
+              "torsion_J": 2.630723949666394e-05,
+              "fraction_of_net": 0.0006118905651309137,
+              "fraction_of_absolute_step_work": 0.00012044177924280502,
+              "force_rms_fraction": 0.6580041691786747
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": 4.7653681276884994e-14,
+              "bending_J": -6.575178767786036e-11,
+              "torsion_J": 6.579944135913724e-11,
+              "fraction_of_net": 7.488100982454805e-10,
+              "fraction_of_absolute_step_work": 1.4739240264044536e-10,
+              "force_rms_fraction": 0.0033706307745604916
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": 2.344386935778176e-16,
+              "bending_J": 2.11502255925291e-16,
+              "torsion_J": 2.2936437652526592e-17,
+              "fraction_of_net": 3.683871979386835e-12,
+              "fraction_of_absolute_step_work": 7.251167463337773e-13,
+              "force_rms_fraction": 2.797057888639244e-06
+            }
+          ]
+        }
+      },
+      "uvlm": {
+        "rectangular": {
+          "resolution_Hz": 1.2638888888888888,
+          "nyquist_Hz": 545.9999999999999,
+          "total_J": 5.193831396201206e-05,
+          "parseval_error_J": -4.743384504624082e-20,
+          "absolute_step_work_J": 0.001366323664930905,
+          "force_peaks": [
+            {
+              "bin_Hz": 8.847222222222221,
+              "force_rms_fraction": 0.5996431296943485,
+              "work_J": 2.6006843863530426e-05
+            },
+            {
+              "bin_Hz": 56.875,
+              "force_rms_fraction": 0.05710309996777219,
+              "work_J": -2.270844153456115e-05
+            },
+            {
+              "bin_Hz": 171.88888888888889,
+              "force_rms_fraction": 0.003589355164354554,
+              "work_J": 6.276675025471663e-09
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -2.3164652822588678e-05,
+              "bending_J": 2.9097736150894403e-05,
+              "torsion_J": -5.226238897348308e-05,
+              "fraction_of_net": -0.4460031729087586,
+              "fraction_of_absolute_step_work": -0.01695400103002689,
+              "force_rms_fraction": 0.13806240665568653
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -2.2621207058534776e-05,
+              "bending_J": 1.212261588591412e-05,
+              "torsion_J": -3.474382294444889e-05,
+              "fraction_of_net": -0.43553988054136716,
+              "fraction_of_absolute_step_work": -0.016556257963722475,
+              "force_rms_fraction": 0.09605706968228982
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": 1.3048586746241292e-06,
+              "bending_J": 5.429041562136107e-06,
+              "torsion_J": -4.124182887511979e-06,
+              "fraction_of_net": 0.02512323899421356,
+              "fraction_of_absolute_step_work": 0.0009550143264847249,
+              "force_rms_fraction": 0.05158635047630098
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": 6.414673583970684e-07,
+              "bending_J": 2.7661729741072055e-06,
+              "torsion_J": -2.124705615710137e-06,
+              "fraction_of_net": 0.012350561838919919,
+              "fraction_of_absolute_step_work": 0.00046948418947973604,
+              "force_rms_fraction": 0.03666040723883331
+            }
+          ]
+        },
+        "hann_squared": {
+          "resolution_Hz": 1.2638888888888888,
+          "nyquist_Hz": 545.9999999999999,
+          "total_J": -2.2602278750362024e-05,
+          "parseval_error_J": -2.710505431213761e-20,
+          "absolute_step_work_J": 0.00017329796823661276,
+          "force_peaks": [
+            {
+              "bin_Hz": 8.847222222222221,
+              "force_rms_fraction": 0.6819381587145921,
+              "work_J": -5.055372709818064e-06
+            },
+            {
+              "bin_Hz": 56.875,
+              "force_rms_fraction": 0.08773499538059996,
+              "work_J": -7.576313269475026e-06
+            },
+            {
+              "bin_Hz": 48.02777777777778,
+              "force_rms_fraction": 0.0028095361651117178,
+              "work_J": -1.1809286415377302e-07
+            },
+            {
+              "bin_Hz": 63.19444444444444,
+              "force_rms_fraction": 0.0016795562183748772,
+              "work_J": -1.6107198567593078e-07
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -1.1984981972996844e-05,
+              "bending_J": -1.1433859981676134e-07,
+              "torsion_J": -1.1870643373180083e-05,
+              "fraction_of_net": 0.530255471378296,
+              "fraction_of_absolute_step_work": -0.06915823708119372,
+              "force_rms_fraction": 0.10827060740981062
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -1.1804930759727559e-05,
+              "bending_J": -1.5600102208516807e-07,
+              "torsion_J": -1.164892973764239e-05,
+              "fraction_of_net": 0.5222894067501266,
+              "fraction_of_absolute_step_work": -0.06811926810134133,
+              "force_rms_fraction": 0.10821102425903381
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -1.4266724105005382e-11,
+              "bending_J": -6.9201412812419e-12,
+              "torsion_J": -7.346582823763481e-12,
+              "fraction_of_net": 6.312073336754546e-07,
+              "fraction_of_absolute_step_work": -8.232482036677014e-08,
+              "force_rms_fraction": 0.0003294767495500898
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": 1.2829997033761328e-16,
+              "bending_J": 3.5123088507090255e-16,
+              "torsion_J": -2.229309147332893e-16,
+              "fraction_of_net": -5.676417486690736e-12,
+              "fraction_of_absolute_step_work": 7.403431883427429e-13,
+              "force_rms_fraction": 1.3213440150419847e-06
+            }
+          ]
+        }
+      },
+      "difference": {
+        "rectangular": {
+          "resolution_Hz": 1.2638888888888888,
+          "nyquist_Hz": 545.9999999999999,
+          "total_J": -0.0005521880511651946,
+          "parseval_error_J": 3.2526065174565133e-19,
+          "absolute_step_work_J": 0.001227945967354144,
+          "force_peaks": [
+            {
+              "bin_Hz": 56.875,
+              "force_rms_fraction": 0.8944461707923407,
+              "work_J": -7.395229349091347e-06
+            },
+            {
+              "bin_Hz": 10.11111111111111,
+              "force_rms_fraction": 0.22215848196834442,
+              "work_J": -0.00018117409594174162
+            },
+            {
+              "bin_Hz": 54.34722222222222,
+              "force_rms_fraction": 0.060443507187046934,
+              "work_J": -1.5563225988845422e-06
+            },
+            {
+              "bin_Hz": 170.625,
+              "force_rms_fraction": 0.0036564966319509633,
+              "work_J": -5.141998921357606e-09
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -4.476215652574614e-05,
+              "bending_J": 6.0585523110718225e-05,
+              "torsion_J": -0.00010534767963646437,
+              "fraction_of_net": 0.08106324726022532,
+              "fraction_of_absolute_step_work": -0.03645287147462619,
+              "force_rms_fraction": 0.9284847286651646
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -2.7686030260613587e-05,
+              "bending_J": 6.651300102652514e-05,
+              "torsion_J": -9.419903128713874e-05,
+              "fraction_of_net": 0.05013877102590711,
+              "fraction_of_absolute_step_work": -0.022546619311164556,
+              "force_rms_fraction": 0.9222370007836563
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -4.838318412446982e-06,
+              "bending_J": -9.470158090997053e-07,
+              "torsion_J": -3.8913026033472765e-06,
+              "fraction_of_net": 0.00876208458737462,
+              "fraction_of_absolute_step_work": -0.003940172076848063,
+              "force_rms_fraction": 0.03429118765746265
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -2.4488404036016457e-06,
+              "bending_J": -5.044648143179648e-07,
+              "torsion_J": -1.944375589283681e-06,
+              "fraction_of_net": 0.004434794266978878,
+              "fraction_of_absolute_step_work": -0.001994257458150348,
+              "force_rms_fraction": 0.02273910571093168
+            }
+          ]
+        },
+        "hann_squared": {
+          "resolution_Hz": 1.2638888888888888,
+          "nyquist_Hz": 545.9999999999999,
+          "total_J": -8.624148632587576e-05,
+          "parseval_error_J": 0.0,
+          "absolute_step_work_J": 0.00030695522391437183,
+          "force_peaks": [
+            {
+              "bin_Hz": 56.875,
+              "force_rms_fraction": 0.7907555593908369,
+              "work_J": -7.728780025253242e-06
+            },
+            {
+              "bin_Hz": 8.847222222222221,
+              "force_rms_fraction": 0.1514053665509191,
+              "work_J": -3.5017655150175484e-05
+            },
+            {
+              "bin_Hz": 170.625,
+              "force_rms_fraction": 0.004025652881844281,
+              "work_J": -9.408972974216249e-12
+            },
+            {
+              "bin_Hz": 49.291666666666664,
+              "force_rms_fraction": 0.002284950723951943,
+              "work_J": -3.62338888474081e-08
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -1.2006221631913519e-05,
+              "bending_J": 2.6111097348285684e-05,
+              "torsion_J": -3.81173189801992e-05,
+              "fraction_of_net": 0.13921631158519576,
+              "fraction_of_absolute_step_work": -0.03911391856703755,
+              "force_rms_fraction": 0.9753784854256614
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -1.1843870990415349e-05,
+              "bending_J": 2.6112298243890962e-05,
+              "torsion_J": -3.795616923430631e-05,
+              "fraction_of_net": 0.13733379948557,
+              "fraction_of_absolute_step_work": -0.038585011974643285,
+              "force_rms_fraction": 0.9753731228995325
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -1.431437778628187e-11,
+              "bending_J": 5.883164639661816e-11,
+              "torsion_J": -7.314602418290003e-11,
+              "fraction_of_net": 1.6598018420268118e-07,
+              "fraction_of_absolute_step_work": -4.663343924804813e-08,
+              "force_rms_fraction": 0.004974223706067019
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -1.0613872324213381e-16,
+              "bending_J": 1.397286291456773e-16,
+              "torsion_J": -2.4586735238781113e-16,
+              "fraction_of_net": 1.2307153756728345e-12,
+              "fraction_of_absolute_step_work": -3.4577917224742277e-13,
+              "force_rms_fraction": 4.10978417321903e-06
+            }
+          ]
+        }
+      }
+    }
+  },
+  "16a": {
+    "input_sha256": {
+      "case.json": "b9a007f5178a8da883646245ef34aea678fe9dc153fcdf6f0f2951ece42a7774",
+      "coordinates.npz": "b3c9d77508ad9a776957ed96c3c88c6d88ae685c0e2cb72c8a2608e5c8529ee8",
+      "status.json": "2edd2f926d9c9237ad1df532a500142263e33b22b9a3e3917482f906a37bd0cc",
+      "metadata.json": "aec4d70b188083fb4de8394aa488a5ef050d195dfb54910014e97e0ce09ae754"
+    },
+    "source_sha256": {
+      "tools/beam_frequency.py": "2e416d7830d5bc013120cceb65d0cb39fbfa07bae0141b9d31a92b24ceee191d",
+      "tools/beam_replay.py": "9e71fcc789a65dc2651b1b34dd35a8c3e5cb19a095dde6df87fa00248a086957",
+      "terra/beam_wing.py": "26d3e253ee0999475460d79b787f76b92a50421f3ff3582d5ac9c3ce6adbb87b",
+      "terra/cantilever_flutter.py": "0faa1a1f34de42c254d42d5ed5544dda8b210cbe0f3f6b2db5d2b68eec2bb2c3",
+      "terra/response.py": "1b4a09521f372979703c71b580ea9f1be5ebb2108d5a72a457a6f3e61afbf236",
+      "terra/vortex.py": "140c818979985a466110413e6792daf6875bf1e1c9703a32b44e83607531ed5d",
+      "terra/flutter.py": "61cd2ef4efb9dc7944ce4b6cdcef70f685b48d6a4a29ba94cdb94fb133f0c161"
+    },
+    "replay_sha256": "cce8f271f7ca5856c2b1b9d8032a8a77a07c27a85a389ddf02ee8a92527b8215",
+    "speed_m_s": 27.7368,
+    "grid": {
+      "m": 12,
+      "n": 24,
+      "wake_chords": 20,
+      "mirror": false
+    },
+    "beam_shapes": 4,
+    "outer_time_scheme": "endpoint",
+    "wall": "diffuse",
+    "displaced_mass": true,
+    "cutoff_Hz": 182.0,
+    "earliest_s": 0.17445054945054944,
+    "peak_rotation_deg": 49.10914480169856,
+    "native": {
+      "start_s": 0.4190934065934066,
+      "end_s": 1.4740384615384616,
+      "steps": 25600,
+      "dt_s": 4.120879120879121e-05,
+      "raw": {
+        "total_J": 13.516010527907433,
+        "bending_J": 28.315505297107617,
+        "torsion_J": -14.799494769200184,
+        "by_coordinate_J": [
+          29.12122433381484,
+          -0.8069892723800103,
+          0.0015525733334795387,
+          -0.0002823376606912838,
+          -14.889788621143394,
+          0.07580896915381274,
+          0.013573268817010164,
+          0.0009116139723856547
+        ],
+        "absolute_step_work_J": 32.2845662252346,
+        "mean_power_W": 12.812051646245587,
+        "work_over_twice_integrated_energy_per_s": 2.7387641862602887,
+        "energy_change_J": 13.516010527907369,
+        "peak_energy_J": 14.181521897485275,
+        "peak_balance_error_J": 6.927791673660977e-14,
+        "relative_balance_error": 4.885083366750251e-15
+      },
+      "exterior_estimate": {
+        "total_J": 13.557917942274036,
+        "bending_J": 28.38300076219615,
+        "torsion_J": -14.825082819922114,
+        "by_coordinate_J": [
+          29.19060794426472,
+          -0.8088757887204959,
+          0.0015517172282019627,
+          -0.00028311057627525564,
+          -14.915547228929434,
+          0.07598483290302534,
+          0.013566796458804403,
+          0.0009127796454900095
+        ],
+        "absolute_step_work_J": 32.2537912270922,
+        "mean_power_W": 12.851776382780596,
+        "work_over_twice_integrated_energy_per_s": 2.7416554427012945,
+        "energy_change_J": 13.55791794227407,
+        "peak_energy_J": 14.209023893827563,
+        "peak_balance_error_J": 9.059419880941277e-14,
+        "relative_balance_error": 6.3758214136558055e-15
+      },
+      "damping_J": 0.0,
+      "peak_velocity_defect_per_s": 2.682298827494378e-12,
+      "peak_momentum_defect_Nm": 2.3945290195115376e-12
+    },
+    "dry_projection": {
+      "dry_Hz": [
+        3.5105755939037175,
+        12.0717490798012,
+        21.04345067825526,
+        36.621221083728244,
+        49.71848686605798,
+        64.84288417649341,
+        87.43924193905282,
+        145.73423922670733
+      ],
+      "motion_peak_bin_Hz": [
+        9.478796401184834,
+        9.478796401184834,
+        9.478796401184834,
+        9.478796401184834,
+        9.478796401184834,
+        9.478796401184834,
+        9.478796401184834,
+        9.478796401184834
+      ],
+      "mean_energy_J": [
+        0.6518732058348548,
+        1.6239430507571582,
+        0.06304010125925176,
+        0.002508216360508892,
+        0.0021566985182834746,
+        0.00011153585142053065,
+        0.00015012149617012533,
+        1.5671054741886354e-05
+      ],
+      "mean_energy_fraction": [
+        0.27812680045115945,
+        0.6928680006774309,
+        0.026896552130713954,
+        0.0010701501226671375,
+        0.000920172286663829,
+        4.758764313906617e-05,
+        6.405051018359478e-05,
+        6.6861780420531846e-06
+      ],
+      "exterior_work_J": [
+        6.241269349838698,
+        7.227369858538471,
+        0.0629978080410011,
+        0.0021110777715108897,
+        0.022768253232262833,
+        2.3188046122378556e-05,
+        0.0012010796100098394,
+        0.00017732719601402675
+      ],
+      "damping_J": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "balance_gap_J": [
+        -3.2862601528904634e-14,
+        1.687538997430238e-14,
+        3.608224830031759e-15,
+        5.702903427273753e-16,
+        9.055256544598933e-16,
+        -4.2172076377897105e-17,
+        -3.2395960913866872e-16,
+        -1.5341460740669888e-17
+      ],
+      "first_two_fit": {
+        "frequency_Hz": 9.49987614382426,
+        "growth_per_s": 4.001176221496223,
+        "cycles": 10.021847360517901,
+        "residual_K": 0.14362199266441744,
+        "descriptive": true,
+        "at_bound": false,
+        "converged": true,
+        "seed_Hz": 9.478796401182246,
+        "center_s": 0.9465659340659339,
+        "q_real": [
+          -0.0013025075847273638,
+          -0.004397677441036165
+        ],
+        "q_imag": [
+          0.008986578837407189,
+          -0.00799021685637027
+        ]
+      }
+    },
+    "work_spectrum": {
+      "rectangular": {
+        "resolution_Hz": 0.9479166666666666,
+        "nyquist_Hz": 12133.333333333334,
+        "total_J": 13.557917942274063,
+        "parseval_error_J": -7.105427357601002e-15,
+        "absolute_step_work_J": 32.2537912270922,
+        "force_peaks": [
+          {
+            "bin_Hz": 9.479166666666666,
+            "force_rms_fraction": 0.6411116189297498,
+            "work_J": 7.3139656225637735
+          },
+          {
+            "bin_Hz": 28.4375,
+            "force_rms_fraction": 0.03320578420061199,
+            "work_J": -0.008271590228297541
+          },
+          {
+            "bin_Hz": 33.17708333333333,
+            "force_rms_fraction": 0.010216874460920825,
+            "work_J": 0.005027635128136404
+          },
+          {
+            "bin_Hz": 49.291666666666664,
+            "force_rms_fraction": 0.007974387168520548,
+            "work_J": -0.004494910918075632
+          }
+        ],
+        "above": [
+          {
+            "cut_Hz": 22.0,
+            "total_J": -0.4147734637752093,
+            "bending_J": 0.03668614311627075,
+            "torsion_J": -0.45145960689148007,
+            "fraction_of_net": -0.03059271088239374,
+            "fraction_of_absolute_step_work": -0.012859680924170312,
+            "force_rms_fraction": 0.07513837114885519
+          },
+          {
+            "cut_Hz": 50.0,
+            "total_J": -0.17863448343366564,
+            "bending_J": 0.0014553538376820612,
+            "torsion_J": -0.1800898372713477,
+            "fraction_of_net": -0.01317565751572201,
+            "fraction_of_absolute_step_work": -0.0055384026695013185,
+            "force_rms_fraction": 0.020697517832335807
+          },
+          {
+            "cut_Hz": 100.0,
+            "total_J": -0.09078506996747274,
+            "bending_J": -0.0007920377238929742,
+            "torsion_J": -0.08999303224357975,
+            "fraction_of_net": -0.006696092302225968,
+            "fraction_of_absolute_step_work": -0.0028147100391477716,
+            "force_rms_fraction": 0.008685611995086186
+          },
+          {
+            "cut_Hz": 182.0,
+            "total_J": -0.05009084637053915,
+            "bending_J": -0.0007917387508037892,
+            "torsion_J": -0.04929910761973536,
+            "fraction_of_net": -0.003694582500337615,
+            "fraction_of_absolute_step_work": -0.0015530219693511368,
+            "force_rms_fraction": 0.005255218380447402
+          },
+          {
+            "cut_Hz": 545.9999999999999,
+            "total_J": -0.016635741206069442,
+            "bending_J": -0.000281408758911448,
+            "torsion_J": -0.016354332447157994,
+            "fraction_of_net": -0.0012270129732972206,
+            "fraction_of_absolute_step_work": -0.0005157763032860436,
+            "force_rms_fraction": 0.002643927102792562
+          }
+        ]
+      },
+      "hann_squared": {
+        "resolution_Hz": 0.9479166666666666,
+        "nyquist_Hz": 12133.333333333334,
+        "total_J": 2.029693396850992,
+        "parseval_error_J": 4.440892098500626e-16,
+        "absolute_step_work_J": 3.116827309914041,
+        "force_peaks": [
+          {
+            "bin_Hz": 9.479166666666666,
+            "force_rms_fraction": 0.7300976821459509,
+            "work_J": 1.01182243796143
+          },
+          {
+            "bin_Hz": 28.4375,
+            "force_rms_fraction": 0.024741505379776145,
+            "work_J": 0.0003079405125707456
+          },
+          {
+            "bin_Hz": 26.541666666666664,
+            "force_rms_fraction": 0.01438798535580411,
+            "work_J": 0.0001225241917039941
+          },
+          {
+            "bin_Hz": 46.447916666666664,
+            "force_rms_fraction": 0.006541025205125996,
+            "work_J": 1.2548399952731032e-05
+          }
+        ],
+        "above": [
+          {
+            "cut_Hz": 22.0,
+            "total_J": 0.0013586637785895752,
+            "bending_J": 0.0008626371386835019,
+            "torsion_J": 0.0004960266399060732,
+            "fraction_of_net": 0.0006693936043234418,
+            "fraction_of_absolute_step_work": 0.00043591243386116433,
+            "force_rms_fraction": 0.04432983119666272
+          },
+          {
+            "cut_Hz": 50.0,
+            "total_J": 4.511423150283249e-05,
+            "bending_J": -3.3991467328576384e-05,
+            "torsion_J": 7.910569883140887e-05,
+            "fraction_of_net": 2.2227116456517948e-05,
+            "fraction_of_absolute_step_work": 1.447440843428592e-05,
+            "force_rms_fraction": 0.011238572806088884
+          },
+          {
+            "cut_Hz": 100.0,
+            "total_J": 1.3551786370209004e-06,
+            "bending_J": -1.1899426743659011e-07,
+            "torsion_J": 1.4741729044574905e-06,
+            "fraction_of_net": 6.676765264760774e-07,
+            "fraction_of_absolute_step_work": 4.3479426425401634e-07,
+            "force_rms_fraction": 0.0028393966759348507
+          },
+          {
+            "cut_Hz": 182.0,
+            "total_J": 7.889276786022826e-09,
+            "bending_J": -1.0525549779846694e-07,
+            "torsion_J": 1.1314477458448976e-07,
+            "fraction_of_net": 3.886930310884787e-09,
+            "fraction_of_absolute_step_work": 2.5311882891068495e-09,
+            "force_rms_fraction": 0.0017348984406978022
+          },
+          {
+            "cut_Hz": 545.9999999999999,
+            "total_J": 1.0293126955285779e-11,
+            "bending_J": -1.9235410593501404e-11,
+            "torsion_J": 2.952853754878719e-11,
+            "fraction_of_net": 5.071271834088467e-12,
+            "fraction_of_absolute_step_work": 3.3024373607563306e-12,
+            "force_rms_fraction": 6.116991231258652e-05
+          }
+        ]
+      }
+    },
+    "channels": {
+      "tip_down_m": {
+        "envelope": {
+          "frequency_Hz": 9.288578899400848,
+          "growth_per_s": 3.579280358938452,
+          "damping_ratio": -0.06121408465218519,
+          "cycles": 9.798940377389906,
+          "relative_fit_error": 0.22612682813485177,
+          "at_bound": false,
+          "descriptive": false
+        },
+        "extrema": {
+          "cutoff_Hz": 30.0,
+          "periods": 18,
+          "median_Hz": 9.466224922894693,
+          "range_Hz": [
+            9.167611132099228,
+            9.629629629629623
+          ]
+        }
+      },
+      "pitch_rad": {
+        "envelope": {
+          "frequency_Hz": 9.500888760706411,
+          "growth_per_s": 4.030504491271861,
+          "damping_ratio": -0.06736396969118144,
+          "cycles": 10.02291561569028,
+          "relative_fit_error": 0.13446269159737265,
+          "at_bound": false,
+          "descriptive": true
+        },
+        "extrema": {
+          "cutoff_Hz": 30.0,
+          "periods": 18,
+          "median_Hz": 9.411156710929212,
+          "range_Hz": [
+            9.30470347648262,
+            9.610561056105613
+          ]
+        }
+      }
+    },
+    "pencil": {
+      "block_length": 51,
+      "pole_sample_Hz": 475.81699346405225,
+      "fits": [
+        {
+          "rank": 4,
+          "relative_fit_error": {
+            "tip_down_m": 0.07436316590904922,
+            "pitch_rad": 0.0769337262159514
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 8.036803122159847,
+              "growth_per_s": 6.84122241108092,
+              "cycles": 8.47838571128951,
+              "damping_ratio": -0.13425208285099216,
+              "relative_norm": {
+                "tip_down_m": 0.6016049295986156,
+                "pitch_rad": 0.245489695762652
+              }
+            },
+            {
+              "frequency_Hz": 9.704559447922138,
+              "growth_per_s": 4.516279703108262,
+              "cycles": 10.237777000005773,
+              "damping_ratio": -0.07386473410969473,
+              "relative_norm": {
+                "tip_down_m": 0.99479689770463,
+                "pitch_rad": 0.9780537527234718
+              }
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "relative_fit_error": {
+            "tip_down_m": 0.09446676510840536,
+            "pitch_rad": 0.06795261850998216
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 8.684186812065068,
+              "growth_per_s": 6.278292808885857,
+              "cycles": 9.161339933607104,
+              "damping_ratio": -0.11430797401780436,
+              "relative_norm": {
+                "tip_down_m": 0.916221563439531,
+                "pitch_rad": 0.5485291331617005
+              }
+            },
+            {
+              "frequency_Hz": 9.94371663075226,
+              "growth_per_s": 5.206626411123372,
+              "cycles": 10.490074687386999,
+              "damping_ratio": -0.08304719944934769,
+              "relative_norm": {
+                "tip_down_m": 0.9113046493304539,
+                "pitch_rad": 0.8129408993620301
+              }
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "relative_fit_error": {
+            "tip_down_m": 0.05770655821607732,
+            "pitch_rad": 0.040434840149453706
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 6.220233780862428,
+              "growth_per_s": 9.9437787630261,
+              "cycles": 6.562004867723002,
+              "damping_ratio": -0.24657236335380114,
+              "relative_norm": {
+                "tip_down_m": 0.17186966356566244,
+                "pitch_rad": 0.029964740626192563
+              }
+            },
+            {
+              "frequency_Hz": 9.202160445946845,
+              "growth_per_s": 4.863498370064166,
+              "cycles": 9.707773657262607,
+              "damping_ratio": -0.08382008289423466,
+              "relative_norm": {
+                "tip_down_m": 1.1052922299743362,
+                "pitch_rad": 0.973789991345294
+              }
+            },
+            {
+              "frequency_Hz": 10.630264877933266,
+              "growth_per_s": 6.130906957761944,
+              "cycles": 11.214345365731797,
+              "damping_ratio": -0.09140686978290428,
+              "relative_norm": {
+                "tip_down_m": 0.31234818266489095,
+                "pitch_rad": 0.35176633046414263
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "fit": {
+      "frequency_Hz": 9.498180094754396,
+      "growth_per_s": 4.001085671119924,
+      "cycles": 10.020058121938703,
+      "residual_K": 0.14872180463891727,
+      "descriptive": true,
+      "at_bound": false,
+      "converged": true,
+      "seed_Hz": 9.478796401182246,
+      "center_s": 0.9465659340659339,
+      "q_real": [
+        -0.01834453668758226,
+        0.0011709256551136462,
+        -2.5268382909324703e-05,
+        -4.97045990741166e-06,
+        0.055631555852224436,
+        0.00039533428488838036,
+        8.739965378686077e-05,
+        -2.81941434733897e-05
+      ],
+      "q_imag": [
+        0.014609542943475794,
+        -0.002241256815345679,
+        -4.562827756734838e-05,
+        -4.8929965748337126e-06,
+        0.11411375048259267,
+        -0.0004329489052761699,
+        0.00014034710575901258,
+        5.815054699045442e-06
+      ],
+      "velocity_residual_M": 0.16686339723509705,
+      "velocity_amplitude_mismatch_M": 0.03660953962237831,
+      "force_residual_dual": 0.1553550320476433,
+      "force_real_Nm": [
+        0.23044203013714054,
+        0.21390214872683747,
+        -0.33740619582268055,
+        -0.2545550607778312,
+        0.6056792367444137,
+        -0.11439201336423871,
+        0.11888929341975664,
+        -0.07437787871322718
+      ],
+      "force_imag_Nm": [
+        -6.2825350237342565,
+        -2.9608454257676065,
+        -0.5799432552632106,
+        -0.32047832931828313,
+        0.1489834209094325,
+        0.11215755239769744,
+        0.059343626437111545,
+        0.035853757961610166
+      ],
+      "tip_amplitude_m": 0.007855472432275466,
+      "pitch_amplitude_rad": 0.12734052107834926,
+      "tip_chord_pitch_over_plunge": 4.940936545739735,
+      "tip_pitch_minus_down_deg": -75.05342801566711,
+      "bending_elastic_fraction": 0.03748633114698049,
+      "phase_mean_dry_energy_J": 0.285751506213232,
+      "required": {
+        "phase_mean_J": 19.454475843459374,
+        "boundary_J": 1.3041184977055709,
+        "window_J": 20.758594341164944,
+        "bending_J": 30.203346768495248,
+        "torsion_J": -9.444752427330302,
+        "growth_power_W": -0.09467067285203828,
+        "quadrature_power_W": 2.3813055980651985,
+        "total_power_W": 2.28663492521316,
+        "power_over_twice_energy_per_s": 4.001089890155889,
+        "cycle_J": null,
+        "mismatch_vs_required": 0.0
+      },
+      "exterior_fit": {
+        "phase_mean_J": 11.543864238683028,
+        "boundary_J": 1.2409087539554982,
+        "window_J": 12.784772992638525,
+        "bending_J": 27.2539351276892,
+        "torsion_J": -14.469162135050672,
+        "growth_power_W": -0.07695055885435882,
+        "quadrature_power_W": 1.4337901756979377,
+        "total_power_W": 1.3568396168435788,
+        "power_over_twice_energy_per_s": 2.374160043501372,
+        "cycle_J": null,
+        "mismatch_vs_required": 0.07377375113272945
+      },
+      "vortex_exponential": {
+        "phase_mean_J": -6.237706503529374,
+        "boundary_J": 1.235696444239081,
+        "window_J": -5.002010059290296,
+        "bending_J": 31.66162675078781,
+        "torsion_J": -36.6636368100781,
+        "growth_power_W": 0.12129702640361528,
+        "quadrature_power_W": -0.8544629801110487,
+        "total_power_W": -0.7331659537074334,
+        "power_over_twice_energy_per_s": -1.2828732968433318,
+        "cycle_J": null,
+        "mismatch_vs_required": 0.21055634693669992
+      },
+      "vortex_periodic": {
+        "phase_mean_J": -1.029804905237917,
+        "boundary_J": -0.022404449756867367,
+        "window_J": -1.0522093549947842,
+        "bending_J": 3.816258214472068,
+        "torsion_J": -4.868467569466852,
+        "growth_power_W": 0.0,
+        "quadrature_power_W": -0.9761702170886613,
+        "total_power_W": -0.9761702170886613,
+        "power_over_twice_energy_per_s": -1.7120824433091373,
+        "cycle_J": -0.1027744480890371
+      }
+    },
+    "common": {
+      "sha256": "112f68f3defa5c67bab6dd591232cbc691cadd1f8e706e3fb5749369ec9dd958",
+      "exterior_estimate": {
+        "rectangular": {
+          "resolution_Hz": 0.9479166666666666,
+          "nyquist_Hz": 546.0,
+          "total_J": 13.551043215713042,
+          "parseval_error_J": -3.552713678800501e-15,
+          "absolute_step_work_J": 32.2507476348057,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.479166666666666,
+              "force_rms_fraction": 0.6411218898702488,
+              "work_J": 7.310457192905219
+            },
+            {
+              "bin_Hz": 28.4375,
+              "force_rms_fraction": 0.03310744336397244,
+              "work_J": -0.008329340444886046
+            },
+            {
+              "bin_Hz": 33.17708333333333,
+              "force_rms_fraction": 0.010198988008595086,
+              "work_J": 0.004959470683231403
+            },
+            {
+              "bin_Hz": 49.291666666666664,
+              "force_rms_fraction": 0.007924573896900914,
+              "work_J": -0.004521005911682903
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -0.414840707086012,
+              "bending_J": 0.036406168016536164,
+              "torsion_J": -0.4512468751025482,
+              "fraction_of_net": -0.030613193425948603,
+              "fraction_of_absolute_step_work": -0.012862979543404663,
+              "force_rms_fraction": 0.07489085974350976
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -0.17753095805634625,
+              "bending_J": 0.0013398425473014172,
+              "torsion_J": -0.17887080060364766,
+              "fraction_of_net": -0.013100907083706375,
+              "fraction_of_absolute_step_work": -0.005504708295963689,
+              "force_rms_fraction": 0.020435255146355392
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -0.08826729424079169,
+              "bending_J": -0.0008266860256862269,
+              "torsion_J": -0.08744060821510545,
+              "fraction_of_net": -0.006513689967311283,
+              "fraction_of_absolute_step_work": -0.0027369069157805116,
+              "force_rms_fraction": 0.008286879674355683
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -0.04534975998408185,
+              "bending_J": -0.000737206242968336,
+              "torsion_J": -0.04461255374111351,
+              "fraction_of_net": -0.0033465881011652855,
+              "fraction_of_absolute_step_work": -0.0014061615097300695,
+              "force_rms_fraction": 0.004686309922502858
+            }
+          ]
+        },
+        "hann_squared": {
+          "resolution_Hz": 0.9479166666666666,
+          "nyquist_Hz": 546.0,
+          "total_J": 2.024186906622673,
+          "parseval_error_J": 0.0,
+          "absolute_step_work_J": 3.108181118436011,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.479166666666666,
+              "force_rms_fraction": 0.7299580061760916,
+              "work_J": 1.0086369920968437
+            },
+            {
+              "bin_Hz": 28.4375,
+              "force_rms_fraction": 0.02464317941749211,
+              "work_J": 0.00030506806372740126
+            },
+            {
+              "bin_Hz": 26.541666666666664,
+              "force_rms_fraction": 0.014323529201890789,
+              "work_J": 0.00012105166278021006
+            },
+            {
+              "bin_Hz": 46.447916666666664,
+              "force_rms_fraction": 0.006490476745663258,
+              "work_J": 1.2148381863187338e-05
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": 0.0013415859719804468,
+              "bending_J": 0.0008551313936818807,
+              "torsion_J": 0.00048645457829856603,
+              "fraction_of_net": 0.0006627777146424012,
+              "fraction_of_absolute_step_work": 0.0004316305649059191,
+              "force_rms_fraction": 0.04406805618783538
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": 4.386655361046741e-05,
+              "bending_J": -3.3318724492516607e-05,
+              "torsion_J": 7.718527810298401e-05,
+              "fraction_of_net": 2.1671197193770078e-05,
+              "fraction_of_absolute_step_work": 1.4113255289492391e-05,
+              "force_rms_fraction": 0.010921031349155572
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": 1.1452055864778466e-06,
+              "bending_J": -5.532583755467841e-08,
+              "torsion_J": 1.200531424032525e-06,
+              "fraction_of_net": 5.65760791521276e-07,
+              "fraction_of_absolute_step_work": 3.6844879459730345e-07,
+              "force_rms_fraction": 0.0020274015961707316
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": 3.3695432349323085e-10,
+              "bending_J": -4.211450397327003e-09,
+              "torsion_J": 4.548404720820235e-09,
+              "fraction_of_net": 1.6646403669087768e-10,
+              "fraction_of_absolute_step_work": 1.0840884448290488e-10,
+              "force_rms_fraction": 0.0001910658829172411
+            }
+          ]
+        }
+      },
+      "uvlm": {
+        "rectangular": {
+          "resolution_Hz": 0.9479166666666666,
+          "nyquist_Hz": 546.0,
+          "total_J": -5.70042873112785,
+          "parseval_error_J": 1.7763568394002505e-14,
+          "absolute_step_work_J": 58.8826408922482,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.479166666666666,
+              "force_rms_fraction": 0.6407465700166293,
+              "work_J": -0.4680768985619519
+            },
+            {
+              "bin_Hz": 32.229166666666664,
+              "force_rms_fraction": 0.007921984582934917,
+              "work_J": -0.016549631420523413
+            },
+            {
+              "bin_Hz": 46.447916666666664,
+              "force_rms_fraction": 0.005499007213876827,
+              "work_J": -0.01740374362753603
+            },
+            {
+              "bin_Hz": 53.08333333333333,
+              "force_rms_fraction": 0.0035858332585141685,
+              "work_J": -0.008925954320902877
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -1.3138403984751923,
+              "bending_J": -0.027965665090918537,
+              "torsion_J": -1.2858747333842737,
+              "fraction_of_net": 0.23048097966751357,
+              "fraction_of_absolute_step_work": -0.022312864684168016,
+              "force_rms_fraction": 0.05212369647743323
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -0.5150454478556609,
+              "bending_J": -0.011479492796146787,
+              "torsion_J": -0.5035659550595141,
+              "fraction_of_net": 0.09035205458199908,
+              "fraction_of_absolute_step_work": -0.008746982812781173,
+              "force_rms_fraction": 0.02338397423284501
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -0.24805810193638006,
+              "bending_J": -0.006339807325590792,
+              "torsion_J": -0.24171829461078928,
+              "fraction_of_net": 0.04351569217624445,
+              "fraction_of_absolute_step_work": -0.004212754356420799,
+              "force_rms_fraction": 0.014876555722214555
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -0.12643066971746297,
+              "bending_J": -0.0033469054038386364,
+              "torsion_J": -0.12308376431362435,
+              "fraction_of_net": 0.02217915102193512,
+              "fraction_of_absolute_step_work": -0.0021471637107585533,
+              "force_rms_fraction": 0.010371890834406403
+            }
+          ]
+        },
+        "hann_squared": {
+          "resolution_Hz": 0.9479166666666666,
+          "nyquist_Hz": 546.0,
+          "total_J": 0.5064651800126434,
+          "parseval_error_J": -1.2212453270876722e-15,
+          "absolute_step_work_J": 4.999270377580814,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.479166666666666,
+              "force_rms_fraction": 0.7235570848064543,
+              "work_J": 0.23357831970697762
+            },
+            {
+              "bin_Hz": 4.739583333333333,
+              "force_rms_fraction": 0.009666207847620605,
+              "work_J": -0.00011247392272495393
+            },
+            {
+              "bin_Hz": 27.489583333333332,
+              "force_rms_fraction": 0.0038215082217165036,
+              "work_J": -0.00012138758328670238
+            },
+            {
+              "bin_Hz": 1.8958333333333333,
+              "force_rms_fraction": 0.0026743011500436485,
+              "work_J": -2.0173016930375624e-06
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -0.0007077004890804824,
+              "bending_J": 0.0003260590867141554,
+              "torsion_J": -0.0010337595757946379,
+              "fraction_of_net": -0.0013973329599140728,
+              "fraction_of_absolute_step_work": -0.0001415607549962009,
+              "force_rms_fraction": 0.007001459379734245
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -5.514090841099948e-05,
+              "bending_J": 9.823638643735508e-06,
+              "torsion_J": -6.496454705473499e-05,
+              "fraction_of_net": -0.00010887403633478379,
+              "fraction_of_absolute_step_work": -1.1029791198787412e-05,
+              "force_rms_fraction": 0.0011330391538183437
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -3.039323594406091e-07,
+              "bending_J": 4.521469653776744e-07,
+              "torsion_J": -7.560793248182835e-07,
+              "fraction_of_net": -6.001051433249982e-07,
+              "fraction_of_absolute_step_work": -6.079534341722969e-08,
+              "force_rms_fraction": 0.00013736604440256568
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -5.871239579793931e-10,
+              "bending_J": 1.3876991776667946e-10,
+              "torsion_J": -7.258938757460725e-10,
+              "fraction_of_net": -1.1592582889207403e-09,
+              "fraction_of_absolute_step_work": -1.174419292487851e-10,
+              "force_rms_fraction": 9.907171927370832e-06
+            }
+          ]
+        }
+      },
+      "difference": {
+        "rectangular": {
+          "resolution_Hz": 0.9479166666666666,
+          "nyquist_Hz": 546.0,
+          "total_J": -19.25147194684091,
+          "parseval_error_J": 7.105427357601002e-15,
+          "absolute_step_work_J": 32.74261968982651,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.479166666666666,
+              "force_rms_fraction": 0.5952351103699957,
+              "work_J": -7.778534091467168
+            },
+            {
+              "bin_Hz": 28.4375,
+              "force_rms_fraction": 0.14117053395259355,
+              "work_J": -0.030821607603612824
+            },
+            {
+              "bin_Hz": 5.6875,
+              "force_rms_fraction": 0.10241039756880801,
+              "work_J": -0.04960666141222639
+            },
+            {
+              "bin_Hz": 46.447916666666664,
+              "force_rms_fraction": 0.034034803937420026,
+              "work_J": -0.025002126237309706
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -0.8989996913891802,
+              "bending_J": -0.06437183310745452,
+              "torsion_J": -0.8346278582817257,
+              "fraction_of_net": 0.04669771193972013,
+              "fraction_of_absolute_step_work": -0.02745655967376701,
+              "force_rms_fraction": 0.3024103466382708
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -0.33751448979931364,
+              "bending_J": -0.01281933534344818,
+              "torsion_J": -0.32469515445586544,
+              "fraction_of_net": 0.017531879678150966,
+              "fraction_of_absolute_step_work": -0.010308108911156643,
+              "force_rms_fraction": 0.07606363811641803
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -0.15979080769558834,
+              "bending_J": -0.005513121299904562,
+              "torsion_J": -0.1542776863956838,
+              "fraction_of_net": 0.008300186507131437,
+              "fraction_of_absolute_step_work": -0.004880208401444344,
+              "force_rms_fraction": 0.04586352795595856
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -0.08108090973338103,
+              "bending_J": -0.0026096991608703032,
+              "torsion_J": -0.07847121057251075,
+              "fraction_of_net": 0.004211673266193345,
+              "fraction_of_absolute_step_work": -0.0024763110130303274,
+              "force_rms_fraction": 0.03170396618258535
+            }
+          ]
+        },
+        "hann_squared": {
+          "resolution_Hz": 0.9479166666666666,
+          "nyquist_Hz": 546.0,
+          "total_J": -1.5177217266100285,
+          "parseval_error_J": 2.220446049250313e-16,
+          "absolute_step_work_J": 2.4465796007359395,
+          "force_peaks": [
+            {
+              "bin_Hz": 9.479166666666666,
+              "force_rms_fraction": 0.6799357571857534,
+              "work_J": -0.7750586723898663
+            },
+            {
+              "bin_Hz": 28.4375,
+              "force_rms_fraction": 0.0874419423735232,
+              "work_J": -0.000343516519913393
+            },
+            {
+              "bin_Hz": 26.541666666666664,
+              "force_rms_fraction": 0.06204033062300749,
+              "work_J": -0.0002132175439280027
+            },
+            {
+              "bin_Hz": 46.447916666666664,
+              "force_rms_fraction": 0.025034147489343985,
+              "work_J": -2.3234795430047826e-05
+            }
+          ],
+          "above": [
+            {
+              "cut_Hz": 22.0,
+              "total_J": -0.002049286461060925,
+              "bending_J": -0.000529072306967721,
+              "torsion_J": -0.0015202141540932043,
+              "fraction_of_net": 0.001350238601142118,
+              "fraction_of_absolute_step_work": -0.0008376128291286712,
+              "force_rms_fraction": 0.17127655948152315
+            },
+            {
+              "cut_Hz": 50.0,
+              "total_J": -9.900746202146687e-05,
+              "bending_J": 4.3142363136252074e-05,
+              "torsion_J": -0.00014214982515771895,
+              "fraction_of_net": 6.5234265468815e-05,
+              "fraction_of_absolute_step_work": -4.0467705196137946e-05,
+              "force_rms_fraction": 0.043592448219941814
+            },
+            {
+              "cut_Hz": 100.0,
+              "total_J": -1.4491379459184564e-06,
+              "bending_J": 5.074728029323505e-07,
+              "torsion_J": -1.956610748850807e-06,
+              "fraction_of_net": 9.54811360021339e-07,
+              "fraction_of_absolute_step_work": -5.92311791319829e-07,
+              "force_rms_fraction": 0.008113006661678874
+            },
+            {
+              "cut_Hz": 182.0,
+              "total_J": -9.240782814727283e-10,
+              "bending_J": 4.350220315093731e-09,
+              "torsion_J": -5.274298596566458e-09,
+              "fraction_of_net": 6.088588344430848e-10,
+              "fraction_of_absolute_step_work": -3.7770211163158655e-10,
+              "force_rms_fraction": 0.0007577897565137297
+            }
+          ]
+        }
+      }
+    }
+  }
+}

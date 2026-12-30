@@ -1,0 +1,1202 @@
+{
+  "runs": {
+    "cantilever-roma-70-16-small": {
+      "wall": "roma",
+      "level": 16,
+      "speed_m_s": 19.41576,
+      "status": "complete",
+      "twist": {
+        "direction": "uncertain",
+        "issues": [
+          "0.35 s single pitch fit",
+          "0.35 s crest pairs",
+          "0.35 s joint pitch pole",
+          "0.55 s single pitch fit",
+          "0.55 s crest pairs",
+          "0.55 s joint pitch pole",
+          "0.75 s single pitch fit"
+        ],
+        "range_per_s": [
+          0.6799757361518866,
+          1.4345470482292166
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": 0.9063056754231466,
+          "tip_per_s": 1.2247052896214108,
+          "crest_per_s": 1.4345470482292166,
+          "joint": [],
+          "energy_per_s": 0.49054223152758686,
+          "net_J": 6.880435376072776e-07
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": 0.9027371489157751,
+          "tip_per_s": 0.84255832758318,
+          "crest_per_s": 1.130353872810456,
+          "joint": [],
+          "energy_per_s": 0.48592728978144945,
+          "net_J": 6.801725952186307e-07
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": 0.9148451380435397,
+          "tip_per_s": -0.36405691260942735,
+          "crest_per_s": 0.6799757361518866,
+          "joint": [],
+          "energy_per_s": 0.4355039910033299,
+          "net_J": 6.051275935482802e-07
+        }
+      ],
+      "issues": [
+        "0.35 s joint motion and load fit",
+        "0.35 s tip fit",
+        "0.55 s joint motion and load fit",
+        "0.55 s tip fit",
+        "0.75 s joint motion and load fit",
+        "0.75 s tip fit",
+        "motion and load frequencies",
+        "motion and energy sign"
+      ],
+      "direction": "uncertain"
+    },
+    "cantilever-sharp-70-16-small": {
+      "wall": "sharp",
+      "level": 16,
+      "speed_m_s": 19.41576,
+      "status": "complete",
+      "twist": {
+        "direction": "uncertain",
+        "issues": [
+          "0.35 s single pitch fit"
+        ],
+        "range_per_s": [
+          -1.590146792637009,
+          -1.46572909331478
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": -1.46572909331478,
+          "tip_per_s": -3.590644482856244,
+          "crest_per_s": -1.4792427911344381,
+          "joint": [],
+          "energy_per_s": -2.0342906511512195,
+          "net_J": -9.045732191795435e-10
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": -1.47436407060791,
+          "tip_per_s": -1.9906702123273576,
+          "crest_per_s": -1.5069433152074965,
+          "joint": [],
+          "energy_per_s": -1.3606972254840513,
+          "net_J": -3.034910262196704e-10
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": -1.590146792637009,
+          "tip_per_s": -0.9761602267259738,
+          "crest_per_s": -1.4807502433202389,
+          "joint": [],
+          "energy_per_s": -1.6227274709902464,
+          "net_J": -1.8441690085004486e-10
+        }
+      ],
+      "issues": [
+        "0.35 s joint motion and load fit",
+        "0.35 s tip fit",
+        "0.55 s joint motion and load fit",
+        "0.55 s tip fit",
+        "0.75 s joint motion and load fit",
+        "0.75 s tip fit",
+        "motion and load frequencies"
+      ],
+      "direction": "uncertain"
+    },
+    "cantilever-bao5-70-16-small": {
+      "wall": "bao5",
+      "level": 16,
+      "speed_m_s": 19.41576,
+      "status": "complete",
+      "twist": {
+        "direction": "uncertain",
+        "issues": [
+          "0.35 s single pitch fit",
+          "0.35 s crest pairs",
+          "0.35 s joint pitch pole",
+          "0.55 s single pitch fit",
+          "0.55 s crest pairs",
+          "0.55 s joint pitch pole",
+          "0.75 s single pitch fit",
+          "0.75 s crest pairs",
+          "rate sign"
+        ],
+        "range_per_s": [
+          -0.3571487059722669,
+          1.9484972197536048
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": 1.0010876272094478,
+          "tip_per_s": 1.0539364529407684,
+          "crest_per_s": 1.9484972197536048,
+          "joint": [],
+          "energy_per_s": 0.5023250218600327,
+          "net_J": 1.1123725770134361e-05
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": 0.4841411637050743,
+          "tip_per_s": 0.5415732094379527,
+          "crest_per_s": 0.9481852389315201,
+          "joint": [],
+          "energy_per_s": 0.49991269303990393,
+          "net_J": 1.1067638697717525e-05
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": -0.32328278944883965,
+          "tip_per_s": -0.3179542071993367,
+          "crest_per_s": -0.2484389759198019,
+          "joint": [],
+          "energy_per_s": 0.10335783093873872,
+          "net_J": 2.2066159499177648e-06
+        }
+      ],
+      "issues": [
+        "0.35 s joint motion and load fit",
+        "0.35 s tip fit",
+        "0.55 s joint motion and load fit",
+        "0.55 s tip fit",
+        "0.75 s joint motion and load fit",
+        "0.75 s tip fit",
+        "motion and energy sign"
+      ],
+      "direction": "uncertain"
+    },
+    "cantilever-roma-80-16-small": {
+      "wall": "roma",
+      "level": 16,
+      "speed_m_s": 22.18944,
+      "status": "complete",
+      "twist": {
+        "direction": "uncertain",
+        "issues": [
+          "0.35 s single pitch fit",
+          "0.35 s crest pairs",
+          "0.35 s joint pitch pole",
+          "0.55 s single pitch fit",
+          "0.55 s crest pairs",
+          "0.55 s joint pitch pole",
+          "0.75 s single pitch fit",
+          "0.75 s crest pairs",
+          "inconsistent frequencies"
+        ],
+        "range_per_s": [
+          0.6334837263472161,
+          1.9563631473984184
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": 1.688430362572084,
+          "tip_per_s": 1.702539289174667,
+          "crest_per_s": 1.7803082861270665,
+          "joint": [],
+          "energy_per_s": 0.771254944278334,
+          "net_J": 5.886481309404703e-06
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": 1.4226230464139988,
+          "tip_per_s": 1.438535839692349,
+          "crest_per_s": 1.7519198433859968,
+          "joint": [],
+          "energy_per_s": 0.7699004822955388,
+          "net_J": 5.870746734462496e-06
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": 0.6334837263472161,
+          "tip_per_s": 0.6866741044946447,
+          "crest_per_s": 0.7569773438046363,
+          "joint": [],
+          "energy_per_s": 0.74168830029418,
+          "net_J": 5.633468658870194e-06
+        }
+      ],
+      "issues": [
+        "0.35 s joint motion and load fit",
+        "0.35 s tip fit",
+        "0.55 s joint motion and load fit",
+        "0.55 s tip fit",
+        "0.75 s joint motion and load fit",
+        "0.75 s tip fit"
+      ],
+      "direction": "uncertain"
+    },
+    "cantilever-sharp-80-16-small": {
+      "wall": "sharp",
+      "level": 16,
+      "speed_m_s": 22.18944,
+      "status": "complete",
+      "twist": {
+        "direction": "decay",
+        "issues": [],
+        "range_per_s": [
+          -1.1318365699643753,
+          -0.8240999775033423
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": -1.1318365699643753,
+          "tip_per_s": -0.9800388358466091,
+          "crest_per_s": -1.0777927309153523,
+          "joint": [],
+          "energy_per_s": -1.4599494377439293,
+          "net_J": -1.5453131106619198e-09
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": -1.0668828166799726,
+          "tip_per_s": -1.3204234439553102,
+          "crest_per_s": -1.0935034597681692,
+          "joint": [
+            {
+              "rank": 6,
+              "frequency_Hz": 10.422092003628507,
+              "growth_per_s": -1.1070789304832136
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 10.423047731110966,
+              "growth_per_s": -1.0907823120175058
+            }
+          ],
+          "energy_per_s": -1.1988434734613602,
+          "net_J": -7.433591883768989e-10
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": -1.0607331868087415,
+          "tip_per_s": -1.3003653563583382,
+          "crest_per_s": -1.1065876018239973,
+          "joint": [
+            {
+              "rank": 6,
+              "frequency_Hz": 10.422917909678413,
+              "growth_per_s": -1.0913360108670616
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 10.423217694929411,
+              "growth_per_s": -1.0884544828311284
+            }
+          ],
+          "energy_per_s": -1.1271332881919143,
+          "net_J": -4.127463831888687e-10
+        }
+      ],
+      "issues": [
+        "0.35 s joint motion and load fit",
+        "0.35 s tip fit",
+        "0.55 s tip fit",
+        "0.75 s tip fit"
+      ],
+      "direction": "uncertain"
+    },
+    "cantilever-bao5-80-16-small": {
+      "wall": "bao5",
+      "level": 16,
+      "speed_m_s": 22.18944,
+      "status": "complete",
+      "twist": {
+        "direction": "uncertain",
+        "issues": [
+          "0.35 s single pitch fit",
+          "0.35 s crest pairs",
+          "0.55 s single pitch fit",
+          "0.55 s crest pairs",
+          "0.75 s single pitch fit"
+        ],
+        "range_per_s": [
+          1.8833861388658073,
+          2.488750146061544
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": 2.465022833863998,
+          "tip_per_s": 2.4545422415603215,
+          "crest_per_s": 2.1737155238203414,
+          "joint": [],
+          "energy_per_s": 0.7776539482819109,
+          "net_J": 8.891463843900023e-06
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": 2.4580613051126834,
+          "tip_per_s": 2.4500663429591207,
+          "crest_per_s": 1.9371520048605748,
+          "joint": [],
+          "energy_per_s": 0.7498676449431779,
+          "net_J": 8.546130870752458e-06
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": 2.4744583955162374,
+          "tip_per_s": 2.4699223293440355,
+          "crest_per_s": 1.8833861388658073,
+          "joint": [],
+          "energy_per_s": 0.039532746662445155,
+          "net_J": 3.9041888704571787e-07
+        }
+      ],
+      "issues": [
+        "0.35 s joint motion and load fit",
+        "0.35 s tip fit",
+        "0.55 s joint motion and load fit",
+        "0.55 s tip fit",
+        "0.75 s joint motion and load fit",
+        "0.75 s tip fit"
+      ],
+      "direction": "uncertain"
+    },
+    "cantilever-roma-100-16-small": {
+      "wall": "roma",
+      "level": 16,
+      "speed_m_s": 27.7368,
+      "status": "complete",
+      "twist": {
+        "direction": "growth",
+        "issues": [],
+        "range_per_s": [
+          4.323098429868059,
+          4.520286849731544
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": 4.520286849731544,
+          "tip_per_s": 4.487824530406909,
+          "crest_per_s": 4.418594220217282,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.445544343433191,
+              "growth_per_s": 4.465922201670376
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.449321356147733,
+              "growth_per_s": 4.495458971619309
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.447732930625508,
+              "growth_per_s": 4.491672041179983
+            }
+          ],
+          "energy_per_s": 4.1570706987778046,
+          "net_J": 0.0017579799774455145
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": 4.520158562524469,
+          "tip_per_s": 4.488561855910038,
+          "crest_per_s": 4.323098429868059,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.446887105561931,
+              "growth_per_s": 4.444831192275505
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.449528385330954,
+              "growth_per_s": 4.492970543618287
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.447601713160033,
+              "growth_per_s": 4.487964093794465
+            }
+          ],
+          "energy_per_s": 4.156990232720609,
+          "net_J": 0.001757670361908416
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": 4.520022440514933,
+          "tip_per_s": 4.48916843689718,
+          "crest_per_s": 4.39493995398048,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.449886184949426,
+              "growth_per_s": 4.462258447015243
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.451459289805868,
+              "growth_per_s": 4.4879956903123155
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.447206196299032,
+              "growth_per_s": 4.483044495108141
+            }
+          ],
+          "energy_per_s": 4.155174379139008,
+          "net_J": 0.0017535524553494819
+        }
+      ],
+      "issues": [],
+      "direction": "growth"
+    },
+    "cantilever-sharp-100-16-small": {
+      "wall": "sharp",
+      "level": 16,
+      "speed_m_s": 27.7368,
+      "status": "complete",
+      "twist": {
+        "direction": "growth",
+        "issues": [],
+        "range_per_s": [
+          1.5476907199977523,
+          1.5546415756578378
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": 1.5520693454017915,
+          "tip_per_s": 1.5476647811098234,
+          "crest_per_s": 1.5476907199977523,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.39120722135446,
+              "growth_per_s": 1.5508407313986674
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.39056127822376,
+              "growth_per_s": 1.5525560837056116
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.390254334330125,
+              "growth_per_s": 1.5519825253891655
+            }
+          ],
+          "energy_per_s": 1.5514823682738306,
+          "net_J": 4.842930468974824e-07
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": 1.5525109288973253,
+          "tip_per_s": 1.5483775758789535,
+          "crest_per_s": 1.5546415756578378,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.390398427305675,
+              "growth_per_s": 1.5479636943015451
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.39041518357679,
+              "growth_per_s": 1.5497362878234273
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.39025702586059,
+              "growth_per_s": 1.5519471315626634
+            }
+          ],
+          "energy_per_s": 1.539179077103909,
+          "net_J": 4.6847104954917366e-07
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": 1.5520566051974765,
+          "tip_per_s": 1.5508837989195345,
+          "crest_per_s": 1.5523807064481994,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.390004448607936,
+              "growth_per_s": 1.5506483605603414
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.390162202311458,
+              "growth_per_s": 1.5516595583169746
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.390254491523129,
+              "growth_per_s": 1.5519240464744095
+            }
+          ],
+          "energy_per_s": 1.5670863667407593,
+          "net_J": 4.5432440078825715e-07
+        }
+      ],
+      "issues": [],
+      "direction": "growth"
+    },
+    "cantilever-bao5-100-16-small": {
+      "wall": "bao5",
+      "level": 16,
+      "speed_m_s": 27.7368,
+      "status": "complete",
+      "twist": {
+        "direction": "growth",
+        "issues": [],
+        "range_per_s": [
+          5.224276711206209,
+          5.791200688426571
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": 5.722585200271147,
+          "tip_per_s": 5.743061505409971,
+          "crest_per_s": 5.224276711206209,
+          "joint": [
+            {
+              "rank": 6,
+              "frequency_Hz": 9.292291684309314,
+              "growth_per_s": 5.765318578921965
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.29235101544712,
+              "growth_per_s": 5.76712448653374
+            }
+          ],
+          "energy_per_s": 4.587913951247194,
+          "net_J": 0.06073932099349197
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": 5.722087829504416,
+          "tip_per_s": 5.74297635236122,
+          "crest_per_s": 5.31708655208726,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.292936963090403,
+              "growth_per_s": 5.778895609763284
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.29175113632685,
+              "growth_per_s": 5.7765134928886015
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.288488938258025,
+              "growth_per_s": 5.744257197834916
+            }
+          ],
+          "energy_per_s": 4.587298857869538,
+          "net_J": 0.06072539841452577
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": 5.7228704022569055,
+          "tip_per_s": 5.743963187717971,
+          "crest_per_s": 5.553676909740701,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.291222120823454,
+              "growth_per_s": 5.791200688426571
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.292397504147079,
+              "growth_per_s": 5.790315168576999
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.290701867239182,
+              "growth_per_s": 5.771673241683789
+            }
+          ],
+          "energy_per_s": 4.58813999572175,
+          "net_J": 0.06070616633524724
+        }
+      ],
+      "issues": [
+        "rotation beyond 0.05 rad"
+      ],
+      "direction": "uncertain"
+    },
+    "cantilever-roma-90-16-small": {
+      "wall": "roma",
+      "level": 16,
+      "speed_m_s": 24.96312,
+      "status": "complete",
+      "twist": {
+        "direction": "uncertain",
+        "issues": [
+          "0.35 s single pitch fit",
+          "0.35 s crest pairs",
+          "0.55 s single pitch fit",
+          "0.75 s single pitch fit"
+        ],
+        "range_per_s": [
+          2.5165298435947268,
+          3.2736782695411133
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": 3.271271619270464,
+          "tip_per_s": 3.2243931687184917,
+          "crest_per_s": 3.1708706957929196,
+          "joint": [],
+          "energy_per_s": 2.500455673930005,
+          "net_J": 5.9532976195347714e-05
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": 3.271021879262142,
+          "tip_per_s": 3.227657193956502,
+          "crest_per_s": 2.5729676046865815,
+          "joint": [],
+          "energy_per_s": 2.4989188491791277,
+          "net_J": 5.94409730506479e-05
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": 3.2736782695411133,
+          "tip_per_s": 3.2320508149529634,
+          "crest_per_s": 2.5165298435947268,
+          "joint": [],
+          "energy_per_s": 2.2706326651438693,
+          "net_J": 5.267044416383131e-05
+        }
+      ],
+      "issues": [
+        "0.35 s joint motion and load fit",
+        "0.55 s joint motion and load fit",
+        "0.75 s joint motion and load fit"
+      ],
+      "direction": "uncertain"
+    },
+    "cantilever-sharp-90-16-small": {
+      "wall": "sharp",
+      "level": 16,
+      "speed_m_s": 24.96312,
+      "status": "complete",
+      "twist": {
+        "direction": "decay",
+        "issues": [],
+        "range_per_s": [
+          -0.24565810215160497,
+          -0.15482931613593862
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": -0.24565810215160497,
+          "tip_per_s": -0.11727204224385948,
+          "crest_per_s": -0.21070332684842744,
+          "joint": [
+            {
+              "rank": 6,
+              "frequency_Hz": 9.951687068018456,
+              "growth_per_s": -0.21902242416605167
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.952309644718381,
+              "growth_per_s": -0.2197710514343565
+            }
+          ],
+          "energy_per_s": -0.20532145422031647,
+          "net_J": -1.1978466640116191e-09
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": -0.23145185621745715,
+          "tip_per_s": -0.17424705905723964,
+          "crest_per_s": -0.21461375518986095,
+          "joint": [
+            {
+              "rank": 6,
+              "frequency_Hz": 9.952652209475694,
+              "growth_per_s": -0.21732313189387767
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.952323257255669,
+              "growth_per_s": -0.2198589959435118
+            }
+          ],
+          "energy_per_s": -0.18873813745749618,
+          "net_J": -8.585680298216354e-10
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": -0.22633044861964835,
+          "tip_per_s": -0.19819237625756805,
+          "crest_per_s": -0.2164143770777205,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.950991522394972,
+              "growth_per_s": -0.178421652599509
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.947060566638827,
+              "growth_per_s": -0.20822560227160564
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.952485381554842,
+              "growth_per_s": -0.22054956000620798
+            }
+          ],
+          "energy_per_s": -0.1814028986677341,
+          "net_J": -6.198751586793636e-10
+        }
+      ],
+      "issues": [
+        "0.35 s tip fit"
+      ],
+      "direction": "uncertain"
+    },
+    "cantilever-bao5-90-16-small": {
+      "wall": "bao5",
+      "level": 16,
+      "speed_m_s": 24.96312,
+      "status": "complete",
+      "twist": {
+        "direction": "uncertain",
+        "issues": [
+          "0.35 s single pitch fit",
+          "0.35 s crest pairs",
+          "0.55 s single pitch fit",
+          "0.55 s crest pairs",
+          "0.75 s single pitch fit",
+          "inconsistent frequencies"
+        ],
+        "range_per_s": [
+          0.1394129265948183,
+          4.123357629470833
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": 1.9836621213232528,
+          "tip_per_s": 1.8269321539581178,
+          "crest_per_s": 4.123357629470833,
+          "joint": [],
+          "energy_per_s": 1.5750595561926066,
+          "net_J": 0.0033215760005842368
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": 1.790715897905392,
+          "tip_per_s": 1.6105361433062644,
+          "crest_per_s": 2.7067813878932716,
+          "joint": [],
+          "energy_per_s": 1.5739469657392355,
+          "net_J": 0.00331890903485096
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": 1.4727162498833763,
+          "tip_per_s": 1.2607603720549039,
+          "crest_per_s": 1.7608723792574326,
+          "joint": [],
+          "energy_per_s": 1.5162526396867213,
+          "net_J": 0.0031636805560868587
+        }
+      ],
+      "issues": [
+        "0.35 s joint motion and load fit",
+        "0.35 s tip fit",
+        "0.55 s joint motion and load fit",
+        "0.55 s tip fit",
+        "0.75 s joint motion and load fit",
+        "0.75 s tip fit"
+      ],
+      "direction": "uncertain"
+    },
+    "cantilever-sharp-91-16-small": {
+      "wall": "sharp",
+      "level": 16,
+      "speed_m_s": 25.240488,
+      "status": "complete",
+      "twist": {
+        "direction": "decay",
+        "issues": [],
+        "range_per_s": [
+          -0.11575723193052813,
+          -0.03240516564998378
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": -0.11575723193052813,
+          "tip_per_s": -0.007848453603615838,
+          "crest_per_s": -0.08643750557761358,
+          "joint": [
+            {
+              "rank": 6,
+              "frequency_Hz": 9.899399842552212,
+              "growth_per_s": -0.09317331914000314
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.900057889960477,
+              "growth_per_s": -0.09345327274938008
+            }
+          ],
+          "energy_per_s": -0.02244244817680987,
+          "net_J": -1.6894576348925922e-10
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": -0.10376942189603298,
+          "tip_per_s": -0.05520792232317052,
+          "crest_per_s": -0.08955944460477912,
+          "joint": [
+            {
+              "rank": 6,
+              "frequency_Hz": 9.900209155390462,
+              "growth_per_s": -0.08992940600439962
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.900037491801758,
+              "growth_per_s": -0.09375562477193378
+            }
+          ],
+          "energy_per_s": -0.014309971789083383,
+          "net_J": -8.655364903712227e-11
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": -0.09996149217211071,
+          "tip_per_s": -0.07347123720919835,
+          "crest_per_s": -0.09109893958536312,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.901329924721328,
+              "growth_per_s": -0.05928781215193689
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.898082498038555,
+              "growth_per_s": -0.07972036197752698
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.90012234023569,
+              "growth_per_s": -0.09442712360196519
+            }
+          ],
+          "energy_per_s": -0.018248138726517357,
+          "net_J": -8.526751802429666e-11
+        }
+      ],
+      "issues": [
+        "0.35 s tip fit"
+      ],
+      "direction": "uncertain"
+    },
+    "cantilever-sharp-92-16-small": {
+      "wall": "sharp",
+      "level": 16,
+      "speed_m_s": 25.517856,
+      "status": "complete",
+      "twist": {
+        "direction": "growth",
+        "issues": [],
+        "range_per_s": [
+          0.006832847725837689,
+          0.08383849010570883
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": 0.023217783559318427,
+          "tip_per_s": 0.11107527955515552,
+          "crest_per_s": 0.046629946316857976,
+          "joint": [
+            {
+              "rank": 6,
+              "frequency_Hz": 9.846192762192945,
+              "growth_per_s": 0.0408178597736539
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.846799823515589,
+              "growth_per_s": 0.04160745071159771
+            }
+          ],
+          "energy_per_s": 0.13794571930768498,
+          "net_J": 1.369994031656483e-09
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": 0.033514410947545176,
+          "tip_per_s": 0.07073745176167769,
+          "crest_per_s": 0.0443907155441725,
+          "joint": [
+            {
+              "rank": 6,
+              "frequency_Hz": 9.84632640840538,
+              "growth_per_s": 0.04684590037437327
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.846816562656864,
+              "growth_per_s": 0.04148360561117896
+            }
+          ],
+          "energy_per_s": 0.13120172122010793,
+          "net_J": 1.0779861236237178e-09
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": 0.03641286532975307,
+          "tip_per_s": 0.056597781444149925,
+          "crest_per_s": 0.04349171481721596,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.849832511752085,
+              "growth_per_s": 0.06697774173118896
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.847151186880117,
+              "growth_per_s": 0.054056562828917326
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.846871241223273,
+              "growth_per_s": 0.04086277965516556
+            }
+          ],
+          "energy_per_s": 0.10929663678368848,
+          "net_J": 7.133517031438479e-10
+        }
+      ],
+      "issues": [],
+      "direction": "growth"
+    },
+    "cantilever-sharp-95-16-small": {
+      "wall": "sharp",
+      "level": 16,
+      "speed_m_s": 26.34996,
+      "status": "complete",
+      "twist": {
+        "direction": "growth",
+        "issues": [],
+        "range_per_s": [
+          0.5015319906943806,
+          0.5670580979474966
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": 0.5015319906943806,
+          "tip_per_s": 0.5342813094816768,
+          "crest_per_s": 0.5086759762754952,
+          "joint": [
+            {
+              "rank": 6,
+              "frequency_Hz": 9.679901102574307,
+              "growth_per_s": 0.5071834181702265
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.681477487170294,
+              "growth_per_s": 0.5099307815270537
+            }
+          ],
+          "energy_per_s": 0.4031568364806749,
+          "net_J": 1.0930723215478586e-08
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": 0.5076766185055226,
+          "tip_per_s": 0.5126141751063068,
+          "crest_per_s": 0.5088392560860298,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.68224559070836,
+              "growth_per_s": 0.5046038251157926
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.681619471539591,
+              "growth_per_s": 0.5189926006679352
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.68146601077517,
+              "growth_per_s": 0.5098401807168792
+            }
+          ],
+          "energy_per_s": 0.34408315533274253,
+          "net_J": 8.3618716000813e-09
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": 0.5087425900247603,
+          "tip_per_s": 0.5084463052653477,
+          "crest_per_s": 0.5093962954573026,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.683329831545063,
+              "growth_per_s": 0.5038653596872785
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.682229005757701,
+              "growth_per_s": 0.5107951781901742
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.681467494627437,
+              "growth_per_s": 0.5095276050178358
+            }
+          ],
+          "energy_per_s": 0.2751255280952983,
+          "net_J": 5.761610926604966e-09
+        }
+      ],
+      "issues": [],
+      "direction": "growth"
+    },
+    "cantilever-sharp-97-16-small": {
+      "wall": "sharp",
+      "level": 16,
+      "speed_m_s": 26.904695999999998,
+      "status": "complete",
+      "twist": {
+        "direction": "growth",
+        "issues": [],
+        "range_per_s": [
+          0.8728320996124912,
+          0.8971200780695859
+        ]
+      },
+      "checks": [
+        {
+          "start_s": 0.35,
+          "twist_per_s": 0.8793758938062333,
+          "tip_per_s": 0.8865424905344043,
+          "crest_per_s": 0.8792830480783963,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.568808721991129,
+              "growth_per_s": 0.8971200780695859
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.566126063498862,
+              "growth_per_s": 0.8817824923420851
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.566924778631114,
+              "growth_per_s": 0.8825835290871588
+            }
+          ],
+          "energy_per_s": 0.9335400877373221,
+          "net_J": 5.9092885522936904e-08
+        },
+        {
+          "start_s": 0.55,
+          "twist_per_s": 0.882642206930109,
+          "tip_per_s": 0.877401578415448,
+          "crest_per_s": 0.8813049012891768,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.566489928666938,
+              "growth_per_s": 0.8728320996124912
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.567552973841641,
+              "growth_per_s": 0.8832906767335135
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.566924258888882,
+              "growth_per_s": 0.8825635520663596
+            }
+          ],
+          "energy_per_s": 0.9002451067985437,
+          "net_J": 5.3303951743956945e-08
+        },
+        {
+          "start_s": 0.75,
+          "twist_per_s": 0.8826654904259034,
+          "tip_per_s": 0.8786064941737228,
+          "crest_per_s": 0.8837521060435359,
+          "joint": [
+            {
+              "rank": 4,
+              "frequency_Hz": 9.567213850654136,
+              "growth_per_s": 0.8759950927944642
+            },
+            {
+              "rank": 6,
+              "frequency_Hz": 9.567071085614979,
+              "growth_per_s": 0.8809812946063816
+            },
+            {
+              "rank": 8,
+              "frequency_Hz": 9.566916816138763,
+              "growth_per_s": 0.8824069860955267
+            }
+          ],
+          "energy_per_s": 0.8966074491309513,
+          "net_J": 4.797468535071283e-08
+        }
+      ],
+      "issues": [],
+      "direction": "growth"
+    }
+  },
+  "adjacent_changes": [],
+  "study_sha256": "6230746d509aca2b56fba651ed6045e702e4b7ae4331abbbdee4d260a2db4737",
+  "analysis_sha256": "ef825ee6de4dfc5ea10369f0e2c3dfdefabb69fc00f10bb3cc730b1a09fad93a"
+}

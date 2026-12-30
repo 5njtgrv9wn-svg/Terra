@@ -1,0 +1,7 @@
+{
+  "kind": "wing-design",
+  "spars": [7, 9, 10],
+  "ribs": [6, 13],
+  "response_Hz": 37.5,
+  "design": {"boundary": "repair", "volume_fraction": 0.68, "filter_radius_m": 0.006, "iterations": 20}
+}

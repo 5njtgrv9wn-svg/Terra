@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data:">
+<title>Terra · simulation results</title>
+<style>
+:root{color-scheme:light;--paper:#f4f5f1;--ink:#172b31;--soft:#536965;--line:#d7e1dd;--green:#00675c;--on:#fff;--panel:#fff;--wash:#edf3ef;--grid:#a6bbb352;--active:#e37a3d}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1510px;margin:auto;padding:0 clamp(14px,3vw,52px) 30px}
+h1,h2,h3,p{margin:0}h1{font-size:26px;letter-spacing:-.9px;font-weight:650}h2{font-weight:600;font-size:19px;letter-spacing:-.25px}
+small,.minor{color:var(--soft);font-size:13px}.cap{color:var(--green);font-size:11px;font-weight:700;letter-spacing:.13em;text-transform:uppercase}
+header,.row{display:flex;align-items:center;flex-wrap:wrap;gap:10px}header{min-height:82px;padding:14px 0;justify-content:space-between}header svg{color:var(--green)}
+#run{max-width:min(82vw,440px);font-weight:550}.brand{font-size:25px;font-weight:650;letter-spacing:-.8px}.division{border-left:1px solid var(--line);padding-left:16px;margin-left:6px;color:var(--soft)}
+button,select{background:var(--panel);color:var(--ink);padding:8px 11px;border:1px solid var(--line);border-radius:8px;font:inherit;font-size:14px;cursor:pointer;min-height:38px;max-width:100%}
+select{padding-right:20px}button:hover,select:hover{border-color:var(--green)}input[type=range]{accent-color:var(--green);width:100%;margin:6px 0;cursor:pointer}input[type=checkbox]{accent-color:var(--green)}
+button.primary{background:var(--green);color:var(--on);font-weight:600;border-color:var(--green);min-width:78px}
+button[aria-pressed=true]{background:var(--wash);color:var(--green);border-color:var(--green)}
+#stage{display:grid;grid-template-columns:minmax(0,1fr) 288px;background:var(--panel);border:1px solid var(--line);border-radius:16px;overflow:hidden}
+#viewport{min-width:0;display:flex;flex-direction:column}.tools{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:16px 20px}
+#frame{position:relative;flex:auto;min-height:385px;height:clamp(415px,47vh,680px);background:radial-gradient(ellipse at 50% 46%,var(--panel),var(--paper))}
+canvas{max-width:100%;display:block;touch-action:none}#scene{position:absolute;width:100%;height:100%;inset:0;cursor:grab}#scene:active{cursor:grabbing}
+#flag{position:absolute;left:22px;top:15px;pointer-events:none;color:var(--soft);font-size:13px}
+#legend{pointer-events:none;position:absolute;bottom:14px;left:22px;width:230px;max-width:64%;border-radius:6px;padding:5px 8px;background:color-mix(in srgb,var(--panel) 87%,transparent)}
+#line{height:7px;margin:5px 0;border-radius:3px}.spread{display:flex;justify-content:space-between;gap:10px;align-items:center}.spread output{text-align:right}
+#aside{border-left:1px solid var(--line);padding:20px;display:flex;flex-direction:column;gap:18px;min-width:0}
+#aside select{width:100%}fieldSet{margin:0;padding:0;border:0;min-width:0}label{font-size:14px}.group{display:grid;gap:7px}
+.note{border-top:1px solid var(--line);padding-top:14px;display:grid;gap:6px}.note p{font-size:14px}.value{font-weight:600;font-size:23px;letter-spacing:-.7px}
+#details{overflow-wrap:anywhere}.controls .group+.group{margin-top:14px}.controls{min-width:0}#scaleBar{gap:1px}#facts{line-height:1.8}.item{font-size:13px;gap:5px;color:var(--soft)}.item strong{font-weight:550;color:var(--ink)}
+#timeline{padding:10px 20px;display:flex;gap:16px;align-items:center;border-top:1px solid var(--line);min-height:56px}
+#timeline input{flex:1;min-width:36px}#current{white-space:nowrap;min-width:95px;font-size:14px;text-align:right}
+#sequence,#changes{border-top:1px solid var(--line);display:flex;align-items:center;flex-wrap:wrap;gap:8px;padding:9px 20px}
+#sequence{background:var(--wash);justify-content:space-between}
+#sequence button{font-size:13px;min-height:32px;padding:5px 10px}
+button:disabled{opacity:.45;cursor:default}#compare{font-size:14px;font-weight:550}
+#changes button{min-height:34px;font-size:13px;padding:5px 10px}
+#changes button:not([aria-pressed=true]){color:var(--soft);opacity:.7}
+#changes button:before{display:inline-block;content:"";height:10px;width:10px;border-radius:3px;background:var(--dot);margin-right:7px}
+#changes button[aria-pressed=true]{background:var(--panel);border-color:var(--soft);color:var(--ink)}
+#changes small{margin-left:auto}#cellHint{white-space:pre-line}#findCell{font-size:13px;gap:6px}
+#cellID{min-width:58px;flex:1;width:70px;padding:6px;background:var(--panel);border:1px solid var(--line);border-radius:6px;color:var(--ink);font:inherit}
+#findCell button{padding:5px 10px;min-height:32px;font-size:13px}
+#wallChoice{font-size:13px;margin-top:10px;display:block}
+#plotPanel{background:var(--panel);border:1px solid var(--line);border-radius:16px;margin-top:15px}
+#chart{cursor:crosshair;width:100%;height:178px}#readout{color:var(--green);font-size:18px;font-weight:600}
+#foot{padding:16px 2px;max-width:92ch}#error{color:#a83128;padding:20px}#busy{padding:30px}[hidden]{display:none!important}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#142126;--ink:#edf3ed;--soft:#b6c9c6;--line:#38494b;--green:#81dfc3;--on:#143a34;--panel:#1b2c31;--wash:#173c39;--grid:#93b6ad43;--active:#f0ac68}#error{color:#ffa38a}}
+@media(max-width:950px){#stage{grid-template-columns:1fr}#aside{border-left:0;border-top:1px solid var(--line);display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}.note{border-top:0;padding-top:0}#frame{height:430px}header{min-height:60px}}
+@media(max-width:670px){main{padding:0 10px 18px}#aside{grid-template-columns:1fr 1fr;padding:15px}#details{grid-column:1/-1}.tools{padding:12px}#frame{min-height:280px;height:52vw}header{gap:8px}.division{display:none}#timeline{padding:8px 12px;gap:8px}.brand{font-size:22px}#flag{left:12px;top:8px}#legend{left:10px;bottom:6px;width:180px}h1{font-size:21px}#chart{height:160px}#current{min-width:auto}button.primary{min-width:60px}.value{font-size:20px}}
+@media(max-width:670px){#sequence,#changes{gap:5px;padding:8px 10px}#changes button{padding:5px 7px;font-size:12px}#changes small{width:100%;margin-left:0}#sequence .row{gap:5px}#compare{font-size:13px}#flag{max-width:92%;font-size:12px}}
+@media(max-width:420px){#aside{grid-template-columns:1fr}#factGroup{border-top:1px solid var(--line);padding-top:10px}#legend{font-size:11px}#axisHint{display:none}}
+</style>
+</head>
+<body>
+<main>
+<header>
+ <div class="row"><svg width="35" height="35" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+ <path d="M3 11l17-8 13 6-17 8zM3 18l13 6 17-8M3 25l13 6 17-8" stroke="currentColor" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+ <span class="brand">Terra</span><span class="division">Simulation results</span></div>
+ <div class="row"><label for="run" class="cap">Case</label><select id="run"></select></div>
+</header>
+<div id="error" role="alert" hidden></div><div id="busy">Reading saved fields…</div>
+<div id="app" hidden>
+ <div id="stage">
+  <div id="viewport">
+    <div class="tools"><div><h1 id="title"></h1><p id="description" class="minor"></p></div>
+    <div class="row"><button type="button" id="solid" aria-pressed="true">Structure</button>
+    <button type="button" id="fluid" aria-pressed="false">Flow</button>
+    <button type="button" id="paired" hidden>Coupled run</button>
+    <button id="home" aria-label="Restore initial camera">Fit view</button></div></div>
+    <div id="sequence" hidden><span id="compare"></span>
+     <div class="row" id="navigate"><button id="previous" aria-label="Previous design">← Previous</button>
+     <button id="next" aria-label="Next design">Next →</button></div>
+    </div>
+    <div id="frame">
+     <canvas id="scene" aria-label="Interactive three-dimensional finite element mesh"></canvas>
+     <div id="flag"></div>
+     <div id="legend"><div class="minor" id="legendTitle"></div><div id="line"></div>
+     <div class="spread minor"><span id="low"></span><span id="middle"></span><span id="high"></span></div></div>
+    </div>
+    <div id="timeline">
+     <button type="button" class="primary" id="play">Play</button>
+     <input aria-label="Snapshot" type="range" id="step" min="0" max="1" step="1" value="0">
+     <output id="current" for="step"></output>
+    </div>
+    <div id="changes" hidden>
+     <button id="retained" aria-pressed="true"></button>
+     <button id="removed" aria-pressed="true"></button>
+     <button id="restored" aria-pressed="true"></button>
+     <small>Toggle regions to isolate them</small>
+    </div>
+   </div>
+   <aside id="aside">
+    <div class="controls">
+     <label class="group" id="fieldGroup"><span class="cap">Field</span><select id="field"></select></label>
+     <label class="group" id="loadGroup" hidden><span class="cap">Static load</span><select id="loadCase"></select></label>
+     <div class="group" id="chamberGroup" hidden>
+       <label class="spread" for="chamberStation">Span station <output id="chamberValue"></output></label>
+       <input id="chamberStation" type="range" min="0" max="1" step="1" value="0">
+     </div>
+     <label id="wallChoice" hidden><input id="fluidWall" type="checkbox" checked> Untrimmed fluid wall</label>
+     <div id="scaleBar" class="group"><label class="spread" for="scale">Motion scale <output id="factor"></output></label>
+      <input id="scale" type="range" min="0" max="6" step=".01" value="0"></div>
+     <div id="densityBar" class="group"><label class="spread" for="density">Show fraction ≥ <output id="level"></output></label>
+      <input id="density" type="range" min="0" max="1" step=".01" value=".32"></div>
+     <div class="group" id="spanGroup" hidden>
+       <label class="spread" for="spanStation">Cut from root <output id="stationValue"></output></label>
+       <input id="spanStation" type="range" min="0" max="1" step="1" value="0">
+       <div class="row"><button type="button" id="alongSpan">Look along span</button>
+         <label><input id="spanAll" type="checkbox"> Whole wing</label>
+       </div>
+       <small>Each cell shows its elastic contribution at its inboard face. Moments use the reference quarter chord.</small>
+     </div>
+     <div class="group" id="clipGroup">
+       <label class="spread" for="clip">Section cut <output id="clipText"></output></label>
+       <div class="row" style="flex-wrap:nowrap"><select id="direction" aria-label="Cutting axis" style="width:64px"><option>X</option><option>Y</option><option>Z</option></select>
+       <input id="clip" type="range" min="0" max="95" step="1" value="0"></div>
+       <label><input type="checkbox" id="edges" checked> Element edges</label>
+     </div>
+    </div>
+    <div class="note" id="probe" aria-live="polite">
+      <form id="findCell" class="row" hidden><label for="cellID">Jump to</label>
+       <input type="number" placeholder="Cell ID" min="0" step="1" id="cellID" required><button type="submit">Find</button>
+       <button type="button" id="jumpPeak" title="Find the original cell at the stress maximum" hidden>Peak</button></form>
+      <small id="missingCell" role="status" hidden></small>
+      <p id="probeLabel" class="minor"></p><div id="probeValue" class="value"></div>
+      <small id="probeLocation"></small><small id="cellHint" hidden></small>
+      <small id="axisHint">Drag to rotate, scroll to zoom, click to inspect.</small>
+    </div>
+    <div class="note" id="factGroup"><div class="cap">Model</div><div id="facts"></div>
+     <div id="details"><p id="material"></p><small id="condition"></small></div>
+    </div>
+   </aside>
+ </div>
+ <div id="plotPanel">
+   <div class="tools"><div class="row"><span class="cap" id="historyLabel">History</span><select id="quantity" aria-label="History quantity"></select></div>
+   <output id="readout"></output></div>
+   <canvas id="chart" aria-label="History with synchronized snapshot cursor"></canvas>
+ </div>
+ <p id="foot" class="minor"></p>
+</div>
+</main>
+<script type="application/json" id="data">__TERRA_PAYLOAD__</script>
+<script>
+__TERRA_SCRIPT__
+</script>
+</body>
+</html>

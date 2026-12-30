@@ -1,0 +1,9 @@
+{
+  "kind": "solid-design",
+  "geometry": "npz",
+  "design": {
+    "volume_fraction": 0.55,
+    "filter_radius_m": 0.032,
+    "iterations": 15
+  }
+}

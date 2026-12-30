@@ -1,0 +1,21 @@
+{
+  "kind": "rigid-wing",
+  "periodic_span": true,
+  "chord_m": 0.08,
+  "alpha_deg": 14.0,
+  "shape": [96, 1, 4],
+  "rho_kg_m3": 1.2,
+  "nu_m2_s": 0.0006,
+  "speed_m_s": 7.5,
+  "cells_per_chord": 16,
+  "collision": "recursive",
+  "lattice_speed": 0.06,
+  "clearance": [2.5, 5.5, 1.75, 2.5],
+  "boundary": "radiation",
+  "cs": 0.0,
+  "ib_iterations": 6,
+  "steps": 12800,
+  "ramp_steps": 1600,
+  "threads": 4,
+  "snapshots": 25
+}

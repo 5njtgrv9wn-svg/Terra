@@ -1,0 +1,6 @@
+# Reproduce the Python packages used for the reported macOS studies.
+# For newer Python versions use the ranges in pyproject.toml instead.
+numpy==1.26.4 ; python_version < "3.13"
+scipy==1.13.1 ; python_version < "3.13"
+pytest==8.4.2 ; python_version < "3.13"
+matplotlib==3.9.4 ; python_version < "3.13"

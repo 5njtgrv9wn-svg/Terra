@@ -1,0 +1,248 @@
+id,name,family,condition,source,location,density,density_unit,E,modulus_unit,nu
+al-6061-t6,Aluminum 6061-T6,Aluminum alloy,Nominal CNC stock,epoc,Section 4 p. 3,2.70,g/cm3,69,GPa,0.33
+silicone-wing,Silicone rubber,Elastomer,Model wing membrane FE input at small strain,ismail,Table 2,1290,kg/m3,6.5e6,Pa,0.48
+pmma-wing,Perspex PMMA,Polymer,Model wing skeleton FE input,ismail,Table 2,1190,kg/m3,2.8e9,Pa,0.46
+rohacell-31,Rohacell 31 PMI foam,Polymer foam,Sandwich core model,han,Table 1a,0.031,g/cm3,36,MPa,0.2
+rohacell-51,Rohacell 51 PMI foam,Polymer foam,Sandwich core model,han,Table 1a,0.052,g/cm3,70,MPa,0.3
+rohacell-71,Rohacell 71 PMI foam,Polymer foam,Sandwich core model,han,Table 1a,0.075,g/cm3,105,MPa,0.25
+rohacell-110,Rohacell 110 PMI foam,Polymer foam,Sandwich core model,han,Table 1a,0.110,g/cm3,180,MPa,0.28
+rohacell-200,Rohacell 200 PMI foam,Polymer foam,Sandwich core model,han,Table 1a,0.205,g/cm3,350,MPa,0.17
+al-foam,Closed-cell aluminum foam,Metal foam,Sandwich core model,han,Table 1a,0.540,g/cm3,405,MPa,0.30
+steel-304,304 stainless steel,Stainless steel,Sandwich face sheet model,han,Table 1b,7.9,g/cm3,210,GPa,0.3
+steel-1025,AISI 1025 carbon steel,Steel,Annealed sheet,faa,Table 2.2.1.0(b) (PDF p. 62),0.284,lb/in3,29,Msi,0.32
+steel-4130,AISI 4130,Low-alloy steel,Quenched and tempered tubing,faa,Table 2.3.1.0(c2) (PDF p. 72),0.283,lb/in3,29,Msi,0.32
+steel-4135,AISI 4135,Low-alloy steel,Quenched and tempered tubing,faa,Table 2.3.1.0(c4) (PDF p. 74),0.283,lb/in3,29,Msi,0.32
+steel-8630,AISI 8630,Low-alloy steel,Quenched and tempered bar,faa,Table 2.3.1.0(c3) (PDF p. 73),0.283,lb/in3,29,Msi,0.32
+steel-8740,AISI 8740,Low-alloy steel,Quenched and tempered bar,faa,Table 2.3.1.0(c3) (PDF p. 73),0.283,lb/in3,29,Msi,0.32
+steel-8735,AISI 8735,Low-alloy steel,Normalized and tempered stress-relieved sheet,faa,Table 2.3.1.0(g1) (PDF p. 78),0.283,lb/in3,29,Msi,0.32
+steel-hy-tuf,Hy-Tuf,Low-alloy steel,Quenched and tempered bar,faa,Table 2.3.1.0(f1) (PDF p. 76),0.283,lb/in3,29,Msi,0.32
+steel-4330v,4330V,Low-alloy steel,Quenched and tempered bar,faa,Table 2.3.1.0(f1) (PDF p. 76),0.283,lb/in3,29,Msi,0.32
+steel-4335v,4335V,Low-alloy steel,Quenched and tempered bar,faa,Table 2.3.1.0(f1) (PDF p. 76),0.283,lb/in3,29,Msi,0.32
+steel-d6ac,D6AC,Low-alloy steel,Quenched and tempered bar,faa,Table 2.3.1.0(f1) (PDF p. 76),0.283,lb/in3,29,Msi,0.32
+steel-4340,AISI 4340,Low-alloy steel,Quenched and tempered bar,faa,Table 2.3.1.0(f1) (PDF p. 76),0.283,lb/in3,29,Msi,0.32
+steel-300m,300M,Low-alloy steel,Quenched and tempered bar,faa,Table 2.3.1.0(f1) (PDF p. 76),0.283,lb/in3,29,Msi,0.32
+steel-5crmov,5Cr-Mo-V,Steel,Quenched and tempered bar,faa,Table 2.4.1.0(c) (PDF p. 122),0.281,lb/in3,30,Msi,0.36
+steel-9ni4co,9Ni-4Co-0.20C,Steel,Quenched and tempered plate,faa,Table 2.4.2.0(b) (PDF p. 129),0.283,lb/in3,28.8,Msi,0.3
+maraging-250,Maraging steel 250,Steel,Maraged at 900 °F,faa,Table 2.5.1.0(b) (PDF p. 148),0.286,lb/in3,26.5,Msi,0.31
+maraging-280,Maraging steel 280,Steel,Maraged at 900 °F,faa,Table 2.5.1.0(c) (PDF p. 149),0.286,lb/in3,26.5,Msi,0.31
+aermet-100,AerMet 100,Steel,Solution treated and aged bar,faa,Table 2.5.3.0(b) (PDF p. 162),0.285,lb/in3,28,Msi,0.305
+am-350,AM-350,Stainless steel,SCT850 sheet,faa,Table 2.6.1.0(c) (PDF p. 171),0.282,lb/in3,29,Msi,0.32
+am-355,AM-355,Stainless steel,SCT850 sheet,faa,Table 2.6.2.0(c) (PDF p. 177),0.282,lb/in3,29,Msi,0.32
+custom-450,Custom 450,Stainless steel,H900 bar,faa,Table 2.6.3.0(b) (PDF p. 183),0.28,lb/in3,29,Msi,0.29
+custom-455,Custom 455,Stainless steel,H1000 bar,faa,Table 2.6.4.0(b) (PDF p. 195),0.28,lb/in3,28.9,Msi,0.26
+custom-465,Custom 465,Stainless steel,H950 bar,faa,Table 2.6.5.0(d) (PDF p. 207),0.28,lb/in3,28.7,Msi,0.28
+ph-13-8mo,PH 13-8Mo,Stainless steel,H950 bar,faa,Table 2.6.6.0(b) (PDF p. 212),0.279,lb/in3,28.3,Msi,0.28
+ph-15-5,15-5 PH,Stainless steel,H900 bar,faa,Table 2.6.7.0(b) (PDF p. 223),0.283,lb/in3,28.5,Msi,0.27
+ph-15-7mo,PH 15-7Mo,Stainless steel,TH1050 sheet,faa,Table 2.6.8.0(b) (PDF p. 238),0.277,lb/in3,29,Msi,0.28
+ph-17-4,17-4 PH,Stainless steel,H900 sheet,faa,Table 2.6.9.0(b) (PDF p. 251),0.282,lb/in3,28.5,Msi,0.27
+ph-17-7,17-7 PH,Stainless steel,TH1050 sheet,faa,Table 2.6.10.0(b) (PDF p. 268),0.276,lb/in3,29,Msi,0.28
+steel-301-annealed,AISI 301,Stainless steel,Annealed sheet,faa,Table 2.7.1.0(b) (PDF p. 277),0.286,lb/in3,29,Msi,0.27
+steel-302-annealed,AISI 302,Stainless steel,Annealed sheet,faa,Table 2.7.1.0(b) (PDF p. 277),0.286,lb/in3,29,Msi,0.27
+steel-304-annealed,AISI 304,Stainless steel,Annealed sheet,faa,Table 2.7.1.0(b) (PDF p. 277),0.286,lb/in3,29,Msi,0.27
+steel-316-annealed,AISI 316,Stainless steel,Annealed sheet,faa,Table 2.7.1.0(b) (PDF p. 277),0.286,lb/in3,29,Msi,0.27
+al-2014-t6,Aluminum 2014-T6,Aluminum alloy,Sheet,faa,Table 3.2.1.0(b1) (PDF p. 330),0.101,lb/in3,10.5,Msi,0.33
+al-2014-t651,Aluminum 2014-T651,Aluminum alloy,Plate,faa,Table 3.2.1.0(b1) (PDF p. 330),0.101,lb/in3,10.7,Msi,0.33
+al-2017-t4,Aluminum 2017-T4,Aluminum alloy,Bar,faa,Table 3.2.2.0(b) (PDF p. 368),0.101,lb/in3,10.4,Msi,0.33
+al-2024-t3,Aluminum 2024-T3,Aluminum alloy,Sheet,faa,Table 3.2.3.0(b1) (PDF p. 373),0.1,lb/in3,10.5,Msi,0.33
+al-2024-t351,Aluminum 2024-T351,Aluminum alloy,Plate,faa,Table 3.2.3.0(b1) (PDF p. 373),0.1,lb/in3,10.7,Msi,0.33
+al-2025-t6,Aluminum 2025-T6,Aluminum alloy,Die forging,faa,Table 3.2.4.0(b) (PDF p. 453),0.101,lb/in3,10.3,Msi,0.33
+al-2026-t3511,Aluminum 2026-T3511,Aluminum alloy,Extrusion,faa,Table 3.2.5.0(b) (PDF p. 455),0.1,lb/in3,10.7,Msi,0.33
+al-2090-t83,Aluminum 2090-T83,Aluminum alloy,Sheet using longitudinal modulus (isotropic approximation),faa,Table 3.2.6.0(b) (PDF p. 457),0.094,lb/in3,11.5,Msi,0.34
+al-2124-t851,Aluminum 2124-T851,Aluminum alloy,Plate,faa,Table 3.2.7.0(b) (PDF p. 460),0.1,lb/in3,10.4,Msi,0.33
+al-2219-t81,Aluminum 2219-T81,Aluminum alloy,Sheet,faa,Table 3.2.8.0(b1) (PDF p. 470),0.103,lb/in3,10.5,Msi,0.33
+al-2424-t3,Aluminum 2424-T3,Aluminum alloy,Bare sheet using longitudinal modulus (isotropic approximation),faa,Table 3.2.10.0(b1) (PDF p. 502),0.1,lb/in3,9.8,Msi,0.34
+al-2519-t87,Aluminum 2519-T87,Aluminum alloy,Plate,faa,Table 3.2.11.0(b) (PDF p. 505),0.102,lb/in3,10.5,Msi,0.33
+al-2524-t3,Aluminum 2524-T3,Aluminum alloy,Alclad sheet using primary modulus (isotropic approximation),faa,Table 3.2.12.0(b) (PDF p. 508),0.1,lb/in3,10.3,Msi,0.35
+al-2618-t61,Aluminum 2618-T61,Aluminum alloy,Die forging,faa,Table 3.2.13.0(b) (PDF p. 512),0.1,lb/in3,10.7,Msi,0.33
+al-5052-h32,Aluminum 5052-H32,Aluminum alloy,Sheet,faa,Table 3.5.1.0(b1) (PDF p. 522),0.097,lb/in3,10.1,Msi,0.33
+al-5083-o,Aluminum 5083-O,Aluminum alloy,Sheet,faa,Table 3.5.2.0(b) (PDF p. 534),0.096,lb/in3,10.2,Msi,0.33
+al-5086-h32,Aluminum 5086-H32,Aluminum alloy,Sheet,faa,Table 3.5.3.0(b) (PDF p. 540),0.096,lb/in3,10.2,Msi,0.33
+al-5454-h32,Aluminum 5454-H32,Aluminum alloy,Sheet,faa,Table 3.5.4.0(b) (PDF p. 550),0.097,lb/in3,10.2,Msi,0.33
+al-5456-h321,Aluminum 5456-H321,Aluminum alloy,Plate,faa,Table 3.5.5.0(b) (PDF p. 555),0.096,lb/in3,10.2,Msi,0.33
+al-6013-t6,Aluminum 6013-T6,Aluminum alloy,Sheet,faa,Table 3.6.1.0(b) (PDF p. 561),0.098,lb/in3,9.9,Msi,0.33
+al-6061-t6-sheet,Aluminum 6061-T6 sheet,Aluminum alloy,AMS 4027 sheet,faa,Table 3.6.2.0(b1) (PDF p. 566),0.098,lb/in3,9.9,Msi,0.33
+al-6151-t6,Aluminum 6151-T6,Aluminum alloy,Die forging,faa,Table 3.6.3.0(b) (PDF p. 593),0.098,lb/in3,10.1,Msi,0.33
+al-7010-t7451,Aluminum 7010-T7451,Aluminum alloy,Plate,faa,Table 3.7.1.0(b1) (PDF p. 597),0.102,lb/in3,10.2,Msi,0.33
+al-7040-t7451,Aluminum 7040-T7451,Aluminum alloy,Plate,faa,Table 3.7.2.0(b1) (PDF p. 605),0.102,lb/in3,10.4,Msi,0.33
+al-7049-t7351,Aluminum 7049-T7351,Aluminum alloy,Plate,faa,Table 3.7.3.0(b) (PDF p. 608),0.103,lb/in3,10.1,Msi,0.33
+al-7050-t7451,Aluminum 7050-T7451,Aluminum alloy,Plate,faa,Table 3.7.4.0(b1) (PDF p. 626),0.102,lb/in3,10.3,Msi,0.33
+al-7055-t74511,Aluminum 7055-T74511,Aluminum alloy,Extrusion,faa,Table 3.7.5.0(b) (PDF p. 666),0.103,lb/in3,10.3,Msi,0.33
+al-7075-t6,Aluminum 7075-T6,Aluminum alloy,Sheet,faa,Table 3.7.6.0(b1) (PDF p. 673),0.101,lb/in3,10.3,Msi,0.33
+al-7150-t6151,Aluminum 7150-T6151,Aluminum alloy,Plate,faa,Table 3.7.7.0(b1) (PDF p. 730),0.102,lb/in3,10.2,Msi,0.33
+al-7175-t66,Aluminum 7175-T66,Aluminum alloy,Die forging,faa,Table 3.7.8.0(b) (PDF p. 742),0.101,lb/in3,10.2,Msi,0.33
+al-7475-t61,Aluminum 7475-T61,Aluminum alloy,Sheet,faa,Table 3.7.10.0(b) (PDF p. 762),0.101,lb/in3,10,Msi,0.33
+al-7475-t7651,Aluminum 7475-T7651,Aluminum alloy,Plate,faa,Table 3.7.10.0(b) (PDF p. 762),0.101,lb/in3,10.2,Msi,0.33
+al-a201-0-t7,Aluminum A201.0-T7,Aluminum alloy,Casting,faa,Table 3.8.1.0(b) (PDF p. 789),0.101,lb/in3,10.3,Msi,0.33
+al-354-0-t6,Aluminum 354.0-T6,Aluminum alloy,Casting,faa,Table 3.9.1.0(b) (PDF p. 799),0.098,lb/in3,10.6,Msi,0.33
+al-355-0-t6,Aluminum 355.0-T6,Aluminum alloy,Permanent mold casting,faa,Table 3.9.2.0(b) (PDF p. 801),0.098,lb/in3,10.3,Msi,0.33
+al-c355-0-t6,Aluminum C355.0-T6,Aluminum alloy,Casting,faa,Table 3.9.3.0(b) (PDF p. 804),0.098,lb/in3,10.1,Msi,0.33
+al-356-0-t6,Aluminum 356.0-T6,Aluminum alloy,Sand casting,faa,Table 3.9.4.0(b) (PDF p. 806),0.097,lb/in3,10.3,Msi,0.33
+al-a356-0-t6,Aluminum A356.0-T6,Aluminum alloy,Casting,faa,Table 3.9.5.0(b) (PDF p. 809),0.097,lb/in3,10.4,Msi,0.33
+al-a357-0-t6,Aluminum A357.0-T6,Aluminum alloy,Casting,faa,Table 3.9.6.0(b) (PDF p. 813),0.097,lb/in3,10.4,Msi,0.33
+al-d357-0-t6,Aluminum D357.0-T6,Aluminum alloy,Casting,faa,Table 3.9.7.0(b) (PDF p. 816),0.097,lb/in3,10.4,Msi,0.33
+al-359-0-t6,Aluminum 359.0-T6,Aluminum alloy,Casting,faa,Table 3.9.8.0(b) (PDF p. 819),0.097,lb/in3,10.5,Msi,0.33
+mg-az31b-h24,Magnesium AZ31B-H24,Magnesium alloy,Sheet,faa,Table 4.2.1.0(b) (PDF p. 841),0.0639,lb/in3,6.5,Msi,0.35
+mg-az61a-f,Magnesium AZ61A-F,Magnesium alloy,Extrusion,faa,Table 4.2.2.0(b) (PDF p. 852),0.0647,lb/in3,6.3,Msi,0.31
+mg-zk60a-f,Magnesium ZK60A-F,Magnesium alloy,Extrusion,faa,Table 4.2.3.0(b) (PDF p. 854),0.0659,lb/in3,6.5,Msi,0.35
+mg-am100a-t6,Magnesium AM100A-T6,Magnesium alloy,Investment casting,faa,Table 4.3.1.0(b) (PDF p. 862),0.0651,lb/in3,6.5,Msi,0.35
+mg-az91c-t6,Magnesium AZ91C-T6,Magnesium alloy,Sand casting,faa,Table 4.3.2.0(b) (PDF p. 864),0.0652,lb/in3,6.5,Msi,0.35
+mg-az92a-t6,Magnesium AZ92A-T6,Magnesium alloy,Sand casting,faa,Table 4.3.3.0(b) (PDF p. 868),0.0659,lb/in3,6.5,Msi,0.35
+mg-ez33a-t5,Magnesium EZ33A-T5,Magnesium alloy,Sand casting,faa,Table 4.3.4.0(b) (PDF p. 874),0.0659,lb/in3,6.5,Msi,0.35
+mg-qe22a-t6,Magnesium QE22A-T6,Magnesium alloy,Sand casting,faa,Table 4.3.5.0(b) (PDF p. 879),0.0653,lb/in3,6.5,Msi,0.35
+mg-ze41a-t5,Magnesium ZE41A-T5,Magnesium alloy,Sand casting,faa,Table 4.3.6.0(b) (PDF p. 883),0.0656,lb/in3,6.5,Msi,0.35
+ti-8al-1mo-1v,Ti-8Al-1Mo-1V,Titanium alloy,Single annealed sheet using average modulus,faa,Table 5.3.2.0(b1) (PDF p. 921),0.158,lb/in3,17.5,Msi,0.32
+ti-6242,Ti-6Al-2Sn-4Zr-2Mo,Titanium alloy,Duplex annealed sheet,faa,Table 5.3.3.0(b) (PDF p. 937),0.164,lb/in3,16.5,Msi,0.32
+ti-6al-4v,Ti-6Al-4V,Titanium alloy,Annealed sheet,faa,Table 5.4.1.0(b) (PDF p. 945),0.16,lb/in3,16,Msi,0.31
+ti-6al-6v-2sn,Ti-6Al-6V-2Sn,Titanium alloy,Annealed sheet,faa,Table 5.4.2.0(b) (PDF p. 986),0.164,lb/in3,16,Msi,0.31
+a-286,A-286,Iron superalloy,Solution treated and aged,faa,Table 6.2.1.0(b) (PDF p. 1046),0.287,lb/in3,29.1,Msi,0.31
+hastelloy-x,Hastelloy X,Nickel superalloy,Solution treated sheet,faa,Table 6.3.1.0(b) (PDF p. 1062),0.297,lb/in3,29.8,Msi,0.32
+inconel-600,Inconel 600,Nickel superalloy,Annealed sheet,faa,Table 6.3.2.0(b) (PDF p. 1068),0.304,lb/in3,30,Msi,0.29
+inconel-625,Inconel 625,Nickel superalloy,Annealed sheet,faa,Table 6.3.3.0(b) (PDF p. 1075),0.305,lb/in3,29.8,Msi,0.28
+inconel-706,Inconel 706,Nickel superalloy,Heat treated sheet to AMS 5605,faa,Table 6.3.4.0(b) (PDF p. 1086),0.292,lb/in3,30.4,Msi,0.38
+inconel-718,Inconel 718,Nickel superalloy,Solution treated and aged sheet,faa,Table 6.3.5.0(b) (PDF p. 1092),0.297,lb/in3,29.4,Msi,0.29
+inconel-x750,Inconel X-750,Nickel superalloy,Annealed and aged sheet,faa,Table 6.3.6.0(b) (PDF p. 1118),0.298,lb/in3,30.6,Msi,0.3
+rene-41,René 41,Nickel superalloy,Solution treated sheet aged at 1400 °F,faa,Table 6.3.7.0(b) (PDF p. 1124),0.298,lb/in3,31.6,Msi,0.31
+l-605,L-605,Cobalt superalloy,Solution treated sheet,faa,Table 6.4.1.0(b) (PDF p. 1158),0.33,lb/in3,32.6,Msi,0.29
+hs-188,HS 188,Cobalt superalloy,Solution treated sheet,faa,Table 6.4.2.0(b) (PDF p. 1165),0.324,lb/in3,33.6,Msi,0.31
+be-hot-pressed,Beryllium,Metal,Hot pressed bar to AMS 7906,faa,Table 7.2.1.0(b) (PDF p. 1184),0.067,lb/in3,42,Msi,0.1
+cu-c17200,C17200 copper beryllium,Copper alloy,TF00 rod,faa,Table 7.3.2.0(d) (PDF p. 1195),0.298,lb/in3,18.5,Msi,0.27
+pvc-foam-blade,PVC foam,Polymer foam,Wind turbine sandwich core FE input,blade,PVC Foam section,200,kg/m3,250,MPa,0.35
+gelcoat-blade,Gelcoat,Polymer,Reference wind blade material using an isotropic approximation,sand,Table B-1,1200,kg/m3,3.4,GPa,0.3
+b4c-us,Boron carbide B4C,Carbide,Hot pressed (8.97 mm). Ultrasonic isotropic estimate,ono-ceramics,Table 4 test 1,2.52,Mg/m3,460.8,GPa,0.191
+ysz-early-us,Yttria-stabilized zirconia YSZ,Ceramic,Porous preproduction specimen from the 1980s (2.72 mm). Ultrasonic isotropic estimate,ono-ceramics,Table 4 test 2,5.68,Mg/m3,205.0,GPa,0.311
+alumina-lucalox-us,Translucent alumina Al2O3,Ceramic,Polished Lucalox specimen (3.20 mm). Ultrasonic isotropic estimate,ono-ceramics,Table 4 test 8,3.90,Mg/m3,405.5,GPa,0.242
+emery-bonded-us,Bonded emery,Ceramic composite,Resin-bonded grinding disc (7.24 mm). Ultrasonic isotropic estimate,ono-ceramics,Table 4 test 10,2.63,Mg/m3,10.6,GPa,0.206
+brick-fired-us,Fired clay brick,Ceramic,Red brick (9.3 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A1 test 11,1.93,Mg/m3,9.10,GPa,0.220
+clay-red-us,Fired clay vessel,Ceramic,Red planter (3.1 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A1 test 12,2.18,Mg/m3,17.5,GPa,0.068
+clay-shigaraki-us,Shigaraki clay ceramic,Ceramic,Thinned planter sample (8.25 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A1 test 13,2.18,Mg/m3,43.1,GPa,0.225
+clay-tile-us,Ceramic clay tile,Ceramic,Tile (6.2 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A1 test 14,2.34,Mg/m3,64.4,GPa,0.155
+steatite-us,Steatite ceramic,Ceramic,Polished specimen (4.6 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A1 test 15,2.78,Mg/m3,111.1,GPa,0.225
+porcelain-thin-us,Porcelain,Ceramic,Polished specimen (2.0 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A1 test 16,2.63,Mg/m3,110.3,GPa,0.172
+mortar-dry-us,Mortar,Cementitious,Dry specimen with estimated 10.7% void fraction (11.2 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A2 test 17 dry,2.00,Mg/m3,24.18,GPa,0.184
+mortar-aerated-us,Air-entrained mortar,Cementitious,Dry specimen with estimated 22.8% void fraction (7.7 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A2 test 18 dry,1.73,Mg/m3,14.72,GPa,0.230
+ferrite-disc-us,Hard ferrite magnet,Ceramic,Sintered disc (4.6 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A2 test 30,4.99,Mg/m3,163.94,GPa,0.275
+ferrite-ring-us,Hard ferrite magnet,Ceramic,Sintered ring (7.0 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A2 test 31,5.05,Mg/m3,169.30,GPa,0.279
+ndfeb-us,Neodymium iron boron magnet,Hard magnet,Disc with 0.45 T remanence (12.8 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A2 test 32,7.50,Mg/m3,170.26,GPa,0.368
+mns-us,Manganese sulfide MnS,Ceramic,Hot pressed (49.1 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A2 test 33,3.84,Mg/m3,68.22,GPa,0.246
+znse-us,Zinc selenide ZnSe,Semiconductor,Chemical vapor deposition (5.3 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A2 test 34,5.24,Mg/m3,76.57,GPa,0.301
+gypsum-us,Gypsum,Cementitious,Cast discs mixed with water at 1 to 0.43 (5.9 and 6.9 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A2 test 35,1.39,Mg/m3,8.74,GPa,0.027
+zeolite-pu-1-us,Zeolite polyurethane composite,Polymer composite,Porous sound absorber sample 1 (3–5.7 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A2 test 36,1.11,Mg/m3,5.14,GPa,0.086
+zeolite-pu-2-us,Zeolite polyurethane composite,Polymer composite,Porous sound absorber sample 2 (1.6 and 5.7 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A2 test 37,1.07,Mg/m3,4.78,GPa,0.049
+zeolite-pu-3-us,Zeolite polyurethane composite,Polymer composite,Porous sound absorber sample 3 with negative dynamic Poisson ratio (2.4 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A2 test 38,0.90,Mg/m3,3.47,GPa,-0.119
+agate-us,Agate,Stone,Rock specimen (20.3 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A3 test 50,2.57,Mg/m3,83.94,GPa,0.149
+malachite-us,Malachite,Stone,Mineral specimen (5.7 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A3 test 51,3.80,Mg/m3,46.35,GPa,0.216
+soapstone-us,Soapstone,Stone,Rock specimen (10.4 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A3 test 52,2.80,Mg/m3,62.74,GPa,0.212
+travertine-us,Travertine,Stone,Porous limestone (10.5 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A3 test 53,2.42,Mg/m3,61.21,GPa,0.274
+tektite-us,Tektite,Glass,Natural impact glass (18.5 mm). Ultrasonic isotropic estimate,ono-ceramics,Table A3 test 54,2.39,Mg/m3,78.61,GPa,0.201
+obsidian-us,Obsidian,Glass,Mono Lake volcanic glass. Ultrasonic isotropic estimate,ono-ceramics,Table A4 test 66,2.52,Mg/m3,79.42,GPa,0.05
+tib2,Titanium diboride TiB2,Ceramic,Quasi-isotropic Voigt-Reuss-Hill estimate from monocrystal data,tib2,Table 1 present results,4.502,g/cm3,584.7,GPa,0.1063
+epoxy,Epoxy resin,Polymer,Generic thermoset resin assumption for the crossflow cases,gay,Table 1.4,1200,kg/m3,4500,MPa,0.4
+peek,Polyether ether ketone PEEK,Polymer,Sliding contact study counterface reference,wang-wear,Table 1 PEEK,1.36,g/cm3,3.66,GPa,0.4
+pom,Polyoxymethylene POM,Polymer,Sliding contact study counterface reference,wang-wear,Table 1 POM,1.40,g/cm3,2.6,GPa,0.39
+uhmwpe,Ultra-high-molecular-weight polyethylene UHMWPE,Polymer,Sliding contact study counterface reference,wang-wear,Table 1 UHMWPE,0.95,g/cm3,1.1,GPa,0.41
+tungsten,Tungsten W,Metal,Thermal detector electrode model with constant elastic properties,mallah,Table 1 W,19350,kg/m3,4.11e11,Pa,0.28
+w-ti-spray-us,Tungsten titanium coating,Tungsten coating,Cold spray from blended W95 Ti5 wt% feedstock. Isotropic estimate along spray axis,cizek,Tables 1 and 2 coating D,15.44,g/cm3,197,GPa,0.322
+w-cr-ti-spray-us,Tungsten chromium titanium coating,Tungsten coating,Cold spray from blended W85 Cr10 Ti5 wt% feedstock. Isotropic estimate along spray axis,cizek,Tables 1 and 2 coating E,11.99,g/cm3,166,GPa,0.310
+w-cr-ti-milled-us,Tungsten chromium titanium coating,Tungsten coating,Cold spray from W83 Cr12 Ti5 wt% feedstock with W-Cr milled before blending. Isotropic estimate along spray axis,cizek,Tables 1 and 2 coating F,11.94,g/cm3,153,GPa,0.331
+cyanoacrylate,Cyanoacrylate adhesive,Adhesive,Elastic film model,wilde,Table 1,1248,kg/m3,1.7,GPa,0.4
+epoxy-adhesive,Two-component epoxy adhesive,Adhesive,Elastic film model,wilde,Table 1,1345,kg/m3,2.75,GPa,0.35
+epoxy-tape,Double-sided epoxy tape,Adhesive,Elastic film model,wilde,Table 1,930,kg/m3,0.5,GPa,0.4
+iron-cw-us,Cold-worked pure iron,Metal,Ultrasonic isotropic estimate at 174 HN,ono,Table A1,7.87,Mg/m3,211.5,GPa,0.304
+steel-4142-us,4142 steel,Low-alloy steel,Ultrasonic isotropic estimate at 321 HN,ono,Table A1,7.84,Mg/m3,210.7,GPa,0.288
+steel-1060-us,1060 carbon steel,Steel,Ultrasonic isotropic estimate at 198 HN,ono,Table A1,7.82,Mg/m3,211.3,GPa,0.287
+steel-sm50-us,HSLA SM50 steel,Steel,Ultrasonic isotropic estimate at 132 HN,ono,Table A1,7.82,Mg/m3,206.3,GPa,0.280
+steel-a533b-us,A533B steel,Low-alloy steel,Ultrasonic isotropic estimate at 189 HN,ono,Table A1,7.82,Mg/m3,210.0,GPa,0.287
+steel-1cr-1mo-v-us,1Cr-1Mo-V steel,Low-alloy steel,Ultrasonic isotropic estimate at 240 HN,ono,Table A1,7.82,Mg/m3,209.5,GPa,0.284
+steel-t8-us,T8 tool steel (T),Tool steel,Ultrasonic isotropic estimate at 1155 HN,ono,Table A1,8.43,Mg/m3,222.5,GPa,0.289
+steel-301-us,301 stainless steel,Stainless steel,Ultrasonic isotropic estimate at 214 HN,ono,Table A1,7.83,Mg/m3,212.4,GPa,0.284
+steel-302-us,302 stainless steel,Stainless steel,Ultrasonic isotropic estimate at 267 HN,ono,Table A1,7.92,Mg/m3,196.9,GPa,0.310
+steel-304l-us,304L stainless steel (S),Stainless steel,Ultrasonic isotropic estimate at 199 HN,ono,Table A1,8.00,Mg/m3,203.3,GPa,0.272
+steel-316-us,316 stainless steel,Stainless steel,Ultrasonic isotropic estimate at 368 HN,ono,Table A1,8.00,Mg/m3,202.1,GPa,0.281
+steel-321-us,321 stainless steel,Stainless steel,Ultrasonic isotropic estimate at 196 HN,ono,Table A1,7.92,Mg/m3,203.2,GPa,0.285
+steel-430-us,430 stainless steel (S),Stainless steel,Ultrasonic isotropic estimate at 312 HN,ono,Table A1,7.78,Mg/m3,195.5,GPa,0.299
+steel-440a-us,440A stainless steel (S),Stainless steel,Ultrasonic isotropic estimate at 541 HN,ono,Table A1,7.68,Mg/m3,201.4,GPa,0.288
+gray-20-us,Class 20 gray cast iron,Cast iron,Ultrasonic isotropic estimate at 145 HN,ono,Table A1,6.98,Mg/m3,109.0,GPa,0.280
+gray-60-us,Class 60 gray cast iron,Cast iron,Ultrasonic isotropic estimate at 242 HN,ono,Table A1,7.22,Mg/m3,143.2,GPa,0.274
+ductile-80-us,Ductile cast iron 80-55-06,Cast iron,Ultrasonic isotropic estimate at 282 HN,ono,Table A1,7.15,Mg/m3,178.1,GPa,0.280
+ferritic-malleable-us,Ferritic malleable cast iron,Cast iron,Ultrasonic isotropic estimate at 145 HN,ono,Table A1,7.02,Mg/m3,169.7,GPa,0.274
+al-2011-us,Aluminum 2011,Aluminum alloy,Ultrasonic isotropic estimate at 103 HN,ono,Table A2,2.83,Mg/m3,72.6,GPa,0.34
+al-7049-us,Aluminum 7049,Aluminum alloy,Ultrasonic isotropic estimate at 128 HN,ono,Table A2,2.84,Mg/m3,71.3,GPa,0.34
+cu-electroformed-us,Electroformed copper Cu,Metal,Ultrasonic isotropic estimate at 66.3 HN,ono,Table A2,8.96,Mg/m3,133.6,GPa,0.33
+cu-110-us,Copper 110,Metal,Ultrasonic isotropic estimate at 100 HN,ono,Table A2,8.94,Mg/m3,135.7,GPa,0.32
+brass-260-us,Cartridge brass 260,Copper alloy,Ultrasonic isotropic estimate at 91.0 HN,ono,Table A2,8.50,Mg/m3,111.7,GPa,0.35
+brass-280-us,Brass 280,Copper alloy,Ultrasonic isotropic estimate at 177 HN,ono,Table A2,8.39,Mg/m3,116.9,GPa,0.29
+brass-360-us,Brass 360,Copper alloy,Ultrasonic isotropic estimate at 109 HN,ono,Table A2,8.53,Mg/m3,108.1,GPa,0.33
+brass-360-ann-us,Annealed brass 360,Copper alloy,Ultrasonic isotropic estimate at 97.5 HN,ono,Table A2,8.53,Mg/m3,107.3,GPa,0.34
+cu-zr-us,Copper zirconium Cu-Zr,Copper alloy,Ultrasonic isotropic estimate at 88.9 HN,ono,Table A2,8.89,Mg/m3,138.2,GPa,0.32
+cu-alumina-us,Copper alumina composite Cu-Al2O3,Metal matrix composite,Ultrasonic isotropic estimate at 110 HN,ono,Table A2,8.90,Mg/m3,135.7,GPa,0.30
+mg-az61-us,Magnesium AZ61,Magnesium alloy,Ultrasonic isotropic estimate at 91.4 HN,ono,Table A2,1.80,Mg/m3,42.4,GPa,0.32
+ni-200-us,Nickel 200,Metal,Ultrasonic isotropic estimate at 115 HN,ono,Table A2,8.91,Mg/m3,206.8,GPa,0.32
+ni-200-cw-us,Cold-worked nickel 200,Metal,Ultrasonic isotropic estimate at 234 HN,ono,Table A2,8.91,Mg/m3,219.9,GPa,0.30
+monel-400-us,Monel 400,Nickel alloy,Ultrasonic isotropic estimate at 275 HN,ono,Table A2,8.80,Mg/m3,179.3,GPa,0.33
+inconel-625-us,Inconel 625,Nickel alloy,Ultrasonic isotropic estimate at 317 HN,ono,Table A2,8.44,Mg/m3,209.2,GPa,0.31
+inconel-738-us,Inconel 738,Nickel alloy,Ultrasonic isotropic estimate at 319 HN,ono,Table A2,8.11,Mg/m3,199.4,GPa,0.30
+pvc-us,Polyvinyl chloride PVC,Polymer,Ultrasonic isotropic estimate,ono,Table A3,1.40,Mg/m3,4.67,GPa,0.35
+pc-us,Polycarbonate PC,Polymer,Ultrasonic isotropic estimate,ono,Table A3,1.20,Mg/m3,3.19,GPa,0.38
+ldpe-us,Low-density polyethylene LDPE,Polymer,Ultrasonic isotropic estimate,ono,Table A3,0.91,Mg/m3,3.85,GPa,0.35
+hdpe-us,High-density polyethylene HDPE,Polymer,Ultrasonic isotropic estimate,ono,Table A3,0.94,Mg/m3,3.50,GPa,0.36
+uhmwpe-us,Ultra-high-molecular-weight polyethylene UHMWPE,Polymer,Ultrasonic isotropic estimate,ono,Table A3,0.95,Mg/m3,4.30,GPa,0.28
+pp-us,Polypropylene PP,Polymer,Ultrasonic isotropic estimate,ono,Table A3,0.90,Mg/m3,4.48,GPa,0.31
+pa66-us,Nylon 6/6 polyamide,Polymer,Ultrasonic isotropic estimate,ono,Table A3,1.14,Mg/m3,4.51,GPa,0.37
+epoxy-us,Epoxy,Polymer,Ultrasonic isotropic estimate,ono,Table A3,1.39,Mg/m3,7.05,GPa,0.33
+mortar-us,Mortar,Cementitious,Ultrasonic isotropic estimate,ono,Table A3,2.00,Mg/m3,23.50,GPa,0.24
+wc-us,Cobalt-bound tungsten carbide WC,Carbide,Ultrasonic isotropic estimate for 16.2 wt% Co binder (Ono 2022 §4.1),ono,Table A3,14.51,Mg/m3,584.4,GPa,0.22
+bk7-us,BK7 glass,Glass,Ultrasonic isotropic estimate,ono,Table A3,2.51,Mg/m3,73.54,GPa,0.22
+pyrex-us,Pyrex glass,Glass,Ultrasonic isotropic estimate,ono,Table A3,2.23,Mg/m3,61.79,GPa,0.19
+soda-lime-us,Soda-lime glass,Glass,Ultrasonic isotropic estimate,ono,Table A3,2.48,Mg/m3,74.29,GPa,0.22
+tempered-us,Tempered soda-lime glass,Glass,Ultrasonic isotropic estimate,ono,Table A3,2.52,Mg/m3,74.38,GPa,0.23
+fused-silica-us,Fused silica SiO2,Glass,Ultrasonic isotropic estimate,ono,Table A3,2.20,Mg/m3,70.70,GPa,0.17
+clay-us,Ceramic tile clay,Ceramic,Ultrasonic isotropic estimate,ono,Table A3,1.97,Mg/m3,28.21,GPa,0.17
+porcelain-us,Porcelain,Ceramic,Ultrasonic isotropic estimate,ono,Table A3,2.63,Mg/m3,112.8,GPa,0.24
+alumina-us,Sintered alumina,Ceramic,Ultrasonic isotropic estimate,ono,Table A3,3.42,Mg/m3,255.1,GPa,0.25
+alumina-transparent-us,Transparent alumina,Ceramic,Ultrasonic isotropic estimate,ono,Table A3,3.90,Mg/m3,373.1,GPa,0.25
+sic-bonded-us,Bonded silicon carbide,Ceramic,Ultrasonic isotropic estimate,ono,Table A3,2.32,Mg/m3,66.87,GPa,0.23
+macor-us,Macor machinable glass ceramic,Glass ceramic,Ultrasonic isotropic estimate,ono,Table A3,2.52,Mg/m3,60.06,GPa,0.24
+granite-us,Santa Cecilia granite,Stone,Ultrasonic isotropic estimate,ono,Table A3,2.74,Mg/m3,56.48,GPa,0.30
+marble-us,Carrara marble,Stone,Ultrasonic isotropic estimate,ono,Table A3,2.83,Mg/m3,82.15,GPa,0.30
+sylgard-184-22c,Sylgard 184 PDMS silicone,Elastomer,Thermomechanical FE model at 22 °C,mao,Table 2,982,kg/m3,1.320,MPa,0.495
+sylgard-184-60c,Sylgard 184 PDMS silicone,Elastomer,Thermomechanical FE model at 60 °C,mao,Table 2,982,kg/m3,1.577,MPa,0.495
+sylgard-184-80c,Sylgard 184 PDMS silicone,Elastomer,Thermomechanical FE model at 80 °C,mao,Table 2,982,kg/m3,1.770,MPa,0.495
+sylgard-184-100c,Sylgard 184 PDMS silicone,Elastomer,Thermomechanical FE model at 100 °C,mao,Table 2,982,kg/m3,1.962,MPa,0.495
+sylgard-184-120c,Sylgard 184 PDMS silicone,Elastomer,Thermomechanical FE model at 120 °C,mao,Table 2,982,kg/m3,2.155,MPa,0.495
+rubber-seismic,Soft rubber,Elastomer,Low-frequency seismic FE model,chen,Table 1,1300,kg/m3,0.00012,GPa,0.468
+soil-seismic,Soil,Geomaterial,Low-frequency seismic FE model,chen,Table 1,1800,kg/m3,0.03,GPa,0.3
+nbr-acoustic,Nitrile butadiene rubber NBR,Elastomer,Acoustic absorber model elastic part only,huang,Table 1,1600,kg/m3,2.98e8,Pa,0.37
+niti-wire,Nickel titanium wire NiTi,Nickel titanium alloy,Acoustic absorber model elastic part only,huang,Table 1,6450,kg/m3,1.94e10,Pa,0.33
+pu-foam-12,Polyurethane foam 12,Polymer foam,Low-strain compression E ±46 Pa and nu ±0.024,iddamalgoda,Tables 2 and 4,12,kg/m3,7232,Pa,0.367
+pu-foam-15,Polyurethane foam 15,Polymer foam,Low-strain compression E ±24 Pa and nu ±0.036,iddamalgoda,Tables 2 and 4,15,kg/m3,7943,Pa,0.363
+pu-foam-21,Polyurethane foam 21,Polymer foam,Low-strain compression E ±33 Pa and nu ±0.024,iddamalgoda,Tables 2 and 4,21,kg/m3,9183,Pa,0.362
+pu-foam-23,Polyurethane foam 23,Polymer foam,Low-strain compression E ±31 Pa and nu ±0.033,iddamalgoda,Tables 2 and 4,23,kg/m3,9863,Pa,0.360
+pu-rigid-40,Rigid polyurethane foam,Polymer foam,Elastic core for Lamb wave plate model,yang,Table 1,40,kg/m3,0.16,GPa,0.32
+pu-acoustic,Acoustic polyurethane foam,Polymer foam,Elastic frame only in poroelastic model,yamamoto,Table 1,42.57,kg/m3,185.1,kPa,0.322
+felt-soft,Soft felt,Fiber mat,Elastic frame only in poroelastic model,yamamoto,Table 1,47.07,kg/m3,18.88,kPa,0.0001
+felt-compressed,Compressed felt,Fiber mat,Elastic frame only in poroelastic model,yamamoto,Table 1,220.4,kg/m3,44.28,kPa,0.0001
+pla,Polylactic acid PLA filament,Polymer,Printed component FE model with E ±101 MPa,sala,Table 1,1.24,g/cm3,3292,MPa,0.33
+petg,Polyethylene terephthalate glycol PETG filament,Polymer,As-received filament with density midpoint of 1.26–1.28 g/cm³ and E = 791 ± 91 MPa,guessasma,Section 3 and Table 2,1.26..1.28,g/cm3,791,MPa,0.4
+ps,Polystyrene PS,Polymer,Static multi-modulus test at 25 °C,warfield,Table 1,1.05,g/cm3,3.43,1e10 dyn/cm2,0.37
+pmma,Polymethyl methacrylate PMMA,Polymer,Static multi-modulus test at 25 °C,warfield,Table 1,1.19,g/cm3,3.01,1e10 dyn/cm2,0.40
+pb1,Polybutene-1 PB-1,Polymer,Static multi-modulus test at 25 °C,warfield,Table 1,0.91,g/cm3,0.75,1e10 dyn/cm2,0.47
+psu,Polysulfone PSU,Polymer,Static multi-modulus test at 25 °C,warfield,Table 1,1.24,g/cm3,2.62,1e10 dyn/cm2,0.42
+ptfe,Polytetrafluoroethylene PTFE,Polymer,Static multi-modulus test at 25 °C,warfield,Table 1,2.22,g/cm3,0.47,1e10 dyn/cm2,0.46
+epoxy-mpda,Epon 828 epoxy cured with 12.6% MPDA,Polymer,Static multi-modulus test at 25 °C,warfield,Table 1,1.21,g/cm3,3.21,1e10 dyn/cm2,0.40
+pvb,Polyvinyl butyral PVB,Polymer,Static multi-modulus test at 25 °C,warfield,Table 1,1.11,g/cm3,2.66,1e10 dyn/cm2,0.40
+pvdf,Polyvinylidene fluoride PVDF,Polymer,Static multi-modulus test at 25 °C,warfield,Table 1,1.77,g/cm3,1.72,1e10 dyn/cm2,0.45
+pa6,Polycaprolactam nylon 6 PA6,Polymer,Static multi-modulus test at 25 °C,warfield,Table 1,1.14,g/cm3,1.94,1e10 dyn/cm2,0.44
+pe,Polyethylene PE,Polymer,Static multi-modulus test at 25 °C,warfield,Table 1 (0.95 grade),0.95,g/cm3,0.76,1e10 dyn/cm2,0.45
+ipp,Isotactic polypropylene,Polymer,Static multi-modulus test at 25 °C,warfield,Table 1,0.91,g/cm3,1.42,1e10 dyn/cm2,0.43
+peo,Polyethylene oxide PEO,Polymer,Static multi-modulus test at 25 °C,warfield,Table 1,1.21,g/cm3,0.29,1e10 dyn/cm2,0.49
+pe-marlex,Polyethylene Marlex 5003,Polymer,Static multi-modulus test at 25 °C,warfield,Table 1 (0.948 grade),0.948,g/cm3,0.88,1e10 dyn/cm2,0.47
+ldpe,Low-density polyethylene LDPE,Polymer,Static multi-modulus test at 25 °C,warfield,Table 1 (0.921 grade),0.921,g/cm3,0.20,1e10 dyn/cm2,0.49
+concrete-20,Normal-weight concrete 20 MPa,Cementitious,ACI formula estimate for uncracked response,fhwa,Text before Figure 77 and Table 2,2286,kg/m3,21.0,GPa,0.15
+concrete-28,Normal-weight concrete 28 MPa,Cementitious,ACI formula estimate for uncracked response,fhwa,Text before Figure 77 and Table 2,2286,kg/m3,24.9,GPa,0.15
+concrete-38,Normal-weight concrete 38 MPa,Cementitious,ACI formula estimate for uncracked response,fhwa,Text before Figure 77 and Table 2,2286,kg/m3,28.9,GPa,0.15
+concrete-48,Normal-weight concrete 48 MPa,Cementitious,ACI formula estimate for uncracked response,fhwa,Text before Figure 77 and Table 2,2286,kg/m3,32.6,GPa,0.15
+concrete-58,Normal-weight concrete 58 MPa,Cementitious,ACI formula estimate for uncracked response,fhwa,Text before Figure 77 and Table 2,2286,kg/m3,35.8,GPa,0.15
+nomex-phenolic,Nomex phenolic cell wall,Aramid composite,Constituent of honeycomb modeled isotropically,moura,Table 2,1334,kg/m3,5.31,GPa,0.292
+abs-wing,Acrylonitrile butadiene styrene ABS,Polymer,Printed wing FE input,esmaeili,Table 1,1020,kg/m3,8.92e8,Pa,0.394
+abs-cc3d,CC3D black ABS filament,Polymer,Base polymer for a patterned layer,yong,Table 2,1030,kg/m3,1.63,GPa,0.41
+hdpe-film,High-density polyethylene HDPE film,Polymer,Constraining layer in a sandwich model,yong,Table 2,958.5,kg/m3,1.08,GPa,0.42

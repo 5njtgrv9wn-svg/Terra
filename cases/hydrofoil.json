@@ -1,0 +1,33 @@
+{
+  "kind": "hydrofoil",
+  "shape": [
+    16,
+    24,
+    4
+  ],
+  "chord_m": 0.08,
+  "span_m": 0.14,
+  "alpha_deg": 15,
+  "profile": "tutorial",
+  "modes": 8,
+  "rho_kg_m3": 1000,
+  "nu_m2_s": 0.000001,
+  "speed_m_s": 1,
+  "cells_per_chord": 16,
+  "dt_s": 0.00005,
+  "wall": "sharp",
+  "net_weight": true,
+  "rigid_steps": 40000,
+  "ramp_steps": 1600,
+  "steps": 1000,
+  "paired_rigid": true,
+  "snapshots": 51,
+  "threads": 1,
+  "controls": {
+    "rtol": 0.00001,
+    "velocity_atol": 1e-8,
+    "force_atol": 1e-8,
+    "omega": 0.7,
+    "max_iter": 40
+  }
+}

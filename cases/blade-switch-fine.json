@@ -1,0 +1,28 @@
+{
+  "kind": "blade",
+  "reynolds": 100,
+  "buoyant": false,
+  "bending": "beam",
+  "order": 6,
+  "segments": 40,
+  "cells_per_width": 12,
+  "box": "small",
+  "lattice_speed": 0.04,
+  "offset_dx": [
+    0,
+    0,
+    0
+  ],
+  "ramp_steps": 1500,
+  "steps": 18000,
+  "snapshots": 61,
+  "threads": 1,
+  "controls": {
+    "rtol": 0.00001,
+    "force_atol": 1e-9,
+    "velocity_atol": 1e-8,
+    "omega": 0.25,
+    "max_iter": 80
+  },
+  "geometry": "predict-on-switch"
+}

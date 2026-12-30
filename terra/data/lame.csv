@@ -1,0 +1,14 @@
+id,name,family,condition,source,location,density,density_unit,lambda,mu,modulus_unit
+aluminum,Aluminum Al,Metal,Ambient fcc polycrystal effective Lamé reference,blaschke,Table 1 Al,2.70,g/cm3,58.1,26.1,GPa
+cadmium,Cadmium Cd,Metal,Ambient hcp polycrystal effective Lamé reference,blaschke,Table 2 Cd,8.69,g/cm3,28.8,19.2,GPa
+copper,Copper Cu,Metal,Ambient fcc polycrystal effective Lamé reference,blaschke,Table 1 Cu,8.96,g/cm3,105.5,48.3,GPa
+gold,Gold Au,Metal,Ambient fcc polycrystal effective Lamé reference,blaschke,Table 1 Au,19.30,g/cm3,198.0,27.0,GPa
+iron,Alpha iron Fe,Metal,Ambient bcc polycrystal effective Lamé reference,blaschke,Table 1 Fe,7.87,g/cm3,115.5,81.6,GPa
+magnesium,Magnesium Mg,Metal,Ambient hcp polycrystal effective Lamé reference,blaschke,Table 2 Mg,1.74,g/cm3,24.1,17.3,GPa
+molybdenum,Molybdenum Mo,Metal,Ambient bcc aggregate from single-crystal analytical averaging,blaschke,Table 1 Mo (asterisk),10.20,g/cm3,176.4,125.0,GPa
+nickel,Nickel Ni,Metal,Ambient fcc polycrystal effective Lamé reference,blaschke,Table 1 Ni,8.90,g/cm3,126.1,76.0,GPa
+niobium,Niobium Nb,Metal,Ambient bcc polycrystal effective Lamé reference,blaschke,Table 1 Nb,8.57,g/cm3,144.5,37.5,GPa
+silver,Silver Ag,Metal,Ambient fcc polycrystal effective Lamé reference,blaschke,Table 1 Ag,10.50,g/cm3,83.6,30.3,GPa
+titanium,Alpha titanium Ti,Metal,Ambient hcp polycrystal effective Lamé reference,blaschke,Table 2 Ti,4.51,g/cm3,78.5,43.8,GPa
+zinc,Zinc Zn,Metal,Ambient hcp polycrystal effective Lamé reference,blaschke,Table 2 Zn,7.13,g/cm3,43.1,43.4,GPa
+zirconium,Alpha zirconium Zr,Metal,Ambient hcp aggregate from single-crystal analytical averaging,blaschke,Table 2 Zr (asterisk),6.52,g/cm3,71.3,36.0,GPa

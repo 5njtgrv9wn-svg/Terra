@@ -1,0 +1,137 @@
+{
+  "case": {
+    "kind": "solid",
+    "formulation": "stvk",
+    "load_steps": 5,
+    "geometry": {
+      "type": "block",
+      "size": [
+        0.3,
+        0.02,
+        0.012
+      ],
+      "shape": [
+        100,
+        2,
+        4
+      ]
+    },
+    "material": "rohacell-31",
+    "supports": {
+      "x-": "xyz"
+    },
+    "loads": [
+      {
+        "patch": "x+",
+        "force_N": [
+          0,
+          0,
+          -1.0
+        ]
+      }
+    ]
+  },
+  "execution": {
+    "status": "complete",
+    "samples": 1,
+    "elapsed_s": 1.161596834
+  },
+  "hashes": {
+    "case.json": "89590f0e3060dc25cbc490bc07d7c6fd53bad5b3ef96cacc61017ec24e3eb3fa",
+    "fields.npz": "edd9c308dc0ba3236d334efbd0d46f1bc518c13f535a2668b9864b836c539589",
+    "history.csv": "e3bcb765dcd6f1a426f93742dd73cfd88632003d548871f89d2fd4ee60d87a51",
+    "last.vtu": "9a66ba1e21571bb0bcc8271020e2e68047856cb1b24d1c70ed1125c9ff62872e",
+    "metadata.json": "3da7fa3bbd06d8b01ee95dd84b5160496977caad568146628e4b8aac5e6199ae",
+    "status.json": "b5532c1fb8c3c12a0d11386328b442111e58068636ae29ec5cf83017aed0074c",
+    "summary.json": "526198439cf1d780600a6bfb98f8f3d4d94b6488c5fbc7650354ae8fa06dfd1b"
+  },
+  "source_manifest_sha256": "4aaf3aed40de35a81b26f0a3cabdaf15de87a928fd807d6e36e1ef3819e12c18",
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "summary": {
+    "elastic_energy_J": 0.037487390703921146,
+    "external_virtual_work_J": 0.07775081868019654,
+    "max_displacement_m": 0.07885824542887122,
+    "highest_energy_density_cell": 4,
+    "highest_stress_cell": 19,
+    "peak_von_mises_Pa": 496984.61512056424,
+    "applied_N": [
+      0.0,
+      0.0,
+      -1.0
+    ],
+    "reaction_N": [
+      -1.3145040611561853e-13,
+      -6.661338147750939e-16,
+      1.0000000000000002
+    ],
+    "net_moment_Nm": [
+      8.565197162635485e-18,
+      4.674038933671909e-14,
+      1.0130785099704553e-15
+    ],
+    "free_residual_N": 2.8913141490801556e-10
+  },
+  "loads": {
+    "mean_elastic_J": 0.037487390703921174,
+    "mean_energy_by_material": {
+      "rohacell-31": {
+        "volume_m3": 7.199999999999995e-05,
+        "mean_elastic_J": 0.037487390703921174,
+        "energy_fraction": 1.0
+      }
+    },
+    "volume_for_half_energy": 0.12374075903777602,
+    "volume_for_90pct_energy": 0.43573669614459687,
+    "highest_mean_density": {
+      "cell": 4,
+      "original_cell": 4,
+      "material": "rohacell-31",
+      "center_m": [
+        0.0015,
+        0.015,
+        0.0015
+      ],
+      "mean_density_J_m3": 2658.292236791902,
+      "mean_energy_J": 0.00023924630131127083,
+      "peak_von_mises_Pa": 464481.3438674326,
+      "stress_peak_step": 1
+    },
+    "highest_average_energy": {
+      "cell": 4,
+      "original_cell": 4,
+      "material": "rohacell-31",
+      "center_m": [
+        0.0015,
+        0.015,
+        0.0015
+      ],
+      "mean_density_J_m3": 2658.292236791902,
+      "mean_energy_J": 0.00023924630131127083,
+      "peak_von_mises_Pa": 464481.3438674326,
+      "stress_peak_step": 1
+    },
+    "highest_stress": {
+      "cell": 19,
+      "original_cell": 19,
+      "material": "rohacell-31",
+      "center_m": [
+        0.0075,
+        0.005,
+        0.010499999999999999
+      ],
+      "mean_density_J_m3": 2580.923929166006,
+      "mean_energy_J": 0.00023228315362494063,
+      "peak_von_mises_Pa": 496984.61512056424,
+      "stress_peak_step": 1
+    },
+    "snapshot_steps": [
+      1
+    ],
+    "note": "Reference volumes. Trapezoidal time average across saved states only. Low energy under these cases alone is insufficient for cell removal."
+  }
+}

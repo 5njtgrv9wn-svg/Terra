@@ -1,0 +1,163 @@
+{
+  "runs/dyn-n10-u040-e112x6-m8q3-i6": {
+    "frames": 41,
+    "acoustic_diagnostic": {
+      "frequency_Hz": 3.8861307177703233,
+      "lattice_sound_speed_m_s": 14.433756729740644,
+      "outlet_velocity_amplitude_m_s": 0.04194416180953352,
+      "aft_peak_section_pressure_amplitude_Pa": 653.5671345406978,
+      "aft_peak_acoustic_prediction_Pa": 605.4099886276588,
+      "relative_complex_pressure_error": 0.1837831626198804
+    },
+    "min_gauss_detF": 0.9586320543548097,
+    "max_gauss_detF": 1.0312027585789985,
+    "max_relative_volume_change": 0.0018357378887986354,
+    "max_plane_mismatch_m": 4.996003610813204e-16,
+    "max_support_error_m": 0.0,
+    "peak_energy_J": 0.061298757549621156,
+    "max_energy_reconstruction_error_J": 1.2455314557513475e-15,
+    "max_work_error_over_peak_energy": 0.00012024841902855264,
+    "max_projected_residual_over_peak_load": 3.7175942145297555e-11,
+    "max_pressure_prediction_error_Pa": 0.07586319611084491,
+    "max_beam_centerline_pressure_range_Pa": 1008.6062018702621,
+    "rms_beam_centerline_relative_velocity_m_s": 0.031092632544309728
+  },
+  "runs/dyn-n10-u020-e112x6-m8q3-i6": {
+    "frames": 41,
+    "acoustic_diagnostic": {
+      "frequency_Hz": 3.9009545696381926,
+      "lattice_sound_speed_m_s": 28.867513459481287,
+      "outlet_velocity_amplitude_m_s": 0.0014329814551253533,
+      "aft_peak_section_pressure_amplitude_Pa": 155.04872818178012,
+      "aft_peak_acoustic_prediction_Pa": 39.55313748290989,
+      "relative_complex_pressure_error": 0.9402187707583405
+    },
+    "min_gauss_detF": 0.9595345194947587,
+    "max_gauss_detF": 1.0314801427618503,
+    "max_relative_volume_change": 0.001793074260760182,
+    "max_plane_mismatch_m": 4.440892098500626e-16,
+    "max_support_error_m": 0.0,
+    "peak_energy_J": 0.05584661222576333,
+    "max_energy_reconstruction_error_J": 1.0061396160665481e-15,
+    "max_work_error_over_peak_energy": 4.8188733053103184e-05,
+    "max_projected_residual_over_peak_load": 6.49224551602588e-13,
+    "max_pressure_prediction_error_Pa": 0.014583951129964134,
+    "max_beam_centerline_pressure_range_Pa": 1028.3313738184397,
+    "rms_beam_centerline_relative_velocity_m_s": 0.0224394616646829
+  },
+  "runs/dyn-n20-u040-e112x6-m8q3-i6": {
+    "frames": 41,
+    "acoustic_diagnostic": {
+      "frequency_Hz": 3.908066762896694,
+      "lattice_sound_speed_m_s": 14.433756729740644,
+      "outlet_velocity_amplitude_m_s": 0.0354538219036942,
+      "aft_peak_section_pressure_amplitude_Pa": 548.2854591601629,
+      "aft_peak_acoustic_prediction_Pa": 511.72977772628764,
+      "relative_complex_pressure_error": 0.18187050235516466
+    },
+    "min_gauss_detF": 0.9544967208659041,
+    "max_gauss_detF": 1.0339810624606434,
+    "max_relative_volume_change": 0.0018609936003183393,
+    "max_plane_mismatch_m": 1.942890293094024e-16,
+    "max_support_error_m": 0.0,
+    "peak_energy_J": 0.03528788386727327,
+    "max_energy_reconstruction_error_J": 1.1050188541972261e-15,
+    "max_work_error_over_peak_energy": 5.68456312816622e-05,
+    "max_projected_residual_over_peak_load": 8.652782053532839e-12,
+    "max_pressure_prediction_error_Pa": 0.023294155662938465,
+    "max_beam_centerline_pressure_range_Pa": 514.4356842108389,
+    "rms_beam_centerline_relative_velocity_m_s": 0.018927373055459194
+  },
+  "runs/dyn-n20-u020-e112x6-m8q3-i6": {
+    "frames": 41,
+    "acoustic_diagnostic": {
+      "frequency_Hz": 3.9079058699238813,
+      "lattice_sound_speed_m_s": 28.867513459481287,
+      "outlet_velocity_amplitude_m_s": 0.0039044509690062622,
+      "aft_peak_section_pressure_amplitude_Pa": 208.07701613474154,
+      "aft_peak_acoustic_prediction_Pa": 107.8452410314177,
+      "relative_complex_pressure_error": 0.7537696107208577
+    },
+    "min_gauss_detF": 0.9547554300183462,
+    "max_gauss_detF": 1.034314356168747,
+    "max_relative_volume_change": 0.0018263289126538768,
+    "max_plane_mismatch_m": 1.8041124150158794e-16,
+    "max_support_error_m": 0.0,
+    "peak_energy_J": 0.03389670993949839,
+    "max_energy_reconstruction_error_J": 8.786374405822528e-16,
+    "max_work_error_over_peak_energy": 1.9203074264397074e-05,
+    "max_projected_residual_over_peak_load": 6.964347267331023e-13,
+    "max_pressure_prediction_error_Pa": 0.0074884404618558165,
+    "max_beam_centerline_pressure_range_Pa": 489.91838256859563,
+    "rms_beam_centerline_relative_velocity_m_s": 0.012204536312587045
+  },
+  "runs/dyn-n30-u020-e112x6-m8q3-i6": {
+    "frames": 41,
+    "acoustic_diagnostic": {
+      "frequency_Hz": 3.900355663922443,
+      "lattice_sound_speed_m_s": 28.867513459481287,
+      "outlet_velocity_amplitude_m_s": 0.0046610375735518465,
+      "aft_peak_section_pressure_amplitude_Pa": 230.02608762337942,
+      "aft_peak_acoustic_prediction_Pa": 128.6461980038141,
+      "relative_complex_pressure_error": 0.6421345693053002
+    },
+    "min_gauss_detF": 0.951300103942411,
+    "max_gauss_detF": 1.0359558131084932,
+    "max_relative_volume_change": 0.0020008177384397232,
+    "max_plane_mismatch_m": 1.3877787807814457e-16,
+    "max_support_error_m": 0.0,
+    "peak_energy_J": 0.024350662918041242,
+    "max_energy_reconstruction_error_J": 5.39499001028787e-16,
+    "max_work_error_over_peak_energy": 1.065182409718341e-05,
+    "max_projected_residual_over_peak_load": 7.954662333961674e-13,
+    "max_pressure_prediction_error_Pa": 0.010710478452381267,
+    "max_beam_centerline_pressure_range_Pa": 416.55027614782773,
+    "rms_beam_centerline_relative_velocity_m_s": 0.019234318228209122
+  },
+  "runs/dyn-n20-u020-e112x6-m12q5-i6": {
+    "frames": 41,
+    "acoustic_diagnostic": {
+      "frequency_Hz": 3.9059382956886814,
+      "lattice_sound_speed_m_s": 28.867513459481287,
+      "outlet_velocity_amplitude_m_s": 0.0037971986139586945,
+      "aft_peak_section_pressure_amplitude_Pa": 206.7106658971174,
+      "aft_peak_acoustic_prediction_Pa": 104.8623234677582,
+      "relative_complex_pressure_error": 0.7556840170749034
+    },
+    "min_gauss_detF": 0.9565709363470593,
+    "max_gauss_detF": 1.0339466087717806,
+    "max_relative_volume_change": 0.0018185670691546318,
+    "max_plane_mismatch_m": 7.632783294297951e-16,
+    "max_support_error_m": 0.0,
+    "peak_energy_J": 0.033614461670712976,
+    "max_energy_reconstruction_error_J": 1.0130785099704553e-15,
+    "max_work_error_over_peak_energy": 1.914422356880882e-05,
+    "max_projected_residual_over_peak_load": 2.1076786688194864e-12,
+    "max_pressure_prediction_error_Pa": 0.0102163867200602,
+    "max_beam_centerline_pressure_range_Pa": 537.7743610698485,
+    "rms_beam_centerline_relative_velocity_m_s": 0.012097409110115505
+  },
+  "runs/dyn-n20-u020-e112x6-m8q3-i16": {
+    "frames": 41,
+    "acoustic_diagnostic": {
+      "frequency_Hz": 3.9156513452186776,
+      "lattice_sound_speed_m_s": 28.867513459481287,
+      "outlet_velocity_amplitude_m_s": 0.003877561875762848,
+      "aft_peak_section_pressure_amplitude_Pa": 206.4931639817216,
+      "aft_peak_acoustic_prediction_Pa": 107.1844693191916,
+      "relative_complex_pressure_error": 0.7653555182706979
+    },
+    "min_gauss_detF": 0.9551382666937226,
+    "max_gauss_detF": 1.0338078366046497,
+    "max_relative_volume_change": 0.0017884343068080607,
+    "max_plane_mismatch_m": 1.8041124150158794e-16,
+    "max_support_error_m": 0.0,
+    "peak_energy_J": 0.03282169123563039,
+    "max_energy_reconstruction_error_J": 6.817463260588852e-16,
+    "max_work_error_over_peak_energy": 1.887950031840297e-05,
+    "max_projected_residual_over_peak_load": 7.292633566941731e-13,
+    "max_pressure_prediction_error_Pa": 0.012329870951390376,
+    "max_beam_centerline_pressure_range_Pa": 506.6957408845605,
+    "rms_beam_centerline_relative_velocity_m_s": 0.012148845884614751
+  }
+}

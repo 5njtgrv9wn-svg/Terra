@@ -1,0 +1,9 @@
+{
+  "kind": "wing-design",
+  "response_Hz": 37.5,
+  "design": {
+    "boundary": "audit", "volume_fraction": 0.68,
+    "filter_radius_m": 0.006,
+    "iterations": 20
+  }
+}

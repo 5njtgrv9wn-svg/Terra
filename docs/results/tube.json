@@ -1,0 +1,177 @@
+{
+  "case": {
+    "kind": "tube",
+    "inner_m": 0.02,
+    "outer_m": 0.022,
+    "jacket_m": 0.035,
+    "length_m": 0.12,
+    "shape": [
+      2,
+      16,
+      12
+    ],
+    "material": "al-6061-t6",
+    "dt_s": 1e-06,
+    "steps": 400,
+    "damping_s": 5e-08,
+    "bore": {
+      "rho_kg_m3": 1000.0,
+      "sound_speed_m_s": 1480.0,
+      "inlet": {
+        "peak_Pa": 40000.0,
+        "start_s": 0.0,
+        "duration_s": 0.00012
+      },
+      "outlet": null
+    },
+    "annulus": {
+      "rho_kg_m3": 850.0,
+      "sound_speed_m_s": 1300.0,
+      "drag_per_s": 250.0,
+      "inlet": null,
+      "outlet": 0.0
+    },
+    "controls": {
+      "rtol": 1e-07,
+      "velocity_atol": 1e-11,
+      "displacement_atol": 1e-15
+    },
+    "snapshots": 41
+  },
+  "execution": {
+    "status": "complete",
+    "samples": 400,
+    "elapsed_s": 0.9838800000000001
+  },
+  "hashes": {
+    "case.json": "ef3ce446a2f626bcb57e0ad3a345b91bd3f4c875a7d5dd1e827b023744fbbaab",
+    "fields.npz": "a114ba0716ad45f163ca7bc50a10fa8e10e4c03b526975de3beaecb9f90a84c2",
+    "history.csv": "9c5debcebf0a5fcbf212316f06fdd0c5e8f6f72a24e9138df3fb24d290c38cab",
+    "last.vtu": "79008fb5f92da43482e3b1cceaa72e6ba48b55331b029e5b0560dd6063d14dc2",
+    "metadata.json": "6c175437a8179c20152a910abc1fc8dd6a19e83c5a45ce1749284548d8065085",
+    "paths.json": "a133b2b6e585b481dbc75e6388e56696fd8281cd90626b14de58043a249fd5f2",
+    "status.json": "a80a1fe3bc72ada82d30940281dabd912210951d16bac42dd607c250d867a738",
+    "summary.json": "12d271b983579f1ffb1ccf7b257df0c9f1f7c20f52acff1ed13c95c2b22c9b88"
+  },
+  "source_manifest_sha256": "fde61baf02ae2a313a2def22145b9f629d21d5cddaeb1ad0a8d28574dfb2d91b",
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "shape": [
+    2,
+    16,
+    12
+  ],
+  "summary": {
+    "max_displacement_m": 2.2136676466033552e-07,
+    "max_outside_pressure_Pa": 17978.494493707378,
+    "max_energy_defect_J": 8.892233195438581e-15,
+    "pulse_work_J": 7.504610537299295e-05,
+    "initial_energy_J": 0.0,
+    "loss_J": 1.2636500663679837e-06,
+    "max_duct_defect_J": 9.849404989791411e-20,
+    "max_iterations": 5,
+    "worst_accepted_ratio": 0.9834636255373846
+  },
+  "loads": {
+    "mean_elastic_J": 1.3057631097104843e-05,
+    "mean_energy_by_material": {
+      "al-6061-t6": {
+        "volume_m3": 3.0859591985920784e-05,
+        "mean_elastic_J": 1.3057631097104843e-05,
+        "energy_fraction": 1.0
+      }
+    },
+    "volume_for_half_energy": 0.29471318535404695,
+    "volume_for_90pct_energy": 0.7864795743112629,
+    "highest_mean_density": {
+      "cell": 47,
+      "original_cell": 47,
+      "material": "al-6061-t6",
+      "center_m": [
+        0.0039225051817421705,
+        0.01971976520824069,
+        0.115
+      ],
+      "mean_density_J_m3": 0.8382747555461271,
+      "mean_energy_J": 6.576274144706636e-08,
+      "peak_von_mises_Pa": 742200.452815586,
+      "stress_peak_step": 170
+    },
+    "highest_average_energy": {
+      "cell": 47,
+      "original_cell": 47,
+      "material": "al-6061-t6",
+      "center_m": [
+        0.0039225051817421705,
+        0.01971976520824069,
+        0.115
+      ],
+      "mean_density_J_m3": 0.8382747555461271,
+      "mean_energy_J": 6.576274144706636e-08,
+      "peak_von_mises_Pa": 742200.452815586,
+      "stress_peak_step": 170
+    },
+    "highest_stress": {
+      "cell": 167,
+      "original_cell": 167,
+      "material": "al-6061-t6",
+      "center_m": [
+        0.01117034968890428,
+        -0.0167176097154028,
+        0.115
+      ],
+      "mean_density_J_m3": 0.8382747555461096,
+      "mean_energy_J": 6.576274144706499e-08,
+      "peak_von_mises_Pa": 742200.452815647,
+      "stress_peak_step": 170
+    },
+    "snapshot_steps": [
+      1,
+      10,
+      20,
+      30,
+      40,
+      50,
+      60,
+      70,
+      80,
+      90,
+      100,
+      110,
+      120,
+      130,
+      140,
+      150,
+      160,
+      170,
+      180,
+      190,
+      200,
+      210,
+      220,
+      230,
+      240,
+      250,
+      260,
+      270,
+      280,
+      290,
+      300,
+      310,
+      320,
+      330,
+      340,
+      350,
+      360,
+      370,
+      380,
+      390,
+      400
+    ],
+    "note": "Reference volumes. Trapezoidal time average across saved states only. Low energy under these cases alone is insufficient for cell removal."
+  }
+}

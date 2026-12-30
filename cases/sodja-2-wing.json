@@ -1,0 +1,56 @@
+{
+  "kind": "wing",
+  "chord_m": 0.16,
+  "span_m": 0.36,
+  "alpha_deg": 0.0,
+  "material": null,
+  "shape": [
+    64,
+    24,
+    2
+  ],
+  "modes": 0,
+  "zeta_first": 0.0,
+  "mount": {
+    "x_ea": 0.4,
+    "x_cg": 0.41097130761994355,
+    "radius_b": 0.5320178378346199,
+    "mass_ratio": 119.88499469011106,
+    "plunge_Hz": 4.113226960286167,
+    "pitch_Hz": 6.4269088801066845,
+    "plunge_damping": 0.02730017662179401,
+    "pitch_damping": 0.02250559045561133
+  },
+  "section_only": false,
+  "displaced_mass": true,
+  "wall": "diffuse",
+  "rho_kg_m3": 1.225,
+  "nu_m2_s": 1.4607e-05,
+  "speed_m_s": 22.7,
+  "cells_per_chord": 16,
+  "boundary": "radiation",
+  "collision": "recursive",
+  "lattice_speed": 0.06,
+  "clearance": [
+    1.5,
+    3.5,
+    1.0,
+    1.5
+  ],
+  "cs": 0.16,
+  "ib_iterations": 4,
+  "steps": 68100,
+  "ramp_steps": 3027,
+  "gust_amplitude_m_s": 0.03,
+  "gust_frequency_Hz": 10.0,
+  "gust_cycles": 1,
+  "threads": 5,
+  "snapshots": 91,
+  "checkpoint_every": 22700,
+  "controls": {
+    "rtol": 1e-05,
+    "omega": 0.9,
+    "velocity_atol": 1e-09,
+    "force_atol": 1e-10
+  }
+}

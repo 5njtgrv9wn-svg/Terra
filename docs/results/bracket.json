@@ -1,0 +1,89 @@
+{
+  "case": {
+    "kind": "bracket",
+    "size_m": [
+      0.24,
+      0.04,
+      0.12
+    ],
+    "shape": [
+      24,
+      4,
+      12
+    ],
+    "material": "al-6061-t6",
+    "forces_N": [
+      [
+        0,
+        0,
+        -1000
+      ],
+      [
+        0,
+        150,
+        -350
+      ],
+      [
+        0,
+        -150,
+        -350
+      ]
+    ],
+    "design": {
+      "volume_fraction": 0.35,
+      "filter_radius_m": 0.016,
+      "iterations": 50
+    }
+  },
+  "execution": {
+    "status": "complete",
+    "samples": 50,
+    "elapsed_s": 7.509075792
+  },
+  "hashes": {
+    "binary.npz": "03441067a512e3aaaafc37be6bc7f29f9a9b204b5f4e0ce07524249f5b111716",
+    "binary.obj": "70e2ac30dd01778825b2974e4a2b84ba0ff923756a8fa1378e176de3a1a1b0c8",
+    "binary.vtu": "35140b8c83c99ae22997244bbbdbc819a66eee474d5d0ff3dc4de878c7a19190",
+    "case.json": "7e5f3f09249886dd5036c54d68160d18a7608c698ca6eab4ced9a25f1c0d3149",
+    "density.vtu": "8754696011077e63cc7948320a65ce169a0e75e5f9cc55ac58b8d9edec343922",
+    "evolution.npz": "eb392b9787f6dd5a054b7675a84e24df46566f3677ece4b959e91b5de8429f0e",
+    "history.csv": "e3bb8e1a61eb1671d11ad9cfbd4591df800cfe6c9dd978651b0b0ea01264c11c",
+    "metadata.json": "dc11a754df33d5106e0c2f45641cfdf8a01d0f1ae17580812894aeae156ec838",
+    "status.json": "f8316135515a9b0879c9992eba25483ef76e51a705482a7ec6d38e2f623db263",
+    "summary.json": "d08711794cf431603483d8e0b6f7a2a4f09f9f3c26237e6ae3732b53b73644ab"
+  },
+  "source_manifest_sha256": "fde61baf02ae2a313a2def22145b9f629d21d5cddaeb1ad0a8d28574dfb2d91b",
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "initial_mass_kg": 3.110399999999979,
+  "protected_cells": 52,
+  "cell_count": 1152,
+  "summary": {
+    "initial_compliance_J": 0.19810803863657542,
+    "final_compliance_J": 0.03474886871225331,
+    "final_under_initial_loads_J": 0.034748868712253314,
+    "initial_load_reduction": 0.824596372002858,
+    "volume_fraction": 0.35,
+    "mass_kg": 1.08864,
+    "added_m3": 0.00035087127552196185,
+    "removed_m3": 0.00035087127552196163,
+    "max_change_last": 0.006100796943108944,
+    "regrown_cells": 24,
+    "final_loading": {},
+    "full_mass_kg": 3.110399999999979,
+    "full_compliance_J": 0.007269606701435112,
+    "binary_cutoff": 0.43577613944457466,
+    "binary_bridge_ids": [],
+    "binary_cells": 400,
+    "dropped_cells": 0,
+    "binary_mass_kg": 1.0799999999999979,
+    "binary_volume_fraction": 0.3472222222222222,
+    "binary_compliance_J": 0.02114747639517044,
+    "binary_under_initial_loads_J": 0.02114747639517044,
+    "binary_max_displacement_m": 3.784183764818538e-05
+  }
+}

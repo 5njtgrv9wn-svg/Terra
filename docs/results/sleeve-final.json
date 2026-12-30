@@ -1,0 +1,182 @@
+{
+  "case": {
+    "kind": "sleeve-design",
+    "tube_case": {
+      "inner_m": 0.02,
+      "outer_m": 0.026,
+      "jacket_m": 0.035,
+      "length_m": 0.12,
+      "shape": [
+        4,
+        12,
+        10
+      ],
+      "material": "al-6061-t6",
+      "dt_s": 2e-06,
+      "steps": 110,
+      "damping_s": 3e-07,
+      "bore": {
+        "rho_kg_m3": 1000.0,
+        "sound_speed_m_s": 1480.0,
+        "inlet": {
+          "peak_Pa": 40000.0,
+          "start_s": 0.0,
+          "duration_s": 0.0001
+        },
+        "outlet": null
+      },
+      "annulus": {
+        "rho_kg_m3": 850.0,
+        "sound_speed_m_s": 1300.0,
+        "drag_per_s": 250.0,
+        "inlet": null,
+        "outlet": 0.0
+      },
+      "controls": {
+        "rtol": 1e-06,
+        "velocity_atol": 1e-10,
+        "displacement_atol": 1e-14
+      }
+    },
+    "design": {
+      "volume_fraction": 0.8,
+      "filter_radius_m": 0.004,
+      "iterations": 120
+    },
+    "samples": 8
+  },
+  "execution": {
+    "status": "complete",
+    "samples": 120,
+    "elapsed_s": 41.809831792
+  },
+  "hashes": {
+    "binary.npz": "08b419b4ae75072b1dae88754493e17bd3abb9ceb72b331b7cc1ff47340fc29b",
+    "binary.obj": "3b8a5e62aadd6c2be868d10872df1913e16a9784943ff458ec6ea733e4363c13",
+    "binary.vtu": "71867a35a4bce35e68a82d55366b364d32c8629e3ac830253977d15994e1dbf5",
+    "case.json": "c7ea28d1d326dcce0aea3a1094fbd606ead2b07fcfc13180f2a8015337eac69a",
+    "density.vtu": "c77efc2d2c8b607e8c3ca6ed1b880c5f7d7406c7e22f55aec302202a626a3ca4",
+    "evolution.npz": "574adabf1e3839f4247094c3959ab0efc52427850422c6f1bcb2a12859148d83",
+    "history.csv": "8a48f924430ec8955dcbc9390fd4be09e53f21e9353ed63c53140c686e05e355",
+    "metadata.json": "2b73a657e20baa5e6d6b2998f160fc93b66ad33c2f0e2124ab31622d1fab2b6d",
+    "status.json": "747b7c28ad82b62d4817b47422624b9967166d211c094d57024ffa7a27c51f78",
+    "summary.json": "519e37e2d8c61fcca9d3a9e40882abc3b460f37715c2f8f199ff898e6c3255b6"
+  },
+  "source_manifest_sha256": "46f40476a532e9a1dfff6886e0e805edbac837e9b984f131bbc0e4d96b879a67",
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "initial_mass_kg": 0.268272,
+  "protected_cells": 288,
+  "cell_count": 480,
+  "summary": {
+    "initial_case_compliance_J": [
+      2.9507822195638324e-14,
+      9.311076610301385e-07,
+      9.649934384453674e-06,
+      1.2787351258534818e-05,
+      1.8804696587363426e-05,
+      3.579696678335116e-05,
+      1.783237760894587e-05,
+      1.4263744459082204e-05
+    ],
+    "initial_compliance_J": 1.3758272346533639e-05,
+    "final_case_compliance_J": [
+      3.028602117922817e-14,
+      9.403623191185948e-07,
+      9.43886338868239e-06,
+      1.1451776273151953e-05,
+      1.6647183284751358e-05,
+      2.706124628869877e-05,
+      1.50838429206255e-05,
+      1.102203781655481e-05
+    ],
+    "final_case_under_initial_loads_J": [
+      3.0350989680918597e-14,
+      9.487407250454327e-07,
+      9.247213504844389e-06,
+      1.052408408810927e-05,
+      1.4063030820933944e-05,
+      2.591852548341693e-05,
+      1.4144403860265807e-05,
+      1.266108767961857e-05
+    ],
+    "fractional_field_case_zero_based": 5,
+    "final_compliance_J": 1.1455664040233675e-05,
+    "final_under_initial_loads_J": 1.0938385774073167e-05,
+    "initial_load_reduction": 0.2049593511042057,
+    "volume_fraction": 0.800000000000001,
+    "mass_kg": 0.2146176000000003,
+    "added_m3": 1.2885758461291051e-05,
+    "removed_m3": 1.2885758461291044e-05,
+    "max_change_last": 5.601008545852437e-11,
+    "regrown_cells": 0,
+    "final_loading": {
+      "max_displacement_m": 9.998997046626164e-08,
+      "max_outside_pressure_Pa": 16228.66912162882,
+      "max_energy_defect_J": 1.0470002143915524e-13,
+      "pulse_work_J": 5.7013995953243174e-05,
+      "initial_energy_J": 0.0,
+      "loss_J": 1.1677989796546303e-06,
+      "max_duct_defect_J": 3.202843331805323e-20,
+      "max_iterations": 6,
+      "worst_accepted_ratio": 0.9690731433468548
+    },
+    "full_mass_kg": 0.268272,
+    "full_compliance_J": 9.103891444995557e-06,
+    "full_case_compliance_J": [
+      2.6790255780151976e-14,
+      7.858099974431004e-07,
+      6.48040783135902e-06,
+      7.778481826658225e-06,
+      1.4629205037047201e-05,
+      2.5445325739747998e-05,
+      1.0687517160142426e-05,
+      7.024383940776222e-06
+    ],
+    "binary_cutoff": 0.9998800031525304,
+    "binary_bridge_ids": [],
+    "binary_cells": 384,
+    "dropped_cells": 0,
+    "binary_mass_kg": 0.21461760000000024,
+    "binary_volume_fraction": 0.7999999999999997,
+    "binary_compliance_J": 1.145566603203957e-05,
+    "binary_case_compliance_J": [
+      3.0286031247360676e-14,
+      9.403622606204066e-07,
+      9.438859714380722e-06,
+      1.1451777721805102e-05,
+      1.6647188219794963e-05,
+      2.7061250581315687e-05,
+      1.5083850022490012e-05,
+      1.1022039705623638e-05
+    ],
+    "binary_field_case_zero_based": 5,
+    "binary_case_under_initial_loads_J": [
+      3.0350999763198226e-14,
+      9.487406743529584e-07,
+      9.247209853467357e-06,
+      1.0524085040932974e-05,
+      1.40630354094078e-05,
+      2.5918529177109587e-05,
+      1.4144411428285736e-05,
+      1.2661089601761784e-05
+    ],
+    "binary_under_initial_loads_J": 1.0938387651958649e-05,
+    "binary_max_displacement_m": 8.60250101528503e-08,
+    "binary_fsi": {
+      "max_displacement_m": 9.998995537081684e-08,
+      "max_outside_pressure_Pa": 16228.671562222033,
+      "max_energy_defect_J": 1.047005296589236e-13,
+      "pulse_work_J": 5.7013992544412807e-05,
+      "initial_energy_J": 0.0,
+      "loss_J": 1.1677989794666015e-06,
+      "max_duct_defect_J": 5.714825416006358e-20,
+      "max_iterations": 6,
+      "worst_accepted_ratio": 0.9690797083353354
+    }
+  }
+}

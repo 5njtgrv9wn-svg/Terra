@@ -1,0 +1,1456 @@
+{
+  "source": "https://doi.org/10.1016/j.jfluidstructs.2022.103573",
+  "still": [
+    {
+      "run": "hydro-still-8",
+      "arm": "8",
+      "cells": 8,
+      "us": 100.0,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "fc17a1b847df09edd6552c61eee88bd33096fd537218746fe574c4eeb2759df1",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 6,
+      "max_ratio": 0.995380486,
+      "max_energy_error_J": 2.07256257e-16,
+      "peak_mach_frames": 9.83429833e-05,
+      "z_seam_m_s": 0.000377265068,
+      "occupancy_steps": 0,
+      "history_sha256": "5f389906a5b3a8108d41c2de38ed14dba301ef88f59a6ec2a54a7f2d04bb43da",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": 0.0,
+      "initial_energy_J": 4.81339726e-06,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 0.0,
+        "moment_Nm": 0.0,
+        "energy_J": 1.87876143e-16,
+        "relative_modal_balance": 2.38266615e-14,
+        "work_J": 2.06840364e-16,
+        "exterior_CL": 0.0
+      },
+      "Hz": 49.2850902,
+      "periods": 3,
+      "period_cv": 0.000322772807,
+      "interval_Hz": [
+        49.2713553,
+        49.3073978
+      ],
+      "bin_Hz": 50.0,
+      "first_um": 13.4244789,
+      "first_ms": 20.0440456,
+      "frequency_error_fraction": -0.17858183,
+      "checks": {
+        "crest_frequency": false
+      },
+      "crossing_Hz": 49.3171042,
+      "inertia_ratio": 3.26819505,
+      "shift_vs_primary": -0.0734647473
+    },
+    {
+      "run": "hydro-still",
+      "arm": "primary",
+      "cells": 16,
+      "us": 50.0,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "6ca672be6e5daf4ddeb7f9e485040cca95cb474678273f39fbdb0fcbe58815d7",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 6,
+      "max_ratio": 0.996637294,
+      "max_energy_error_J": 2.0829726e-16,
+      "peak_mach_frames": 0.000115285393,
+      "z_seam_m_s": 0.000417365848,
+      "occupancy_steps": 0,
+      "history_sha256": "c95c7ca90c7d39d17b9c71cd5f059bd5d73fe9dad4696bcbc0e6556422faca73",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": 0.0,
+      "initial_energy_J": 4.81339726e-06,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 0.0,
+        "moment_Nm": 0.0,
+        "energy_J": 1.88294577e-16,
+        "relative_modal_balance": 2.31534717e-14,
+        "work_J": 2.06840364e-16,
+        "exterior_CL": 0.0
+      },
+      "Hz": 53.1928926,
+      "periods": 4,
+      "period_cv": 0.00624001143,
+      "interval_Hz": [
+        52.7143758,
+        53.6442276
+      ],
+      "bin_Hz": 50.0,
+      "first_um": 16.035779,
+      "first_ms": 18.5470777,
+      "frequency_error_fraction": -0.11345179,
+      "checks": {
+        "crest_frequency": false
+      },
+      "crossing_Hz": 53.2887697,
+      "inertia_ratio": 2.66410705,
+      "shift_vs_primary": 0.0
+    },
+    {
+      "run": "hydro-still-24",
+      "arm": "24",
+      "cells": 24,
+      "us": 33.3333333,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "6bc7722ec6798ec31bbf15077793e0b9e3922f97f9b29792eabafd194842eccc",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 5,
+      "max_ratio": 0.999345382,
+      "max_energy_error_J": 2.09657595e-16,
+      "peak_mach_frames": 0.000133394897,
+      "z_seam_m_s": 0.00044626315,
+      "occupancy_steps": 443,
+      "history_sha256": "c0e6c45e2f9b44bcefcdc7d9eb3ab8b75a72cb3f025e41b05a4be72e2b37ce74",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": 0.0,
+      "initial_energy_J": 4.81339726e-06,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 0.0,
+        "moment_Nm": 0.0,
+        "energy_J": 1.88391139e-16,
+        "relative_modal_balance": 2.90597363e-14,
+        "work_J": 2.06840364e-16,
+        "exterior_CL": 0.0
+      },
+      "Hz": 54.6817068,
+      "periods": 4,
+      "period_cv": 0.0056866237,
+      "interval_Hz": [
+        54.2615587,
+        54.9892122
+      ],
+      "bin_Hz": 60.0,
+      "first_um": 17.0222266,
+      "first_ms": 18.0762931,
+      "frequency_error_fraction": -0.08863822,
+      "checks": {
+        "crest_frequency": true
+      },
+      "crossing_Hz": 54.78054,
+      "inertia_ratio": 2.46729861,
+      "shift_vs_primary": 0.0279889688
+    },
+    {
+      "run": "hydro-still-32-one",
+      "arm": "32",
+      "cells": 32,
+      "us": 25.0,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "cd005793bce34750145f2fba5289e7cf34e8de04a97d1c16e6b8b5829cb14869",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 5,
+      "max_ratio": 0.998917045,
+      "max_energy_error_J": 2.11349967e-16,
+      "peak_mach_frames": 0.00015040588,
+      "z_seam_m_s": 0.000475026091,
+      "occupancy_steps": 0,
+      "history_sha256": "953ce3abc4d71811244fae7cac080b2c69bec796109b171f7e5c9dbc8f2708d4",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": 0.0,
+      "initial_energy_J": 4.81339726e-06,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 0.0,
+        "moment_Nm": 0.0,
+        "energy_J": 1.88417397e-16,
+        "relative_modal_balance": 2.43559856e-14,
+        "work_J": 2.06840364e-16,
+        "exterior_CL": 0.0
+      },
+      "Hz": 55.7323156,
+      "periods": 4,
+      "period_cv": 0.00425136136,
+      "interval_Hz": [
+        55.440505,
+        56.0416196
+      ],
+      "bin_Hz": 60.0,
+      "first_um": 17.7706205,
+      "first_ms": 17.796963,
+      "frequency_error_fraction": -0.0711280734,
+      "checks": {
+        "crest_frequency": true
+      },
+      "crossing_Hz": 55.757136,
+      "inertia_ratio": 2.33780679,
+      "shift_vs_primary": 0.0477398932
+    },
+    {
+      "run": "hydro-still-half-dt",
+      "arm": "half-dt",
+      "cells": 16,
+      "us": 25.0,
+      "sound_m_s": 115.470054,
+      "phase60_rad": 0.261187108,
+      "case_sha256": "84808e20f730da9ad9ce1bad4abcc55e292278f23949aa207169551a7c189421",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 6,
+      "max_ratio": 0.998244956,
+      "max_energy_error_J": 2.09672842e-16,
+      "peak_mach_frames": 5.83050368e-05,
+      "z_seam_m_s": 0.000338252294,
+      "occupancy_steps": 0,
+      "history_sha256": "ce1aec1e8ad2394a7a7f32e308a01a7a0f07d1d390f6a2a3ee7b4a7cdb34bcd5",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": 0.0,
+      "initial_energy_J": 4.81339726e-06,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 0.0,
+        "moment_Nm": 0.0,
+        "energy_J": 1.88423326e-16,
+        "relative_modal_balance": 1.8333552e-14,
+        "work_J": 2.06840364e-16,
+        "exterior_CL": 0.0
+      },
+      "Hz": 52.9541953,
+      "periods": 4,
+      "period_cv": 0.000502830144,
+      "interval_Hz": [
+        52.923731,
+        52.9905999
+      ],
+      "bin_Hz": 50.0,
+      "first_um": 16.3529399,
+      "first_ms": 18.8549119,
+      "frequency_error_fraction": -0.117430079,
+      "checks": {
+        "crest_frequency": false,
+        "half_step_shift": true
+      },
+      "crossing_Hz": 52.9314952,
+      "inertia_ratio": 2.6972143,
+      "shift_vs_primary": -0.00448739123,
+      "shift_vs_same_grid": -0.00448739123
+    },
+    {
+      "run": "hydro-still-24-half-dt-one",
+      "arm": "24-half-dt",
+      "cells": 24,
+      "us": 16.6666667,
+      "sound_m_s": 115.470054,
+      "phase60_rad": 0.261187108,
+      "case_sha256": "30ca29b2bd00312b541d807b839bff0e33bdd3b9ff17bbd4dad00ec4c153ad13",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 5,
+      "max_ratio": 0.99959828,
+      "max_energy_error_J": 2.12555295e-16,
+      "peak_mach_frames": 6.67755123e-05,
+      "z_seam_m_s": 0.000329323197,
+      "occupancy_steps": 522,
+      "history_sha256": "816a01c6378675bb2c12d4899f7e9dc1a0f287e67b2bb92e5289e6ed945d07b2",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": 0.0,
+      "initial_energy_J": 4.81339726e-06,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 0.0,
+        "moment_Nm": 0.0,
+        "energy_J": 1.88444502e-16,
+        "relative_modal_balance": 2.21269211e-14,
+        "work_J": 2.06840364e-16,
+        "exterior_CL": 0.0
+      },
+      "Hz": 54.6222561,
+      "periods": 4,
+      "period_cv": 0.000147077994,
+      "interval_Hz": [
+        54.610503,
+        54.6317504
+      ],
+      "bin_Hz": 50.0,
+      "first_um": 17.3487969,
+      "first_ms": 18.2901617,
+      "frequency_error_fraction": -0.0896290653,
+      "checks": {
+        "crest_frequency": true,
+        "half_step_shift": true
+      },
+      "crossing_Hz": 54.6075266,
+      "inertia_ratio": 2.47485031,
+      "shift_vs_primary": 0.0268713248,
+      "shift_vs_same_grid": -0.00108721397
+    },
+    {
+      "run": "hydro-still-32-half-dt-one",
+      "arm": "32-half-dt",
+      "cells": 32,
+      "us": 12.5,
+      "sound_m_s": 115.470054,
+      "phase60_rad": 0.261187108,
+      "case_sha256": "d8b0e8098c68c71762bfdce8a5d418aaee9fb85a40132b82a115c64ed489cba4",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 5,
+      "max_ratio": 0.999793496,
+      "max_energy_error_J": 2.15849406e-16,
+      "peak_mach_frames": 7.61353711e-05,
+      "z_seam_m_s": 0.000326204814,
+      "occupancy_steps": 0,
+      "history_sha256": "dcca44969b2a8e1e39dfe7c743c0101e5a450e9ef67bd890979229314ab570e9",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": 0.0,
+      "initial_energy_J": 4.81339726e-06,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 0.0,
+        "moment_Nm": 0.0,
+        "energy_J": 1.8844789e-16,
+        "relative_modal_balance": 2.60931768e-14,
+        "work_J": 2.06840364e-16,
+        "exterior_CL": 0.0
+      },
+      "Hz": 55.7271589,
+      "periods": 4,
+      "period_cv": 0.000296296713,
+      "interval_Hz": [
+        55.7018888,
+        55.7429395
+      ],
+      "bin_Hz": 60.0,
+      "first_um": 18.0887583,
+      "first_ms": 17.9300958,
+      "frequency_error_fraction": -0.0712140189,
+      "checks": {
+        "crest_frequency": true,
+        "half_step_shift": true
+      },
+      "crossing_Hz": 55.7229734,
+      "inertia_ratio": 2.33842455,
+      "shift_vs_primary": 0.0476429493,
+      "shift_vs_same_grid": -9.25267216e-05
+    },
+    {
+      "run": "hydro-still-10us-one",
+      "arm": "10us",
+      "cells": 16,
+      "us": 10.0,
+      "sound_m_s": 288.675135,
+      "phase60_rad": 0.104474843,
+      "case_sha256": "7699671285514c178d06f1dc455e5ef98f73cf8a8f58d17ee82ff30d9fccb4a6",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 6,
+      "max_ratio": 0.999492898,
+      "max_energy_error_J": 2.13332871e-16,
+      "peak_mach_frames": 2.27843188e-05,
+      "z_seam_m_s": 0.000349447645,
+      "occupancy_steps": 0,
+      "history_sha256": "c1fd43f20d9e044be462a86e09ae6f9f1aa7d0c66cbe2143d4b1ce36f7431cee",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": 0.0,
+      "initial_energy_J": 4.81339726e-06,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 0.0,
+        "moment_Nm": 0.0,
+        "energy_J": 1.88459749e-16,
+        "relative_modal_balance": 2.20853862e-14,
+        "work_J": 2.06840364e-16,
+        "exterior_CL": 0.0
+      },
+      "Hz": 52.0802679,
+      "periods": 4,
+      "period_cv": 0.000423304752,
+      "interval_Hz": [
+        52.0535718,
+        52.1122579
+      ],
+      "bin_Hz": 50.0,
+      "first_um": 16.0921177,
+      "first_ms": 19.1669414,
+      "frequency_error_fraction": -0.131995535,
+      "checks": {
+        "crest_frequency": false
+      },
+      "crossing_Hz": 52.0577636,
+      "inertia_ratio": 2.82233679,
+      "shift_vs_primary": -0.0209167926
+    },
+    {
+      "run": "hydro-still-open-one",
+      "arm": "open",
+      "cells": 16,
+      "us": 50.0,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "4e124ecdc0eba065f5b8a4c18dd86dff47940cef7df00f79a59588c25c33d9bb",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 6,
+      "max_ratio": 0.996637283,
+      "max_energy_error_J": 2.08375187e-16,
+      "peak_mach_frames": 0.000115285393,
+      "z_seam_m_s": 0.000417365848,
+      "occupancy_steps": 0,
+      "history_sha256": "e1e1b2725568f3317947bc018431450ba39e2ea8df07e8a508d91d2cf5cb9e28",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": 0.0,
+      "initial_energy_J": 4.81339726e-06,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 0.0,
+        "moment_Nm": 0.0,
+        "energy_J": 1.88294577e-16,
+        "relative_modal_balance": 2.2849624e-14,
+        "work_J": 2.06840364e-16,
+        "exterior_CL": 0.0
+      },
+      "Hz": 53.1539731,
+      "periods": 4,
+      "period_cv": 0.00750872732,
+      "interval_Hz": [
+        52.6023055,
+        53.7313691
+      ],
+      "bin_Hz": 50.0,
+      "first_um": 16.0186746,
+      "first_ms": 18.5474432,
+      "frequency_error_fraction": -0.114100449,
+      "checks": {
+        "crest_frequency": false
+      },
+      "crossing_Hz": 53.2551593,
+      "inertia_ratio": 2.66947476,
+      "shift_vs_primary": -0.000731667597
+    },
+    {
+      "run": "hydro-still-channel-one",
+      "arm": "channel",
+      "cells": 16,
+      "us": 50.0,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "e262d5cb6580677313bc3baa6875e93c6b02781d34d10baa69931e6777f02eae",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 6,
+      "max_ratio": 0.992359433,
+      "max_energy_error_J": 2.08171899e-16,
+      "peak_mach_frames": 0.000110744377,
+      "z_seam_m_s": null,
+      "occupancy_steps": 0,
+      "history_sha256": "1c80a2af92a7d7f993dd0e86260c3d90b6476c5c12767e25d7801d604e378626",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": 0.0,
+      "initial_energy_J": 4.81339726e-06,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 0.0,
+        "moment_Nm": 0.0,
+        "energy_J": 1.88294577e-16,
+        "relative_modal_balance": 2.28763483e-14,
+        "work_J": 2.06840364e-16,
+        "exterior_CL": 0.0
+      },
+      "Hz": 52.1977513,
+      "periods": 4,
+      "period_cv": 0.00944826879,
+      "interval_Hz": [
+        51.6939754,
+        52.9475864
+      ],
+      "bin_Hz": 50.0,
+      "first_um": 15.6591626,
+      "first_ms": 18.9844505,
+      "frequency_error_fraction": -0.130037478,
+      "checks": {
+        "crest_frequency": false
+      },
+      "crossing_Hz": 52.2036349,
+      "inertia_ratio": 2.80515,
+      "shift_vs_primary": -0.0187081624
+    },
+    {
+      "run": "hydro-still-mirror-one",
+      "arm": "mirror",
+      "cells": 16,
+      "us": 50.0,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "ca5a20ccc5e23f56a197c8d7081488ccb8391e1af470aebd32d94fdc0f83b9e3",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 6,
+      "max_ratio": 0.998197499,
+      "max_energy_error_J": 2.08209169e-16,
+      "peak_mach_frames": 0.000110793876,
+      "z_seam_m_s": 7.45236958e-13,
+      "occupancy_steps": 0,
+      "history_sha256": "8c35b9d3facaef72a471fb6af51b7037791bf68af369a05a67dee8fe805c1a66",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": 0.0,
+      "initial_energy_J": 4.81339726e-06,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 0.0,
+        "moment_Nm": 0.0,
+        "energy_J": 1.88294577e-16,
+        "relative_modal_balance": 3.08366165e-14,
+        "work_J": 2.06840364e-16,
+        "exterior_CL": 0.0
+      },
+      "Hz": 52.2360077,
+      "periods": 4,
+      "period_cv": 0.00807616115,
+      "interval_Hz": [
+        51.8427637,
+        52.8657667
+      ],
+      "bin_Hz": 50.0,
+      "first_um": 15.6569012,
+      "first_ms": 18.9686553,
+      "frequency_error_fraction": -0.129399872,
+      "checks": {
+        "crest_frequency": false
+      },
+      "crossing_Hz": 52.2548661,
+      "inertia_ratio": 2.79957845,
+      "shift_vs_primary": -0.017988962
+    },
+    {
+      "run": "hydro-still-nominal-one",
+      "arm": "nominal",
+      "cells": 16,
+      "us": 50.0,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "7f6f6c5dd0a5ae10884abe411edbaac727a3c04c5450337d4246d414eaa285cf",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 6,
+      "max_ratio": 0.997377412,
+      "max_energy_error_J": 8.25092676e-17,
+      "peak_mach_frames": 0.000110545902,
+      "z_seam_m_s": 0.00039934582,
+      "occupancy_steps": 4,
+      "history_sha256": "72d2f3b9c83b6b5529edcdaedeb2092e6be4509f16d73dfae9d36cca56c3dfed",
+      "dry_Hz": [
+        100.008906,
+        439.152588,
+        572.035154
+      ],
+      "chord_mm": 79.72,
+      "mass_g": 199.811039,
+      "submerged_N": 0.0,
+      "initial_energy_J": 4.65176699e-06,
+      "errors": {
+        "mass_orthogonality": 1.11022302e-15,
+        "stiffness_orthogonality": 2.51194621e-11,
+        "gauge_m": 0.0,
+        "force_N": 0.0,
+        "moment_Nm": 0.0,
+        "energy_J": 1.25398146e-16,
+        "relative_modal_balance": 6.71673057e-14,
+        "work_J": 1.46451997e-18,
+        "exterior_CL": 0.0
+      },
+      "Hz": 50.0678329,
+      "periods": 3,
+      "period_cv": 0.00674615281,
+      "interval_Hz": [
+        49.5949438,
+        50.3218256
+      ],
+      "bin_Hz": 50.0,
+      "first_um": 15.844825,
+      "first_ms": 19.587701,
+      "frequency_error_fraction": -0.165536118,
+      "checks": {
+        "crest_frequency": false
+      },
+      "crossing_Hz": 50.2290265,
+      "inertia_ratio": 2.98987934,
+      "shift_vs_primary": -0.0587495714
+    },
+    {
+      "run": "hydro-still-diffuse-one",
+      "arm": "diffuse",
+      "cells": 16,
+      "us": 50.0,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "581d7de875571eb37f2fc22690b038f24c4ab3a065bf816f9a4f35142e078e94",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 8,
+      "max_ratio": 0.999938755,
+      "max_energy_error_J": 2.15065053e-16,
+      "peak_mach_frames": 0.00012536593,
+      "z_seam_m_s": 0.000400551443,
+      "occupancy_steps": null,
+      "history_sha256": "e02913eda59fafe614abf4bbd3e4a3b807b81e68332bef2befa5788035071d21",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": 0.0,
+      "initial_energy_J": 4.81339726e-06,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 1.45716772e-16,
+        "moment_Nm": 0.0,
+        "energy_J": 1.88301353e-16,
+        "relative_modal_balance": 1.20485379e-14,
+        "work_J": 2.14671183e-16,
+        "exterior_CL": 2.77555756e-17
+      },
+      "Hz": 45.9921329,
+      "periods": 3,
+      "period_cv": 0.000175342301,
+      "interval_Hz": [
+        45.9807485,
+        45.9983746
+      ],
+      "bin_Hz": 50.0,
+      "first_um": 14.9738202,
+      "first_ms": 21.5338284,
+      "frequency_error_fraction": -0.233464451,
+      "checks": {
+        "crest_frequency": false
+      },
+      "crossing_Hz": 46.0088478,
+      "inertia_ratio": 3.90126594,
+      "shift_vs_primary": -0.135370711
+    }
+  ],
+  "moving": [
+    {
+      "run": "hydro-moving-8",
+      "arm": "8",
+      "cells": 8,
+      "us": 100.0,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "5fb6a20fa40efe5d2178796b946e1b2eb2940681c2f18a35bf288f9259b632ab",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 6,
+      "max_ratio": 0.986695676,
+      "max_energy_error_J": 3.87049334e-15,
+      "peak_mach_frames": 0.0232544435,
+      "z_seam_m_s": 0.104431692,
+      "occupancy_steps": 0,
+      "history_sha256": "b2b83e424a5f88b5ccbf7946146ac7e363c8b852ca65ca7f2063ad903248acf3",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": -1.05842258,
+      "initial_energy_J": 0.0,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 1.77635684e-15,
+        "moment_Nm": 2.77555756e-17,
+        "energy_J": 2.59670486e-15,
+        "relative_modal_balance": 1.37732867e-14,
+        "work_J": 0.0,
+        "exterior_CL": 0.0
+      },
+      "static_weight_um": -17.7486275,
+      "static_release_um": 63.9624189,
+      "release_force_N": [
+        2.8699166,
+        2.43364606
+      ],
+      "Hz": 50.3047362,
+      "periods": 1,
+      "period_cv": null,
+      "interval_Hz": [
+        50.3047362,
+        50.3047362
+      ],
+      "bin_Hz": 60.0,
+      "first_um": 80.4211235,
+      "first_ms": 10.2073599,
+      "frequency_error_fraction": -0.16158773,
+      "checks": {
+        "crest_frequency": false,
+        "rigid_lift": false,
+        "rigid_drag": false,
+        "peak_height": false,
+        "peak_time": false,
+        "bin_frequency": true
+      },
+      "rigid_CL": 0.512252638,
+      "rigid_CD": 0.434236125,
+      "rigid_half_change_CL": -0.00337584529,
+      "rigid_lift": {
+        "bin_Hz": 1.0,
+        "rms": 0.00249968946,
+        "share50_70": 0.00155970058
+      },
+      "rigid_wake_m_s": {
+        "bin_Hz": 4.0,
+        "rms": 0.00826749322,
+        "share50_70": 0.000219828301
+      },
+      "rigid_dp_Pa": {
+        "bin_Hz": 1.0,
+        "rms": 1.60389669,
+        "share50_70": 0.00219850698
+      },
+      "delta_lift": {
+        "bin_Hz": 60.0,
+        "rms": 0.103112022,
+        "share50_70": 0.413485543
+      },
+      "paired_sha256": "efd93bfac85d8dda24d9f80cda10f45cc3ee6ee58286d3ca9162a47df9057248",
+      "peak_abs_delta_CL": 0.229075813,
+      "peak_edge_gap_um": 17.099208,
+      "step_scale_um": 92.4275827,
+      "shift_vs_primary": -0.0762170252
+    },
+    {
+      "run": "hydro-moving",
+      "arm": "primary",
+      "cells": 16,
+      "us": 50.0,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "f430318ca70ecb8c6ccd7eedde183a278a13e3ede59b02030ad0372b3fb2f320",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 5,
+      "max_ratio": 0.999886058,
+      "max_energy_error_J": 1.57183565e-15,
+      "peak_mach_frames": 0.0238163913,
+      "z_seam_m_s": 0.164409036,
+      "occupancy_steps": 0,
+      "history_sha256": "2e8c1191c05f1147430dacedebe0d2aef9df48969040ebc00d4c74ce99fe2fb5",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": -1.05842258,
+      "initial_energy_J": 0.0,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 1.77635684e-15,
+        "moment_Nm": 5.55111512e-17,
+        "energy_J": 1.05815422e-15,
+        "relative_modal_balance": 1.48119519e-14,
+        "work_J": 0.0,
+        "exterior_CL": 0.0
+      },
+      "static_weight_um": -17.7486275,
+      "static_release_um": 47.3364046,
+      "release_force_N": [
+        2.20792253,
+        1.54301801
+      ],
+      "Hz": 54.4551454,
+      "periods": 2,
+      "period_cv": 0.00209780092,
+      "interval_Hz": [
+        54.3411485,
+        54.5696216
+      ],
+      "bin_Hz": 60.0,
+      "first_um": 53.2742596,
+      "first_ms": 9.54674061,
+      "frequency_error_fraction": -0.0924142436,
+      "checks": {
+        "crest_frequency": true,
+        "rigid_lift": false,
+        "rigid_drag": false,
+        "peak_height": false,
+        "peak_time": true,
+        "bin_frequency": true
+      },
+      "rigid_CL": 0.387245737,
+      "rigid_CD": 0.272738431,
+      "rigid_half_change_CL": 0.00930769238,
+      "rigid_lift": {
+        "bin_Hz": 1.0,
+        "rms": 0.0070900972,
+        "share50_70": 0.00126394277
+      },
+      "rigid_wake_m_s": {
+        "bin_Hz": 1.0,
+        "rms": 0.0495682754,
+        "share50_70": 0.00238809412
+      },
+      "rigid_dp_Pa": {
+        "bin_Hz": 1.0,
+        "rms": 7.09107316,
+        "share50_70": 0.00239553231
+      },
+      "delta_lift": {
+        "bin_Hz": 60.0,
+        "rms": 0.0743833666,
+        "share50_70": 0.666920928
+      },
+      "paired_sha256": "93ee9bbd095dcc561f4539ed94aa460653046953109b9d001b6f282e9ce23bcc",
+      "peak_abs_delta_CL": 0.158521582,
+      "peak_edge_gap_um": 13.4205458,
+      "step_scale_um": 59.1755542,
+      "shift_vs_primary": 0.0
+    },
+    {
+      "run": "hydro-moving-24",
+      "arm": "24",
+      "cells": 24,
+      "us": 33.3333333,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "07e8340440c04acb0ce9ceaf9b1c503310955e5b4d4223543acb783cb0c68235",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 5,
+      "max_ratio": 0.99985223,
+      "max_energy_error_J": 9.404268e-16,
+      "peak_mach_frames": 0.0252884116,
+      "z_seam_m_s": 0.298441567,
+      "occupancy_steps": 0,
+      "history_sha256": "5a85bbe67432cb10029bcc59ac077f7a22bfb43d9a07a1d8dd3e46fc4ffd9d6c",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": -1.05842258,
+      "initial_energy_J": 0.0,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 8.8817842e-16,
+        "moment_Nm": 5.55111512e-17,
+        "energy_J": 6.13119717e-16,
+        "relative_modal_balance": 8.61940795e-15,
+        "work_J": 0.0,
+        "exterior_CL": 0.0
+      },
+      "static_weight_um": -17.7486275,
+      "static_release_um": 40.2506996,
+      "release_force_N": [
+        1.82358156,
+        1.43199182
+      ],
+      "Hz": 55.7796382,
+      "periods": 2,
+      "period_cv": 0.00526697299,
+      "interval_Hz": [
+        55.4873877,
+        56.0749837
+      ],
+      "bin_Hz": 60.0,
+      "first_um": 41.2523332,
+      "first_ms": 9.25804043,
+      "frequency_error_fraction": -0.0703393627,
+      "checks": {
+        "crest_frequency": true,
+        "rigid_lift": false,
+        "rigid_drag": false,
+        "peak_height": true,
+        "peak_time": true,
+        "bin_frequency": true
+      },
+      "rigid_CL": 0.311701845,
+      "rigid_CD": 0.25257166,
+      "rigid_half_change_CL": 0.0134422774,
+      "rigid_lift": {
+        "bin_Hz": 8.0,
+        "rms": 0.0195770872,
+        "share50_70": 0.00145031614
+      },
+      "rigid_wake_m_s": {
+        "bin_Hz": 8.0,
+        "rms": 0.178844832,
+        "share50_70": 3.77534213e-05
+      },
+      "rigid_dp_Pa": {
+        "bin_Hz": 1.0,
+        "rms": 9.61470908,
+        "share50_70": 0.00248852567
+      },
+      "delta_lift": {
+        "bin_Hz": 60.0,
+        "rms": 0.0589613577,
+        "share50_70": 0.741249999
+      },
+      "paired_sha256": "6cb05c65bcfc0a27e30ae20270dfdcb87a1d6cb7a641f47f11d976b5fc672dec",
+      "peak_abs_delta_CL": 0.120882152,
+      "peak_edge_gap_um": 10.5020755,
+      "step_scale_um": 45.0041441,
+      "shift_vs_primary": 0.0243226392
+    },
+    {
+      "run": "hydro-moving-32",
+      "arm": "32",
+      "cells": 32,
+      "us": 25.0,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "4529277243b434b81f1af02103cf092de7b8638d43a07d370fb26909ca04fc3f",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 5,
+      "max_ratio": 0.999958335,
+      "max_energy_error_J": 8.87619378e-16,
+      "peak_mach_frames": 0.0275112542,
+      "z_seam_m_s": 0.105592733,
+      "occupancy_steps": 6,
+      "history_sha256": "2bc4a8d1f4d4fd37adc382ee86450b75735c09419bbf3714c6904a39a6bc174d",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": -1.05842258,
+      "initial_energy_J": 0.0,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 8.8817842e-16,
+        "moment_Nm": 2.77555756e-17,
+        "energy_J": 5.31133704e-16,
+        "relative_modal_balance": 1.13699654e-14,
+        "work_J": 0.0,
+        "exterior_CL": 0.0
+      },
+      "static_weight_um": -17.7486275,
+      "static_release_um": 38.064004,
+      "release_force_N": [
+        1.86345868,
+        1.32071101
+      ],
+      "Hz": 56.4114294,
+      "periods": 2,
+      "period_cv": 0.00362988883,
+      "interval_Hz": [
+        56.2074028,
+        56.6169426
+      ],
+      "bin_Hz": 60.0,
+      "first_um": 38.3159941,
+      "first_ms": 9.09428562,
+      "frequency_error_fraction": -0.0598095098,
+      "checks": {
+        "crest_frequency": true,
+        "rigid_lift": false,
+        "rigid_drag": false,
+        "peak_height": true,
+        "peak_time": true,
+        "bin_frequency": true
+      },
+      "rigid_CL": 0.302625769,
+      "rigid_CD": 0.23216848,
+      "rigid_half_change_CL": 0.011303612,
+      "rigid_lift": {
+        "bin_Hz": 9.0,
+        "rms": 0.01812046,
+        "share50_70": 0.003805861
+      },
+      "rigid_wake_m_s": {
+        "bin_Hz": 8.0,
+        "rms": 0.177090773,
+        "share50_70": 0.000536777072
+      },
+      "rigid_dp_Pa": {
+        "bin_Hz": 9.0,
+        "rms": 7.43799356,
+        "share50_70": 0.00537337821
+      },
+      "delta_lift": {
+        "bin_Hz": 60.0,
+        "rms": 0.0557741227,
+        "share50_70": 0.797675846
+      },
+      "paired_sha256": "3f3ae9b55dd27bc29a67896b25b821ea9199fc9e4e8742c377786609946a47a7",
+      "peak_abs_delta_CL": 0.109268056,
+      "peak_edge_gap_um": 9.09865632,
+      "step_scale_um": 40.630753,
+      "shift_vs_primary": 0.0359246865
+    },
+    {
+      "run": "hydro-moving-half-dt-one",
+      "arm": "half-dt",
+      "cells": 16,
+      "us": 25.0,
+      "sound_m_s": 115.470054,
+      "phase60_rad": 0.261187108,
+      "case_sha256": "5015ba8df6cc30858bc382d693e4e6e772fe348cc7ebc4769cba1fa83312935c",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 5,
+      "max_ratio": 0.999826073,
+      "max_energy_error_J": 1.93912947e-15,
+      "peak_mach_frames": 0.0120268617,
+      "z_seam_m_s": 0.156344569,
+      "occupancy_steps": 0,
+      "history_sha256": "e92c90e4af240c2862c3290a54b9ca1ee048af53391c20928cba6cead51228e1",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": -1.05842258,
+      "initial_energy_J": 0.0,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 8.8817842e-16,
+        "moment_Nm": 5.55111512e-17,
+        "energy_J": 1.28971269e-15,
+        "relative_modal_balance": 1.38769349e-14,
+        "work_J": 0.0,
+        "exterior_CL": 0.0
+      },
+      "static_weight_um": -17.7486275,
+      "static_release_um": 49.5380536,
+      "release_force_N": [
+        2.29327299,
+        1.65619449
+      ],
+      "Hz": 53.3921338,
+      "periods": 2,
+      "period_cv": 0.00734243542,
+      "interval_Hz": [
+        53.002963,
+        53.7870618
+      ],
+      "bin_Hz": 60.0,
+      "first_um": 58.8844105,
+      "first_ms": 9.50681054,
+      "frequency_error_fraction": -0.110131103,
+      "checks": {
+        "crest_frequency": false,
+        "rigid_lift": false,
+        "rigid_drag": false,
+        "peak_height": false,
+        "peak_time": true,
+        "bin_frequency": true
+      },
+      "rigid_CL": 0.403450461,
+      "rigid_CD": 0.293594037,
+      "rigid_half_change_CL": 0.00524175109,
+      "rigid_lift": {
+        "bin_Hz": 5.0,
+        "rms": 0.00627918588,
+        "share50_70": 0.000707219174
+      },
+      "rigid_wake_m_s": {
+        "bin_Hz": 1.0,
+        "rms": 0.0400304968,
+        "share50_70": 0.00281393695
+      },
+      "rigid_dp_Pa": {
+        "bin_Hz": 1.0,
+        "rms": 7.60634523,
+        "share50_70": 0.00204690089
+      },
+      "delta_lift": {
+        "bin_Hz": 60.0,
+        "rms": 0.082666041,
+        "share50_70": 0.622023433
+      },
+      "paired_sha256": "74fc92057aab347805e5c56c54502cefeeb7ff640e5639e1eeb5fb9f0b2f9f9c",
+      "peak_abs_delta_CL": 0.191191863,
+      "peak_edge_gap_um": 14.5364505,
+      "step_scale_um": 63.5788523,
+      "shift_vs_primary": -0.0195208656
+    },
+    {
+      "run": "hydro-moving-mirror",
+      "arm": "mirror",
+      "cells": 16,
+      "us": 50.0,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "01508255b26490f0fed808e85d36eb84928f5b35337204725b5d48e68ac4ae66",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 5,
+      "max_ratio": 0.999120175,
+      "max_energy_error_J": 1.80245901e-15,
+      "peak_mach_frames": 0.0238486489,
+      "z_seam_m_s": 2.83570231e-09,
+      "occupancy_steps": 0,
+      "history_sha256": "bcf69ab9f146a03d9e80a85c35a886cf20dfb93b1bce2e33d84daa5fe3fb0375",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": -1.05842258,
+      "initial_energy_J": 0.0,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 8.8817842e-16,
+        "moment_Nm": 5.55111512e-17,
+        "energy_J": 1.16639147e-15,
+        "relative_modal_balance": 9.82389775e-15,
+        "work_J": 0.0,
+        "exterior_CL": 0.0
+      },
+      "static_weight_um": -17.7486275,
+      "static_release_um": 48.629015,
+      "release_force_N": [
+        2.28711515,
+        1.5859345
+      ],
+      "Hz": 52.8978703,
+      "periods": 2,
+      "period_cv": 0.00451546134,
+      "interval_Hz": [
+        52.6600857,
+        53.137812
+      ],
+      "bin_Hz": 60.0,
+      "first_um": 55.9848148,
+      "first_ms": 9.67338975,
+      "frequency_error_fraction": -0.118368829,
+      "checks": {
+        "crest_frequency": false,
+        "rigid_lift": false,
+        "rigid_drag": false,
+        "peak_height": false,
+        "peak_time": false,
+        "bin_frequency": true
+      },
+      "rigid_CL": 0.404596275,
+      "rigid_CD": 0.282036156,
+      "rigid_half_change_CL": 0.0100162193,
+      "rigid_lift": {
+        "bin_Hz": 1.0,
+        "rms": 0.00814481525,
+        "share50_70": 0.00104199419
+      },
+      "rigid_wake_m_s": {
+        "bin_Hz": 6.0,
+        "rms": 0.0439647515,
+        "share50_70": 0.00109176978
+      },
+      "rigid_dp_Pa": {
+        "bin_Hz": 1.0,
+        "rms": 4.5985591,
+        "share50_70": 0.00104784644
+      },
+      "delta_lift": {
+        "bin_Hz": 60.0,
+        "rms": 0.07906834,
+        "share50_70": 0.631091557
+      },
+      "paired_sha256": "0bf54b71d4279e9a772dd885512b6b02c2ae573ea8b196c59712800e53f5aa62",
+      "peak_abs_delta_CL": 0.170675648,
+      "peak_edge_gap_um": 13.3073572,
+      "step_scale_um": 61.760775,
+      "shift_vs_primary": -0.0285973916
+    },
+    {
+      "run": "hydro-moving-nominal-one",
+      "arm": "nominal",
+      "cells": 16,
+      "us": 50.0,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "b6900ad310441b0897498545f643d1c679424fdd7eba45a0b303c0d8d8298726",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 6,
+      "max_ratio": 0.9996366,
+      "max_energy_error_J": 2.00028525e-16,
+      "peak_mach_frames": 0.0238034497,
+      "z_seam_m_s": 0.436275513,
+      "occupancy_steps": 0,
+      "history_sha256": "6bbb4e8cab2f66dd9458b2385ede3857946eaf371c79d9300ba8935aa8014e7f",
+      "dry_Hz": [
+        100.008906,
+        439.152588,
+        572.035154
+      ],
+      "chord_mm": 79.72,
+      "mass_g": 199.811039,
+      "submerged_N": -1.05649217,
+      "initial_energy_J": 0.0,
+      "errors": {
+        "mass_orthogonality": 1.11022302e-15,
+        "stiffness_orthogonality": 2.51194621e-11,
+        "gauge_m": 0.0,
+        "force_N": 4.4408921e-16,
+        "moment_Nm": 5.55111512e-17,
+        "energy_J": 1.95844182e-16,
+        "relative_modal_balance": 2.55409754e-14,
+        "work_J": 0.0,
+        "exterior_CL": 0.0
+      },
+      "static_weight_um": -18.3532933,
+      "static_release_um": 35.0345209,
+      "release_force_N": [
+        1.27342191,
+        1.7029109
+      ],
+      "Hz": 51.6249572,
+      "periods": 1,
+      "period_cv": null,
+      "interval_Hz": [
+        51.6249572,
+        51.6249572
+      ],
+      "bin_Hz": 60.0,
+      "first_um": 29.5965406,
+      "first_ms": 10.7770786,
+      "frequency_error_fraction": -0.139584047,
+      "checks": {
+        "crest_frequency": false,
+        "rigid_lift": false,
+        "rigid_drag": false,
+        "peak_height": false,
+        "peak_time": false,
+        "bin_frequency": true
+      },
+      "rigid_CL": 0.229172294,
+      "rigid_CD": 0.303685865,
+      "rigid_half_change_CL": 0.00713356843,
+      "rigid_lift": {
+        "bin_Hz": 6.0,
+        "rms": 0.00707718685,
+        "share50_70": 2.26673127e-05
+      },
+      "rigid_wake_m_s": {
+        "bin_Hz": 6.0,
+        "rms": 0.0398542241,
+        "share50_70": 1.54909507e-05
+      },
+      "rigid_dp_Pa": {
+        "bin_Hz": 2.0,
+        "rms": 6.107182,
+        "share50_70": 0.00134296681
+      },
+      "delta_lift": {
+        "bin_Hz": 60.0,
+        "rms": 0.0428323011,
+        "share50_70": 0.367896863
+      },
+      "paired_sha256": "4e0bf84ec7a34782696f29ea4d6e097a07b6610837d7b0d6f9974dcf973df1ba",
+      "peak_abs_delta_CL": 0.105126313,
+      "peak_edge_gap_um": 9.79128106,
+      "step_scale_um": 33.3624551,
+      "shift_vs_primary": -0.0519728337
+    },
+    {
+      "run": "hydro-moving-no-weight",
+      "arm": "no-weight",
+      "cells": 16,
+      "us": 50.0,
+      "sound_m_s": 57.7350269,
+      "phase60_rad": 0.522374217,
+      "case_sha256": "2f3c55a78c0d3155dbd8342e8bc4c42018c13a563b477fa1758942c79459d2ee",
+      "hydrofoil_sha256": "91e56a60e0f5cf1367b3d322f18e61f9353ae7babc066af0e7d002181251fc46",
+      "native_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "max_iterations": 5,
+      "max_ratio": 0.997118541,
+      "max_energy_error_J": 4.64660591e-15,
+      "peak_mach_frames": 0.02382819,
+      "z_seam_m_s": 0.164409036,
+      "occupancy_steps": 0,
+      "history_sha256": "aa272b909ea46e086cc24f2e95f28a4cad2f35394b6e7eed72c845eb28d6ec96",
+      "dry_Hz": [
+        101.821077,
+        461.13986,
+        558.311037
+      ],
+      "chord_mm": 72.7623579,
+      "mass_g": 200.176133,
+      "submerged_N": 0.0,
+      "initial_energy_J": 0.0,
+      "errors": {
+        "mass_orthogonality": 8.8817842e-16,
+        "stiffness_orthogonality": 3.9152348e-11,
+        "gauge_m": 0.0,
+        "force_N": 0.0,
+        "moment_Nm": 0.0,
+        "energy_J": 3.0999644e-15,
+        "relative_modal_balance": 1.36723158e-14,
+        "work_J": 0.0,
+        "exterior_CL": 0.0
+      },
+      "static_weight_um": 0.0,
+      "static_release_um": 47.3364046,
+      "release_force_N": [
+        2.20792253,
+        1.54301801
+      ],
+      "Hz": 54.1860059,
+      "periods": 2,
+      "period_cv": 0.000429631262,
+      "interval_Hz": [
+        54.1627359,
+        54.2092959
+      ],
+      "bin_Hz": 60.0,
+      "first_um": 86.6192197,
+      "first_ms": 9.48661315,
+      "frequency_error_fraction": -0.0968999018,
+      "checks": {
+        "crest_frequency": true,
+        "rigid_lift": false,
+        "rigid_drag": false,
+        "peak_height": false,
+        "peak_time": true,
+        "bin_frequency": true
+      },
+      "rigid_CL": 0.387245737,
+      "rigid_CD": 0.272738431,
+      "rigid_half_change_CL": 0.00930769238,
+      "rigid_lift": {
+        "bin_Hz": 1.0,
+        "rms": 0.0070900972,
+        "share50_70": 0.00126394277
+      },
+      "rigid_wake_m_s": {
+        "bin_Hz": 1.0,
+        "rms": 0.0495682754,
+        "share50_70": 0.00238809412
+      },
+      "rigid_dp_Pa": {
+        "bin_Hz": 1.0,
+        "rms": 7.09107316,
+        "share50_70": 0.00239553231
+      },
+      "delta_lift": {
+        "bin_Hz": 60.0,
+        "rms": 0.122271581,
+        "share50_70": 0.6946006
+      },
+      "paired_sha256": "93ee9bbd095dcc561f4539ed94aa460653046953109b9d001b6f282e9ce23bcc",
+      "peak_abs_delta_CL": 0.249901489,
+      "peak_edge_gap_um": 13.8959872,
+      "step_scale_um": 94.6728093,
+      "shift_vs_primary": -0.00494240698
+    }
+  ]
+}

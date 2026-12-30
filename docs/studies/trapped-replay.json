@@ -1,0 +1,2704 @@
+{
+  "kind": "trapped-replay-comparison",
+  "case_sha256": "6aca418a937e0c728db0f73822a0f0cbe7d5c31e05bba058f72498bbd90b320e",
+  "design_sha256": "cfbd1b0811dd7636310428182385cea2d508d3b8eb8231fe1facad7f876167be",
+  "clock_s": 2e-06,
+  "solid_dofs": 4266,
+  "pressure_dofs": 413,
+  "zones": [
+    "gas104",
+    "gas163",
+    "gas589",
+    "gas649",
+    "gas871"
+  ],
+  "operator": {
+    "python": "3.9.6",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "replay_sha256": "2335b558685b5c13caf71f0acb2688386bc678ff535297902aeeda7047ab7906",
+    "dry_first_Hz": 61.77415161455552,
+    "rayleigh_s": 5.152800611004895e-05,
+    "source_sha256": {
+      "cavity.py": "54f0e466b1afa6d0ec74874be1fc11c60188ed53d9f60e524a84a9904d26222c",
+      "pockets.py": "80271235f16f75300692bb43f0f6e0841b25b3e7f203032680b07791c0f18aae",
+      "enclosed.py": "8ccc743525414798bed8a1813b490d04b6a52edb10f73c151eec0f670f334cae",
+      "solid.py": "949b37a074a134eb4f4d5276931977476ae707e408ea5b292c80e880be59332e",
+      "solid_hex.py": "7fffacee21fc31fd37f3ea60352d87f1005d5a98d0a30fb944953e93b594b948",
+      "layup.py": "b94576d40fbe6ed3be36a7d62ddcccd0ed77b5db4bc9164db1adf4cbceb2d5b3",
+      "wing.py": "03d4f4e6edbe796ee0f7c6fd405171da1849c08d4e498723ca94be8758f70d70",
+      "wing_cut.py": "1a6a217e397d923d6b266ecfd81f833015be7af19d3afe668a9aec7aff7df771",
+      "wing_clearance.py": "81dee4ab72e70d2befb9b1ee4184cb7c3b595b528c7a0195bcecc337e3572bef",
+      "sealed_repair.py": "1849c864927277a9cffe76eebcf4a976091140bb406efee6526f98dc88c46132",
+      "panel_audit.py": "856e7c49925c9f09c33eab0bd82513594765849f1d7b494bdf73bed3eff97f06",
+      "harmonic_design.py": "a29a854a7c4a5b8c0f409d0955c1a7480df64b7509695f35a958c0bb81f3bef7",
+      "materials.py": "69df2f8b9edc846b48f6d65061a0832bbed42944044242b4a662b321520d21c6",
+      "data/isotropic.csv": "381826eeb25dfabe1a087d7497fcb93b1e3fb89e36213a48b78cb1067cb13732"
+    }
+  },
+  "rigid_cavities": {
+    "gas104": {
+      "nodes": 34,
+      "volume_m3": 8.021461789791107e-07,
+      "lowest_nonuniform_Hz": 6398.180088852322,
+      "highest_Hz": 277032.9135311623,
+      "modes_above_coarse_Nyquist": 2
+    },
+    "gas163": {
+      "nodes": 120,
+      "volume_m3": 5.64255803424989e-06,
+      "lowest_nonuniform_Hz": 4085.340109716732,
+      "highest_Hz": 276430.1682455951,
+      "modes_above_coarse_Nyquist": 4
+    },
+    "gas589": {
+      "nodes": 54,
+      "volume_m3": 2.038981553560141e-06,
+      "lowest_nonuniform_Hz": 6296.145435963994,
+      "highest_Hz": 214373.0598254127,
+      "modes_above_coarse_Nyquist": 0
+    },
+    "gas649": {
+      "nodes": 55,
+      "volume_m3": 2.3145645195235582e-06,
+      "lowest_nonuniform_Hz": 6112.136400479339,
+      "highest_Hz": 212874.55722596942,
+      "modes_above_coarse_Nyquist": 0
+    },
+    "gas871": {
+      "nodes": 150,
+      "volume_m3": 1.2410517213553089e-06,
+      "lowest_nonuniform_Hz": 1094.8560528333867,
+      "highest_Hz": 621201.8952034912,
+      "modes_above_coarse_Nyquist": 75
+    }
+  },
+  "studies": {
+    "primary": {
+      "load": {
+        "kind": "same_cut",
+        "design_sha256": "cfbd1b0811dd7636310428182385cea2d508d3b8eb8231fe1facad7f876167be",
+        "source": {
+          "snapshots": 81,
+          "critical": {
+            "first_step": 1,
+            "last_step": 40000,
+            "accepted_steps": 40000,
+            "peak_stress_Pa": 37060.90546547854,
+            "stress_cell_id": 266,
+            "stress_step": 4594,
+            "stress_gauss": 6,
+            "mean_cell_energy_J": 1.5802384675617005e-05
+          },
+          "fields_sha256": "9a2ef0f6d93c05c8e6b0d11c63e9b83e454e03975db7fc8d332e92b658da6edd",
+          "envelope_sha256": "9ccb689addda0e94d1341dbcd52fc12a3470838ffaed94369f026df68de7dbe6",
+          "case_sha256": "f30493e7e8311f7a63ed8af84eb73d4b172d17ae606a5555fe5f157ff731dab8"
+        },
+        "step": [
+          1,
+          500,
+          1000,
+          1500,
+          2000,
+          2500,
+          3000,
+          3500,
+          4000,
+          4500,
+          5000,
+          5500,
+          6000,
+          6500,
+          7000,
+          7500,
+          8000,
+          8500,
+          9000,
+          9500,
+          10000,
+          10500,
+          11000,
+          11500,
+          12000,
+          12500,
+          13000,
+          13500,
+          14000,
+          14500,
+          15000,
+          15500,
+          16000,
+          16500,
+          17000,
+          17500,
+          18000,
+          18500,
+          19000,
+          19500,
+          20000,
+          20500,
+          21000,
+          21500,
+          22000,
+          22500,
+          23000,
+          23500,
+          24000,
+          24500,
+          25000,
+          25500,
+          26000,
+          26500,
+          27000,
+          27500,
+          28000,
+          28500,
+          29000,
+          29500,
+          30000,
+          30500,
+          31000,
+          31500,
+          32000,
+          32500,
+          33000,
+          33500,
+          34000,
+          34500,
+          35000,
+          35500,
+          36000,
+          36500,
+          37000,
+          37500,
+          38000,
+          38500,
+          39000,
+          39500,
+          40000
+        ],
+        "clock_s": 2e-06,
+        "force_sha256": "ff174188920d75c81b6567fe19381ffd616b213431fe43656ae9b0b52cca4e39"
+      },
+      "intervals": 8000,
+      "reference_dt_s": 2.5e-07,
+      "live": {
+        "series_sha256": "264de117a50a5c79fdba1c87c195a08e2b96221ce862883d220d8d7fb17bc8e2",
+        "audit_sha256": "730c008a5ad09f16d9463cf476c049cf09d0216bb2dbc6239714be4f7a6cf5c6",
+        "dry": {
+          "case_sha256": "f30493e7e8311f7a63ed8af84eb73d4b172d17ae606a5555fe5f157ff731dab8",
+          "history_sha256": "8a480e23e08c852dfba3039d2a67cfc10443c1fb23925bafdc62ab253e0bf837",
+          "fields_sha256": "9a2ef0f6d93c05c8e6b0d11c63e9b83e454e03975db7fc8d332e92b658da6edd",
+          "envelope_sha256": "9ccb689addda0e94d1341dbcd52fc12a3470838ffaed94369f026df68de7dbe6",
+          "metadata_sha256": "9e6a30228a2baa8aa0bb9e1fcda1339d3c4eb76ff1b00c2a5717f3609fe9864d",
+          "summary_sha256": "8ec775935207110fe6d7dd10ea60e7948d5a1b6c5b850699275c3d489c348a08",
+          "full": {
+            "steps": 40000,
+            "peak_stress": {
+              "Pa": 37060.90546547854,
+              "step": 4594,
+              "cell_id": 266,
+              "gauss": 6
+            },
+            "peak_tip_abs_m": 0.0010262490126975833,
+            "peak_tip_step": 26549,
+            "min_gap": 0.9895989583440974
+          },
+          "matched": {
+            "steps": 8000,
+            "peak_stress": {
+              "Pa": 37060.90546547854,
+              "step": 4594,
+              "cell_id": 266,
+              "gauss": 6
+            },
+            "peak_tip_abs_m": 0.0007507124417551156,
+            "peak_tip_step": 6812,
+            "min_gap": 0.9895989583440974
+          }
+        },
+        "filled": {
+          "case_sha256": "6aca418a937e0c728db0f73822a0f0cbe7d5c31e05bba058f72498bbd90b320e",
+          "history_sha256": "94fc25e7fd8b0f06547dd44c7a0f04d0de1c039268990221f4fd27605d622ecf",
+          "fields_sha256": "823fe3ee19b87c4bb24e0e3f6ca191e5c82df163d3ba4eb745cfa864c1fb6ca0",
+          "envelope_sha256": "6b920e11d7f1a7d86412fba27e0ab45a2782a0a5269edd57f8081ebb268a7f56",
+          "metadata_sha256": "ca9e2fed1e20cdc74c61d1d5e872971ef2b99c525feb56074c549b7a9f1873c3",
+          "summary_sha256": "f0beee2cac9712798771fad7ec354106c38cb4a743b813828a31726b03c856fe",
+          "full": {
+            "steps": 40000,
+            "peak_stress": {
+              "Pa": 34836.74209668412,
+              "step": 4689,
+              "cell_id": 1115,
+              "gauss": 6
+            },
+            "peak_tip_abs_m": 0.0010305174061970672,
+            "peak_tip_step": 26597,
+            "min_gap": 0.9895985431532577
+          },
+          "matched": {
+            "steps": 8000,
+            "peak_stress": {
+              "Pa": 34836.74209668412,
+              "step": 4689,
+              "cell_id": 1115,
+              "gauss": 6
+            },
+            "peak_tip_abs_m": 0.0007523957141543611,
+            "peak_tip_step": 6837,
+            "min_gap": 0.9895985431532577
+          },
+          "history_differences": {
+            "tip_m": {
+              "max_abs": 3.054348102934229e-06,
+              "relative_L2": 0.002537431732431545
+            },
+            "stress_Pa": {
+              "max_abs": 585.8322248401091,
+              "relative_L2": 0.006023881784891738
+            },
+            "minimum_gap": {
+              "max_abs": 0.00012372132582350037,
+              "relative_L2": 3.710626794217404e-05
+            }
+          },
+          "gases": {
+            "gas104": {
+              "pressure_sha256": "10f269db9faf29af1c6b43958771be6df961ee132a5a3fe023c9879f79be0982",
+              "peak_abs_mean_Pa": 19.915039367910435,
+              "peak_abs_mean_step": 4437,
+              "peak_abs_Pa": 20.01211693573034,
+              "peak_abs_step": 4475,
+              "mean_difference_Pa": {
+                "max_abs": 0.39534615350107605,
+                "relative_L2": 0.007679571963900008
+              },
+              "local_peak_difference_Pa": {
+                "max_abs": 0.40285089339318664,
+                "relative_L2": 0.007757660928076339
+              },
+              "snapshots": 17,
+              "saved_departure_Pa": 0.11054926905482754,
+              "replay_saved_departure_Pa": 0.12120691156583296
+            },
+            "gas163": {
+              "pressure_sha256": "3f275483026c33a74918210c0b28f98c6edf41fc6082530be1f3c651a2e66a12",
+              "peak_abs_mean_Pa": 324.939198787353,
+              "peak_abs_mean_step": 4590,
+              "peak_abs_Pa": 325.1238381006273,
+              "peak_abs_step": 4603,
+              "mean_difference_Pa": {
+                "max_abs": 4.88271136101104,
+                "relative_L2": 0.005493505038268653
+              },
+              "local_peak_difference_Pa": {
+                "max_abs": 5.073060961752416,
+                "relative_L2": 0.006355301023233261
+              },
+              "snapshots": 17,
+              "saved_departure_Pa": 1.484283718560846,
+              "replay_saved_departure_Pa": 0.402114807738954
+            },
+            "gas589": {
+              "pressure_sha256": "79eeba581de057601477ab036922704a9b33c97b8ede7a18b41b7cae2802cf97",
+              "peak_abs_mean_Pa": 182.4434289253575,
+              "peak_abs_mean_step": 4627,
+              "peak_abs_Pa": 182.63313068838582,
+              "peak_abs_step": 4638,
+              "mean_difference_Pa": {
+                "max_abs": 2.6957205890919633,
+                "relative_L2": 0.005420067061932873
+              },
+              "local_peak_difference_Pa": {
+                "max_abs": 2.747234308913106,
+                "relative_L2": 0.0057680648605699944
+              },
+              "snapshots": 17,
+              "saved_departure_Pa": 0.2599087132334148,
+              "replay_saved_departure_Pa": 0.12178803465226906
+            },
+            "gas649": {
+              "pressure_sha256": "0140f48f2d7e9e480c7d64934a14e3e77b649012a3e59a6376a0b76dc5e92292",
+              "peak_abs_mean_Pa": 209.29665607048412,
+              "peak_abs_mean_step": 4627,
+              "peak_abs_Pa": 209.5461367784085,
+              "peak_abs_step": 4633,
+              "mean_difference_Pa": {
+                "max_abs": 3.1327159909553703,
+                "relative_L2": 0.005465569243341536
+              },
+              "local_peak_difference_Pa": {
+                "max_abs": 3.193016829148959,
+                "relative_L2": 0.005912337604933785
+              },
+              "snapshots": 17,
+              "saved_departure_Pa": 0.44575123845577025,
+              "replay_saved_departure_Pa": 0.1938703408271465
+            },
+            "gas871": {
+              "pressure_sha256": "88f854879d6505c5a7bf4cf812c6020721906760f2676c9b1c261d32b6cbfce7",
+              "peak_abs_mean_Pa": 17.889184402848066,
+              "peak_abs_mean_step": 4983,
+              "peak_abs_Pa": 18.508494718547745,
+              "peak_abs_step": 4851,
+              "mean_difference_Pa": {
+                "max_abs": 0.20917652304924778,
+                "relative_L2": 0.005133504523095643
+              },
+              "local_peak_difference_Pa": {
+                "max_abs": 0.4596552193103385,
+                "relative_L2": 0.008928164707850591
+              },
+              "snapshots": 17,
+              "saved_departure_Pa": 0.4210455307826008,
+              "replay_saved_departure_Pa": 0.48220585969799146
+            }
+          }
+        }
+      },
+      "control": {
+        "kind": "trapped-traction-control",
+        "control_sha256": "73bfc2bb6dd984a2fcff7327ba3ce9819b81bf21d554d4f64de6ade7c002baa9",
+        "series_sha256": "264de117a50a5c79fdba1c87c195a08e2b96221ce862883d220d8d7fb17bc8e2",
+        "force_sha256": "ff174188920d75c81b6567fe19381ffd616b213431fe43656ae9b0b52cca4e39",
+        "dt_s": 2e-06,
+        "steps": 8000,
+        "cases": {
+          "traction_free": {
+            "peak_stress": {
+              "cell_id": 266,
+              "Pa": 37022.47783386799,
+              "step": 4526,
+              "gauss": 6
+            },
+            "selected_cells": [
+              {
+                "cell_id": 266,
+                "Pa": 37022.47783386799,
+                "step": 4526,
+                "gauss": 6
+              },
+              {
+                "cell_id": 1115,
+                "Pa": 36536.44416932841,
+                "step": 4545,
+                "gauss": 6
+              }
+            ],
+            "peak_tip_abs_m": 0.0007475800399926909,
+            "min_gap": 0.9896064629222636,
+            "max_energy_error_fraction": 2.5485441944406884e-11,
+            "gas_work_J": 0.0,
+            "total_work_J": 2.1703694209426755e-05
+          },
+          "recorded_pressure": {
+            "peak_stress": {
+              "cell_id": 1115,
+              "Pa": 34739.120914971594,
+              "step": 4544,
+              "gauss": 6
+            },
+            "selected_cells": [
+              {
+                "cell_id": 266,
+                "Pa": 31018.23142645203,
+                "step": 4523,
+                "gauss": 6
+              },
+              {
+                "cell_id": 1115,
+                "Pa": 34739.120914971594,
+                "step": 4544,
+                "gauss": 6
+              }
+            ],
+            "peak_tip_abs_m": 0.0007509148924652969,
+            "min_gap": 0.989606878941483,
+            "max_energy_error_fraction": 3.3556622218614595e-11,
+            "gas_work_J": -1.4385476422255402e-07,
+            "total_work_J": 2.153953041907533e-05
+          }
+        },
+        "final_acoustic_energy_J": 1.4385476422191517e-07,
+        "gas_energy_defect_J": -6.388481306869543e-19,
+        "max_difference_from_monolithic": {
+          "tip_m": 3.6659043856079876e-15,
+          "stress_Pa": 3.721870598383248e-07,
+          "gap": 7.771561172376096e-16
+        },
+        "peak_added_abs_Pa": {
+          "gas104": 19.93804411331362,
+          "gas163": 325.16258139580395,
+          "gas589": 182.27428002463552,
+          "gas649": 209.33518064422847,
+          "gas871": 18.364369503106598
+        }
+      },
+      "levels": [
+        {
+          "dt_s": 2e-06,
+          "steps": 8000,
+          "peak_stress": {
+            "Pa": 34739.12091519754,
+            "cell_id": 1115,
+            "gauss": 6,
+            "time_s": 0.009087999999999999
+          },
+          "peak_tip": {
+            "abs_m": 0.0007509148924683625,
+            "signed_m": 0.0007509148924683625,
+            "time_s": 0.013609999999999999
+          },
+          "min_gap": 0.9896068789414831,
+          "max_energy_error_fraction": 3.0795847184985664e-11,
+          "max_mean_pressure_defect_Pa": 6.868816626592888e-11,
+          "net_work_J": 2.1683385183470473e-05,
+          "absolute_work_J": 0.00010464071856904192,
+          "dissipation_J": 1.4666822311357225e-06,
+          "free_impulse_norm_Ns": 0.02818199385214791,
+          "series_sha256": "264de117a50a5c79fdba1c87c195a08e2b96221ce862883d220d8d7fb17bc8e2",
+          "peak_abs_Pa": [
+            19.93804411331362,
+            325.16258139580395,
+            182.27428002463552,
+            209.33518064422847,
+            18.364369503106598
+          ],
+          "peak_abs_mean_Pa": [
+            19.86566272736757,
+            324.65808616498185,
+            182.19833192770386,
+            209.0162224303641,
+            17.86002845990147
+          ],
+          "peak_abs_nonuniform_Pa": [
+            0.18872554008014508,
+            0.8833871522286749,
+            0.27797260541826674,
+            0.45794506646833,
+            0.5825998803285337
+          ],
+          "high_mode_pressure_share": [
+            1.8644015016661272e-12,
+            4.539579789594431e-15,
+            0.0,
+            0.0,
+            3.204282200008354e-09
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 325.16258139580395,
+            "time_s": 0.00908,
+            "node": 4,
+            "point_m": [
+              0.0015715268150837776,
+              0.11,
+              0.00279334611200201
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 4.431347281307063e-11,
+              "relative_L2": 3.579365974035368e-08
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.5178995557328108,
+              "relative_L2": 5.103758652304299e-07
+            },
+            "minimum_gap": {
+              "max_abs": 9.531866063117178e-08,
+              "relative_L2": 2.1972501061382803e-09
+            },
+            "mean_Pa": {
+              "max_abs": 0.0002765547655485534,
+              "max_abs_zone": "gas163",
+              "relative_L2": 6.307795189588148e-07,
+              "relative_L2_zone": "gas871"
+            },
+            "nodes_Pa": {
+              "max_abs": 0.15504040094292115,
+              "max_abs_zone": "gas104",
+              "relative_L2": 0.0025146916858899797,
+              "relative_L2_zone": "gas104"
+            },
+            "departure_Pa": {
+              "max_abs": 0.15504365203673665,
+              "max_abs_zone": "gas104",
+              "relative_L2": 1.0556905855469556,
+              "relative_L2_zone": "gas104"
+            }
+          }
+        },
+        {
+          "dt_s": 1e-06,
+          "steps": 16000,
+          "peak_stress": {
+            "Pa": 34739.12548249465,
+            "cell_id": 1115,
+            "gauss": 6,
+            "time_s": 0.009087999999999999
+          },
+          "peak_tip": {
+            "abs_m": 0.0007509148784682058,
+            "signed_m": 0.0007509148784682058,
+            "time_s": 0.013609999999999999
+          },
+          "min_gap": 0.9896068787540556,
+          "max_energy_error_fraction": 3.159735482476211e-11,
+          "max_mean_pressure_defect_Pa": 1.0052758625533897e-10,
+          "net_work_J": 2.168338458392668e-05,
+          "absolute_work_J": 0.00010464070207843836,
+          "dissipation_J": 1.466681489690493e-06,
+          "free_impulse_norm_Ns": 0.028181993852147924,
+          "series_sha256": "664fe6a504e12fe29dd0d3160b8eee1c8b66817c980d3e377e409727629e27cd",
+          "peak_abs_Pa": [
+            19.94617533432921,
+            325.123579992915,
+            182.30234558456544,
+            209.33361155220788,
+            18.35411029747258
+          ],
+          "peak_abs_mean_Pa": [
+            19.865653069888946,
+            324.6580574513998,
+            182.1983978703342,
+            209.01628220753298,
+            17.86002626719046
+          ],
+          "peak_abs_nonuniform_Pa": [
+            0.1917379230787345,
+            0.9063398538689746,
+            0.26276089336058206,
+            0.4603815951649839,
+            0.5738664808922778
+          ],
+          "high_mode_pressure_share": [
+            1.193122554524774e-12,
+            3.743481011189862e-15,
+            0.0,
+            0.0,
+            3.1249033061351916e-09
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 325.123579992915,
+            "time_s": 0.009080999999999999,
+            "node": 4,
+            "point_m": [
+              0.0015715268150837776,
+              0.11,
+              0.00279334611200201
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 1.0536514369330341e-11,
+              "relative_L2": 8.522325534821278e-09
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.12104003261814711,
+              "relative_L2": 1.2581149691842582e-07
+            },
+            "minimum_gap": {
+              "max_abs": 2.1248727222200614e-08,
+              "relative_L2": 5.065153820579588e-10
+            },
+            "mean_Pa": {
+              "max_abs": 7.904207342335212e-05,
+              "max_abs_zone": "gas163",
+              "relative_L2": 2.966304318126568e-07,
+              "relative_L2_zone": "gas871"
+            },
+            "nodes_Pa": {
+              "max_abs": 0.09374909929223918,
+              "max_abs_zone": "gas163",
+              "relative_L2": 0.00134847847986738,
+              "relative_L2_zone": "gas104"
+            },
+            "departure_Pa": {
+              "max_abs": 0.09374716574149389,
+              "max_abs_zone": "gas163",
+              "relative_L2": 0.5661044459380908,
+              "relative_L2_zone": "gas104"
+            }
+          }
+        },
+        {
+          "dt_s": 5e-07,
+          "steps": 32000,
+          "peak_stress": {
+            "Pa": 34739.12500465399,
+            "cell_id": 1115,
+            "gauss": 6,
+            "time_s": 0.0090885
+          },
+          "peak_tip": {
+            "abs_m": 0.0007509148777095849,
+            "signed_m": 0.0007509148777095849,
+            "time_s": 0.0136105
+          },
+          "min_gap": 0.9896068790257078,
+          "max_energy_error_fraction": 3.076930157009072e-11,
+          "max_mean_pressure_defect_Pa": 1.929834070324432e-10,
+          "net_work_J": 2.1683384050855698e-05,
+          "absolute_work_J": 0.00010464070180397076,
+          "dissipation_J": 1.4666813350002914e-06,
+          "free_impulse_norm_Ns": 0.028181993852147907,
+          "series_sha256": "75300a95d68b40db6de4d2cc9c00cbef7b1a5f5c346c14dc4ea26742bd399eeb",
+          "peak_abs_Pa": [
+            19.936341138924742,
+            325.1185615711629,
+            182.28897585542478,
+            209.34039761792843,
+            18.348372189816835
+          ],
+          "peak_abs_mean_Pa": [
+            19.86565174713599,
+            324.6580636340376,
+            182.19841238803446,
+            209.01627494998837,
+            17.860024879939115
+          ],
+          "peak_abs_nonuniform_Pa": [
+            0.18897788528190185,
+            0.9307400269032513,
+            0.2554935179022948,
+            0.4601918366943565,
+            0.5687631943010452
+          ],
+          "high_mode_pressure_share": [
+            8.58197347185985e-13,
+            2.8290913026336616e-15,
+            0.0,
+            0.0,
+            3.0741725238066083e-09
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 325.1185615711629,
+            "time_s": 0.00908,
+            "node": 4,
+            "point_m": [
+              0.0015715268150837776,
+              0.11,
+              0.00279334611200201
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 2.1059715386503863e-12,
+              "relative_L2": 1.7037734895626603e-09
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.02326450053318041,
+              "relative_L2": 2.7393403910121164e-08
+            },
+            "minimum_gap": {
+              "max_abs": 4.199489977985138e-09,
+              "relative_L2": 1.0023738074190793e-10
+            },
+            "mean_Pa": {
+              "max_abs": 1.9314997047104043e-05,
+              "max_abs_zone": "gas163",
+              "relative_L2": 6.735913936670926e-08,
+              "relative_L2_zone": "gas871"
+            },
+            "nodes_Pa": {
+              "max_abs": 0.07707308092606335,
+              "max_abs_zone": "gas104",
+              "relative_L2": 0.0006735090546647846,
+              "relative_L2_zone": "gas104"
+            },
+            "departure_Pa": {
+              "max_abs": 0.07707300186787491,
+              "max_abs_zone": "gas104",
+              "relative_L2": 0.28274580097368013,
+              "relative_L2_zone": "gas104"
+            }
+          }
+        },
+        {
+          "dt_s": 2.5e-07,
+          "steps": 64000,
+          "peak_stress": {
+            "Pa": 34739.124948264696,
+            "cell_id": 1115,
+            "gauss": 6,
+            "time_s": 0.009088249999999999
+          },
+          "peak_tip": {
+            "abs_m": 0.0007509148768401249,
+            "signed_m": 0.0007509148768401249,
+            "time_s": 0.0136105
+          },
+          "min_gap": 0.9896068790080496,
+          "max_energy_error_fraction": 3.255835527355966e-11,
+          "max_mean_pressure_defect_Pa": 2.505089469195809e-10,
+          "net_work_J": 2.168338396033548e-05,
+          "absolute_work_J": 0.00010464070176632676,
+          "dissipation_J": 1.4666812933479828e-06,
+          "free_impulse_norm_Ns": 0.028181993852147914,
+          "series_sha256": "acee2bdc8715813ad689311bd389978858188ac348aca26c71a15099f3d1d760",
+          "peak_abs_Pa": [
+            19.933327960889454,
+            325.1194990286797,
+            182.2923097192397,
+            209.3425788516218,
+            18.348055959238394
+          ],
+          "peak_abs_mean_Pa": [
+            19.865651383119705,
+            324.6580630047275,
+            182.19841417344497,
+            209.01627195099246,
+            17.8600248374192
+          ],
+          "peak_abs_nonuniform_Pa": [
+            0.1848824339651235,
+            0.9244017687495045,
+            0.25280394957330543,
+            0.4598233416698694,
+            0.5667633303608604
+          ],
+          "high_mode_pressure_share": [
+            7.250804963491007e-13,
+            2.585520214081528e-15,
+            0.0,
+            0.0,
+            3.0551611360328572e-09
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 325.1194990286797,
+            "time_s": 0.009084749999999999,
+            "node": 4,
+            "point_m": [
+              0.0015715268150837776,
+              0.11,
+              0.00279334611200201
+            ]
+          }
+        }
+      ]
+    },
+    "cross": {
+      "load": {
+        "kind": "cross_cut",
+        "design_sha256": "7f00de445a3b40e7da8f86dff5b64c82d5f42d84b2e9dccc203a87c294959ac6",
+        "source": {
+          "snapshots": 81,
+          "critical": {
+            "first_step": 1,
+            "last_step": 40000,
+            "accepted_steps": 40000,
+            "peak_stress_Pa": 74832.61608533366,
+            "stress_cell_id": 1128,
+            "stress_step": 4709,
+            "stress_gauss": 1,
+            "mean_cell_energy_J": 1.6739794988195178e-05
+          },
+          "fields_sha256": "e41f8b34e85b30b54306977143fa95f2102630c0269bf960910ca2a8e4b1f38b",
+          "envelope_sha256": "c1e8ba7f9865ce32da472cb2a4623710233e4e75ec40fa7ddafdfd657f59432f",
+          "case_sha256": "f30493e7e8311f7a63ed8af84eb73d4b172d17ae606a5555fe5f157ff731dab8"
+        },
+        "step": [
+          1,
+          500,
+          1000,
+          1500,
+          2000,
+          2500,
+          3000,
+          3500,
+          4000,
+          4500,
+          5000,
+          5500,
+          6000,
+          6500,
+          7000,
+          7500,
+          8000,
+          8500,
+          9000,
+          9500,
+          10000,
+          10500,
+          11000,
+          11500,
+          12000,
+          12500,
+          13000,
+          13500,
+          14000,
+          14500,
+          15000,
+          15500,
+          16000,
+          16500,
+          17000,
+          17500,
+          18000,
+          18500,
+          19000,
+          19500,
+          20000,
+          20500,
+          21000,
+          21500,
+          22000,
+          22500,
+          23000,
+          23500,
+          24000,
+          24500,
+          25000,
+          25500,
+          26000,
+          26500,
+          27000,
+          27500,
+          28000,
+          28500,
+          29000,
+          29500,
+          30000,
+          30500,
+          31000,
+          31500,
+          32000,
+          32500,
+          33000,
+          33500,
+          34000,
+          34500,
+          35000,
+          35500,
+          36000,
+          36500,
+          37000,
+          37500,
+          38000,
+          38500,
+          39000,
+          39500,
+          40000
+        ],
+        "clock_s": 2e-06,
+        "force_sha256": "efa77be199284657715a0d98a69c48275363fefbc4cb4790e119f4d8d8d73eeb"
+      },
+      "intervals": 8000,
+      "reference_dt_s": 2.5e-07,
+      "levels": [
+        {
+          "dt_s": 2e-06,
+          "steps": 8000,
+          "peak_stress": {
+            "Pa": 34074.61251525131,
+            "cell_id": 1115,
+            "gauss": 6,
+            "time_s": 0.009087999999999999
+          },
+          "peak_tip": {
+            "abs_m": 0.0007551456810031322,
+            "signed_m": 0.0007551456810031322,
+            "time_s": 0.01367
+          },
+          "min_gap": 0.9896454340650356,
+          "max_energy_error_fraction": 3.4685707540817666e-11,
+          "max_mean_pressure_defect_Pa": 1.0933831617876422e-10,
+          "net_work_J": 2.19486277522243e-05,
+          "absolute_work_J": 0.00010384360818782904,
+          "dissipation_J": 1.459671687147811e-06,
+          "free_impulse_norm_Ns": 0.028192869808284005,
+          "series_sha256": "7c557f3c29af95af4464cafdb8464829a4cbbeeeffabee358e1a87912b670d16",
+          "peak_abs_Pa": [
+            19.944863411362014,
+            325.1786542224951,
+            182.17035767297574,
+            209.2766637098992,
+            18.680689345012098
+          ],
+          "peak_abs_mean_Pa": [
+            19.871281025047814,
+            324.67340774172845,
+            182.0944460840908,
+            208.95863438741065,
+            18.17490581134055
+          ],
+          "peak_abs_nonuniform_Pa": [
+            0.18883383683809551,
+            0.883455520199135,
+            0.2778467004225611,
+            0.4578424635134386,
+            0.5807887519323565
+          ],
+          "high_mode_pressure_share": [
+            1.8565335322909234e-12,
+            4.547786185824957e-15,
+            0.0,
+            0.0,
+            3.1329876423410582e-09
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 325.1786542224951,
+            "time_s": 0.00908,
+            "node": 4,
+            "point_m": [
+              0.0015715268150837776,
+              0.11,
+              0.00279334611200201
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 4.386751508919651e-11,
+              "relative_L2": 3.513787472176379e-08
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.5181099832802545,
+              "relative_L2": 5.228417484599703e-07
+            },
+            "minimum_gap": {
+              "max_abs": 9.53706892348194e-08,
+              "relative_L2": 2.1979102931587324e-09
+            },
+            "mean_Pa": {
+              "max_abs": 0.00027654446680003275,
+              "max_abs_zone": "gas163",
+              "relative_L2": 6.202005001078209e-07,
+              "relative_L2_zone": "gas871"
+            },
+            "nodes_Pa": {
+              "max_abs": 0.15515333781053187,
+              "max_abs_zone": "gas104",
+              "relative_L2": 0.0025138449382342536,
+              "relative_L2_zone": "gas104"
+            },
+            "departure_Pa": {
+              "max_abs": 0.15515659788199443,
+              "max_abs_zone": "gas104",
+              "relative_L2": 1.0557600971375802,
+              "relative_L2_zone": "gas104"
+            }
+          }
+        },
+        {
+          "dt_s": 1e-06,
+          "steps": 16000,
+          "peak_stress": {
+            "Pa": 34074.61847338358,
+            "cell_id": 1115,
+            "gauss": 6,
+            "time_s": 0.009087
+          },
+          "peak_tip": {
+            "abs_m": 0.000755145672324403,
+            "signed_m": 0.000755145672324403,
+            "time_s": 0.013670999999999999
+          },
+          "min_gap": 0.9896454333654776,
+          "max_energy_error_fraction": 3.3668512654475413e-11,
+          "max_mean_pressure_defect_Pa": 1.184901066153543e-10,
+          "net_work_J": 2.1948627268030622e-05,
+          "absolute_work_J": 0.00010384363166892534,
+          "dissipation_J": 1.4596709428385379e-06,
+          "free_impulse_norm_Ns": 0.028192869808283998,
+          "series_sha256": "dbbb4e79c2278b5224413879a803676c7a9c76f96f6e799b1b8ca255c498af71",
+          "peak_abs_Pa": [
+            19.950666833928885,
+            325.1396031819001,
+            182.1983753753329,
+            209.27519003296777,
+            18.670994319715057
+          ],
+          "peak_abs_mean_Pa": [
+            19.87127203757302,
+            324.67339362593555,
+            182.0945119003486,
+            208.9586856277187,
+            18.174904191974576
+          ],
+          "peak_abs_nonuniform_Pa": [
+            0.19187528923536723,
+            0.9064270630784819,
+            0.26263291330438676,
+            0.46026222025912844,
+            0.5711963709379155
+          ],
+          "high_mode_pressure_share": [
+            1.1883890664349652e-12,
+            3.749020376633319e-15,
+            0.0,
+            0.0,
+            3.05568915908228e-09
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 325.1396031819001,
+            "time_s": 0.009080999999999999,
+            "node": 4,
+            "point_m": [
+              0.0015715268150837776,
+              0.11,
+              0.00279334611200201
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 1.0429687495594475e-11,
+              "relative_L2": 8.365650637357863e-09
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.12108973663901779,
+              "relative_L2": 1.2877928219685057e-07
+            },
+            "minimum_gap": {
+              "max_abs": 2.1260325833161176e-08,
+              "relative_L2": 5.066641666652429e-10
+            },
+            "mean_Pa": {
+              "max_abs": 7.903849626700321e-05,
+              "max_abs_zone": "gas163",
+              "relative_L2": 2.9127829963500453e-07,
+              "relative_L2_zone": "gas871"
+            },
+            "nodes_Pa": {
+              "max_abs": 0.0937353905492504,
+              "max_abs_zone": "gas163",
+              "relative_L2": 0.0013479925696607737,
+              "relative_L2_zone": "gas104"
+            },
+            "departure_Pa": {
+              "max_abs": 0.09373345468761585,
+              "max_abs_zone": "gas163",
+              "relative_L2": 0.5661283475988319,
+              "relative_L2_zone": "gas104"
+            }
+          }
+        },
+        {
+          "dt_s": 5e-07,
+          "steps": 32000,
+          "peak_stress": {
+            "Pa": 34074.618061994544,
+            "cell_id": 1115,
+            "gauss": 6,
+            "time_s": 0.009087
+          },
+          "peak_tip": {
+            "abs_m": 0.0007551456683404494,
+            "signed_m": 0.0007551456683404494,
+            "time_s": 0.013670999999999999
+          },
+          "min_gap": 0.9896454336364631,
+          "max_energy_error_fraction": 3.391099848757923e-11,
+          "max_mean_pressure_defect_Pa": 2.481073124727118e-10,
+          "net_work_J": 2.1948626763143675e-05,
+          "absolute_work_J": 0.00010384363125366805,
+          "dissipation_J": 1.4596707874981763e-06,
+          "free_impulse_norm_Ns": 0.028192869808283998,
+          "series_sha256": "770ca7c92a1926e340f38e25cac4e56c1ce57850f6b50649770d9f687094ffd3",
+          "peak_abs_Pa": [
+            19.94093360604816,
+            325.1346040458692,
+            182.18496579827462,
+            209.28195046974488,
+            18.66516862831918
+          ],
+          "peak_abs_mean_Pa": [
+            19.871270503233422,
+            324.67339242734045,
+            182.0945280298061,
+            208.9586809101935,
+            18.174903568011086
+          ],
+          "peak_abs_nonuniform_Pa": [
+            0.18911238310783096,
+            0.9307046380702779,
+            0.2553611279414376,
+            0.46011953181586485,
+            0.5660115268912058
+          ],
+          "high_mode_pressure_share": [
+            8.547525070695582e-13,
+            2.8325156294199546e-15,
+            0.0,
+            0.0,
+            3.0064047261332872e-09
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 325.1346040458692,
+            "time_s": 0.00908,
+            "node": 4,
+            "point_m": [
+              0.0015715268150837776,
+              0.11,
+              0.00279334611200201
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 2.0836715599464872e-12,
+              "relative_L2": 1.6724768676756288e-09
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.023274575225457284,
+              "relative_L2": 2.787322275654797e-08
+            },
+            "minimum_gap": {
+              "max_abs": 4.201792469515908e-09,
+              "relative_L2": 1.0026707781585074e-10
+            },
+            "mean_Pa": {
+              "max_abs": 1.9316440983629946e-05,
+              "max_abs_zone": "gas163",
+              "relative_L2": 6.612625809390848e-08,
+              "relative_L2_zone": "gas871"
+            },
+            "nodes_Pa": {
+              "max_abs": 0.07718758298142836,
+              "max_abs_zone": "gas104",
+              "relative_L2": 0.0006735177654927583,
+              "relative_L2_zone": "gas104"
+            },
+            "departure_Pa": {
+              "max_abs": 0.07718750368549565,
+              "max_abs_zone": "gas104",
+              "relative_L2": 0.2828633229846514,
+              "relative_L2_zone": "gas104"
+            }
+          }
+        },
+        {
+          "dt_s": 2.5e-07,
+          "steps": 64000,
+          "peak_stress": {
+            "Pa": 34074.61811635785,
+            "cell_id": 1115,
+            "gauss": 6,
+            "time_s": 0.00908725
+          },
+          "peak_tip": {
+            "abs_m": 0.0007551456680025488,
+            "signed_m": 0.0007551456680025488,
+            "time_s": 0.013670749999999999
+          },
+          "min_gap": 0.9896454337038898,
+          "max_energy_error_fraction": 3.134316901961578e-11,
+          "max_mean_pressure_defect_Pa": 2.553832700868952e-10,
+          "net_work_J": 2.194862667961005e-05,
+          "absolute_work_J": 0.00010384363088147425,
+          "dissipation_J": 1.459670745690664e-06,
+          "free_impulse_norm_Ns": 0.02819286980828401,
+          "series_sha256": "4359cd7ffad960b59852eb62943c377c15be77bc030b1d8f55bd60aa8fe96a45",
+          "peak_abs_Pa": [
+            19.9394284070694,
+            325.13542348547924,
+            182.1882879349269,
+            209.284105812949,
+            18.664889743500556
+          ],
+          "peak_abs_mean_Pa": [
+            19.87127049340084,
+            324.67339404511506,
+            182.09452898259883,
+            208.95867848311056,
+            18.174903164357964
+          ],
+          "peak_abs_nonuniform_Pa": [
+            0.18501284929309403,
+            0.9243620797233802,
+            0.25267807873188985,
+            0.4597399392210466,
+            0.5640414988343885
+          ],
+          "high_mode_pressure_share": [
+            7.222870057211002e-13,
+            2.5938332082968308e-15,
+            0.0,
+            0.0,
+            2.9879692135541837e-09
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 325.13542348547924,
+            "time_s": 0.009084749999999999,
+            "node": 4,
+            "point_m": [
+              0.0015715268150837776,
+              0.11,
+              0.00279334611200201
+            ]
+          }
+        }
+      ]
+    },
+    "pulse-40": {
+      "load": {
+        "kind": "pulse",
+        "duration_s": 3.9999999999999996e-05,
+        "outer_Pa": 2100.0,
+        "force_sha256": "b36d7946912c47f1e347bd688d3498979042bb108451278d6321220af94cf5bd"
+      },
+      "intervals": 64,
+      "reference_dt_s": 3.125e-08,
+      "levels": [
+        {
+          "dt_s": 2e-06,
+          "steps": 64,
+          "peak_stress": {
+            "Pa": 15799.090121819212,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 3.9999999999999996e-05
+          },
+          "peak_tip": {
+            "abs_m": 2.0361671613457026e-08,
+            "signed_m": -2.0361671613457026e-08,
+            "time_s": 3.9999999999999996e-05
+          },
+          "min_gap": 0.9952509053017622,
+          "max_energy_error_fraction": 8.151615589194117e-15,
+          "max_mean_pressure_defect_Pa": 2.2026824808563106e-13,
+          "net_work_J": 3.241986532015408e-05,
+          "absolute_work_J": 3.241986532015408e-05,
+          "dissipation_J": 3.179141703255674e-05,
+          "free_impulse_norm_Ns": 5.9116104548380866e-05,
+          "series_sha256": "28e05d2d1865166e94b8bdb21116b58b8a6f2bab03076b4900c14fadea249e10",
+          "peak_abs_Pa": [
+            20.070775234234965,
+            359.97490037163857,
+            194.55895969113635,
+            214.34098186094437,
+            51.797684145707684
+          ],
+          "peak_abs_mean_Pa": [
+            5.5376314097870045,
+            112.50370265789535,
+            62.52520808567076,
+            73.58669515740678,
+            5.575443879987916
+          ],
+          "peak_abs_nonuniform_Pa": [
+            17.812840219144526,
+            286.9372943773049,
+            215.23768898364784,
+            248.96236524705225,
+            48.43051454936539
+          ],
+          "high_mode_pressure_share": [
+            1.0780503999421661e-07,
+            9.63809628993088e-10,
+            0.0,
+            0.0,
+            7.135550756006846e-07
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 359.97490037163857,
+            "time_s": 6.4e-05,
+            "node": 117,
+            "point_m": [
+              0.029547004854643233,
+              0.15,
+              -0.0008352546954082446
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 2.6840926273016247e-11,
+              "relative_L2": 0.0008662910803304204
+            },
+            "peak_stress_Pa": {
+              "max_abs": 19.538215019792915,
+              "relative_L2": 0.0007426702836570384
+            },
+            "minimum_gap": {
+              "max_abs": 4.981059774422647e-06,
+              "relative_L2": 1.817578765501315e-06
+            },
+            "mean_Pa": {
+              "max_abs": 0.1454114857862976,
+              "max_abs_zone": "gas163",
+              "relative_L2": 0.0008388461775170045,
+              "relative_L2_zone": "gas163"
+            },
+            "nodes_Pa": {
+              "max_abs": 24.15354779394795,
+              "max_abs_zone": "gas163",
+              "relative_L2": 0.1320407665329436,
+              "relative_L2_zone": "gas871"
+            },
+            "departure_Pa": {
+              "max_abs": 24.14425895811881,
+              "max_abs_zone": "gas163",
+              "relative_L2": 0.13371562246957017,
+              "relative_L2_zone": "gas871"
+            }
+          }
+        },
+        {
+          "dt_s": 1e-06,
+          "steps": 128,
+          "peak_stress": {
+            "Pa": 15802.13102849179,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 3.9e-05
+          },
+          "peak_tip": {
+            "abs_m": 2.0357457003902405e-08,
+            "signed_m": -2.0357457003902405e-08,
+            "time_s": 3.9999999999999996e-05
+          },
+          "min_gap": 0.9952506428110977,
+          "max_energy_error_fraction": 6.460860501595447e-15,
+          "max_mean_pressure_defect_Pa": 3.694822225952521e-13,
+          "net_work_J": 3.2513342590695645e-05,
+          "absolute_work_J": 3.2513342590695645e-05,
+          "dissipation_J": 3.1884159519326854e-05,
+          "free_impulse_norm_Ns": 5.9116104548380845e-05,
+          "series_sha256": "9d583733059b18e8573d06979abd54fd42f94ae7265bfa0dff5dd17a8a3f3120",
+          "peak_abs_Pa": [
+            20.220763693039498,
+            363.4656626566338,
+            198.2438389258955,
+            216.42291068110768,
+            51.87250971062864
+          ],
+          "peak_abs_mean_Pa": [
+            5.536079097489768,
+            112.6383595975336,
+            62.628699819930105,
+            73.57536608128143,
+            5.576802325882025
+          ],
+          "peak_abs_nonuniform_Pa": [
+            17.9626231466516,
+            291.6853788141062,
+            215.53608636563774,
+            250.47308635297264,
+            48.507100396669735
+          ],
+          "high_mode_pressure_share": [
+            9.753408341191287e-08,
+            8.757213060407673e-10,
+            0.0,
+            0.0,
+            6.924185603080908e-07
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 363.4656626566338,
+            "time_s": 6.3e-05,
+            "node": 117,
+            "point_m": [
+              0.029547004854643233,
+              0.15,
+              -0.0008352546954082446
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 6.6883829787418286e-12,
+              "relative_L2": 0.00021616677842248723
+            },
+            "peak_stress_Pa": {
+              "max_abs": 4.84776194672304,
+              "relative_L2": 0.00018464393652784094
+            },
+            "minimum_gap": {
+              "max_abs": 1.2420322366146763e-06,
+              "relative_L2": 4.530282564223388e-07
+            },
+            "mean_Pa": {
+              "max_abs": 0.03613473578356263,
+              "max_abs_zone": "gas163",
+              "relative_L2": 0.00021007887190285457,
+              "relative_L2_zone": "gas163"
+            },
+            "nodes_Pa": {
+              "max_abs": 9.041595420972556,
+              "max_abs_zone": "gas163",
+              "relative_L2": 0.03371677493686489,
+              "relative_L2_zone": "gas871"
+            },
+            "departure_Pa": {
+              "max_abs": 9.043475160307281,
+              "max_abs_zone": "gas163",
+              "relative_L2": 0.0341444643959015,
+              "relative_L2_zone": "gas871"
+            }
+          }
+        },
+        {
+          "dt_s": 5e-07,
+          "steps": 256,
+          "peak_stress": {
+            "Pa": 15804.6797442383,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 3.95e-05
+          },
+          "peak_tip": {
+            "abs_m": 2.036359368784621e-08,
+            "signed_m": -2.036359368784621e-08,
+            "time_s": 3.95e-05
+          },
+          "min_gap": 0.9952505784695651,
+          "max_energy_error_fraction": 1.2495889459267576e-14,
+          "max_mean_pressure_defect_Pa": 4.334310688136611e-13,
+          "net_work_J": 3.2536764670283414e-05,
+          "absolute_work_J": 3.2536764670283414e-05,
+          "dissipation_J": 3.190746555530497e-05,
+          "free_impulse_norm_Ns": 5.911610454838072e-05,
+          "series_sha256": "ef5ede062c3a7aa13e75a80b1d2aeca222f1ffcb827b84b845976a90ac3e81b3",
+          "peak_abs_Pa": [
+            20.25023951036355,
+            364.0687816225359,
+            198.58973377988974,
+            217.29535909200354,
+            51.940125108928655
+          ],
+          "peak_abs_mean_Pa": [
+            5.535690018252334,
+            112.63938934226854,
+            62.62561668521923,
+            73.57227729757355,
+            5.578417577168307
+          ],
+          "peak_abs_nonuniform_Pa": [
+            17.997509856330925,
+            293.490048674868,
+            216.04135675793376,
+            251.4739783986285,
+            48.60850668732603
+          ],
+          "high_mode_pressure_share": [
+            9.917875988181965e-08,
+            8.86852706026994e-10,
+            0.0,
+            0.0,
+            6.945674449188565e-07
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 364.0687816225359,
+            "time_s": 6.3e-05,
+            "node": 117,
+            "point_m": [
+              0.029547004854643233,
+              0.15,
+              -0.0008352546954082446
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 1.6663708313750555e-12,
+              "relative_L2": 5.3873081179650686e-05
+            },
+            "peak_stress_Pa": {
+              "max_abs": 1.206930807858953,
+              "relative_L2": 4.600287007983244e-05
+            },
+            "minimum_gap": {
+              "max_abs": 3.0945303985951966e-07,
+              "relative_L2": 1.1286082605362984e-07
+            },
+            "mean_Pa": {
+              "max_abs": 0.00900037839321044,
+              "max_abs_zone": "gas163",
+              "relative_L2": 5.236630276228877e-05,
+              "relative_L2_zone": "gas163"
+            },
+            "nodes_Pa": {
+              "max_abs": 2.465744465327859,
+              "max_abs_zone": "gas649",
+              "relative_L2": 0.008453837836584887,
+              "relative_L2_zone": "gas871"
+            },
+            "departure_Pa": {
+              "max_abs": 2.466773519143377,
+              "max_abs_zone": "gas649",
+              "relative_L2": 0.008561077702926518,
+              "relative_L2_zone": "gas871"
+            }
+          }
+        },
+        {
+          "dt_s": 2.5e-07,
+          "steps": 512,
+          "peak_stress": {
+            "Pa": 15804.761549688708,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 3.925e-05
+          },
+          "peak_tip": {
+            "abs_m": 2.0363419760416622e-08,
+            "signed_m": -2.0363419760416622e-08,
+            "time_s": 3.95e-05
+          },
+          "min_gap": 0.9952504302934448,
+          "max_energy_error_fraction": 3.956319247231681e-15,
+          "max_mean_pressure_defect_Pa": 4.334310688136611e-13,
+          "net_work_J": 3.2542623569304226e-05,
+          "absolute_work_J": 3.2542623569304226e-05,
+          "dissipation_J": 3.19132998345476e-05,
+          "free_impulse_norm_Ns": 5.91161045483807e-05,
+          "series_sha256": "4df54ee74d2eba32b32f22fb749a422557eaf8b80d66de1bab1e8090a4bebef7",
+          "peak_abs_Pa": [
+            20.240496115305575,
+            364.19502942537144,
+            198.919462330855,
+            217.4485625985045,
+            51.94259646204097
+          ],
+          "peak_abs_mean_Pa": [
+            5.53631538569722,
+            112.63966517181629,
+            62.62481538135388,
+            73.57636516245309,
+            5.578281777994735
+          ],
+          "peak_abs_nonuniform_Pa": [
+            17.98503434415126,
+            293.7198755919663,
+            216.05845868633227,
+            251.66278801990836,
+            48.594435345082424
+          ],
+          "high_mode_pressure_share": [
+            9.663324408085775e-08,
+            8.693901640141139e-10,
+            0.0,
+            0.0,
+            6.880245672952802e-07
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 364.19502942537144,
+            "time_s": 6.3e-05,
+            "node": 117,
+            "point_m": [
+              0.029547004854643233,
+              0.15,
+              -0.0008352546954082446
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 4.1163276605725177e-13,
+              "relative_L2": 1.3309157951791528e-05
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.2981750889794057,
+              "relative_L2": 1.1363267665171238e-05
+            },
+            "minimum_gap": {
+              "max_abs": 7.6444192309566e-08,
+              "relative_L2": 2.787931420361935e-08
+            },
+            "mean_Pa": {
+              "max_abs": 0.002223225395425743,
+              "max_abs_zone": "gas163",
+              "relative_L2": 1.2935650668921504e-05,
+              "relative_L2_zone": "gas163"
+            },
+            "nodes_Pa": {
+              "max_abs": 0.5522813465623955,
+              "max_abs_zone": "gas589",
+              "relative_L2": 0.002101877249828296,
+              "relative_L2_zone": "gas871"
+            },
+            "departure_Pa": {
+              "max_abs": 0.5521923158194966,
+              "max_abs_zone": "gas589",
+              "relative_L2": 0.002128540906021653,
+              "relative_L2_zone": "gas871"
+            }
+          }
+        },
+        {
+          "dt_s": 1.25e-07,
+          "steps": 1024,
+          "peak_stress": {
+            "Pa": 15805.01456935541,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 3.9374999999999995e-05
+          },
+          "peak_tip": {
+            "abs_m": 2.0363376260694377e-08,
+            "signed_m": -2.0363376260694377e-08,
+            "time_s": 3.95e-05
+          },
+          "min_gap": 0.9952504256752045,
+          "max_energy_error_fraction": 4.789012979865188e-15,
+          "max_mean_pressure_defect_Pa": 1.7834622667578515e-12,
+          "net_work_J": 3.254408851052615e-05,
+          "absolute_work_J": 3.254408851052615e-05,
+          "dissipation_J": 3.1914758424764546e-05,
+          "free_impulse_norm_Ns": 5.911610454838077e-05,
+          "series_sha256": "a1e8144f127b5ccc8dce39cde3304c53bc71d164a58121455f8875ed755807da",
+          "peak_abs_Pa": [
+            20.236805132288872,
+            364.23305383955665,
+            198.97925542936784,
+            217.48741251975474,
+            51.937730715894304
+          ],
+          "peak_abs_mean_Pa": [
+            5.5362920308328825,
+            112.64074730267409,
+            62.6246124057793,
+            73.5761853130627,
+            5.5784418832310365
+          ],
+          "peak_abs_nonuniform_Pa": [
+            17.981637176165652,
+            293.7951812730301,
+            216.07706775223068,
+            251.70657343764515,
+            48.59680581964856
+          ],
+          "high_mode_pressure_share": [
+            9.629186896655743e-08,
+            8.652167221465878e-10,
+            0.0,
+            0.0,
+            6.925265191883774e-07
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 364.23305383955665,
+            "time_s": 6.2875e-05,
+            "node": 117,
+            "point_m": [
+              0.029547004854643233,
+              0.15,
+              -0.0008352546954082446
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 9.800393259014673e-14,
+              "relative_L2": 3.1688048964069985e-06
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.07099526502861409,
+              "relative_L2": 2.7053743568155086e-06
+            },
+            "minimum_gap": {
+              "max_abs": 1.8200468354656607e-08,
+              "relative_L2": 6.63769753308693e-09
+            },
+            "mean_Pa": {
+              "max_abs": 0.0005293153898122682,
+              "max_abs_zone": "gas163",
+              "relative_L2": 3.0797912021804652e-06,
+              "relative_L2_zone": "gas163"
+            },
+            "nodes_Pa": {
+              "max_abs": 0.1428232994230143,
+              "max_abs_zone": "gas649",
+              "relative_L2": 0.0005073203490371108,
+              "relative_L2_zone": "gas871"
+            },
+            "departure_Pa": {
+              "max_abs": 0.14280362305618155,
+              "max_abs_zone": "gas649",
+              "relative_L2": 0.0005137564342366137,
+              "relative_L2_zone": "gas871"
+            }
+          }
+        },
+        {
+          "dt_s": 6.25e-08,
+          "steps": 2048,
+          "peak_stress": {
+            "Pa": 15805.00635467261,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 3.9374999999999995e-05
+          },
+          "peak_tip": {
+            "abs_m": 2.03633653847653e-08,
+            "signed_m": -2.03633653847653e-08,
+            "time_s": 3.95e-05
+          },
+          "min_gap": 0.9952504245209757,
+          "max_energy_error_fraction": 3.5396654108357554e-15,
+          "max_mean_pressure_defect_Pa": 2.8421709430404007e-12,
+          "net_work_J": 3.25444547594643e-05,
+          "absolute_work_J": 3.25444547594643e-05,
+          "dissipation_J": 3.191512308033704e-05,
+          "free_impulse_norm_Ns": 5.911610454838178e-05,
+          "series_sha256": "93574d116be5ebbac42cfda7c31e58097434b56ee8320147549cc1e788b812d1",
+          "peak_abs_Pa": [
+            20.23584868430184,
+            364.24199832388564,
+            198.99390118017052,
+            217.49924847774162,
+            51.93843247985587
+          ],
+          "peak_abs_mean_Pa": [
+            5.536286192598165,
+            112.64099451629518,
+            62.624911411890345,
+            73.57674149252307,
+            5.5784334338651265
+          ],
+          "peak_abs_nonuniform_Pa": [
+            17.98082803042698,
+            293.80884919876866,
+            216.0781391916233,
+            251.71939029882745,
+            48.595374552357065
+          ],
+          "high_mode_pressure_share": [
+            9.632680947595453e-08,
+            8.650459164903981e-10,
+            0.0,
+            0.0,
+            6.930064463925195e-07
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 364.24199832388564,
+            "time_s": 6.293749999999999e-05,
+            "node": 117,
+            "point_m": [
+              0.029547004854643233,
+              0.15,
+              -0.0008352546954082446
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 1.9600573682472502e-14,
+              "relative_L2": 6.337589461093877e-07
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.014199599227140425,
+              "relative_L2": 5.410683498028328e-07
+            },
+            "minimum_gap": {
+              "max_abs": 3.640067136601033e-09,
+              "relative_L2": 1.3275278366918067e-09
+            },
+            "mean_Pa": {
+              "max_abs": 0.0001058618737914685,
+              "max_abs_zone": "gas163",
+              "relative_L2": 6.159519478171215e-07,
+              "relative_L2_zone": "gas163"
+            },
+            "nodes_Pa": {
+              "max_abs": 0.029049123589359738,
+              "max_abs_zone": "gas649",
+              "relative_L2": 0.00010260214422593776,
+              "relative_L2_zone": "gas871"
+            },
+            "departure_Pa": {
+              "max_abs": 0.029045117348786675,
+              "max_abs_zone": "gas649",
+              "relative_L2": 0.00010390392982239369,
+              "relative_L2_zone": "gas871"
+            }
+          }
+        },
+        {
+          "dt_s": 3.125e-08,
+          "steps": 4096,
+          "peak_stress": {
+            "Pa": 15805.009721934122,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 3.934375e-05
+          },
+          "peak_tip": {
+            "abs_m": 2.0363394876001747e-08,
+            "signed_m": -2.0363394876001747e-08,
+            "time_s": 3.9531249999999995e-05
+          },
+          "min_gap": 0.9952504219972663,
+          "max_energy_error_fraction": 5.830020744627278e-15,
+          "max_mean_pressure_defect_Pa": 5.066169705969514e-12,
+          "net_work_J": 3.2544546322552293e-05,
+          "absolute_work_J": 3.2544546322552293e-05,
+          "dissipation_J": 3.191521424486786e-05,
+          "free_impulse_norm_Ns": 5.911610454838172e-05,
+          "series_sha256": "1a5080f3b1552876ce840bcf857d85144d3c19adbfd6f9f08da2ff9a09779a7e",
+          "peak_abs_Pa": [
+            20.235607946885874,
+            364.24473345641104,
+            198.99787686540049,
+            217.50125838878105,
+            51.93768609125554
+          ],
+          "peak_abs_mean_Pa": [
+            5.53629747651254,
+            112.64106334767462,
+            62.62489832802846,
+            73.57672978944409,
+            5.5784313209465815
+          ],
+          "peak_abs_nonuniform_Pa": [
+            17.980664371196287,
+            293.81225139278627,
+            216.07837780400803,
+            251.72165955184167,
+            48.59474134873109
+          ],
+          "high_mode_pressure_share": [
+            9.634341920014407e-08,
+            8.650635844707171e-10,
+            0.0,
+            0.0,
+            6.930125218200027e-07
+          ],
+          "local_peak": {
+            "zone": "gas163",
+            "signed_peak_Pa": 364.24473345641104,
+            "time_s": 6.290625e-05,
+            "node": 117,
+            "point_m": [
+              0.029547004854643233,
+              0.15,
+              -0.0008352546954082446
+            ]
+          }
+        }
+      ]
+    },
+    "pulse-2": {
+      "load": {
+        "kind": "pulse",
+        "duration_s": 2e-06,
+        "outer_Pa": 2100.0,
+        "force_sha256": "b36d7946912c47f1e347bd688d3498979042bb108451278d6321220af94cf5bd"
+      },
+      "intervals": 64,
+      "reference_dt_s": 7.8125e-09,
+      "levels": [
+        {
+          "dt_s": 2e-06,
+          "steps": 64,
+          "peak_stress": {
+            "Pa": 856.9760930928092,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 1.6e-05
+          },
+          "peak_tip": {
+            "abs_m": 1.1088525182319048e-09,
+            "signed_m": -1.1088525182319048e-09,
+            "time_s": 1.6e-05
+          },
+          "min_gap": 0.9997551860718336,
+          "max_energy_error_fraction": 2.3023489081366268e-15,
+          "max_mean_pressure_defect_Pa": 2.453592884421596e-14,
+          "net_work_J": 2.7592460386678567e-07,
+          "absolute_work_J": 2.7592460386678567e-07,
+          "dissipation_J": 2.734894562878688e-07,
+          "free_impulse_norm_Ns": 2.955805227419045e-06,
+          "series_sha256": "15f9c82623107edb677711048a2890ce8a0dd5ce913f5184fce32ea95a26219b",
+          "peak_abs_Pa": [
+            5.450170632265522,
+            46.64223597875848,
+            55.13978812909636,
+            57.59016297571551,
+            7.077064439158734
+          ],
+          "peak_abs_mean_Pa": [
+            0.4298027946259756,
+            6.136761244185448,
+            3.6704034855099152,
+            4.17799713790615,
+            0.47636220542218666
+          ],
+          "peak_abs_nonuniform_Pa": [
+            5.545955682263655,
+            44.3857916448902,
+            58.0531426641639,
+            57.81364233070478,
+            7.153471261680597
+          ],
+          "high_mode_pressure_share": [
+            0.0034702043101468203,
+            4.890574484925001e-05,
+            0.0,
+            0.0,
+            0.019223725284463266
+          ],
+          "local_peak": {
+            "zone": "gas649",
+            "signed_peak_Pa": 57.59016297571551,
+            "time_s": 9.999999999999999e-06,
+            "node": 32,
+            "point_m": [
+              0.05010154412940821,
+              0.14,
+              -0.0026335438659485485
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 2.4723428415020793e-11,
+              "relative_L2": 0.005610683511036803
+            },
+            "peak_stress_Pa": {
+              "max_abs": 27.07784786546145,
+              "relative_L2": 0.0077157158921071405
+            },
+            "minimum_gap": {
+              "max_abs": 6.823302052816338e-06,
+              "relative_L2": 8.502871300676882e-07
+            },
+            "mean_Pa": {
+              "max_abs": 0.20067760538593116,
+              "max_abs_zone": "gas589",
+              "relative_L2": 0.06306121671229092,
+              "relative_L2_zone": "gas104"
+            },
+            "nodes_Pa": {
+              "max_abs": 81.78610449662699,
+              "max_abs_zone": "gas649",
+              "relative_L2": 1.1654354562763882,
+              "relative_L2_zone": "gas589"
+            },
+            "departure_Pa": {
+              "max_abs": 81.74215221838682,
+              "max_abs_zone": "gas649",
+              "relative_L2": 1.1847714509681355,
+              "relative_L2_zone": "gas589"
+            }
+          }
+        },
+        {
+          "dt_s": 1e-06,
+          "steps": 128,
+          "peak_stress": {
+            "Pa": 857.2513619956366,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 1.6e-05
+          },
+          "peak_tip": {
+            "abs_m": 1.1067294906476381e-09,
+            "signed_m": -1.1067294906476381e-09,
+            "time_s": 1.6e-05
+          },
+          "min_gap": 0.999755203298512,
+          "max_energy_error_fraction": 5.843525028983558e-15,
+          "max_mean_pressure_defect_Pa": 2.853273173286652e-14,
+          "net_work_J": 2.899047896785123e-07,
+          "absolute_work_J": 2.899047896785123e-07,
+          "dissipation_J": 2.873802508610539e-07,
+          "free_impulse_norm_Ns": 2.955805227419045e-06,
+          "series_sha256": "ddbf914048a181f0183713d584c3c9389fb4d9a7860f8ac9ed0d5cedf84c45eb",
+          "peak_abs_Pa": [
+            5.082363824074517,
+            51.63294202344224,
+            59.58733489939258,
+            64.7684585625667,
+            7.65368036765604
+          ],
+          "peak_abs_mean_Pa": [
+            0.4070562150721816,
+            6.147401458918899,
+            3.6532496533613257,
+            4.176696597517475,
+            0.4864733630864778
+          ],
+          "peak_abs_nonuniform_Pa": [
+            4.955646705449753,
+            45.771200285001726,
+            56.434974640791836,
+            60.61809969249223,
+            7.491276574025839
+          ],
+          "high_mode_pressure_share": [
+            0.004082015602469083,
+            6.167268476496271e-05,
+            0.0,
+            0.0,
+            0.020917159206062883
+          ],
+          "local_peak": {
+            "zone": "gas649",
+            "signed_peak_Pa": 64.7684585625667,
+            "time_s": 9e-06,
+            "node": 32,
+            "point_m": [
+              0.05010154412940821,
+              0.14,
+              -0.0026335438659485485
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 6.222002840513017e-12,
+              "relative_L2": 0.001874905764589869
+            },
+            "peak_stress_Pa": {
+              "max_abs": 11.096462314852488,
+              "relative_L2": 0.0032076802318824413
+            },
+            "minimum_gap": {
+              "max_abs": 3.234812262387088e-06,
+              "relative_L2": 4.1078459199130993e-07
+            },
+            "mean_Pa": {
+              "max_abs": 0.09088662979997131,
+              "max_abs_zone": "gas589",
+              "relative_L2": 0.01748803885754933,
+              "relative_L2_zone": "gas104"
+            },
+            "nodes_Pa": {
+              "max_abs": 59.37398556876151,
+              "max_abs_zone": "gas649",
+              "relative_L2": 1.0982890247298487,
+              "relative_L2_zone": "gas104"
+            },
+            "departure_Pa": {
+              "max_abs": 59.377815919378534,
+              "max_abs_zone": "gas649",
+              "relative_L2": 1.1074929277506393,
+              "relative_L2_zone": "gas104"
+            }
+          }
+        },
+        {
+          "dt_s": 5e-07,
+          "steps": 256,
+          "peak_stress": {
+            "Pa": 857.5633402703319,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 1.6e-05
+          },
+          "peak_tip": {
+            "abs_m": 1.1065327846396154e-09,
+            "signed_m": -1.1065327846396154e-09,
+            "time_s": 1.6e-05
+          },
+          "min_gap": 0.9997551852573593,
+          "max_energy_error_fraction": 7.920325285693576e-15,
+          "max_mean_pressure_defect_Pa": 3.597122599785507e-14,
+          "net_work_J": 3.342006628125369e-07,
+          "absolute_work_J": 3.342006628125369e-07,
+          "dissipation_J": 3.3156627071460206e-07,
+          "free_impulse_norm_Ns": 2.955805227419045e-06,
+          "series_sha256": "5b25eb1f9ebcd9b9b4b31b6b8d56bdb183cb406cf46f1cfa3f07669067f503a2",
+          "peak_abs_Pa": [
+            5.972962469049443,
+            54.584245010937614,
+            68.57934749155615,
+            69.75281801301765,
+            8.646581280038614
+          ],
+          "peak_abs_mean_Pa": [
+            0.3979455797027906,
+            6.151614739229254,
+            3.6513654559546165,
+            4.177600969698651,
+            0.49330155679187154
+          ],
+          "peak_abs_nonuniform_Pa": [
+            5.645470346058301,
+            54.095773581060605,
+            65.12847510015364,
+            65.62734297173486,
+            8.727207395110586
+          ],
+          "high_mode_pressure_share": [
+            0.006272082512735714,
+            0.00010148395570333494,
+            0.0,
+            0.0,
+            0.04042864700461802
+          ],
+          "local_peak": {
+            "zone": "gas649",
+            "signed_peak_Pa": 69.75281801301765,
+            "time_s": 8.5e-06,
+            "node": 32,
+            "point_m": [
+              0.05010154412940821,
+              0.14,
+              -0.0026335438659485485
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 1.3523601538461e-12,
+              "relative_L2": 0.00037972451110783863
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.600154638102822,
+              "relative_L2": 0.0004264259082584745
+            },
+            "minimum_gap": {
+              "max_abs": 7.65882681497132e-07,
+              "relative_L2": 9.678479716681117e-08
+            },
+            "mean_Pa": {
+              "max_abs": 0.017010538988695645,
+              "max_abs_zone": "gas589",
+              "relative_L2": 0.0030897693087579095,
+              "relative_L2_zone": "gas649"
+            },
+            "nodes_Pa": {
+              "max_abs": 48.40642342780371,
+              "max_abs_zone": "gas649",
+              "relative_L2": 0.9484530506784176,
+              "relative_L2_zone": "gas104"
+            },
+            "departure_Pa": {
+              "max_abs": 48.39027327289002,
+              "max_abs_zone": "gas649",
+              "relative_L2": 0.9564086382209149,
+              "relative_L2_zone": "gas104"
+            }
+          }
+        },
+        {
+          "dt_s": 2.5e-07,
+          "steps": 512,
+          "peak_stress": {
+            "Pa": 857.6698026694469,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 1.625e-05
+          },
+          "peak_tip": {
+            "abs_m": 1.1064665811941255e-09,
+            "signed_m": -1.1064665811941255e-09,
+            "time_s": 1.6e-05
+          },
+          "min_gap": 0.9997551799198869,
+          "max_energy_error_fraction": 3.997489816485374e-15,
+          "max_mean_pressure_defect_Pa": 2.3092638912203256e-14,
+          "net_work_J": 3.4432321343557675e-07,
+          "absolute_work_J": 3.4432321343557675e-07,
+          "dissipation_J": 3.41660532137311e-07,
+          "free_impulse_norm_Ns": 2.955805227419045e-06,
+          "series_sha256": "909fc7ef21596df24c93aa9f7e4e46ccb0a2e2c8483b1e2d8247a56a4cb149ca",
+          "peak_abs_Pa": [
+            6.214278205943581,
+            55.35414440035103,
+            69.69551589460306,
+            71.13735867526424,
+            9.197623189718872
+          ],
+          "peak_abs_mean_Pa": [
+            0.3964013870409633,
+            6.152631716602656,
+            3.651014197854648,
+            4.178351720566163,
+            0.4948708751548348
+          ],
+          "peak_abs_nonuniform_Pa": [
+            5.860061447845041,
+            54.856186998721554,
+            66.22781876426548,
+            67.02733098885423,
+            9.032772886983992
+          ],
+          "high_mode_pressure_share": [
+            0.007011205244242423,
+            0.00011546487683851195,
+            0.0,
+            0.0,
+            0.04645148233740471
+          ],
+          "local_peak": {
+            "zone": "gas649",
+            "signed_peak_Pa": 71.13735867526424,
+            "time_s": 8.249999999999999e-06,
+            "node": 32,
+            "point_m": [
+              0.05010154412940821,
+              0.14,
+              -0.0026335438659485485
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 3.2973372910641636e-13,
+              "relative_L2": 9.077523994762233e-05
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.1591966620093217,
+              "relative_L2": 0.00012034901927026821
+            },
+            "minimum_gap": {
+              "max_abs": 1.8589336114871458e-07,
+              "relative_L2": 2.3469964505503777e-08
+            },
+            "mean_Pa": {
+              "max_abs": 0.004765551857996875,
+              "max_abs_zone": "gas649",
+              "relative_L2": 0.0009011634903069147,
+              "relative_L2_zone": "gas649"
+            },
+            "nodes_Pa": {
+              "max_abs": 18.645509151720614,
+              "max_abs_zone": "gas649",
+              "relative_L2": 0.4659914575321589,
+              "relative_L2_zone": "gas104"
+            },
+            "departure_Pa": {
+              "max_abs": 18.643678122199443,
+              "max_abs_zone": "gas649",
+              "relative_L2": 0.4699001747369954,
+              "relative_L2_zone": "gas104"
+            }
+          }
+        },
+        {
+          "dt_s": 1.25e-07,
+          "steps": 1024,
+          "peak_stress": {
+            "Pa": 857.6829109849127,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 1.6125e-05
+          },
+          "peak_tip": {
+            "abs_m": 1.1064496138132304e-09,
+            "signed_m": -1.1064496138132304e-09,
+            "time_s": 1.6e-05
+          },
+          "min_gap": 0.9997551797215344,
+          "max_energy_error_fraction": 3.966976631387704e-15,
+          "max_mean_pressure_defect_Pa": 1.0014211682118912e-13,
+          "net_work_J": 3.4697167822910615e-07,
+          "absolute_work_J": 3.4697167822910615e-07,
+          "dissipation_J": 3.4430150038183173e-07,
+          "free_impulse_norm_Ns": 2.955805227419045e-06,
+          "series_sha256": "4487c50cbf344ded33421aaf47a53d12877247708bf0828b4a8ec1e40ad4bdab",
+          "peak_abs_Pa": [
+            6.299498497138019,
+            55.288127153590736,
+            70.09513756761007,
+            71.33062146188394,
+            8.447093883244877
+          ],
+          "peak_abs_mean_Pa": [
+            0.3962680536107647,
+            6.1529075385708385,
+            3.6509390533778285,
+            4.1784887068229635,
+            0.49508327270818797
+          ],
+          "peak_abs_nonuniform_Pa": [
+            5.943948948663118,
+            54.78642655627129,
+            66.62755033906588,
+            67.22074067465275,
+            8.280829043738292
+          ],
+          "high_mode_pressure_share": [
+            0.007199046272018308,
+            0.00011958140957180104,
+            0.0,
+            0.0,
+            0.04801555554467833
+          ],
+          "local_peak": {
+            "zone": "gas649",
+            "signed_peak_Pa": 71.33062146188394,
+            "time_s": 8.249999999999999e-06,
+            "node": 32,
+            "point_m": [
+              0.05010154412940821,
+              0.14,
+              -0.0026335438659485485
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 8.178224694373017e-14,
+              "relative_L2": 2.2395034652121065e-05
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.038615799405874895,
+              "relative_L2": 2.9812660881185665e-05
+            },
+            "minimum_gap": {
+              "max_abs": 4.600850556091274e-08,
+              "relative_L2": 5.8075497464306985e-09
+            },
+            "mean_Pa": {
+              "max_abs": 0.001129556443811408,
+              "max_abs_zone": "gas649",
+              "relative_L2": 0.00022712928544084765,
+              "relative_L2_zone": "gas649"
+            },
+            "nodes_Pa": {
+              "max_abs": 4.533321629230578,
+              "max_abs_zone": "gas649",
+              "relative_L2": 0.3029249725337881,
+              "relative_L2_zone": "gas871"
+            },
+            "departure_Pa": {
+              "max_abs": 4.53293107582153,
+              "max_abs_zone": "gas649",
+              "relative_L2": 0.30350038369816557,
+              "relative_L2_zone": "gas871"
+            }
+          }
+        },
+        {
+          "dt_s": 6.25e-08,
+          "steps": 2048,
+          "peak_stress": {
+            "Pa": 857.6855111486718,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 1.61875e-05
+          },
+          "peak_tip": {
+            "abs_m": 1.1064454436724474e-09,
+            "signed_m": -1.1064454436724474e-09,
+            "time_s": 1.6e-05
+          },
+          "min_gap": 0.9997551791207611,
+          "max_energy_error_fraction": 3.502476192627052e-15,
+          "max_mean_pressure_defect_Pa": 2.113864638886298e-13,
+          "net_work_J": 3.476425804809773e-07,
+          "absolute_work_J": 3.476425804809773e-07,
+          "dissipation_J": 3.449704958924827e-07,
+          "free_impulse_norm_Ns": 2.955805227419048e-06,
+          "series_sha256": "20f7bb5b61f5891ea59194f8e70f49247ab81c6cf8abdd7b38c1995c270ca005",
+          "peak_abs_Pa": [
+            6.315670771054894,
+            55.24369907167578,
+            70.20455602447231,
+            71.41956651264854,
+            9.044751407012452
+          ],
+          "peak_abs_mean_Pa": [
+            0.39617863176306256,
+            6.153007525364917,
+            3.6509065940152263,
+            4.178525675460265,
+            0.49509693213460776
+          ],
+          "peak_abs_nonuniform_Pa": [
+            5.960121803290981,
+            54.741051472425085,
+            66.7413054974945,
+            67.31381905015274,
+            8.877264905532
+          ],
+          "high_mode_pressure_share": [
+            0.007270765518861374,
+            0.00012052855473649344,
+            0.0,
+            0.0,
+            0.048402124755203245
+          ],
+          "local_peak": {
+            "zone": "gas649",
+            "signed_peak_Pa": 71.41956651264854,
+            "time_s": 8.187499999999999e-06,
+            "node": 32,
+            "point_m": [
+              0.05010154412940821,
+              0.14,
+              -0.0026335438659485485
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 2.018035274640707e-14,
+              "relative_L2": 5.515413765931692e-06
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.010877151933271989,
+              "relative_L2": 7.669844850235363e-06
+            },
+            "minimum_gap": {
+              "max_abs": 1.1346378614440766e-08,
+              "relative_L2": 1.432158760448951e-09
+            },
+            "mean_Pa": {
+              "max_abs": 0.0002763550220261646,
+              "max_abs_zone": "gas649",
+              "relative_L2": 5.618096898314486e-05,
+              "relative_L2_zone": "gas649"
+            },
+            "nodes_Pa": {
+              "max_abs": 2.4941354687819564,
+              "max_abs_zone": "gas871",
+              "relative_L2": 0.15677977719669042,
+              "relative_L2_zone": "gas871"
+            },
+            "departure_Pa": {
+              "max_abs": 2.494141882998729,
+              "max_abs_zone": "gas871",
+              "relative_L2": 0.15707756749498525,
+              "relative_L2_zone": "gas871"
+            }
+          }
+        },
+        {
+          "dt_s": 3.125e-08,
+          "steps": 4096,
+          "peak_stress": {
+            "Pa": 857.6862746007862,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 1.615625e-05
+          },
+          "peak_tip": {
+            "abs_m": 1.1064444167606288e-09,
+            "signed_m": -1.1064444167606288e-09,
+            "time_s": 1.6e-05
+          },
+          "min_gap": 0.999755179109837,
+          "max_energy_error_fraction": 2.7397420016354154e-15,
+          "max_mean_pressure_defect_Pa": 1.8329782136561334e-13,
+          "net_work_J": 3.478108760212723e-07,
+          "absolute_work_J": 3.478108760212723e-07,
+          "dissipation_J": 3.4513831182887727e-07,
+          "free_impulse_norm_Ns": 2.9558052274190426e-06,
+          "series_sha256": "4c43261ddcfc877f234b1175887a7ea98c0a17327ec140f887e45b224915277e",
+          "peak_abs_Pa": [
+            6.319618656041642,
+            55.23365692070112,
+            70.23055006489983,
+            71.43386606286754,
+            9.109053735869146
+          ],
+          "peak_abs_mean_Pa": [
+            0.3961709460417719,
+            6.153023449624392,
+            3.6509052315712456,
+            4.178539262340914,
+            0.4951335432326383
+          ],
+          "peak_abs_nonuniform_Pa": [
+            5.964069834875146,
+            54.730455202235795,
+            66.76514826738355,
+            67.32812775661456,
+            8.941321253312887
+          ],
+          "high_mode_pressure_share": [
+            0.0072883332934991765,
+            0.00012081316980481013,
+            0.0,
+            0.0,
+            0.04853827488453057
+          ],
+          "local_peak": {
+            "zone": "gas649",
+            "signed_peak_Pa": 71.43386606286754,
+            "time_s": 8.187499999999999e-06,
+            "node": 32,
+            "point_m": [
+              0.05010154412940821,
+              0.14,
+              -0.0026335438659485485
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 4.803378698858944e-15,
+              "relative_L2": 1.312303049842602e-06
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.002631640572502647,
+              "relative_L2": 1.9075924483862503e-06
+            },
+            "minimum_gap": {
+              "max_abs": 2.7002990954372308e-09,
+              "relative_L2": 3.408322648038428e-10
+            },
+            "mean_Pa": {
+              "max_abs": 6.562467843429509e-05,
+              "max_abs_zone": "gas649",
+              "relative_L2": 1.3526159914698666e-05,
+              "relative_L2_zone": "gas871"
+            },
+            "nodes_Pa": {
+              "max_abs": 0.5857021246378857,
+              "max_abs_zone": "gas871",
+              "relative_L2": 0.0417867455617863,
+              "relative_L2_zone": "gas871"
+            },
+            "departure_Pa": {
+              "max_abs": 0.5857055938466309,
+              "max_abs_zone": "gas871",
+              "relative_L2": 0.041866114568798234,
+              "relative_L2_zone": "gas871"
+            }
+          }
+        },
+        {
+          "dt_s": 1.5625e-08,
+          "steps": 8192,
+          "peak_stress": {
+            "Pa": 857.6865934727768,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 1.6171875e-05
+          },
+          "peak_tip": {
+            "abs_m": 1.1064445091023514e-09,
+            "signed_m": -1.1064445091023514e-09,
+            "time_s": 1.6015624999999998e-05
+          },
+          "min_gap": 0.9997551791071213,
+          "max_energy_error_fraction": 8.674799404575863e-15,
+          "max_mean_pressure_defect_Pa": 6.900036098045348e-13,
+          "net_work_J": 3.4785298585713896e-07,
+          "absolute_work_J": 3.4785298585713896e-07,
+          "dissipation_J": 3.45180301834974e-07,
+          "free_impulse_norm_Ns": 2.95580522741904e-06,
+          "series_sha256": "0e4985e3e3744c7f56cf748ef82a6d892c95c868d166c28fab09366c454598ea",
+          "peak_abs_Pa": [
+            6.320599544632991,
+            55.23013565633818,
+            70.23504151331974,
+            71.43786179987165,
+            9.117630893462447
+          ],
+          "peak_abs_mean_Pa": [
+            0.39616504476470393,
+            6.153027880064323,
+            3.65090277570285,
+            4.1785412213675865,
+            0.4951346723981596
+          ],
+          "peak_abs_nonuniform_Pa": [
+            5.965050760119799,
+            54.72663630436005,
+            66.76964168207863,
+            67.3316898001196,
+            8.949836784967511
+          ],
+          "high_mode_pressure_share": [
+            0.00729256911797878,
+            0.00012088730315716633,
+            0.0,
+            0.0,
+            0.04856418778223398
+          ],
+          "local_peak": {
+            "zone": "gas649",
+            "signed_peak_Pa": 71.43786179987165,
+            "time_s": 8.203125e-06,
+            "node": 32,
+            "point_m": [
+              0.05010154412940821,
+              0.14,
+              -0.0026335438659485485
+            ]
+          },
+          "common_clock_worst": {
+            "tip_m": {
+              "max_abs": 9.606024614750044e-16,
+              "relative_L2": 2.6241565877617125e-07
+            },
+            "peak_stress_Pa": {
+              "max_abs": 0.0005148635261207346,
+              "relative_L2": 3.851077831083817e-07
+            },
+            "minimum_gap": {
+              "max_abs": 5.399988234344733e-10,
+              "relative_L2": 6.815855536504302e-11
+            },
+            "mean_Pa": {
+              "max_abs": 1.3115137691421808e-05,
+              "max_abs_zone": "gas649",
+              "relative_L2": 2.6948841227375366e-06,
+              "relative_L2_zone": "gas871"
+            },
+            "nodes_Pa": {
+              "max_abs": 0.10741883347577108,
+              "max_abs_zone": "gas871",
+              "relative_L2": 0.008369685617128551,
+              "relative_L2_zone": "gas871"
+            },
+            "departure_Pa": {
+              "max_abs": 0.10741913054593066,
+              "max_abs_zone": "gas871",
+              "relative_L2": 0.00838558304290065,
+              "relative_L2_zone": "gas871"
+            }
+          }
+        },
+        {
+          "dt_s": 7.8125e-09,
+          "steps": 16384,
+          "peak_stress": {
+            "Pa": 857.6866260918598,
+            "cell_id": 1110,
+            "gauss": 2,
+            "time_s": 1.6171875e-05
+          },
+          "peak_tip": {
+            "abs_m": 1.1064444454867776e-09,
+            "signed_m": -1.1064444454867776e-09,
+            "time_s": 1.6015624999999998e-05
+          },
+          "min_gap": 0.9997551791064434,
+          "max_energy_error_fraction": 9.283276247387712e-15,
+          "max_mean_pressure_defect_Pa": 1.5969447986208252e-12,
+          "net_work_J": 3.478635155681961e-07,
+          "absolute_work_J": 3.478635155681961e-07,
+          "dissipation_J": 3.4519080160177025e-07,
+          "free_impulse_norm_Ns": 2.955805227419041e-06,
+          "series_sha256": "970554daf4e133f417ec133bfe199d00e871db892c5fe3b693edfb4f45eeb135",
+          "peak_abs_Pa": [
+            6.32103846498634,
+            55.229420694087345,
+            70.23664597767014,
+            71.43956497931394,
+            9.11932592207924
+          ],
+          "peak_abs_mean_Pa": [
+            0.39616427115245056,
+            6.153029414573476,
+            3.6509022343484125,
+            4.178541711542572,
+            0.4951349549539379
+          ],
+          "peak_abs_nonuniform_Pa": [
+            5.965406168682854,
+            54.72608516156633,
+            66.77178558624787,
+            67.33330877493181,
+            8.951500568680332
+          ],
+          "high_mode_pressure_share": [
+            0.007293616566374998,
+            0.00012090601157486196,
+            0.0,
+            0.0,
+            0.048570645973782564
+          ],
+          "local_peak": {
+            "zone": "gas649",
+            "signed_peak_Pa": 71.43956497931394,
+            "time_s": 8.1953125e-06,
+            "node": 32,
+            "point_m": [
+              0.05010154412940821,
+              0.14,
+              -0.0026335438659485485
+            ]
+          }
+        }
+      ]
+    }
+  }
+}

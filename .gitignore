@@ -1,0 +1,13 @@
+.venv/
+.venv*/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+*.py[cod]
+*.so
+*.dylib
+.DS_Store
+/build/
+/dist/
+/runs/

@@ -1,0 +1,13 @@
+{
+  "kind": "solid",
+  "formulation": "stvk",
+  "load_steps": 5,
+  "geometry": {
+    "type": "block",
+    "size": [0.3, 0.02, 0.012],
+    "shape": [100, 2, 4]
+  },
+  "material": "rohacell-31",
+  "supports": {"x-": "xyz"},
+  "loads": [{"patch": "x+", "force_N": [0, 0, -1.0]}]
+}

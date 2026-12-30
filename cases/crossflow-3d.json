@@ -1,0 +1,49 @@
+{
+  "kind": "crossflow",
+  "inner_m": 0.008,
+  "outer_m": 0.01,
+  "length_m": 0.08,
+  "shape": [
+    2,
+    32,
+    12
+  ],
+  "material": "epoxy",
+  "bore": {
+    "model": "acoustic-3d",
+    "rho_kg_m3": 1000.0,
+    "sound_speed_m_s": 1480.0,
+    "inlet": {
+      "peak_Pa": 30000.0,
+      "start_s": 0.018,
+      "duration_s": 0.0006
+    },
+    "outlet": 0.0
+  },
+  "speed_m_s": 15.0,
+  "rho_kg_m3": 1.2,
+  "nu_m2_s": 1.5e-05,
+  "cells_per_diameter": 12,
+  "boundary": "radiation",
+  "collision": "recursive",
+  "lattice_speed": 0.05,
+  "clearance": [
+    3.5,
+    6.5,
+    3.5
+  ],
+  "steps": 4800,
+  "ramp_steps": 1600,
+  "controls": {
+    "rtol": 1e-06,
+    "force_atol": 1e-10,
+    "velocity_atol": 1e-10,
+    "displacement_atol": 1e-15,
+    "max_iter": 60
+  },
+  "damping_s": 1e-06,
+  "cs": 0.16,
+  "ib_iterations": 5,
+  "threads": 5,
+  "snapshots": 121
+}

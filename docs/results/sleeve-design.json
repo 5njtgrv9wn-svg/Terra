@@ -1,0 +1,120 @@
+{
+  "case": {
+    "kind": "sleeve-design",
+    "tube_case": {
+      "inner_m": 0.02,
+      "outer_m": 0.026,
+      "jacket_m": 0.035,
+      "length_m": 0.12,
+      "shape": [
+        4,
+        12,
+        10
+      ],
+      "material": "al-6061-t6",
+      "dt_s": 2e-06,
+      "steps": 110,
+      "damping_s": 3e-07,
+      "bore": {
+        "rho_kg_m3": 1000.0,
+        "sound_speed_m_s": 1480.0,
+        "inlet": {
+          "peak_Pa": 40000.0,
+          "start_s": 0.0,
+          "duration_s": 0.0001
+        },
+        "outlet": null
+      },
+      "annulus": {
+        "rho_kg_m3": 850.0,
+        "sound_speed_m_s": 1300.0,
+        "drag_per_s": 250.0,
+        "inlet": null,
+        "outlet": 0.0
+      },
+      "controls": {
+        "rtol": 1e-06,
+        "velocity_atol": 1e-10,
+        "displacement_atol": 1e-14
+      }
+    },
+    "design": {
+      "volume_fraction": 0.8,
+      "filter_radius_m": 0.004,
+      "iterations": 8
+    },
+    "samples": 8
+  },
+  "execution": {
+    "status": "complete",
+    "samples": 8,
+    "elapsed_s": 3.907721667
+  },
+  "hashes": {
+    "binary.npz": "080bd8d24e25b08c36230341aec5e1448be103546ce1d662bb531128c9138a0c",
+    "binary.obj": "9a11c14de247dfbd36807917e1ebde659c259cf1b62a0187250f7f69e6cde74a",
+    "binary.vtu": "b182db2b331bc7f49404706f85a591dd5bb080abc2718ffc7282b164639a48f7",
+    "case.json": "b696443deea4232179f5c8b9e979a1f0f726fa69467f90f7503b5dde54279b10",
+    "density.vtu": "6dd440bd09241fc6d39c137508c83f343f844832a958d54bfc49313a68d9093e",
+    "evolution.npz": "9d800f9011f94ae82dc4e9ddd0563b7ca5c7794f416c5328a453abbc4c5dcd1b",
+    "history.csv": "8572eeda8e73095bf98fc283ab94d2a3794a405ce62a7fc73845e1812e962571",
+    "metadata.json": "a4fa264e86360f4250a3af1d92302b9f9994940eb5cf91dbf87d6637499d5342",
+    "status.json": "57723946bea9226a42c09870332f8644d000d0e206dc4ae8b347c4c635db82d4",
+    "summary.json": "70c07aebb7fe13990534077ae48166be245be5d3c8c67ac150a2d77502153a5b"
+  },
+  "source_manifest_sha256": "f9ac00f8fd364af8fb4068465a2f597079f085c668f1b72b953d4565bc862805",
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "initial_mass_kg": 0.268272,
+  "protected_cells": 288,
+  "cell_count": 480,
+  "summary": {
+    "initial_compliance_J": 1.3758272346533639e-05,
+    "final_compliance_J": 1.2317562898843186e-05,
+    "final_under_initial_loads_J": 1.2004987744950636e-05,
+    "initial_load_reduction": 0.1274349393166896,
+    "volume_fraction": 0.8000000000000014,
+    "mass_kg": 0.21461760000000046,
+    "added_m3": 7.504336140848686e-06,
+    "removed_m3": 7.504336140848681e-06,
+    "max_change_last": 0.10094823268064426,
+    "regrown_cells": 0,
+    "final_loading": {
+      "max_displacement_m": 9.966626114938963e-08,
+      "max_outside_pressure_Pa": 17302.814220850807,
+      "max_energy_defect_J": 1.714574527278065e-13,
+      "pulse_work_J": 5.726526382058693e-05,
+      "initial_energy_J": 0.0,
+      "loss_J": 1.2399592840219533e-06,
+      "max_duct_defect_J": 3.8698817777680847e-20,
+      "max_iterations": 6,
+      "worst_accepted_ratio": 0.9965872475155538
+    },
+    "full_mass_kg": 0.268272,
+    "full_compliance_J": 8.96798095501903e-06,
+    "binary_cutoff": 0.5803392618676987,
+    "binary_bridge_ids": [],
+    "binary_cells": 384,
+    "dropped_cells": 0,
+    "binary_mass_kg": 0.21418020000000026,
+    "binary_volume_fraction": 0.798369565217391,
+    "binary_compliance_J": 1.3105957673396999e-05,
+    "binary_under_initial_loads_J": 1.2779323897678165e-05,
+    "binary_max_displacement_m": 8.754413533761127e-08,
+    "binary_fsi": {
+      "max_displacement_m": 1.2352407591733557e-07,
+      "max_outside_pressure_Pa": 10876.984777908838,
+      "max_energy_defect_J": 1.985532845452144e-13,
+      "pulse_work_J": 5.659059878325749e-05,
+      "initial_energy_J": 0.0,
+      "loss_J": 1.1675332820676594e-06,
+      "max_duct_defect_J": 4.586551060484028e-20,
+      "max_iterations": 6,
+      "worst_accepted_ratio": 0.9640150607302369
+    }
+  }
+}

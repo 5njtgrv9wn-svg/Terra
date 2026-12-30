@@ -1,0 +1,12 @@
+{
+  "kind": "vortex",
+  "panels": [6, 18],
+  "wake_chords": 15,
+  "mirror_root": true,
+  "speed_m_s": 180,
+  "duration_s": 1.75,
+  "incidence_deg": 0.05,
+  "neutral_guess": [165, 69],
+  "beam_modes": 4,
+  "snapshots": 241
+}

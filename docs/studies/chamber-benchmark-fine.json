@@ -1,0 +1,180 @@
+{
+  "parameters": {
+    "radius_m": 0.02,
+    "thickness_m": 0.0004,
+    "solid_density_kg_m3": 1000.0,
+    "E_Pa": 7000000.0,
+    "poisson": 0.3,
+    "rho_kg_m3": 20.0,
+    "sound_m_s": 100.0,
+    "nu_m2_s": 0.01,
+    "initial_Pa": 10.0
+  },
+  "controls": {
+    "max_iter": 40,
+    "rtol": 1e-07,
+    "displacement_atol": 1e-14,
+    "velocity_atol": 1e-10,
+    "force_atol": 1e-11,
+    "omega": 0.75,
+    "omega_min": 0.01,
+    "omega_max": 1.0
+  },
+  "fundamental_period_s": 0.000622889715716902,
+  "initial_energy_J": 8.377580409572783e-09,
+  "membrane_mass_kg": 0.002010619298297468,
+  "spring_N_m": 100530.9649148734,
+  "radial_convergence": {
+    "24": {
+      "modes": [
+        96,
+        192
+      ],
+      "wall": 5.0511959316897954e-08,
+      "traction": 5.885006596248246e-07,
+      "trace": 0.0021497858983289984,
+      "pressure": 0.0002463114455656433,
+      "velocity": 6.228613514361822e-07,
+      "energy_fraction_max": 2.0293542180027657e-08,
+      "final_loss_fraction": 0.07778258870700339
+    }
+  },
+  "astra_sha256": {
+    "astra_les.py": "4377cb23eb06e90d618d3b5975625908b104e8023395b73f313f6a93831728d2",
+    "flow.cpp": "830a429cce145c326f35df2505a65548479f4e3cf2129c704baf212aaeb12029",
+    "lattice.h": "06614599632666a8d01adb9fb5c624a3a5e3e4588b56b23c1461a4bdcc55a547",
+    "build/libastra_les.so": "6ae165700db1fd6f11d81c804504ef2c1213a675ed9a19531f24b29da59f513c",
+    "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+    "refinement.h": "1b828f4963af8ac9bc38a331e36f7a2e179a42a4539e4312ebc2b38ba45a5822",
+    "reflux.h": "fb9e1832469c01180e80d02efe22d92ba2a354f5c7e50a71c29c874f687ab617",
+    "skin.h": "c6b388ae280bf695993a37ba3b0d45ceffb449b116a43e563345c62f3b1ae0c5",
+    "surface.h": "06798016e0b1775a813eb1fbcae716ba18f785f3023b0fccd68f89a8315515a5",
+    "trace.h": "506b135f7d24c385d4e835bcba10de21302516263cbc4833595c852c836681fa"
+  },
+  "methods": {
+    "impulse": {
+      "24": {
+        "n": 24,
+        "time_scheme": "impulse",
+        "steps": 523,
+        "complete_window": true,
+        "modes": 96,
+        "triangle_count": 6912,
+        "corner_radius_m": 0.02001410575772968,
+        "chamber": {
+          "model": "astra",
+          "time_scheme": "impulse",
+          "mass_rule": "volume",
+          "bulk_tau": 0.7100111604177264,
+          "astra": {
+            "shape": [
+              57,
+              57,
+              57
+            ],
+            "dx": 0.000824742268041237,
+            "dt": 4.761651704656707e-06,
+            "rho": 20.0,
+            "nu": 0.01,
+            "velocity": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "origin": [
+              -0.02309278350515464,
+              -0.02309278350515464,
+              -0.02309278350515464
+            ],
+            "cs": 0.0,
+            "boundary": "periodic",
+            "ib_iterations": 3,
+            "threads": 1,
+            "ramp_steps": 0,
+            "gust_amplitude": 0.0,
+            "gust_frequency": 0.0,
+            "gust_cycles": 0,
+            "collision": "recursive"
+          },
+          "markers": 3458,
+          "active_sites": 59765,
+          "volume_m3": 3.351032163829103e-05,
+          "fluid_mass_kg": 0.0006702399430874589,
+          "bulk_Pa": 200000.0,
+          "sound_m_s": 100.0,
+          "initial_Pa": 10.0,
+          "start_step": 0
+        },
+        "elapsed_periods": 3.998049379687138,
+        "endpoint_rms_relative": {
+          "radius_change_m": 0.006175312661018623,
+          "wall_velocity_m_s": 0.006384929638337358,
+          "wall_load_N": 0.01344346202473365,
+          "mean_Pa": 0.004367914841277205,
+          "center_Pa": 0.010223207660943215,
+          "membrane_J": 0.00644575107050956,
+          "compression_J": 0.005934739237734921,
+          "kinetic_J": 0.012787094238634968,
+          "total_fraction": 0.0060842481813300885,
+          "wall_load_midpoint_N": 0.004321017591378208
+        },
+        "reference_frequency_Hz": 1604.4248817805035,
+        "observed_frequency_Hz": 1604.7017392395708,
+        "frequency_error": 0.00017255869203425256,
+        "reference_loss_fraction": 0.07778256841340081,
+        "measured_loss_fraction": 0.08743709759169471,
+        "loss_error_percentage_points": 0.9654529178293902,
+        "criteria": {
+          "wall": true,
+          "traction": true,
+          "frequency": true,
+          "dissipation": true,
+          "mass": true,
+          "impulse": true,
+          "work": true,
+          "coupling": true,
+          "pressure": true,
+          "pressure_variation": true,
+          "velocity": true
+        },
+        "mean_work_diagnostic": {
+          "average_minus_interval_fraction": 0.135132983761772,
+          "current_mean_work_fraction": 0.10978162431666473,
+          "lagged_mean_work_fraction": 0.4950069272784113,
+          "difference_fraction": 0.38522530296174656
+        },
+        "max": {
+          "iterations": 4,
+          "ratio": 0.288769202751879,
+          "mass_relative": 1.908806803783631e-14,
+          "intervention_relative": 9.954308451767367e-08,
+          "mean_pressure_gap_Pa": 4.4347956418278045e-09,
+          "impulse_relative": 7.605183071350269e-14,
+          "power_gap_W": 1.7967294581069868e-14,
+          "lattice_work_gap_J": 7.780667636826917e-24,
+          "structural_work_relative": 1.0397049535007162e-13,
+          "projected_work_relative": 1.2342176561024645e-17,
+          "geometry_gap_m3": 3.6591823321385775e-19,
+          "active_outside_reference": 0,
+          "mach": 2.2055154254204175e-05,
+          "fallback_links": 24
+        },
+        "active_sites_range": [
+          59765,
+          59765
+        ],
+        "covers": 0,
+        "exposures": 0,
+        "mean_iterations": 3.994263862332696,
+        "absolute_intervention_over_mass": 2.096378730204103e-05,
+        "centered_work_J": 1.792196609138046e-11,
+        "lattice_work_J": 1.792196600560925e-11,
+        "field_rms_relative": {
+          "pressure": 0.005281330768420578,
+          "pressure_variation": 0.018340053870792208,
+          "velocity": 0.013655812429420737
+        }
+      }
+    }
+  }
+}

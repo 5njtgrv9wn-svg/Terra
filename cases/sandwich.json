@@ -1,0 +1,15 @@
+{
+  "kind": "sandwich",
+  "n": 8,
+  "periods": 8,
+  "depth_m": 0.01,
+  "thickness_m": 0.005,
+  "frequency_Hz": 2.0,
+  "driver_m_s": 0.002,
+  "shear_Pa": 10.0,
+  "density_kg_m3": 1000.0,
+  "poisson": 0.25,
+  "damping_s": 0.01,
+  "inside": {"rho_kg_m3": 850.0, "nu_m2_s": 0.0001},
+  "outside": {"rho_kg_m3": 1000.0, "nu_m2_s": 0.0002}
+}

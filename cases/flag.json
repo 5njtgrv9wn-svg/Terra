@@ -1,0 +1,15 @@
+{
+  "kind": "flag",
+  "cells_per_diameter": 20,
+  "elements": [112, 6],
+  "body": "finite",
+  "lattice_speed": 0.02,
+  "blocks": 80,
+  "block_s": 1.0,
+  "ramp_s": 15.0,
+  "spinup_s": 25.0,
+  "relaxation": 0.5,
+  "threads": 4,
+  "ib_iterations": 6,
+  "correct_pressure": true
+}

@@ -1,0 +1,4 @@
+{
+  "kind": "wing-design",
+  "design": {"boundary": "audit", "volume_fraction": 0.68, "filter_radius_m": 0.006, "iterations": 30}
+}

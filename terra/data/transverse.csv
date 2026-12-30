@@ -1,0 +1,6 @@
+id,name,family,condition,source,location,density,density_unit,modulus_unit,E1,E2,nu12,nu23,G12
+carbon-epoxy-blade,Carbon epoxy blade lamina,Carbon composite,Wind turbine FE assumption of transverse isotropy and nu23=nu12,blade,Table 2 and mat1 inputs,1560,kg/m3,GPa,139,9,0.32,0.32,5.5
+glass-vinylester-blade,Glass vinylester blade lamina,Glass composite,Wind turbine FE assumption of transverse isotropy and nu23=nu12,blade,Table 3 and mat2 inputs,1890,kg/m3,GPa,41,9,0.30,0.30,4.1
+flax-polyester-32,Flax polyester,Natural fiber composite,UD web lamina estimate at 32% fiber volume. Nominal composite density,manconi,Tables 3 and 4 webs,1400,kg/m3,GPa,16.72,3.59,0.34,0.30,1.61
+flax-polyester-37,Flax polyester,Natural fiber composite,UD bottom lamina estimate at 37% fiber volume. Nominal composite density,manconi,Tables 3 and 4 bottom,1400,kg/m3,GPa,18.83,3.64,0.34,0.30,1.65
+flax-polyester-38,Flax polyester,Natural fiber composite,UD deck lamina estimate at 38% fiber volume. Nominal composite density,manconi,Tables 3 and 4 deck,1400,kg/m3,GPa,19.22,3.66,0.34,0.30,1.66

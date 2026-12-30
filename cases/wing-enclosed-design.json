@@ -1,0 +1,16 @@
+{
+  "kind": "wing-design",
+  "first_step": 8001,
+  "design": {
+    "volume_fraction": 0.76,
+    "filter_radius_m": 0.006,
+    "iterations": 16
+  },
+  "spars": [
+    8,
+    10
+  ],
+  "ribs": [
+    13
+  ]
+}

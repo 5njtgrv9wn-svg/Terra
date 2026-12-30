@@ -1,0 +1,8 @@
+{
+  "kind": "bracket",
+  "size_m": [0.24, 0.04, 0.12],
+  "shape": [24, 4, 12],
+  "material": "al-6061-t6",
+  "forces_N": [[0, 0, -1000], [0, 150, -350], [0, -150, -350]],
+  "design": {"volume_fraction": 0.35, "filter_radius_m": 0.016, "iterations": 50}
+}

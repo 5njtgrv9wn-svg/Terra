@@ -1,0 +1,12 @@
+{
+  "kind": "solid",
+  "geometry": {
+    "type": "block",
+    "size": [0.3, 0.02, 0.01],
+    "shape": [30, 4, 4]
+  },
+  "material": "al-6061-t6",
+  "supports": {"x-": "xyz"},
+  "loads": [{"patch": "x+", "force_N": [0, 0, -10]}],
+  "modes": 5
+}

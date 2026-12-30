@@ -1,0 +1,260 @@
+{
+  "hydro-still-24": {
+    "samples": 3000,
+    "dt_s": 3.3333333333333335e-05,
+    "lattice_sound_m_s": 57.735026918962575,
+    "vertical_m": {
+      "mean": 3.535953280254369e-08,
+      "std": 9.876644495588779e-06,
+      "peak_amplitude": 8.879855801474883e-06,
+      "dominant_Hz": 60.0,
+      "amplitude_60_Hz": 8.879855801474883e-06,
+      "amplitude_280_Hz": 3.57584332198125e-07,
+      "amplitude_560_Hz": 1.6778538673865314e-07
+    },
+    "horizontal_m": {
+      "mean": 9.461362910126336e-09,
+      "std": 2.647795450421086e-06,
+      "peak_amplitude": 2.3806048089011514e-06,
+      "dominant_Hz": 60.0,
+      "amplitude_60_Hz": 2.3806048089011514e-06,
+      "amplitude_280_Hz": 9.60069073991604e-08,
+      "amplitude_560_Hz": 4.4433142219505806e-08
+    },
+    "exterior_lift": {
+      "mean": 0.0002163792692373283,
+      "std": 0.04998033163583286,
+      "peak_amplitude": 0.04468718141044737,
+      "dominant_Hz": 60.0,
+      "amplitude_60_Hz": 0.04468718141044737,
+      "amplitude_280_Hz": 0.0012757911009455753,
+      "amplitude_560_Hz": 0.0007518189159055884
+    },
+    "tap_difference_Pa": {
+      "mean": 0.07750195462298401,
+      "std": 20.909748948685746,
+      "peak_amplitude": 18.381530168651572,
+      "dominant_Hz": 60.0,
+      "amplitude_60_Hz": 18.381530168651572,
+      "amplitude_280_Hz": 0.8068797736110976,
+      "amplitude_560_Hz": 0.47946486779531433
+    },
+    "peak_twist_deg": 0.0010298573490249605,
+    "absolute_energy_error_J": 2.0965759510438442e-16,
+    "relative_energy_error": 4.355838600993243e-11,
+    "net_work_J": -3.811782990748511e-06,
+    "max_ratio": 0.9993453819406333,
+    "history_sha256": "c0e6c45e2f9b44bcefcdc7d9eb3ab8b75a72cb3f025e41b05a4be72e2b37ce74",
+    "sampled_mean_pressure_Pa": -0.0027791804381249673,
+    "sampled_peak_abs_pressure_Pa": 0.6599238700125505,
+    "plate_strip": {
+      "root_area_m2": 0.0006430715139257247,
+      "modeled_chord_m": 0.0727623579091115,
+      "mean_thickness_m": 0.008837969692089893,
+      "inertia_ratio": 2.9797813923035545,
+      "frequency_Hz": 51.03969564439798
+    },
+    "upward_crossings_s": [
+      0.013686893847639282,
+      0.03195949675027389,
+      0.05017073615458343,
+      0.06843401782016356,
+      0.08670552420193768
+    ],
+    "crossing_Hz": 54.78053998810088,
+    "apparent_inertia_ratio": 2.454798729745234
+  },
+  "hydro-still-24-half-dt-one": {
+    "samples": 6000,
+    "dt_s": 1.6666666666666667e-05,
+    "lattice_sound_m_s": 115.47005383792515,
+    "vertical_m": {
+      "mean": 7.083727419627074e-08,
+      "std": 1.0013847881453887e-05,
+      "peak_amplitude": 9.25624049088707e-06,
+      "dominant_Hz": 50.0,
+      "amplitude_60_Hz": 8.68815969407065e-06,
+      "amplitude_280_Hz": 3.702872165322685e-07,
+      "amplitude_560_Hz": 1.661804602660753e-07
+    },
+    "horizontal_m": {
+      "mean": 1.8955738759475982e-08,
+      "std": 2.684200786275402e-06,
+      "peak_amplitude": 2.481069861389433e-06,
+      "dominant_Hz": 50.0,
+      "amplitude_60_Hz": 2.3288770866811e-06,
+      "amplitude_280_Hz": 9.945287618360316e-08,
+      "amplitude_560_Hz": 4.445819753563882e-08
+    },
+    "exterior_lift": {
+      "mean": 0.0003694377847953708,
+      "std": 0.05019927784730931,
+      "peak_amplitude": 0.04633330983911981,
+      "dominant_Hz": 50.0,
+      "amplitude_60_Hz": 0.04351280066996806,
+      "amplitude_280_Hz": 0.0014664598867267123,
+      "amplitude_560_Hz": 0.0006729674368817757
+    },
+    "tap_difference_Pa": {
+      "mean": 0.11958460217373613,
+      "std": 20.17406906348407,
+      "peak_amplitude": 18.452245596236033,
+      "dominant_Hz": 50.0,
+      "amplitude_60_Hz": 17.431859838979697,
+      "amplitude_280_Hz": 0.9376728413175246,
+      "amplitude_560_Hz": 0.32674106068172226
+    },
+    "peak_twist_deg": 0.001099564415050381,
+    "absolute_energy_error_J": 2.1255529481694138e-16,
+    "relative_energy_error": 4.41594283928812e-11,
+    "net_work_J": -3.803782915807889e-06,
+    "max_ratio": 0.9995982800488029,
+    "history_sha256": "816a01c6378675bb2c12d4899f7e9dc1a0f287e67b2bb92e5289e6ed945d07b2",
+    "sampled_mean_pressure_Pa": 0.00874764085345714,
+    "sampled_peak_abs_pressure_Pa": 0.7656810373134326,
+    "plate_strip": {
+      "root_area_m2": 0.0006430715139257247,
+      "modeled_chord_m": 0.0727623579091115,
+      "mean_thickness_m": 0.008837969692089893,
+      "inertia_ratio": 2.9797813923035545,
+      "frequency_Hz": 51.03969564439798
+    },
+    "upward_crossings_s": [
+      0.013752170569805268,
+      0.032063444639294926,
+      0.05037546161414769,
+      0.0686882941162051,
+      0.08700214635604961
+    ],
+    "crossing_Hz": 54.607526583662874,
+    "apparent_inertia_ratio": 2.4767251350531763
+  },
+  "hydro-moving-24": {
+    "samples": 1500,
+    "dt_s": 3.3333333333333335e-05,
+    "lattice_sound_m_s": 57.735026918962575,
+    "vertical_m": {
+      "mean": 2.2257834323358868e-05,
+      "std": 1.1180667401570405e-05,
+      "peak_amplitude": 1.4139585136389106e-05,
+      "dominant_Hz": 60.0,
+      "amplitude_60_Hz": 1.4139585136389106e-05,
+      "amplitude_280_Hz": 8.848042491598347e-07,
+      "amplitude_560_Hz": 2.3753719943841046e-07
+    },
+    "horizontal_m": {
+      "mean": 6.708105151572918e-06,
+      "std": 3.001564934121223e-06,
+      "peak_amplitude": 3.791546162552725e-06,
+      "dominant_Hz": 60.0,
+      "amplitude_60_Hz": 3.791546162552725e-06,
+      "amplitude_280_Hz": 2.356257677343727e-07,
+      "amplitude_560_Hz": 1.0068765539294394e-07
+    },
+    "exterior_lift": {
+      "mean": 0.30888813353903927,
+      "std": 0.058970696543769775,
+      "peak_amplitude": 0.06888387692305739,
+      "dominant_Hz": 60.0,
+      "amplitude_60_Hz": 0.06888387692305739,
+      "amplitude_280_Hz": 0.002615846154900835,
+      "amplitude_560_Hz": 0.000654126595991881
+    },
+    "tap_difference_Pa": {
+      "mean": 285.7235062894787,
+      "std": 29.916044143706863,
+      "peak_amplitude": 28.352199803785663,
+      "dominant_Hz": 60.0,
+      "amplitude_60_Hz": 28.352199803785663,
+      "amplitude_280_Hz": 11.370731712173743,
+      "amplitude_560_Hz": 1.7322927533763677
+    },
+    "peak_twist_deg": 0.00856149285721275,
+    "absolute_energy_error_J": 9.404268000185595e-16,
+    "relative_energy_error": 4.766836842465936e-11,
+    "net_work_J": 5.762617262615246e-06,
+    "max_ratio": 0.9998522302650656,
+    "history_sha256": "5a85bbe67432cb10029bcc59ac077f7a22bfb43d9a07a1d8dd3e46fc4ffd9d6c",
+    "sampled_mean_pressure_Pa": -6.995417552058896,
+    "sampled_peak_abs_pressure_Pa": 7.912144746755254,
+    "plate_strip": {
+      "root_area_m2": 0.0006430715139257247,
+      "modeled_chord_m": 0.0727623579091115,
+      "mean_thickness_m": 0.008837969692089893,
+      "inertia_ratio": 2.9797813923035545,
+      "frequency_Hz": 51.03969564439798
+    },
+    "rigid_1s_to_2s": {
+      "CL": {
+        "mean": 0.3117018448538461,
+        "std": 0.019577087152830172,
+        "peak_amplitude": 0.017386846008155356,
+        "dominant_Hz": 8.0,
+        "amplitude_60_Hz": 0.00022583731983211085,
+        "amplitude_280_Hz": 4.794822231639035e-05,
+        "amplitude_560_Hz": 2.397168567234725e-05
+      },
+      "CD": {
+        "mean": 0.25257165980321145,
+        "std": 0.004315228515076729,
+        "peak_amplitude": 0.005203120679634472,
+        "dominant_Hz": 1.0,
+        "amplitude_60_Hz": 5.83584209051892e-05,
+        "amplitude_280_Hz": 1.2503417600048719e-05,
+        "amplitude_560_Hz": 6.252950436759632e-06
+      },
+      "wake_z_m_s": {
+        "mean": -0.1102994663711723,
+        "std": 0.17884483162578493,
+        "peak_amplitude": 0.17705598333500605,
+        "dominant_Hz": 8.0,
+        "amplitude_60_Hz": 0.0003873189409508877,
+        "amplitude_280_Hz": 4.6825621781097326e-05,
+        "amplitude_560_Hz": 2.304365352371249e-05
+      },
+      "upstream_z_m_s": {
+        "mean": 0.01898882816988857,
+        "std": 0.0005877226850725814,
+        "peak_amplitude": 0.0006969097594043247,
+        "dominant_Hz": 1.0,
+        "amplitude_60_Hz": 5.248327861281908e-06,
+        "amplitude_280_Hz": 1.1160857678604154e-06,
+        "amplitude_560_Hz": 5.581361914745894e-07
+      },
+      "half_means_CL": [
+        0.30498070614091904,
+        0.31842298356677323
+      ]
+    },
+    "occupancy": {
+      "steps": 0,
+      "median_jump": 0.0007647480056592604,
+      "peak_jump": 0.014844703937301085,
+      "peak_at_event": null
+    },
+    "motion_change_CL": {
+      "mean": 0.0030121366615699146,
+      "std": 0.05896135771660801,
+      "peak_amplitude": 0.07179014432539511,
+      "dominant_Hz": 60.0,
+      "amplitude_60_Hz": 0.07179014432539511,
+      "amplitude_280_Hz": 0.0030711941750393057,
+      "amplitude_560_Hz": 0.0010441869671800393,
+      "peak_abs": 0.12088215185517537,
+      "rigid_mean": 0.30587599687746936,
+      "phase_vs_vertical_deg": -1.4471497481284172
+    },
+    "motion_change_CD": {
+      "mean": 0.0011271335714259443,
+      "std": 0.017215466872198496,
+      "peak_amplitude": 0.020076458434517993,
+      "dominant_Hz": 60.0,
+      "amplitude_60_Hz": 0.020076458434517993,
+      "amplitude_280_Hz": 0.0015445715567151362,
+      "amplitude_560_Hz": 0.001831631857548345,
+      "peak_abs": 0.048327259104023246,
+      "rigid_mean": 0.25334759486093034,
+      "phase_vs_vertical_deg": -2.672106325590435
+    }
+  }
+}

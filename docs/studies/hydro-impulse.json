@@ -1,0 +1,200 @@
+[
+  {
+    "control": "moving-8",
+    "cropped_shape": [
+      19,
+      42,
+      14
+    ],
+    "sites": 610,
+    "links": 2416,
+    "solid_sites": 170,
+    "fallback_links": 0,
+    "short_donor": 882,
+    "CD_CL_CMy_per_Cp": [
+      -0.003878326846909815,
+      0.015385676460578715,
+      -0.0035591288227224643
+    ],
+    "native_max_errors": {
+      "nodal_N": 0.0,
+      "pressure_Pa": 4.1258374494645977e-10,
+      "velocity_m_s": 0.0,
+      "gain": 1.5948032477952623e-10
+    },
+    "measurement_scale": {
+      "release_sha256": "21ad7362f69f7dc338bd15b468e56085577e63ab33f0dcb84e0e0f5ccd3c23ef",
+      "rest_pressure_Pa": -135.102286550959,
+      "at_rest_CD_CL_CMy": [
+        0.0010479416500189741,
+        -0.0041572801399149,
+        0.0009616928841584555
+      ]
+    }
+  },
+  {
+    "control": "moving",
+    "cropped_shape": [
+      26,
+      70,
+      16
+    ],
+    "sites": 2406,
+    "links": 9744,
+    "solid_sites": 1490,
+    "fallback_links": 0,
+    "short_donor": 3022,
+    "CD_CL_CMy_per_Cp": [
+      -0.008291843960314496,
+      0.029597530284149843,
+      0.004953177011624384
+    ],
+    "native_max_errors": {
+      "nodal_N": 0.0,
+      "pressure_Pa": 4.1258374494645977e-10,
+      "velocity_m_s": 0.0,
+      "gain": 1.4210439422401855e-10
+    },
+    "measurement_scale": {
+      "release_sha256": "8d2c865ac493ad2f953af78f4bf5c4b770d0904bfd78392b10785039e86729e8",
+      "rest_pressure_Pa": -46.22381320381431,
+      "at_rest_CD_CL_CMy": [
+        0.0007665612926735062,
+        -0.0027362214222975585,
+        -0.00045790945790150545
+      ]
+    }
+  },
+  {
+    "control": "moving-24",
+    "cropped_shape": [
+      33,
+      100,
+      19
+    ],
+    "sites": 5368,
+    "links": 22396,
+    "solid_sites": 4982,
+    "fallback_links": 0,
+    "short_donor": 5648,
+    "CD_CL_CMy_per_Cp": [
+      -0.008589280837232137,
+      -0.014406325597261613,
+      0.0029422173911439952
+    ],
+    "native_max_errors": {
+      "nodal_N": 0.0,
+      "pressure_Pa": 4.1258374494645977e-10,
+      "velocity_m_s": 0.0,
+      "gain": 1.1751768135004337e-10
+    },
+    "measurement_scale": {
+      "release_sha256": "7d126b980e02cda27b072cfdc4fc6cf8b9764d30d8a4e76f49e9459e8c1e14b7",
+      "rest_pressure_Pa": -82.45211516137904,
+      "at_rest_CD_CL_CMy": [
+        0.0014164087454897807,
+        0.0023756640343954743,
+        -0.0004851840943288338
+      ]
+    }
+  },
+  {
+    "control": "moving-24-skin",
+    "cropped_shape": [
+      33,
+      100,
+      19
+    ],
+    "sites": 5388,
+    "links": 22426,
+    "solid_sites": 5092,
+    "fallback_links": 0,
+    "short_donor": 5250,
+    "CD_CL_CMy_per_Cp": [
+      -0.007031449301989417,
+      -0.010574258450219337,
+      0.003085263484038192
+    ],
+    "native_max_errors": {
+      "nodal_N": 0.0,
+      "pressure_Pa": 4.1258374494645977e-10,
+      "velocity_m_s": 0.0,
+      "gain": 1.076626253426749e-10
+    },
+    "measurement_scale": {
+      "release_sha256": "83988588bab53ec32fdfdebd55bfc18d810671ddfcfab9f6170f0c0751de13c0",
+      "rest_pressure_Pa": -74.4331441916019,
+      "at_rest_CD_CL_CMy": [
+        0.0010467457595418337,
+        0.0015741506078888814,
+        -0.0004592917235529976
+      ]
+    }
+  },
+  {
+    "control": "moving-24-minus",
+    "cropped_shape": [
+      33,
+      100,
+      19
+    ],
+    "sites": 5372,
+    "links": 22406,
+    "solid_sites": 5070,
+    "fallback_links": 0,
+    "short_donor": 4684,
+    "CD_CL_CMy_per_Cp": [
+      -0.0035938919284348387,
+      -0.009307554882188693,
+      0.003777557729112139
+    ],
+    "native_max_errors": {
+      "nodal_N": 0.0,
+      "pressure_Pa": 4.1258374494645977e-10,
+      "velocity_m_s": 0.0,
+      "gain": 8.739808529667492e-11
+    },
+    "measurement_scale": {
+      "release_sha256": "3480acb8cd67cf4af6953f2b6a1c376dc1cb3d833e820ea29f7583386d8b4654",
+      "rest_pressure_Pa": -84.87541150299087,
+      "at_rest_CD_CL_CMy": [
+        0.0006100661126463687,
+        0.0015799651014248742,
+        -0.000641243533469393
+      ]
+    }
+  },
+  {
+    "control": "moving-24-plus",
+    "cropped_shape": [
+      33,
+      100,
+      18
+    ],
+    "sites": 5206,
+    "links": 22038,
+    "solid_sites": 4738,
+    "fallback_links": 0,
+    "short_donor": 8108,
+    "CD_CL_CMy_per_Cp": [
+      -0.005794376396814919,
+      0.011646057793587279,
+      0.010089750683710244
+    ],
+    "native_max_errors": {
+      "nodal_N": 0.0,
+      "pressure_Pa": 4.1258374494645977e-10,
+      "velocity_m_s": 0.0,
+      "gain": 1.7752354621036748e-10
+    },
+    "measurement_scale": {
+      "release_sha256": "3a2bf320a7cbfb4d06d35103add129310c11478e1b1b5117d4696c4dde33e8c9",
+      "rest_pressure_Pa": 10.72678347082133,
+      "at_rest_CD_CL_CMy": [
+        -0.00012431004191414306,
+        0.0002498494804809639,
+        0.00021646114171746254
+      ]
+    }
+  }
+]

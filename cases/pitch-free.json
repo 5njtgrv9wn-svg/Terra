@@ -1,0 +1,47 @@
+{
+  "kind": "pitch",
+  "pitch": {
+    "mode": "free",
+    "axis_fraction": 0.5,
+    "hold_chords": 12.0,
+    "inertia": 1.55,
+    "stiffness": 1.686,
+    "damping": 0.0
+  },
+  "chord_m": 0.08,
+  "span_m": 0.16,
+  "alpha_deg": 15.0,
+  "shape": [
+    32,
+    16,
+    2
+  ],
+  "thickness_ratio": 0.15,
+  "rho_kg_m3": 1.2,
+  "nu_m2_s": 0.0006,
+  "speed_m_s": 7.5,
+  "cells_per_chord": 16,
+  "lattice_speed": 0.06,
+  "clearance": [
+    1.5,
+    3.5,
+    1.0,
+    1.5
+  ],
+  "cs": 0.0,
+  "boundary": "radiation",
+  "collision": "recursive",
+  "wall": "sharp",
+  "displaced_mass": false,
+  "ib_iterations": 6,
+  "steps": 51200,
+  "ramp_steps": 800,
+  "threads": 5,
+  "snapshots": 81,
+  "controls": {
+    "rtol": 1e-05,
+    "omega": 0.9,
+    "velocity_atol": 1e-09,
+    "force_atol": 1e-10
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "scope": "Three static end-equilibrium load vectors from one coupled wing, equal weights",
+  "source_case_sha256": "0fad3bc3b36e920aa4d5dd209c7bd4894a1b7538c87c319443b5f6590a77f518",
+  "source_fields_sha256": "edf1d6557917fbdabc58d56ea167841124ead96f3b49442368cd657724b56cda",
+  "steps": [
+    7600,
+    7800,
+    8000
+  ],
+  "envelope": {
+    "cells": 1440,
+    "volume_m3": 8.182995249904413e-05,
+    "mass_kg": 0.04162416917118046,
+    "density_kg_m3": {
+      "nomex-eca-r-48": 48.0,
+      "t300-weave": 1430.0
+    },
+    "protected_cells": 720,
+    "protected_volume_fraction": 0.403723747420975,
+    "protected_mass_kg": 0.03928209281478767,
+    "protected_mass_fraction": 0.9437327782625297,
+    "case_compliance_J": [
+      3.743595764812684e-09,
+      9.627279528735054e-09,
+      2.3346772445159533e-08
+    ],
+    "compliance_J": 1.2239215912902423e-08
+  },
+  "cuts": {
+    "mass": {
+      "input": {
+        "kind": "wing-design",
+        "first_step": 7600,
+        "design": {
+          "mass_fraction": 0.97,
+          "iterations": 3,
+          "filter_radius_m": 0.006
+        }
+      },
+      "cells": 1114,
+      "volume_fraction": 0.6815981945189934,
+      "mass_kg": 0.04037353854951067,
+      "mass_fraction": 0.9699542201905209,
+      "fractional_compliance_J": 1.6549170309560035e-08,
+      "compliance_J": 1.521656314991653e-08,
+      "case_compliance_J": [
+        5.318259588600743e-09,
+        1.1630960608753128e-08,
+        2.8700469252395714e-08
+      ],
+      "compliance_relative_to_full": 1.2432629065621292,
+      "repair_iterations": 0,
+      "sha256": {
+        "case.json": "70191114df705f8a879f6c624db80c4ab77d0546381e5873be040caf0bc4edf4",
+        "summary.json": "c369b24b588c6e886b36b806841017ae9d2e30999feb9c108697cad6aa9f6144",
+        "evolution.npz": "7c3b93acb6982400aad6b576ed70695116e16b136b552739ce922e1763cf106b",
+        "binary.npz": "254f591ca0b4238f2d5f3d1e080ad903f375a64c054451b38d62b44ad98c484f"
+      }
+    },
+    "volume": {
+      "input": {
+        "kind": "wing-design",
+        "first_step": 7600,
+        "design": {
+          "volume_fraction": 0.68,
+          "iterations": 3,
+          "filter_radius_m": 0.006
+        }
+      },
+      "cells": 1112,
+      "volume_fraction": 0.6797616082916186,
+      "mass_kg": 0.04036632473685084,
+      "mass_fraction": 0.9697809119226691,
+      "fractional_compliance_J": 1.6617217774644465e-08,
+      "compliance_J": 1.5224773863233114e-08,
+      "case_compliance_J": [
+        5.3238999197648005e-09,
+        1.1639756877702826e-08,
+        2.8710664792231716e-08
+      ],
+      "compliance_relative_to_full": 1.2439337594480504,
+      "repair_iterations": 0,
+      "sha256": {
+        "case.json": "a90b65686824564a2641488525e8088564c96adda4d7743a85f8034c5e96e2ea",
+        "summary.json": "5a18b78135b3039b4ef5f061c7f9a31b72f547517aa900766de298cb48da00aa",
+        "evolution.npz": "d05ae8b1e254b496f26b08b341b8a5a4c94c62ea7f514f684c8d2defb08480a4",
+        "binary.npz": "15b2c37d62e1220c7c1476a53cd286d36f9f5aeeec123c23552eb7c4d8b11488"
+      }
+    }
+  },
+  "extra_original_cell_ids_in_mass": [
+    937,
+    938
+  ],
+  "extra_original_cell_ids_in_volume": []
+}

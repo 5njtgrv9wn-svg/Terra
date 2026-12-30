@@ -1,0 +1,100 @@
+{
+  "initial_case_compliance_J": [
+    0.3759808550820827,
+    0.10917163041385015,
+    0.10917163041379349
+  ],
+  "initial_compliance_J": 0.19810803863657542,
+  "final_case_compliance_J": [
+    0.0651256813273739,
+    0.019560462404693967,
+    0.019560462404692072
+  ],
+  "final_case_under_initial_loads_J": [
+    0.0651256813273739,
+    0.019560462404693967,
+    0.019560462404692072
+  ],
+  "fractional_field_case_zero_based": 0,
+  "final_compliance_J": 0.03474886871225331,
+  "final_under_initial_loads_J": 0.034748868712253314,
+  "initial_load_reduction": 0.824596372002858,
+  "volume_fraction": 0.35,
+  "mass_kg": 1.08864,
+  "added_m3": 0.00035087127552196185,
+  "removed_m3": 0.00035087127552196163,
+  "max_change_last": 0.006100796943108944,
+  "regrown_cells": 24,
+  "final_loading": {},
+  "full_mass_kg": 3.110399999999979,
+  "full_compliance_J": 0.007269606701435112,
+  "full_case_compliance_J": [
+    0.013785443554908149,
+    0.00401168827469856,
+    0.004011688274698626
+  ],
+  "binary_surface": {
+    "policy": "repair",
+    "before": {
+      "manifold": false,
+      "faces": 988,
+      "bad_edges": [
+        [
+          1186,
+          1199
+        ],
+        [
+          1192,
+          1205
+        ],
+        [
+          1199,
+          1212
+        ],
+        [
+          1205,
+          1218
+        ]
+      ],
+      "split_vertices": []
+    },
+    "after": {
+      "manifold": true,
+      "faces": 976,
+      "bad_edges": [],
+      "split_vertices": []
+    },
+    "iterations": 1,
+    "constraints": 4,
+    "added_cell_ids": [],
+    "removed_cell_ids": [
+      830,
+      837,
+      842,
+      849
+    ]
+  },
+  "binary_cutoff": 0.43577613944457466,
+  "binary_bridge_ids": [],
+  "binary_cells": 396,
+  "dropped_cells": 0,
+  "binary_mass_kg": 1.0691999999999977,
+  "binary_volume_fraction": 0.34375000000000006,
+  "binary_compliance_J": 0.021930782320429096,
+  "binary_case_compliance_J": [
+    0.03805203642631695,
+    0.01387015526748528,
+    0.013870155267485055
+  ],
+  "binary_field_case_zero_based": 0,
+  "binary_case_under_initial_loads_J": [
+    0.03805203642631695,
+    0.01387015526748528,
+    0.013870155267485055
+  ],
+  "binary_under_initial_loads_J": 0.021930782320429096,
+  "binary_field_max_displacement_m": 3.843747244202608e-05,
+  "binary_max_displacement_m": 6.303497044887964e-05,
+  "binary_max_displacement_case_zero_based": 1,
+  "binary_max_displacement_node_id": 1580
+}

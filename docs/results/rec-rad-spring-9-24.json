@@ -1,0 +1,1253 @@
+{
+  "case": {
+    "kind": "wing",
+    "chord_m": 0.08,
+    "span_m": 0.16,
+    "alpha_deg": 0,
+    "material": "rohacell-31",
+    "shape": [
+      12,
+      18,
+      4
+    ],
+    "modes": 6,
+    "zeta_first": 0.01,
+    "mount": {
+      "x_ea": 0.4,
+      "x_cg": 0.45,
+      "radius_b": 0.5,
+      "mass_ratio": 20.0,
+      "plunge_Hz": 6.4,
+      "pitch_Hz": 16.0,
+      "damping": 0.002
+    },
+    "displaced_mass": true,
+    "rho_kg_m3": 1.2,
+    "nu_m2_s": 1.5e-05,
+    "speed_m_s": 9,
+    "cells_per_chord": 24,
+    "lattice_speed": 0.06,
+    "clearance": [
+      1.5,
+      3.5,
+      1.0,
+      1.5
+    ],
+    "cs": 0.16,
+    "ib_iterations": 4,
+    "steps": 45000,
+    "ramp_steps": 1800,
+    "gust_amplitude_m_s": 0.018,
+    "gust_frequency_Hz": 12.0,
+    "gust_cycles": 2,
+    "threads": 5,
+    "snapshots": 121,
+    "controls": {
+      "rtol": 1e-05,
+      "omega": 0.9,
+      "velocity_atol": 1e-09,
+      "force_atol": 1e-10
+    },
+    "checkpoint_every": 15000,
+    "boundary": "radiation",
+    "collision": "recursive"
+  },
+  "execution": {
+    "status": "complete",
+    "samples": 45000,
+    "elapsed_s": 883.060812667
+  },
+  "hashes": {
+    "case.json": "ba35b9e7308dcb0952de2f9be51123b090b45a846cc98c52a6ef98546d24ec62",
+    "fields.npz": "fb747e4d1b1ef0baab6804ffef6f150d4646652acf1600286a3b9d7987b3ee7f",
+    "history.csv": "b58aad50d1a0a4f252898baf2d2b76a82a5f513dfae5ee77b6365b18d428052b",
+    "last.vtu": "733c2d711c4bcc9250e0a65ebf06aefa6ae4d9b9591d853d21212ce0f46b730d",
+    "metadata.json": "bf8bccb3799206e75e6dc9201d5d373b5eaa5d24b66af4ddca530b9b59d12983",
+    "modes.npz": "a43efccf93bf0ca048473a6e43365a80d164dd8f7a0154ec3a24ad6d8bbd4eec",
+    "status.json": "e17d3ee05bbf1226e8cfc884f20610c697e49ade7c6d3a1c5f8839a5480b96c3",
+    "summary.json": "4969a37b50684732e2170e65263bf0c3f945f9cb08a828b2c4728f249668e4de"
+  },
+  "source_manifest_sha256": "548dc379fdd8260bc2298d7e6ad0bbee5d3ece8f5af0301d6e1ee84e06dc3ede",
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "astra_sha256": {
+    "astra_les.py": "248d87ff9aac468ec8e1c914d1e98e329598fd7c6f81b4022983b4d2cb9cb485",
+    "flow.cpp": "63b900dd85633032916685611aa24f9aba4ae763749ac6e3f5090b615f8d319a",
+    "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+    "build/libastra_les.so": "9dbd32c2e9a511e5aacfdbd1aa991f913fe0b644a270b84903c5b62e5fd8172b",
+    "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed"
+  },
+  "astra": {
+    "shape": [
+      145,
+      96,
+      72
+    ],
+    "dx": 0.0033333333333333335,
+    "dt": 2.2222222222222223e-05,
+    "rho": 1.2,
+    "nu": 1.5e-05,
+    "velocity": [
+      9.0,
+      0.0,
+      0.0
+    ],
+    "origin": [
+      -0.12,
+      -0.07833333333333335,
+      -0.11833333333333335
+    ],
+    "cs": 0.16,
+    "boundary": "radiation",
+    "ib_iterations": 4,
+    "threads": 5,
+    "ramp_steps": 1800,
+    "gust_amplitude": 0.018,
+    "gust_frequency": 12.0,
+    "gust_cycles": 2,
+    "collision": "recursive"
+  },
+  "cells": 864,
+  "markers": 3216,
+  "structural_mass_kg": 0.002536728527470369,
+  "effective_mass_kg": 0.002438532584471523,
+  "total_dry_mass_kg": 0.019301945263655692,
+  "mounted_frequencies_Hz": [
+    6.37233933154106,
+    16.38716170809135,
+    56.18532292182969,
+    288.73557424014143,
+    339.6898785530133,
+    398.3178399305035,
+    821.4504453281523,
+    924.3278787540736
+  ],
+  "mechanics": "linear",
+  "enhanced_strain": true,
+  "frequencies_Hz": [
+    54.88566187990686,
+    281.4728128393331,
+    340.5900684256887,
+    406.25851151905323,
+    833.2949722521349,
+    937.5266713161758
+  ],
+  "dry_clamped_first_Hz": 53.81287447102549,
+  "rayleigh_s": 5.9151251315366646e-05,
+  "probe_xyz_m": [
+    [
+      -0.039999999999999994,
+      0.08166666666666665,
+      0.0016666666666666635
+    ],
+    [
+      0.12000000000000002,
+      0.08166666666666665,
+      0.0016666666666666635
+    ],
+    [
+      0.020000000000000018,
+      0.08166666666666665,
+      0.024999999999999994
+    ],
+    [
+      -0.12,
+      0.08166666666666665,
+      0.0016666666666666635
+    ],
+    [
+      0.32,
+      0.08166666666666665,
+      0.0016666666666666635
+    ]
+  ],
+  "reynolds": 48000.0,
+  "lattice_dt_s": 2.2222222222222223e-05,
+  "reference_area_m2": 0.0128,
+  "restart_step": 0,
+  "summary": {
+    "peak_tip_m": 0.0024583848136824483,
+    "peak_twist_deg": 10.77804701121711,
+    "peak_stress_Pa": 33335.42975944059,
+    "max_ratio": 0.9991101080960196,
+    "max_iterations": 3,
+    "max_energy_error_J": 2.0383000842727483e-17,
+    "max_lattice_mach": 0.15859828516748375,
+    "peak_density_departure": 0.08409520198617226,
+    "max_sgs_ratio": 67.21761799799934,
+    "peak_mean_cell_strain": 0.0007849479404808822,
+    "peak_motion_over_chord": 0.129086240758912,
+    "max_slip_rms_m_s": 0.05749718169971908
+  },
+  "loads": {
+    "mean_elastic_J": 1.0328560291057023e-05,
+    "mean_energy_by_material": {
+      "rohacell-31": {
+        "volume_m3": 8.182995249904411e-05,
+        "mean_elastic_J": 1.0328560291057023e-05,
+        "energy_fraction": 1.0
+      }
+    },
+    "volume_for_half_energy": 0.0689647681598282,
+    "volume_for_90pct_energy": 0.28973969302892166,
+    "highest_mean_density": {
+      "cell": 288,
+      "original_cell": 288,
+      "material": "rohacell-31",
+      "center_m": [
+        0.02477673643110676,
+        0.0044444444444444444,
+        -0.003519852919546788
+      ],
+      "mean_density_J_m3": 1.4628785853277366,
+      "mean_energy_J": 2.933386723634548e-07,
+      "peak_von_mises_Pa": 33335.42975944059,
+      "stress_peak_step": 43875
+    },
+    "highest_average_energy": {
+      "cell": 288,
+      "original_cell": 288,
+      "material": "rohacell-31",
+      "center_m": [
+        0.02477673643110676,
+        0.0044444444444444444,
+        -0.003519852919546788
+      ],
+      "mean_density_J_m3": 1.4628785853277366,
+      "mean_energy_J": 2.933386723634548e-07,
+      "peak_von_mises_Pa": 33335.42975944059,
+      "stress_peak_step": 43875
+    },
+    "highest_stress": {
+      "cell": 288,
+      "original_cell": 288,
+      "material": "rohacell-31",
+      "center_m": [
+        0.02477673643110676,
+        0.0044444444444444444,
+        -0.003519852919546788
+      ],
+      "mean_density_J_m3": 1.4628785853277366,
+      "mean_energy_J": 2.933386723634548e-07,
+      "peak_von_mises_Pa": 33335.42975944059,
+      "stress_peak_step": 43875
+    },
+    "snapshot_steps": [
+      22875,
+      23250,
+      23625,
+      24000,
+      24375,
+      24750,
+      25125,
+      25500,
+      25875,
+      26250,
+      26625,
+      27000,
+      27375,
+      27750,
+      28125,
+      28500,
+      28875,
+      29250,
+      29625,
+      30000,
+      30375,
+      30750,
+      31125,
+      31500,
+      31875,
+      32250,
+      32625,
+      33000,
+      33375,
+      33750,
+      34125,
+      34500,
+      34875,
+      35250,
+      35625,
+      36000,
+      36375,
+      36750,
+      37125,
+      37500,
+      37875,
+      38250,
+      38625,
+      39000,
+      39375,
+      39750,
+      40125,
+      40500,
+      40875,
+      41250,
+      41625,
+      42000,
+      42375,
+      42750,
+      43125,
+      43500,
+      43875,
+      44250,
+      44625,
+      45000
+    ],
+    "note": "Reference volumes. Trapezoidal time average across saved states only. Low energy under these cases alone is insufficient for cell removal."
+  },
+  "response": {
+    "window_s": [
+      0.5000222222222223,
+      1.0
+    ],
+    "samples": 22500,
+    "frequency_bins": {
+      "tip_z_m": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.0007441215646419897,
+        "peak_to_peak": 0.004635711291435105,
+        "mean": 4.6047126930140655e-05,
+        "std": 0.0008398033619253434
+      },
+      "twist_deg": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 3.2089419752229467,
+        "peak_to_peak": 19.66279962628547,
+        "mean": 0.2483900786702288,
+        "std": 3.520828798813168
+      },
+      "CL": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.15772992495064198,
+        "peak_to_peak": 0.9305942224673276,
+        "mean": 0.010928769221950357,
+        "std": 0.16717943990641576
+      },
+      "CD": {
+        "bin_Hz": 2.0000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.008796317855868277,
+        "peak_to_peak": 0.08887199373701235,
+        "mean": 0.1523774569620286,
+        "std": 0.018287399938218714
+      },
+      "upstream_z_m_s": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.050668525341430515,
+        "peak_to_peak": 0.2924991404341796,
+        "mean": 0.03240643174506919,
+        "std": 0.05308108299405729
+      },
+      "wake_z_m_s": {
+        "bin_Hz": 82.00000000000001,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.48779677524130405,
+        "peak_to_peak": 4.733431560565503,
+        "mean": -0.05779308261827672,
+        "std": 0.6789886499609793
+      },
+      "upper_p_Pa": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 3.6421926934448536,
+        "peak_to_peak": 22.76029683420444,
+        "mean": -10.569225236677436,
+        "std": 4.037242370701126
+      },
+      "inlet_p_Pa": {
+        "bin_Hz": 2.0000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.08274980620314636,
+        "peak_to_peak": 1.0070511833917273,
+        "mean": 2.5248167605258733,
+        "std": 0.18649112279242522
+      },
+      "downstream_p_Pa": {
+        "bin_Hz": 70.00000000000001,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.47971556274072064,
+        "peak_to_peak": 9.79504724786584,
+        "mean": -1.0331075565561052,
+        "std": 1.405827153818716
+      },
+      "CL_exterior_estimate": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.15835610918269363,
+        "peak_to_peak": 0.9338353510049606,
+        "mean": 0.010965575924935031,
+        "std": 0.16783102060999566
+      },
+      "CD_exterior_estimate": {
+        "bin_Hz": 2.0000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.008796397491960876,
+        "peak_to_peak": 0.08887210083337271,
+        "mean": 0.1523775109961933,
+        "std": 0.018286879746910095
+      },
+      "CM_exterior_estimate": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.007465868859465458,
+        "peak_to_peak": 0.051376529853188004,
+        "mean": -0.00014948236147349043,
+        "std": 0.008235031694211492
+      },
+      "pitch_deg": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 3.183869426041063,
+        "peak_to_peak": 19.509654144457045,
+        "mean": 0.24654938828399411,
+        "std": 3.493991482308929
+      },
+      "plunge_m": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.0006612257578750929,
+        "peak_to_peak": 0.003743427453176449,
+        "mean": 3.995717166708374e-05,
+        "std": 0.0006886743247123722
+      },
+      "elastic_twist_deg": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.02508562899505253,
+        "peak_to_peak": 0.15336469082413906,
+        "mean": 0.0018406903862347604,
+        "std": 0.02693498595992371
+      },
+      "generalized_pitch_Nm": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.000851135874934684,
+        "peak_to_peak": 0.005046769528002825,
+        "mean": 6.0908293495124925e-05,
+        "std": 0.0008918758200141785
+      }
+    },
+    "peak_coupling_ratio": 0.9991101080960196,
+    "mean_iterations": 2.0077555555555557,
+    "energy_peak_J": 0.0017754046604948432,
+    "energy_balance_J": 2.0383000842727483e-17,
+    "fluid_work_J": 0.001770702701764033,
+    "structural_dissipation_J": 5.448114921731305e-05,
+    "peak_slip_rms_fraction": 0.006388575744413231,
+    "mean_window_slip_fraction": 0.005795390448651638,
+    "interface_work": {
+      "endpoint_body_J": 0.001770668181986505,
+      "corrected_velocity_J": -2.447751922235369e-10,
+      "sum_abs_velocity_correction_J": 3.757404432396422e-10,
+      "time_quadrature_difference_J": 3.4764552720523544e-08,
+      "sum_abs_time_quadrature_difference_J": 3.453261980513112e-06,
+      "sum_abs_newmark_work_J": 0.0021197903633157814,
+      "projection_change_J": -0.08030798350557043,
+      "max_projection_gain_J": 0.0
+    },
+    "work_by_coordinate_J": {
+      "plunge": 0.0011867286805772657,
+      "pitch": 0.0005319854408057193,
+      "elastic": 5.1988580381048455e-05
+    },
+    "regime": "gust off at inlet",
+    "single_mode_fit": {
+      "frequency_Hz": 13.884892852283416,
+      "growth_per_s": 5.7404533403706415,
+      "damping_ratio": -0.06565769910247353,
+      "cycles": 6.942137872967212,
+      "relative_fit_error": 0.051314351667981664,
+      "at_bound": false
+    },
+    "pitch_fit": {
+      "frequency_Hz": 13.88268924454088,
+      "growth_per_s": 5.676116780597219,
+      "damping_ratio": -0.06493521701322047,
+      "cycles": 6.941036118065004,
+      "relative_fit_error": 0.026516405383695044,
+      "at_bound": false
+    },
+    "matrix_pencil": {
+      "block_length": 44,
+      "pole_sample_Hz": 1022.7272727272727,
+      "fits": [
+        {
+          "rank": 4,
+          "relative_fit_error": {
+            "pitch_deg": 0.03151844824682464,
+            "plunge_m": 0.04742810015452274,
+            "tip_z_m": 0.05400372975610409
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 13.914478855861146,
+              "growth_per_s": 5.651129095203353,
+              "cycles": 6.956930217289331,
+              "damping_ratio": -0.06450346523362398,
+              "relative_norm": {
+                "pitch_deg": 1.0121116255109333,
+                "plunge_m": 1.0047904997464177,
+                "tip_z_m": 1.008386277399003
+              }
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "relative_fit_error": {
+            "pitch_deg": 0.02953136645971514,
+            "plunge_m": 0.03909146198720652,
+            "tip_z_m": 0.04971883261063071
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 7.554184222144726,
+              "growth_per_s": 1.163632845284677,
+              "cycles": 3.7769242403118706,
+              "damping_ratio": -0.024508574854968757,
+              "relative_norm": {
+                "pitch_deg": 0.001564021239053819,
+                "plunge_m": 0.02604177920016872,
+                "tip_z_m": 0.019915613391885148
+              }
+            },
+            {
+              "frequency_Hz": 13.904476934600117,
+              "growth_per_s": 5.611448430803536,
+              "cycles": 6.951929478923733,
+              "damping_ratio": -0.06409829016391237,
+              "relative_norm": {
+                "pitch_deg": 1.0123228671841633,
+                "plunge_m": 1.0056638370193036,
+                "tip_z_m": 1.005392898473104
+              }
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "relative_fit_error": {
+            "pitch_deg": 0.02925283466586683,
+            "plunge_m": 0.045669662624540995,
+            "tip_z_m": 0.05105091358767007
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 9.495487468623628,
+              "growth_per_s": -0.8863274252374675,
+              "cycles": 4.7475327234791775,
+              "damping_ratio": 0.014854195523523062,
+              "relative_norm": {
+                "pitch_deg": 0.0020278595891486057,
+                "plunge_m": 0.015799784270945177,
+                "tip_z_m": 0.009830325542101639
+              }
+            },
+            {
+              "frequency_Hz": 13.906451591096992,
+              "growth_per_s": 5.710275082780765,
+              "cycles": 6.952916763290916,
+              "damping_ratio": -0.06521318165478392,
+              "relative_norm": {
+                "pitch_deg": 1.0124736880356102,
+                "plunge_m": 1.0064609414474586,
+                "tip_z_m": 1.0073334738914372
+              }
+            },
+            {
+              "frequency_Hz": 43.014471865220386,
+              "growth_per_s": 1.850653385995002,
+              "cycles": 21.50628005545763,
+              "damping_ratio": -0.00684731711441864,
+              "relative_norm": {
+                "pitch_deg": 0.0005252816015186519,
+                "plunge_m": 0.001929990123785152,
+                "tip_z_m": 0.007517718127506952
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "late_pencil": {
+      "block_length": 33,
+      "pole_sample_Hz": 1363.6363636363637,
+      "fits": [
+        {
+          "rank": 4,
+          "relative_fit_error": {
+            "pitch_deg": 0.024855917568137237,
+            "plunge_m": 0.04034569274445396,
+            "tip_z_m": 0.04846669471736727
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 13.917148411411313,
+              "growth_per_s": 5.759956414930939,
+              "cycles": 5.2186213843145435,
+              "damping_ratio": -0.06572777508450114,
+              "relative_norm": {
+                "pitch_deg": 1.0161665029016522,
+                "plunge_m": 1.0078875329422359,
+                "tip_z_m": 1.0110458102669224
+              }
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "relative_fit_error": {
+            "pitch_deg": 0.04417228660436536,
+            "plunge_m": 0.057186194457467025,
+            "tip_z_m": 0.0616987918799537
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 13.030166016520521,
+              "growth_per_s": -3.6618795514078117,
+              "cycles": 4.886022696950383,
+              "damping_ratio": 0.04468278752993424,
+              "relative_norm": {
+                "pitch_deg": 0.05404653771268091,
+                "plunge_m": 0.057230666989401914,
+                "tip_z_m": 0.05854317121516377
+              }
+            },
+            {
+              "frequency_Hz": 13.807435518293307,
+              "growth_per_s": 5.146278964166706,
+              "cycles": 5.177481487459583,
+              "damping_ratio": -0.05921580869587675,
+              "relative_norm": {
+                "pitch_deg": 1.0448687097577742,
+                "plunge_m": 1.0386719991223519,
+                "tip_z_m": 1.0414952040844863
+              }
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "relative_fit_error": {
+            "pitch_deg": 0.021781260515225477,
+            "plunge_m": 0.033493616292112526,
+            "tip_z_m": 0.04480712805955249
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 9.143157968049845,
+              "growth_per_s": -1.9896247963863634,
+              "cycles": 3.428481056730513,
+              "damping_ratio": 0.03461264493266481,
+              "relative_norm": {
+                "pitch_deg": 0.004014561109108794,
+                "plunge_m": 0.02134525805744752,
+                "tip_z_m": 0.015371152345520313
+              }
+            },
+            {
+              "frequency_Hz": 13.904839895512008,
+              "growth_per_s": 5.755289963305405,
+              "cycles": 5.214005964374881,
+              "damping_ratio": -0.06573263921996755,
+              "relative_norm": {
+                "pitch_deg": 1.0160580071335432,
+                "plunge_m": 1.011240105265641,
+                "tip_z_m": 1.0093493255011918
+              }
+            },
+            {
+              "frequency_Hz": 43.19356488802663,
+              "growth_per_s": 2.3083067623109454,
+              "cycles": 16.19662697601247,
+              "damping_ratio": -0.008505089697088073,
+              "relative_norm": {
+                "pitch_deg": 0.0008375006520035996,
+                "plunge_m": 0.002076601224000496,
+                "tip_z_m": 0.005727557576376592
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "late_fit": {
+      "frequency_Hz": 13.894192744167135,
+      "growth_per_s": 5.810014892091392,
+      "damping_ratio": -0.06640555134926229,
+      "cycles": 5.210013519223916,
+      "relative_fit_error": 0.04718636676180946,
+      "at_bound": false
+    }
+  },
+  "post_pulse": {
+    "window_s": [
+      0.3,
+      1.0
+    ],
+    "samples": 31501,
+    "frequency_bins": {
+      "tip_z_m": {
+        "bin_Hz": 14.285260785371896,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 0.00046051924318521594,
+        "peak_to_peak": 0.004635711291435105,
+        "mean": 3.536609951356128e-05,
+        "std": 0.0007118571091597375
+      },
+      "twist_deg": {
+        "bin_Hz": 14.285260785371896,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 2.0230490746993213,
+        "peak_to_peak": 19.66279962628547,
+        "mean": 0.18920203627752066,
+        "std": 2.9860586356459455
+      },
+      "CL": {
+        "bin_Hz": 14.285260785371896,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 0.10144150708781678,
+        "peak_to_peak": 0.9305942224673276,
+        "mean": 0.008486377265582093,
+        "std": 0.14191030740216046
+      },
+      "CD": {
+        "bin_Hz": 1.4285260785371896,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 0.008706877517868316,
+        "peak_to_peak": 0.0901243160317704,
+        "mean": 0.14852051980898373,
+        "std": 0.01661685692154832
+      },
+      "upstream_z_m_s": {
+        "bin_Hz": 14.285260785371896,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 0.03307971820733359,
+        "peak_to_peak": 0.2924991404341796,
+        "mean": 0.03132068182402162,
+        "std": 0.04507556222536708
+      },
+      "wake_z_m_s": {
+        "bin_Hz": 82.854512555157,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 0.4007072525402164,
+        "peak_to_peak": 4.733431560565503,
+        "mean": -0.020652974392113645,
+        "std": 0.5792543381332566
+      },
+      "upper_p_Pa": {
+        "bin_Hz": 14.285260785371896,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 2.2616600266838325,
+        "peak_to_peak": 22.76029683420444,
+        "mean": -10.474160114668658,
+        "std": 3.4257479835734506
+      },
+      "inlet_p_Pa": {
+        "bin_Hz": 1.4285260785371896,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 0.11504057010046105,
+        "peak_to_peak": 1.0070511833917273,
+        "mean": 2.5170440175531303,
+        "std": 0.1622042589281192
+      },
+      "downstream_p_Pa": {
+        "bin_Hz": 165.709025110314,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 0.5522561941215253,
+        "peak_to_peak": 9.79504724786584,
+        "mean": -1.14180589766434,
+        "std": 1.4590074036169944
+      },
+      "CL_exterior_estimate": {
+        "bin_Hz": 14.285260785371896,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 0.1018463760723328,
+        "peak_to_peak": 0.9338353510049606,
+        "mean": 0.00851499109865165,
+        "std": 0.14246336901704643
+      },
+      "CD_exterior_estimate": {
+        "bin_Hz": 1.4285260785371896,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 0.008706940160179016,
+        "peak_to_peak": 0.09012912020449981,
+        "mean": 0.1485205564175617,
+        "std": 0.016616458966661956
+      },
+      "CM_exterior_estimate": {
+        "bin_Hz": 14.285260785371896,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 0.005424246640259231,
+        "peak_to_peak": 0.051376529853188004,
+        "mean": -0.000145301834770752,
+        "std": 0.007021392843767218
+      },
+      "pitch_deg": {
+        "bin_Hz": 14.285260785371896,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 2.0074360231667763,
+        "peak_to_peak": 19.509654144457045,
+        "mean": 0.18781621277875635,
+        "std": 2.9633275736916675
+      },
+      "plunge_m": {
+        "bin_Hz": 14.285260785371896,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 0.00042545181354863024,
+        "peak_to_peak": 0.003743427453176449,
+        "mean": 3.063940570750154e-05,
+        "std": 0.0005845385260700936
+      },
+      "elastic_twist_deg": {
+        "bin_Hz": 14.285260785371896,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 0.015613513445992142,
+        "peak_to_peak": 0.15336469082413906,
+        "mean": 0.0013858234987642688,
+        "std": 0.022817446957346124
+      },
+      "generalized_pitch_Nm": {
+        "bin_Hz": 14.285260785371896,
+        "resolution_Hz": 1.4285260785371896,
+        "bin_amplitude": 0.0005257172781232858,
+        "peak_to_peak": 0.005046769528002825,
+        "mean": 4.5985962186435746e-05,
+        "std": 0.0007553864260416658
+      }
+    },
+    "peak_coupling_ratio": 0.9991101080960196,
+    "mean_iterations": 2.0077555555555557,
+    "energy_peak_J": 0.0017754046604948432,
+    "energy_balance_J": 2.0383000842727483e-17,
+    "fluid_work_J": 0.0017786304075714967,
+    "structural_dissipation_J": 5.486046193884936e-05,
+    "peak_slip_rms_fraction": 0.006388575744413231,
+    "mean_window_slip_fraction": 0.005753962548135472,
+    "interface_work": {
+      "endpoint_body_J": 0.0017785947539658298,
+      "corrected_velocity_J": -2.4605140391024134e-10,
+      "sum_abs_velocity_correction_J": 4.04126040512926e-10,
+      "time_quadrature_difference_J": 3.589965707097611e-08,
+      "sum_abs_time_quadrature_difference_J": 3.4799988963561663e-06,
+      "sum_abs_newmark_work_J": 0.0021312465265879723,
+      "projection_change_J": -0.11272764367700848,
+      "max_projection_gain_J": 0.0
+    },
+    "work_by_coordinate_J": {
+      "plunge": 0.0011928892491551656,
+      "pitch": 0.0005334302054027951,
+      "elastic": 5.2310953013535796e-05
+    },
+    "regime": "gust off at inlet",
+    "single_mode_fit": {
+      "frequency_Hz": 13.888621249760714,
+      "growth_per_s": 5.683693430761252,
+      "damping_ratio": -0.06499387409120298,
+      "cycles": 9.722034874832499,
+      "relative_fit_error": 0.05953633868799426,
+      "at_bound": false
+    },
+    "pitch_fit": {
+      "frequency_Hz": 13.890641262543259,
+      "growth_per_s": 5.596072584468398,
+      "damping_ratio": -0.06398678390726886,
+      "cycles": 9.72344888378028,
+      "relative_fit_error": 0.03771495133504837,
+      "at_bound": false
+    },
+    "matrix_pencil": {
+      "block_length": 62,
+      "pole_sample_Hz": 725.8064516129033,
+      "fits": [
+        {
+          "rank": 4,
+          "relative_fit_error": {
+            "pitch_deg": 0.03993801265584801,
+            "plunge_m": 0.06808608478903261,
+            "tip_z_m": 0.06103120296871888
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 13.91321088421607,
+              "growth_per_s": 5.648179627191212,
+              "cycles": 9.739247618951248,
+              "damping_ratio": -0.06447579020250545,
+              "relative_norm": {
+                "pitch_deg": 1.0076005875280187,
+                "plunge_m": 1.0017101194282112,
+                "tip_z_m": 1.0046581012448559
+              }
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "relative_fit_error": {
+            "pitch_deg": 0.03907170307918655,
+            "plunge_m": 0.0627157280454093,
+            "tip_z_m": 0.05611060421878001
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 6.71921100142019,
+              "growth_per_s": -0.6807377260851033,
+              "cycles": 4.703447700994133,
+              "damping_ratio": 0.016122234075141163,
+              "relative_norm": {
+                "pitch_deg": 0.0023491635992932505,
+                "plunge_m": 0.027178280728324084,
+                "tip_z_m": 0.02281486991563203
+              }
+            },
+            {
+              "frequency_Hz": 13.90819136962992,
+              "growth_per_s": 5.646071735254222,
+              "cycles": 9.735733958740944,
+              "damping_ratio": -0.06447499212096351,
+              "relative_norm": {
+                "pitch_deg": 1.0078238709283274,
+                "plunge_m": 1.0006856489138907,
+                "tip_z_m": 1.0047766359834012
+              }
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "relative_fit_error": {
+            "pitch_deg": 0.02988687244985114,
+            "plunge_m": 0.054864471813658416,
+            "tip_z_m": 0.05756550702035529
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 6.1416291872574105,
+              "growth_per_s": -0.38659132342928887,
+              "cycles": 4.299140431080187,
+              "damping_ratio": 0.010017672973642793,
+              "relative_norm": {
+                "pitch_deg": 0.0015536847031538015,
+                "plunge_m": 0.010418986777131848,
+                "tip_z_m": 0.011507072956260423
+              }
+            },
+            {
+              "frequency_Hz": 13.905280967559657,
+              "growth_per_s": 5.565636220872732,
+              "cycles": 9.733696677291759,
+              "damping_ratio": -0.06357345036067572,
+              "relative_norm": {
+                "pitch_deg": 1.0071034703864636,
+                "plunge_m": 1.0008589754873445,
+                "tip_z_m": 1.0050851862761292
+              }
+            },
+            {
+              "frequency_Hz": 15.836508893336575,
+              "growth_per_s": -5.560744380836565,
+              "cycles": 11.085556225335601,
+              "damping_ratio": 0.05579772555808048,
+              "relative_norm": {
+                "pitch_deg": 0.02492167360829434,
+                "plunge_m": 0.03708415504463598,
+                "tip_z_m": 0.017874524072121176
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "late_pencil": {
+      "block_length": 47,
+      "pole_sample_Hz": 957.4468085106383,
+      "fits": [
+        {
+          "rank": 4,
+          "relative_fit_error": {
+            "pitch_deg": 0.03245289599195115,
+            "plunge_m": 0.048095262638022045,
+            "tip_z_m": 0.05457422262937173
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 13.913860130406627,
+              "growth_per_s": 5.65789312824589,
+              "cycles": 7.3047765684634784,
+              "damping_ratio": -0.06458320966766251,
+              "relative_norm": {
+                "pitch_deg": 1.0104956670061758,
+                "plunge_m": 1.0044050419077932,
+                "tip_z_m": 1.0068718593606654
+              }
+            }
+          ]
+        },
+        {
+          "rank": 6,
+          "relative_fit_error": {
+            "pitch_deg": 0.030387256934005777,
+            "plunge_m": 0.04024950283515097,
+            "tip_z_m": 0.04988313007815976
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 7.715976203975305,
+              "growth_per_s": 1.4550822199406583,
+              "cycles": 4.050887507087034,
+              "damping_ratio": -0.03000000074369169,
+              "relative_norm": {
+                "pitch_deg": 0.0011527370670821355,
+                "plunge_m": 0.025820600701057968,
+                "tip_z_m": 0.020975393584477944
+              }
+            },
+            {
+              "frequency_Hz": 13.903118825256465,
+              "growth_per_s": 5.6161874520667014,
+              "cycles": 7.299137383259643,
+              "damping_ratio": -0.06415844106432438,
+              "relative_norm": {
+                "pitch_deg": 1.010502290048169,
+                "plunge_m": 1.0058974887947887,
+                "tip_z_m": 1.0029491121482168
+              }
+            }
+          ]
+        },
+        {
+          "rank": 8,
+          "relative_fit_error": {
+            "pitch_deg": 0.03089112073450744,
+            "plunge_m": 0.047383273808754935,
+            "tip_z_m": 0.05154123353860208
+          },
+          "oscillatory": [
+            {
+              "frequency_Hz": 9.357905445331184,
+              "growth_per_s": -0.5248639708260061,
+              "cycles": 4.912900358798871,
+              "damping_ratio": 0.008926288886366013,
+              "relative_norm": {
+                "pitch_deg": 0.0021406792362593627,
+                "plunge_m": 0.012491201841883997,
+                "tip_z_m": 0.011395392371802655
+              }
+            },
+            {
+              "frequency_Hz": 13.907219700713847,
+              "growth_per_s": 5.711365757406695,
+              "cycles": 7.301290342874768,
+              "damping_ratio": -0.06522199737455059,
+              "relative_norm": {
+                "pitch_deg": 1.0103841665708615,
+                "plunge_m": 1.0060774712643143,
+                "tip_z_m": 1.0050584410964623
+              }
+            },
+            {
+              "frequency_Hz": 42.972965911794134,
+              "growth_per_s": 1.3538050916642899,
+              "cycles": 22.560807103691918,
+              "damping_ratio": -0.005013897910690376,
+              "relative_norm": {
+                "pitch_deg": 0.0001436385544579961,
+                "plunge_m": 0.002596851517604489,
+                "tip_z_m": 0.008619398508407178
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "late_fit": {
+      "frequency_Hz": 13.885470330828614,
+      "growth_per_s": 5.722658168589303,
+      "damping_ratio": -0.06545232575229082,
+      "cycles": 7.289871923685022,
+      "relative_fit_error": 0.052318500642043,
+      "at_bound": false
+    }
+  },
+  "resolution": {
+    "kind": "wing",
+    "boundary": "radiation",
+    "collision": "recursive",
+    "sound_speed_m_s": 86.60254037844388,
+    "domain_length_m": 0.48000000000000004,
+    "ramp_acoustic_transits": 7.216878364870323,
+    "shape": [
+      145,
+      96,
+      72
+    ],
+    "sites": 1002240,
+    "steps": 45000,
+    "lattice_updates": 45100800000,
+    "dx_m": 0.0033333333333333335,
+    "dt_s": 2.2222222222222223e-05,
+    "duration_s": 1.0,
+    "chord_transits": 112.5,
+    "thickness_cells": 2.88,
+    "section": {
+      "first_panel_chord_fraction": 0.016977457051471714,
+      "section_area_m2": 0.0005114372031190259,
+      "relative_area_error": -0.010600830643519354,
+      "max_thickness_cells": 2.8287340067438755,
+      "chord_fraction_thinner_than_3_cells": 1.0
+    },
+    "wall": "diffuse",
+    "Mach_lattice": 0.10392304845413262,
+    "reynolds": 48000.0,
+    "molecular_tau": 0.50009,
+    "native_grid_bytes": 325223808,
+    "field_copy_bytes": 48107520,
+    "checkpoint_populations_bytes": 160358400,
+    "peak_checkpoint_disk_bytes": 320716800,
+    "snapshot_uncompressed_bytes": 31177344,
+    "final_volume_uncompressed_bytes": 0,
+    "structural_cells": 864,
+    "section_only": false,
+    "note": "Grid and array payloads only. Budget extra for FE factors, marker scratch, Python, copies, CSV and VTU.",
+    "gust_period_steps": 3750.0,
+    "gust_cutoff_s": 0.16666666666666666
+  },
+  "late_half": {
+    "CL": {
+      "mean": 0.010928769221950357,
+      "std": 0.16717943990641576,
+      "min": -0.423410492673786,
+      "max": 0.5071837297935415,
+      "spectrum": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.15772992495064198,
+        "peak_to_peak": 0.9305942224673276,
+        "mean": 0.010928769221950357,
+        "std": 0.16717943990641576
+      }
+    },
+    "CD": {
+      "mean": 0.1523774569620286,
+      "std": 0.018287399938218714,
+      "min": 0.13914243687362957,
+      "max": 0.22801443061064192,
+      "spectrum": {
+        "bin_Hz": 2.0000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.008796317855868277,
+        "peak_to_peak": 0.08887199373701235,
+        "mean": 0.1523774569620286,
+        "std": 0.018287399938218714
+      }
+    },
+    "CM": {
+      "mean": -0.00012052598336742413,
+      "std": 0.008163757540474537,
+      "min": -0.02807761346683885,
+      "max": 0.022741203783016483,
+      "spectrum": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.0073921239482653235,
+        "peak_to_peak": 0.05081881724985533,
+        "mean": -0.00012052598336742413,
+        "std": 0.008163757540474537
+      }
+    },
+    "wake_z_m_s": {
+      "mean": -0.05779308261827672,
+      "std": 0.6789886499609793,
+      "min": -2.633501830657948,
+      "max": 2.099929729907555,
+      "spectrum": {
+        "bin_Hz": 82.00000000000001,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.48779677524130405,
+        "peak_to_peak": 4.733431560565503,
+        "mean": -0.05779308261827672,
+        "std": 0.6789886499609793
+      }
+    },
+    "upstream_z_m_s": {
+      "mean": 0.03240643174506919,
+      "std": 0.05308108299405729,
+      "min": -0.1006870817999267,
+      "max": 0.1918120586342529,
+      "spectrum": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.050668525341430515,
+        "peak_to_peak": 0.2924991404341796,
+        "mean": 0.03240643174506919,
+        "std": 0.05308108299405729
+      }
+    },
+    "slip_rms_m_s": {
+      "mean": 0.052158514037864735,
+      "std": 0.001700768582404969,
+      "min": 0.04893918060433838,
+      "max": 0.05749718169971908,
+      "spectrum": {
+        "bin_Hz": 28.000000000000007,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.001117761829442945,
+        "peak_to_peak": 0.008558001095380706,
+        "mean": 0.052158514037864735,
+        "std": 0.001700768582404969
+      }
+    },
+    "upper_p_Pa": {
+      "mean": -10.569225236677436,
+      "std": 4.037242370701126,
+      "min": -22.905039115223236,
+      "max": -0.14474228101879483,
+      "spectrum": {
+        "bin_Hz": 14.000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 3.6421926934448536,
+        "peak_to_peak": 22.76029683420444,
+        "mean": -10.569225236677436,
+        "std": 4.037242370701126
+      }
+    },
+    "inlet_p_Pa": {
+      "mean": 2.5248167605258733,
+      "std": 0.18649112279242522,
+      "min": 2.3569715901305965,
+      "max": 3.364022773522324,
+      "spectrum": {
+        "bin_Hz": 2.0000000000000004,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.08274980620314636,
+        "peak_to_peak": 1.0070511833917273,
+        "mean": 2.5248167605258733,
+        "std": 0.18649112279242522
+      }
+    },
+    "downstream_p_Pa": {
+      "mean": -1.0331075565561052,
+      "std": 1.405827153818716,
+      "min": -6.377174592050228,
+      "max": 3.4178726558156125,
+      "spectrum": {
+        "bin_Hz": 70.00000000000001,
+        "resolution_Hz": 2.0000000000000004,
+        "bin_amplitude": 0.47971556274072064,
+        "peak_to_peak": 9.79504724786584,
+        "mean": -1.0331075565561052,
+        "std": 1.405827153818716
+      }
+    }
+  },
+  "effective_MLUPS": 51.07326624967945
+}

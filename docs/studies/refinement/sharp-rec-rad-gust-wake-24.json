@@ -1,0 +1,742 @@
+{
+  "uniform": {
+    "run": "sharp-rec-rad-gust-wake-24",
+    "case": {
+      "kind": "wing",
+      "chord_m": 0.08,
+      "span_m": 0.16,
+      "alpha_deg": 5.0,
+      "material": "rohacell-31",
+      "shape": [
+        12,
+        20,
+        6
+      ],
+      "modes": 10,
+      "zeta_first": 0.01,
+      "displaced_mass": false,
+      "rho_kg_m3": 1.2,
+      "nu_m2_s": 1.5e-05,
+      "speed_m_s": 7.5,
+      "cells_per_chord": 24,
+      "boundary": "radiation",
+      "collision": "recursive",
+      "lattice_speed": 0.06,
+      "clearance": [
+        1.5,
+        3.5,
+        1.0,
+        1.5
+      ],
+      "cs": 0.16,
+      "ib_iterations": 4,
+      "steps": 12000,
+      "ramp_steps": 1200,
+      "gust_amplitude_m_s": 0.3,
+      "gust_frequency_Hz": 37.5,
+      "gust_cycles": 0,
+      "threads": 5,
+      "snapshots": 81,
+      "controls": {
+        "rtol": 1e-05,
+        "omega": 0.9,
+        "force_atol": 1e-09,
+        "velocity_atol": 1e-08
+      },
+      "checkpoint_every": 3000,
+      "wake_interval": 24,
+      "wall": "sharp"
+    },
+    "sha256": {
+      "case.json": "2d4b216a99468adbe666b5ca5e666a86e54b3ab809b7d7540f32e70f00a11c67",
+      "history.csv": "5e66ae25caba5f1760235a62317409b67a0e0432df09a6bb5b79276545f2a8e6",
+      "metadata.json": "e28776cefb0e1c75289c62554bf8075acabfcd38ff9b43c267530666722791e5",
+      "summary.json": "2f5c3afbb57a4b1a8941e24904a29a53d4f52567554031889f86cd24e9dba095"
+    },
+    "astra": {
+      "shape": [
+        145,
+        96,
+        72
+      ],
+      "dx": 0.0033333333333333335,
+      "dt": 2.6666666666666667e-05,
+      "rho": 1.2,
+      "nu": 1.5e-05,
+      "velocity": [
+        7.5,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.12,
+        -0.07833333333333335,
+        -0.11833333333333335
+      ],
+      "cs": 0.16,
+      "boundary": "radiation",
+      "ib_iterations": 4,
+      "threads": 5,
+      "ramp_steps": 1200,
+      "gust_amplitude": 0.3,
+      "gust_frequency": 37.5,
+      "gust_cycles": 0,
+      "collision": "recursive"
+    },
+    "astra_sha256": {
+      "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+      "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+      "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+      "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+      "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+      "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+    },
+    "seconds": 280.12237475
+  },
+  "refined": {
+    "run": "recovered-ref-d-sharp-rec-rad-gust-wake-24",
+    "case": {
+      "kind": "wing",
+      "chord_m": 0.08,
+      "span_m": 0.16,
+      "alpha_deg": 5.0,
+      "material": "rohacell-31",
+      "shape": [
+        12,
+        20,
+        6
+      ],
+      "modes": 10,
+      "zeta_first": 0.01,
+      "displaced_mass": false,
+      "rho_kg_m3": 1.2,
+      "nu_m2_s": 1.5e-05,
+      "speed_m_s": 7.5,
+      "cells_per_chord": 24,
+      "boundary": "radiation",
+      "collision": "recursive",
+      "lattice_speed": 0.06,
+      "clearance": [
+        1.5,
+        3.5,
+        1.0,
+        1.5
+      ],
+      "cs": 0.16,
+      "ib_iterations": 4,
+      "steps": 12000,
+      "ramp_steps": 1200,
+      "gust_amplitude_m_s": 0.3,
+      "gust_frequency_Hz": 37.5,
+      "gust_cycles": 0,
+      "threads": 1,
+      "snapshots": 81,
+      "controls": {
+        "rtol": 1e-05,
+        "omega": 0.9,
+        "force_atol": 1e-09,
+        "velocity_atol": 1e-08
+      },
+      "checkpoint_every": 3000,
+      "wake_interval": 24,
+      "wall": "sharp",
+      "fine_box": [
+        [
+          16,
+          6,
+          12
+        ],
+        [
+          102,
+          88,
+          56
+        ]
+      ],
+      "link_retry": true
+    },
+    "sha256": {
+      "case.json": "1cc15cf1a3e8caec8a481910f704ec27174130c05861c9bad9c712885aefe1e3",
+      "history.csv": "30f061a59b28545484ed6b585a7d2fd6ffa665bdcde486e6dd8a22ce49537e71",
+      "metadata.json": "67f0b220bf07b546194f0e653708219f607fd6b953f8c8bd242e6e0cc738336d",
+      "summary.json": "44e32862d18e4b177d4f2542234cf3f966ada5602ad880e4763b86e9cb9a09b8"
+    },
+    "astra": {
+      "shape": [
+        145,
+        96,
+        72
+      ],
+      "dx": 0.0033333333333333335,
+      "dt": 2.6666666666666667e-05,
+      "rho": 1.2,
+      "nu": 1.5e-05,
+      "velocity": [
+        7.5,
+        0.0,
+        0.0
+      ],
+      "origin": [
+        -0.12,
+        -0.07833333333333335,
+        -0.11833333333333335
+      ],
+      "cs": 0.16,
+      "boundary": "radiation",
+      "ib_iterations": 4,
+      "threads": 1,
+      "ramp_steps": 1200,
+      "gust_amplitude": 0.3,
+      "gust_frequency": 37.5,
+      "gust_cycles": 0,
+      "collision": "recursive",
+      "fine_box": [
+        [
+          16,
+          6,
+          12
+        ],
+        [
+          102,
+          88,
+          56
+        ]
+      ]
+    },
+    "astra_sha256": {
+      "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+      "flow.cpp": "f1c90d6a3f550daaf51a966acf92ffedb93eab19bcff582fde54d439d1f627b1",
+      "lattice.h": "adc8c27153b4ed52b60e19701711b8bb5b3c7e5d2fd2f51bdcb0cb9eadee8df7",
+      "build/libastra_les.so": "b29c9370b597aee9adb2acc8635d6f93504e9996b244186598b799a55f84590d",
+      "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+      "refinement.h": "1b828f4963af8ac9bc38a331e36f7a2e179a42a4539e4312ebc2b38ba45a5822",
+      "reflux.h": "fb9e1832469c01180e80d02efe22d92ba2a354f5c7e50a71c29c874f687ab617",
+      "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+      "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "trace.h": "506b135f7d24c385d4e835bcba10de21302516263cbc4833595c852c836681fa",
+      "refined_les.py": "8ec07dd420bd0c86897ca1b7e88272e69c35f5d45a2bf18f9fde89b2274d4f17"
+    },
+    "seconds": 1041.498898333,
+    "recovery": {
+      "original": "ref-d-sharp-rec-rad-gust-wake-24",
+      "identical_steps": 7272,
+      "rejected_ratio": 3644.740525365296,
+      "rejected_sha256": "98e1235586920f373b77702e7f2e81822ff36343ef2b636fb78da3e06a13351e",
+      "original_history_sha256": "30a32a3256d35df3d101441d8ebb535b3a07647c3c4a53e2c0af8d84f5d9539a",
+      "retries": 1,
+      "max_gap_dx": 3.7193061130924572e-09,
+      "max_gap_m": 1.2397687043641525e-11,
+      "max_moment_defect_Nm": 1.2749917262423516e-13,
+      "max_location_work_bound_J": 4.161712104617976e-13,
+      "events": [
+        {
+          "step": 7273,
+          "selected": 33,
+          "gap_dx": 3.7193061130924572e-09,
+          "sha256": "3608dca5e9582ab64dcc15806aa487729d3fe8d3f87996650deee928ec51e53c"
+        }
+      ]
+    }
+  },
+  "pitch_power": {},
+  "gust_comparison": {
+    "CL": {
+      "amplitude": true,
+      "phase": true,
+      "relative_l2": true
+    },
+    "tip_z_m": {
+      "amplitude": true,
+      "phase": true,
+      "relative_l2": true
+    }
+  },
+  "grid": {
+    "grid_pressure_rms_Pa": {
+      "mean": 0.8540041093724217,
+      "rmse": 0.906571088658601,
+      "peak": 1.1116020448169865
+    },
+    "grid_pressure_max_Pa": {
+      "mean": 13.028290083444595,
+      "rmse": 13.925197972938223,
+      "peak": 19.192254814023872
+    },
+    "grid_velocity_rms_m_s": {
+      "mean": 0.009094386410900275,
+      "rmse": 0.009582603631759619,
+      "peak": 0.01132604448102114
+    },
+    "grid_velocity_max_m_s": {
+      "mean": 0.1257781166027119,
+      "rmse": 0.13457774399882197,
+      "peak": 0.20120750588965713
+    },
+    "grid_flux_mass_kg": {
+      "mean": 9.564685878225156e-11,
+      "rmse": 1.9463673475005035e-09,
+      "peak": 7.649565188491656e-09
+    },
+    "grid_flux_x_Ns": {
+      "mean": -3.77046944686309e-09,
+      "rmse": 1.9972480201920216e-08,
+      "peak": 9.311179138682339e-08
+    },
+    "grid_flux_y_Ns": {
+      "mean": -3.1501718780297557e-09,
+      "rmse": 3.7007365884860677e-09,
+      "peak": 9.775329074271057e-09
+    },
+    "grid_flux_z_Ns": {
+      "mean": 4.768985741411938e-10,
+      "rmse": 2.1843832436331625e-08,
+      "peak": 8.019659727745593e-08
+    }
+  },
+  "entire": {
+    "CL": {
+      "uniform_mean": 0.10109799628064164,
+      "refined_mean": 0.1010265106924543,
+      "uniform_rms": 0.069604009998296,
+      "refined_rms": 0.06881401816373106,
+      "rms_difference": 0.001110716973766896,
+      "max_difference": 0.004005597647969414,
+      "relative_l2": 0.009049223224854824,
+      "centered_relative_l2": 0.01592457367717751
+    },
+    "CD": {
+      "uniform_mean": 0.12395307502197526,
+      "refined_mean": 0.12392383806506181,
+      "uniform_rms": 0.033699946869196744,
+      "refined_rms": 0.03369403987088004,
+      "rms_difference": 0.0003449964847137363,
+      "max_difference": 0.00222847528635034,
+      "relative_l2": 0.0026857898217026136,
+      "centered_relative_l2": 0.01020047304594148
+    },
+    "CM": {
+      "uniform_mean": 0.016292615996386435,
+      "refined_mean": 0.01629496553330918,
+      "uniform_rms": 0.009356146683562085,
+      "refined_rms": 0.009338762076221533,
+      "rms_difference": 0.00012379561040145456,
+      "max_difference": 0.0007996517732993917,
+      "relative_l2": 0.0065890985426926285,
+      "centered_relative_l2": 0.013229090613767877
+    },
+    "root_bending_Nm": {
+      "uniform_mean": 0.003504903415154718,
+      "refined_mean": 0.003502574750713991,
+      "uniform_rms": 0.0024550895165756084,
+      "refined_rms": 0.002425827775917845,
+      "rms_difference": 4.357955049424985e-05,
+      "max_difference": 0.00020713164550957824,
+      "relative_l2": 0.0101839692692614,
+      "centered_relative_l2": 0.017725337455121833
+    },
+    "tip_z_m": {
+      "uniform_mean": 0.00025488036174271177,
+      "refined_mean": 0.0002547347167754149,
+      "uniform_rms": 0.000285966100566267,
+      "refined_rms": 0.0002812043086610247,
+      "rms_difference": 5.134865734265506e-06,
+      "max_difference": 1.239844998230001e-05,
+      "relative_l2": 0.013404602283733556,
+      "centered_relative_l2": 0.017948979885166257
+    },
+    "twist_deg": {
+      "uniform_mean": 0.026416975544477018,
+      "refined_mean": 0.026405420315590337,
+      "uniform_rms": 0.008551193008371955,
+      "refined_rms": 0.008518940292592942,
+      "rms_difference": 0.0001272667760326252,
+      "max_difference": 0.0004942325146614183,
+      "relative_l2": 0.004583461921150246,
+      "centered_relative_l2": 0.01482145355485216
+    },
+    "upper_p_Pa": {
+      "uniform_mean": 61.17621691117069,
+      "refined_mean": 61.209955827367494,
+      "uniform_rms": 145.1805601977759,
+      "refined_rms": 145.19430122950726,
+      "rms_difference": 0.23110558577984913,
+      "max_difference": 0.8715920778099076,
+      "relative_l2": 0.0014669327810974955,
+      "centered_relative_l2": 0.0015747946088811645
+    },
+    "upstream_z_m_s": {
+      "uniform_mean": 0.056260618654271496,
+      "refined_mean": 0.055903154136544723,
+      "uniform_rms": 0.18608361959740755,
+      "refined_rms": 0.18282690813926872,
+      "rms_difference": 0.003559048271321252,
+      "max_difference": 0.019536019398287127,
+      "relative_l2": 0.018307616669764357,
+      "centered_relative_l2": 0.01902935478103298
+    },
+    "wake_z_m_s": {
+      "uniform_mean": -0.16482990048880597,
+      "refined_mean": -0.16374553161818392,
+      "uniform_rms": 0.26784417665967714,
+      "refined_rms": 0.26578137050965916,
+      "rms_difference": 0.008791957436829796,
+      "max_difference": 0.02402160858342625,
+      "relative_l2": 0.027955469812717248,
+      "centered_relative_l2": 0.032574275749675294
+    },
+    "lift_N": {
+      "uniform_mean": 0.04367433439323721,
+      "refined_mean": 0.04364345261914026,
+      "uniform_rms": 0.030068932319263875,
+      "refined_rms": 0.029727655846731826,
+      "rms_difference": 0.00047982973266729915,
+      "max_difference": 0.0017304181839227911,
+      "relative_l2": 0.009049223224854831,
+      "centered_relative_l2": 0.015924573677177485
+    },
+    "work_J": {
+      "uniform_mean": 1.7517182765649352e-09,
+      "refined_mean": 1.7036812832579604e-09,
+      "uniform_rms": 3.667172754832045e-08,
+      "refined_rms": 3.588961616080509e-08,
+      "rms_difference": 8.648294947984012e-10,
+      "max_difference": 4.5685059906018e-09,
+      "relative_l2": 0.023556144764268566,
+      "centered_relative_l2": 0.023546596068447587
+    }
+  },
+  "late": {
+    "CL": {
+      "uniform_mean": 0.08715905824408746,
+      "refined_mean": 0.08700601712437643,
+      "uniform_rms": 0.06122752253420546,
+      "refined_rms": 0.06017235712635868,
+      "rms_difference": 0.001163223294023291,
+      "max_difference": 0.003380068450699797,
+      "relative_l2": 0.010920714685589666,
+      "centered_relative_l2": 0.018833226672232597,
+      "uniform": {
+        "offset": 0.08715905824408748,
+        "drift_per_s": -0.003039702813021343,
+        "amplitude": 0.08656183281370963,
+        "phase_deg": 99.02850976542905,
+        "residual_rms": 0.001634554654575229
+      },
+      "refined": {
+        "offset": 0.08700601712437646,
+        "drift_per_s": -0.0030611874290036797,
+        "amplitude": 0.08507139666293394,
+        "phase_deg": 98.92327741114241,
+        "residual_rms": 0.0015719545698616672
+      },
+      "amplitude_change": -0.017218167664994732,
+      "phase_change_deg": -0.1052323542866418
+    },
+    "CD": {
+      "uniform_mean": 0.11524926687052736,
+      "refined_mean": 0.11523087156988918,
+      "uniform_rms": 0.00437285587363233,
+      "refined_rms": 0.004276697435057501,
+      "rms_difference": 0.0003372539148799577,
+      "max_difference": 0.0020574558454725667,
+      "relative_l2": 0.002924195733971783,
+      "centered_relative_l2": 0.07700959531334699,
+      "uniform": {
+        "offset": 0.11524926687052738,
+        "drift_per_s": -0.0021776092454381894,
+        "amplitude": 0.005909357665794795,
+        "phase_deg": 108.96747216176358,
+        "residual_rms": 0.0012989709754910978
+      },
+      "refined": {
+        "offset": 0.11523087156988918,
+        "drift_per_s": -0.002097412724763036,
+        "amplitude": 0.005784705049005395,
+        "phase_deg": 108.9865785439478,
+        "residual_rms": 0.0012582377741164438
+      },
+      "amplitude_change": -0.021094105965345222,
+      "phase_change_deg": 0.01910638218421923
+    },
+    "CM": {
+      "uniform_mean": 0.02024939388870817,
+      "refined_mean": 0.020263196348838056,
+      "uniform_rms": 0.004602570140245883,
+      "refined_rms": 0.004559699457079277,
+      "rms_difference": 0.00012313488964692566,
+      "max_difference": 0.000555725392663596,
+      "relative_l2": 0.0059296747140024616,
+      "centered_relative_l2": 0.02658490073551145,
+      "uniform": {
+        "offset": 0.02024939388870817,
+        "drift_per_s": 5.868020536430214e-05,
+        "amplitude": 0.00646185203356283,
+        "phase_deg": -145.27073673524694,
+        "residual_rms": 0.0005506716334040641
+      },
+      "refined": {
+        "offset": 0.020263196348838067,
+        "drift_per_s": 0.000122834778539708,
+        "amplitude": 0.006402624074672749,
+        "phase_deg": -145.1670179858712,
+        "residual_rms": 0.0005371795392284276
+      },
+      "amplitude_change": -0.009165786926480401,
+      "phase_change_deg": 0.10371874937573011
+    },
+    "root_bending_Nm": {
+      "uniform_mean": 0.003047130796337567,
+      "refined_mean": 0.0030420835478787824,
+      "uniform_rms": 0.0021968067945850986,
+      "refined_rms": 0.0021586181283493222,
+      "rms_difference": 4.579802253512796e-05,
+      "max_difference": 0.00019546833767806505,
+      "relative_l2": 0.012191814632751555,
+      "centered_relative_l2": 0.02072055345463968,
+      "uniform": {
+        "offset": 0.0030471307963375683,
+        "drift_per_s": -5.190015662931706e-05,
+        "amplitude": 0.0031050839550714623,
+        "phase_deg": 97.75055054730238,
+        "residual_rms": 7.327958977976414e-05
+      },
+      "refined": {
+        "offset": 0.0030420835478787815,
+        "drift_per_s": -5.239482746807007e-05,
+        "amplitude": 0.0030511719155532453,
+        "phase_deg": 97.63544519744289,
+        "residual_rms": 7.061065562867397e-05
+      },
+      "amplitude_change": -0.01736250623116442,
+      "phase_change_deg": -0.11510534985950471
+    },
+    "tip_z_m": {
+      "uniform_mean": 0.00022909896286028568,
+      "refined_mean": 0.00022880530311913158,
+      "uniform_rms": 0.0002828564761520157,
+      "refined_rms": 0.0002778646576590833,
+      "rms_difference": 5.064228374598697e-06,
+      "max_difference": 9.200050818870603e-06,
+      "relative_l2": 0.013912813973934459,
+      "centered_relative_l2": 0.017873753646219476,
+      "uniform": {
+        "offset": 0.0002290989628602857,
+        "drift_per_s": -1.5379952722950136e-05,
+        "amplitude": 0.00039914606768594313,
+        "phase_deg": 96.51352812942565,
+        "residual_rms": 1.882985562841383e-05
+      },
+      "refined": {
+        "offset": 0.00022880530311913163,
+        "drift_per_s": -1.5046527837177942e-05,
+        "amplitude": 0.0003921449439765192,
+        "phase_deg": 96.38977749055312,
+        "residual_rms": 1.803293554745675e-05
+      },
+      "amplitude_change": -0.017540254749378037,
+      "phase_change_deg": -0.12375063887253646
+    },
+    "twist_deg": {
+      "uniform_mean": 0.02857878812315843,
+      "refined_mean": 0.028565252999917863,
+      "uniform_rms": 0.0036080918849051608,
+      "refined_rms": 0.0035593992441719726,
+      "rms_difference": 0.00011378371198486487,
+      "max_difference": 0.00037007324781999223,
+      "relative_l2": 0.00395004844411577,
+      "centered_relative_l2": 0.03131178838875977,
+      "uniform": {
+        "offset": 0.028578788123158436,
+        "drift_per_s": -0.00028574409192857705,
+        "amplitude": 0.004859051640632556,
+        "phase_deg": 165.16875536116254,
+        "residual_rms": 0.0011065097037241875
+      },
+      "refined": {
+        "offset": 0.028565252999917884,
+        "drift_per_s": -0.0002049491209351324,
+        "amplitude": 0.004787111373139364,
+        "phase_deg": 165.74190763208955,
+        "residual_rms": 0.001104125700091549
+      },
+      "amplitude_change": -0.01480541323982032,
+      "phase_change_deg": 0.5731522709270109
+    },
+    "upper_p_Pa": {
+      "uniform_mean": -6.897978953065268,
+      "refined_mean": -6.845403373737782,
+      "uniform_rms": 1.1554930236425138,
+      "refined_rms": 1.1409347244183308,
+      "rms_difference": 0.062318922166837626,
+      "max_difference": 0.29195123162212333,
+      "relative_l2": 0.008910227506320083,
+      "centered_relative_l2": 0.02895584792142156,
+      "uniform": {
+        "offset": -6.897978953065265,
+        "drift_per_s": -1.2904904233374075,
+        "amplitude": 1.6257129062039448,
+        "phase_deg": -76.47589229053759,
+        "residual_rms": 0.07694957708338131
+      },
+      "refined": {
+        "offset": -6.845403373737782,
+        "drift_per_s": -1.2223975117456394,
+        "amplitude": 1.605607502978234,
+        "phase_deg": -76.49619868937481,
+        "residual_rms": 0.07493636259256946
+      },
+      "amplitude_change": -0.012367130228828183,
+      "phase_change_deg": -0.02030639883722074
+    },
+    "upstream_z_m_s": {
+      "uniform_mean": 0.0521680465673858,
+      "refined_mean": 0.051866511683091705,
+      "uniform_rms": 0.19588118183677822,
+      "refined_rms": 0.19250251325246376,
+      "rms_difference": 0.0034047704050786175,
+      "max_difference": 0.0052877074178567796,
+      "relative_l2": 0.016796344748725472,
+      "centered_relative_l2": 0.01731351501486413,
+      "uniform": {
+        "offset": 0.05216804656738582,
+        "drift_per_s": -0.0009584787019777385,
+        "amplitude": 0.2770243205558903,
+        "phase_deg": -147.56373478279568,
+        "residual_rms": 0.0003110346769430738
+      },
+      "refined": {
+        "offset": 0.05186651168309171,
+        "drift_per_s": -0.0010241135248363897,
+        "amplitude": 0.272246659294308,
+        "phase_deg": -147.48888282077442,
+        "residual_rms": 0.00029217265388611484
+      },
+      "amplitude_change": -0.017246360362856317,
+      "phase_change_deg": 0.07485196202125621
+    },
+    "wake_z_m_s": {
+      "uniform_mean": -0.10750561017631803,
+      "refined_mean": -0.10615616532006913,
+      "uniform_rms": 0.22628357758005818,
+      "refined_rms": 0.22241914299881163,
+      "rms_difference": 0.009346391807204462,
+      "max_difference": 0.01967681922216552,
+      "relative_l2": 0.03730753767876166,
+      "centered_relative_l2": 0.040871111840023996,
+      "uniform": {
+        "offset": -0.10750561017631804,
+        "drift_per_s": -0.2279076748353876,
+        "amplitude": 0.1021986091068293,
+        "phase_deg": 142.8752827141243,
+        "residual_rms": 0.21454412441703352
+      },
+      "refined": {
+        "offset": -0.10615616532006919,
+        "drift_per_s": -0.24382267040572553,
+        "amplitude": 0.10154766451399493,
+        "phase_deg": 144.0295658720535,
+        "residual_rms": 0.2106133056375693
+      },
+      "amplitude_change": -0.006369407553814543,
+      "phase_change_deg": 1.1542831579291999
+    },
+    "lift_N": {
+      "uniform_mean": 0.037652713161445785,
+      "refined_mean": 0.037586599397730625,
+      "uniform_rms": 0.02645028973477676,
+      "refined_rms": 0.02599445827858695,
+      "rms_difference": 0.0005025124630180619,
+      "max_difference": 0.0014601895707023055,
+      "relative_l2": 0.010920714685589665,
+      "centered_relative_l2": 0.018833226672232604,
+      "uniform": {
+        "offset": 0.03765271316144578,
+        "drift_per_s": -0.0013131516152253137,
+        "amplitude": 0.03739471177552259,
+        "phase_deg": 99.02850976542905,
+        "residual_rms": 0.000706127610776499
+      },
+      "refined": {
+        "offset": 0.03758659939773064,
+        "drift_per_s": -0.0013224329693296583,
+        "amplitude": 0.036750843358387464,
+        "phase_deg": 98.92327741114241,
+        "residual_rms": 0.0006790843741802402
+      },
+      "amplitude_change": -0.0172181676649954,
+      "phase_change_deg": -0.1052323542866418
+    },
+    "work_J": {
+      "uniform_mean": 9.296833737370573e-11,
+      "refined_mean": 9.465236235099455e-11,
+      "uniform_rms": 3.3305368148188346e-08,
+      "refined_rms": 3.258749825754126e-08,
+      "rms_difference": 7.803187940268204e-10,
+      "max_difference": 3.6677261652011987e-09,
+      "relative_l2": 0.023429128616795032,
+      "centered_relative_l2": 0.023429165334102737,
+      "uniform": {
+        "offset": 9.296833737370583e-11,
+        "drift_per_s": 3.5142084986995287e-08,
+        "amplitude": 4.24130942371058e-08,
+        "phase_deg": -173.15242713524603,
+        "residual_rms": 1.395066564509522e-08
+      },
+      "refined": {
+        "offset": 9.465236235099432e-11,
+        "drift_per_s": 3.363200775106452e-08,
+        "amplitude": 4.16247256473789e-08,
+        "phase_deg": -173.25000292464188,
+        "residual_rms": 1.346948360342697e-08
+      },
+      "amplitude_change": -0.018587858393910306,
+      "phase_change_deg": -0.09757578939584732
+    }
+  },
+  "normalized": {
+    "CL": {
+      "uniform": {
+        "amplitude_per_m_s": 0.31247015655524574,
+        "phase_deg": -113.4077554517753
+      },
+      "refined": {
+        "amplitude_per_m_s": 0.3124791205278623,
+        "phase_deg": -113.5878397680832
+      },
+      "amplitude_change": 2.8687451996578517e-05,
+      "phase_change_deg": -0.180084316307898
+    },
+    "tip_z_m": {
+      "uniform": {
+        "amplitude_per_m_s": 0.0014408340281640163,
+        "phase_deg": -115.92273708777867
+      },
+      "refined": {
+        "amplitude_per_m_s": 0.0014404031439467437,
+        "phase_deg": -116.12133968867249
+      },
+      "amplitude_change": -0.00029905194411716796,
+      "phase_change_deg": -0.1986026008938211
+    }
+  },
+  "work": {
+    "work_J": {
+      "uniform_J": 5.578100242422344e-07,
+      "refined_J": 5.679141741059673e-07,
+      "uniform_abs_J": 0.00016316519553646725,
+      "scaled_net_difference": 6.192588946749127e-05,
+      "scaled_l1": 0.02159803385047744
+    },
+    "damping_J": {
+      "uniform_J": 3.155507959817894e-06,
+      "refined_J": 3.045161453667521e-06,
+      "uniform_abs_J": 3.155507959817894e-06,
+      "scaled_net_difference": -0.034969490666960965,
+      "scaled_l1": 0.035054910910368144
+    }
+  },
+  "interval_s": [
+    0.16002666666666668,
+    0.32
+  ]
+}

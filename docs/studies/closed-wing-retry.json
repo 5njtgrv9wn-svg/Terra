@@ -1,0 +1,20 @@
+{
+  "original": "strict",
+  "identical_steps": 505,
+  "rejected_ratio": 10939.462799915687,
+  "rejected_sha256": "1f06fa3c4d66c8fba534707d36cab904eae9309f6c27944bd10ff99b6329ac53",
+  "original_history_sha256": "39fc4c18f257b9521b2083e864f955b89df48c31c77340a912ecb58f736a1741",
+  "retries": 1,
+  "max_gap_dx": 1.4147713493783964e-06,
+  "max_gap_m": 7.073856746891982e-09,
+  "max_moment_defect_Nm": 4.852448350266924e-10,
+  "max_location_work_bound_J": 9.440747672424666e-10,
+  "events": [
+    {
+      "step": 506,
+      "selected": 51,
+      "gap_dx": 1.4147713493783964e-06,
+      "sha256": "43dfb8fbde528e8863f081058776b36371ceccba7c7592befdb3c8929313054d"
+    }
+  ]
+}

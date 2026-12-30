@@ -1,0 +1,144 @@
+{
+  "case": {
+    "kind": "solid",
+    "geometry": {
+      "type": "block",
+      "size": [
+        0.3,
+        0.02,
+        0.01
+      ],
+      "shape": [
+        30,
+        4,
+        4
+      ]
+    },
+    "material": "al-6061-t6",
+    "supports": {
+      "x-": "xyz"
+    },
+    "loads": [
+      {
+        "patch": "x+",
+        "force_N": [
+          0,
+          0,
+          -10
+        ]
+      }
+    ],
+    "modes": 5
+  },
+  "execution": {
+    "status": "complete",
+    "samples": 1,
+    "elapsed_s": 0.136759041
+  },
+  "hashes": {
+    "case.json": "8c573c3b140b370e608dca1c753537db0c3dcf2468d55c2d1840d8ded0027d7d",
+    "fields.npz": "f232fbb95c98a0fe37eb88728d0075a04f43808913bb31b40e3b8bf7a10b1f66",
+    "history.csv": "5b2acd3203c841df7f3342e827d20a337b15072c0a86b69c0404d1a05d3a5f6d",
+    "last.vtu": "2c9aa5ed4f78153dcf5f3081961705eefb578e5175668589d72ba97c3c4fcdd8",
+    "metadata.json": "61cee1c578160a891a01700f71062cfdbd94a01a4d593358f2e75fee2b7aaa0e",
+    "modes.npz": "43a34150bebe71154d1d253faa036261c303a3ff4b5bcecaf341e9debae98607",
+    "status.json": "1da7f7ce5df4abb476360c4f5571550667a36c40e1217f20fba12e0621f38aae",
+    "summary.json": "bb1b5bc1b10cab924082dacd04002a8b5051990949948d62385bcb43b724fb49"
+  },
+  "source_manifest_sha256": "fde61baf02ae2a313a2def22145b9f629d21d5cddaeb1ad0a8d28574dfb2d91b",
+  "environment": {
+    "python": "3.9.6",
+    "numpy": "1.26.4",
+    "scipy": "1.13.1",
+    "platform": "macOS-27.2.1-arm64-arm-64bit"
+  },
+  "summary": {
+    "elastic_energy_J": 0.003869924403412395,
+    "external_virtual_work_J": 0.007739848822035487,
+    "max_displacement_m": 0.0007742326352059988,
+    "highest_energy_density_cell": 24,
+    "highest_stress_cell": 28,
+    "peak_von_mises_Pa": 8191057.922260103,
+    "applied_N": [
+      0.0,
+      0.0,
+      -9.999999999999998
+    ],
+    "reaction_N": [
+      -1.3304912727107876e-10,
+      -1.7550938480326295e-10,
+      9.999999971602804
+    ],
+    "net_moment_Nm": [
+      -2.225581255746456e-10,
+      6.6539996013137426e-09,
+      -4.960531985176431e-11
+    ],
+    "free_residual_N": 3.7224665930115547e-09,
+    "frequencies_Hz": [
+      91.37118637561133,
+      182.03347131218618,
+      571.2155476869445,
+      1121.0578492111922,
+      1595.3669622196924
+    ]
+  },
+  "loads": {
+    "mean_elastic_J": 0.003869924403412395,
+    "mean_energy_by_material": {
+      "al-6061-t6": {
+        "volume_m3": 5.9999999999999974e-05,
+        "mean_elastic_J": 0.003869924403412395,
+        "energy_fraction": 1.0
+      }
+    },
+    "volume_for_half_energy": 0.12492484807403484,
+    "volume_for_90pct_energy": 0.42894246412900916,
+    "highest_mean_density": {
+      "cell": 24,
+      "original_cell": 24,
+      "material": "al-6061-t6",
+      "center_m": [
+        0.015000000000000001,
+        0.0125,
+        0.00125
+      ],
+      "mean_density_J_m3": 321.5361400701345,
+      "mean_energy_J": 4.0192017508766807e-05,
+      "peak_von_mises_Pa": 8034314.442872326,
+      "stress_peak_step": 1
+    },
+    "highest_average_energy": {
+      "cell": 24,
+      "original_cell": 24,
+      "material": "al-6061-t6",
+      "center_m": [
+        0.015000000000000001,
+        0.0125,
+        0.00125
+      ],
+      "mean_density_J_m3": 321.5361400701345,
+      "mean_energy_J": 4.0192017508766807e-05,
+      "peak_von_mises_Pa": 8034314.442872326,
+      "stress_peak_step": 1
+    },
+    "highest_stress": {
+      "cell": 28,
+      "original_cell": 28,
+      "material": "al-6061-t6",
+      "center_m": [
+        0.015000000000000001,
+        0.0175,
+        0.00125
+      ],
+      "mean_density_J_m3": 320.7363253733229,
+      "mean_energy_J": 4.0092040671665365e-05,
+      "peak_von_mises_Pa": 8191057.922260103,
+      "stress_peak_step": 1
+    },
+    "snapshot_steps": [
+      1
+    ],
+    "note": "Reference volumes. Trapezoidal time average across saved states only. Low energy under these cases alone is insufficient for cell removal."
+  }
+}

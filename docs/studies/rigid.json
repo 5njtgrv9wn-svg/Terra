@@ -1,0 +1,1212 @@
+{
+  "study": "rigid",
+  "source": "https://doi.org/10.1017/jfm.2023.80",
+  "reference": {
+    "table": 4,
+    "fine": [
+      0.153,
+      0.123
+    ],
+    "other": [
+      0.154,
+      0.122
+    ]
+  },
+  "columns": [
+    "CL",
+    "CD",
+    "rms_CL",
+    "rms_CD"
+  ],
+  "error_columns": [
+    "CL",
+    "CD"
+  ],
+  "windows": "Last and preceding quarters, means and population RMS about the mean",
+  "runs": [
+    {
+      "run": "rec-rad-fixed-re1000-16",
+      "method": "diffuse",
+      "surface_sha256": null,
+      "flow_sha256": "63b900dd85633032916685611aa24f9aba4ae763749ac6e3f5090b615f8d319a",
+      "n": 16,
+      "grid": [
+        145,
+        96,
+        80
+      ],
+      "body": [
+        32,
+        32,
+        4
+      ],
+      "steps": 6400,
+      "transits": 24.0,
+      "ramp": 3.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50288,
+      "max_Mach_frames": 0.14193608,
+      "max_abs_drho_over_rho_frames": 0.11150202,
+      "late_max_abs_drho_over_rho_upper": 0.00135785,
+      "upper_pressure_std_Pa": 0.3351655,
+      "wall": {
+        "iterations": 6,
+        "kernel": "roma",
+        "max_rms_slip_over_U": 0.0058525384,
+        "max_slip_over_U": 0.11349999
+      },
+      "diagnostics": {
+        "mean_normal": 0.034060034,
+        "mean_chordwise": 0.22151001,
+        "mean_CM_quarter": 0.017255909,
+        "upstream_mean_w_over_U": 0.0064603629,
+        "upstream_probe_over_c": [
+          -0.5,
+          1.28125,
+          0.03125
+        ]
+      },
+      "last": [
+        0.014624556,
+        0.22363563,
+        0.0024888835,
+        0.00030379501
+      ],
+      "previous": [
+        0.02751444,
+        0.22652134,
+        0.0056673035,
+        0.0017356135
+      ],
+      "change": [
+        -0.012889884,
+        -0.0028857152,
+        -0.00317842,
+        -0.0014318185
+      ],
+      "signed_error": [
+        -0.13837544,
+        0.10063563
+      ],
+      "percent_error": [
+        -90.441467,
+        81.817582
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.16666667,
+        "bin_spacing_Hz": 15.625,
+        "CL_bin": 1,
+        "CL_Hz": 15.625,
+        "St": 0.16666667,
+        "previous_CL_bin": 1,
+        "CD_bin": 1,
+        "wake_bin": 3,
+        "upper_pressure_bin": 1
+      },
+      "checks": {
+        "frames": 17,
+        "max_nodal_force_error_N": 1.4432899e-15,
+        "max_nodal_CM_error": 5.5858096e-16,
+        "tip_quads": 256,
+        "thickness_over_c": 0.11891869,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 1.110223e-16,
+        "max_summary_error": 5.5511151e-17
+      },
+      "workers": 5,
+      "elapsed_s": 69.906046,
+      "binary_sha256": "9dbd32c2e9a511e5aacfdbd1aa991f913fe0b644a270b84903c5b62e5fd8172b",
+      "history_sha256": "63b59e9ee986e26626a2b9fdbb4324b991063c1f0818f7cab06ea8e34fa30156"
+    },
+    {
+      "run": "rec-rad-fixed-re1000-24",
+      "method": "diffuse",
+      "surface_sha256": null,
+      "flow_sha256": "63b900dd85633032916685611aa24f9aba4ae763749ac6e3f5090b615f8d319a",
+      "n": 24,
+      "grid": [
+        217,
+        144,
+        120
+      ],
+      "body": [
+        32,
+        32,
+        4
+      ],
+      "steps": 9600,
+      "transits": 24.0,
+      "ramp": 3.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50432,
+      "max_Mach_frames": 0.1448092,
+      "max_abs_drho_over_rho_frames": 0.1123884,
+      "late_max_abs_drho_over_rho_upper": 0.0010127394,
+      "upper_pressure_std_Pa": 0.44103775,
+      "wall": {
+        "iterations": 6,
+        "kernel": "roma",
+        "max_rms_slip_over_U": 0.003980753,
+        "max_slip_over_U": 0.095944271
+      },
+      "diagnostics": {
+        "mean_normal": 0.088729952,
+        "mean_chordwise": 0.17197348,
+        "mean_CM_quarter": 0.007081662,
+        "upstream_mean_w_over_U": -0.00065511389,
+        "upstream_probe_over_c": [
+          -0.5,
+          1.2708333,
+          -0.020833333
+        ]
+      },
+      "last": [
+        0.073403832,
+        0.17905239,
+        0.001467707,
+        0.00019611587
+      ],
+      "previous": [
+        0.081695264,
+        0.18120102,
+        0.0040616354,
+        0.0013264076
+      ],
+      "change": [
+        -0.0082914323,
+        -0.0021486217,
+        -0.0025939283,
+        -0.0011302917
+      ],
+      "signed_error": [
+        -0.079596168,
+        0.056052394
+      ],
+      "percent_error": [
+        -52.023639,
+        45.571052
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.16666667,
+        "bin_spacing_Hz": 15.625,
+        "CL_bin": 3,
+        "CL_Hz": 46.875,
+        "St": 0.5,
+        "previous_CL_bin": 1,
+        "CD_bin": 1,
+        "wake_bin": 3,
+        "upper_pressure_bin": 1
+      },
+      "checks": {
+        "frames": 17,
+        "max_nodal_force_error_N": 9.4368957e-16,
+        "max_nodal_CM_error": 3.8684334e-16,
+        "tip_quads": 256,
+        "thickness_over_c": 0.11891869,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 1.110223e-16,
+        "max_summary_error": 2.4980018e-16
+      },
+      "workers": 5,
+      "elapsed_s": 231.25119,
+      "binary_sha256": "9dbd32c2e9a511e5aacfdbd1aa991f913fe0b644a270b84903c5b62e5fd8172b",
+      "history_sha256": "53c92d928b6679229644be842bac280160c427e2951eb1b9ae056b1c4df667c8",
+      "coarser_n": 16,
+      "minus_coarser": [
+        0.058779276,
+        -0.044583232,
+        -0.0010211765,
+        -0.00010767914
+      ]
+    },
+    {
+      "run": "fixed-re1000-16",
+      "method": "diffuse open regularized",
+      "surface_sha256": null,
+      "flow_sha256": "21f34b6cd899c682a98fdaa24ca7d774a18816347ce13fd651c7a9db4b16a076",
+      "n": 16,
+      "grid": [
+        145,
+        96,
+        80
+      ],
+      "body": [
+        32,
+        32,
+        4
+      ],
+      "steps": 6400,
+      "transits": 24.0,
+      "ramp": 3.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "open",
+      "collision": "regularized",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50288,
+      "max_Mach_frames": 0.18912253,
+      "max_abs_drho_over_rho_frames": 0.067922473,
+      "late_max_abs_drho_over_rho_upper": 0.06189583,
+      "upper_pressure_std_Pa": 260.99627,
+      "wall": {
+        "iterations": 6,
+        "kernel": "roma",
+        "max_rms_slip_over_U": 0.0085661485,
+        "max_slip_over_U": 0.15911162
+      },
+      "diagnostics": {
+        "mean_normal": 0.21201108,
+        "mean_chordwise": 0.22645789,
+        "mean_CM_quarter": -0.015538472,
+        "upstream_mean_w_over_U": 0.014923258,
+        "upstream_probe_over_c": [
+          -0.5,
+          1.28125,
+          0.03125
+        ]
+      },
+      "last": [
+        0.1914672,
+        0.24407413,
+        0.077768544,
+        0.29158021
+      ],
+      "previous": [
+        0.18442136,
+        0.27172765,
+        0.069455032,
+        0.2986631
+      ],
+      "change": [
+        0.0070458473,
+        -0.027653522,
+        0.008313512,
+        -0.0070828834
+      ],
+      "signed_error": [
+        0.038467205,
+        0.12107413
+      ],
+      "percent_error": [
+        25.141964,
+        98.43425
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.16666667,
+        "bin_spacing_Hz": 15.625,
+        "CL_bin": 3,
+        "CL_Hz": 46.875,
+        "St": 0.5,
+        "previous_CL_bin": 3,
+        "CD_bin": 1,
+        "wake_bin": 3,
+        "upper_pressure_bin": 1
+      },
+      "checks": {
+        "frames": 17,
+        "max_nodal_force_error_N": 1.7763568e-15,
+        "max_nodal_CM_error": 8.1185059e-16,
+        "tip_quads": 256,
+        "thickness_over_c": 0.11891869,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 2.220446e-16,
+        "max_summary_error": 8.0491169e-16
+      },
+      "workers": 5,
+      "elapsed_s": 62.309714,
+      "binary_sha256": "5b8bd6a92f64589d5ac1d12cee6da9519bf715d9ff81753faeacf7cbb65fd4fe",
+      "history_sha256": "bef5438edab805f550b0b263d0e93ff63a66b45ab952d0e38717a6ebb6ac74c2"
+    },
+    {
+      "run": "rad-fixed-re1000-16",
+      "method": "diffuse regularized",
+      "surface_sha256": null,
+      "flow_sha256": "578debd4db6213cbb9de4007ee1dfff20620f73b94376d6c6e3af2e270f6efdd",
+      "n": 16,
+      "grid": [
+        145,
+        96,
+        80
+      ],
+      "body": [
+        32,
+        32,
+        4
+      ],
+      "steps": 6400,
+      "transits": 24.0,
+      "ramp": 3.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "regularized",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50288,
+      "max_Mach_frames": 0.14509442,
+      "max_abs_drho_over_rho_frames": 0.11165225,
+      "late_max_abs_drho_over_rho_upper": 0.0012544451,
+      "upper_pressure_std_Pa": 0.39685802,
+      "wall": {
+        "iterations": 6,
+        "kernel": "roma",
+        "max_rms_slip_over_U": 0.005821076,
+        "max_slip_over_U": 0.11523645
+      },
+      "diagnostics": {
+        "mean_normal": 0.037236884,
+        "mean_chordwise": 0.22602224,
+        "mean_CM_quarter": 0.018257894,
+        "upstream_mean_w_over_U": 0.0071035483,
+        "upstream_probe_over_c": [
+          -0.5,
+          1.28125,
+          0.03125
+        ]
+      },
+      "last": [
+        0.01739605,
+        0.22840757,
+        0.0016949248,
+        0.00044123268
+      ],
+      "previous": [
+        0.024813387,
+        0.23176887,
+        0.0024599742,
+        0.0018521441
+      ],
+      "change": [
+        -0.0074173372,
+        -0.0033613081,
+        -0.00076504941,
+        -0.0014109114
+      ],
+      "signed_error": [
+        -0.13560395,
+        0.10540757
+      ],
+      "percent_error": [
+        -88.630033,
+        85.697209
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.16666667,
+        "bin_spacing_Hz": 15.625,
+        "CL_bin": 1,
+        "CL_Hz": 15.625,
+        "St": 0.16666667,
+        "previous_CL_bin": 1,
+        "CD_bin": 1,
+        "wake_bin": 2,
+        "upper_pressure_bin": 1
+      },
+      "checks": {
+        "frames": 17,
+        "max_nodal_force_error_N": 1.3600232e-15,
+        "max_nodal_CM_error": 5.1608023e-16,
+        "tip_quads": 256,
+        "thickness_over_c": 0.11891869,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 1.110223e-16,
+        "max_summary_error": 2.4980018e-16
+      },
+      "workers": 5,
+      "elapsed_s": 62.676,
+      "binary_sha256": "3e9ab826c19d0cad330b250bfb678a7d39a8e64a3596885fad8ae2110475715d",
+      "history_sha256": "c7a83ca58302d7fc230ddb890083d34c5a349db93ee14cfb17e2355721b490f2"
+    },
+    {
+      "run": "sharp-rec-rad-fixed-re1000-16",
+      "method": "sharp",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+      "n": 16,
+      "grid": [
+        145,
+        96,
+        80
+      ],
+      "body": [
+        32,
+        32,
+        4
+      ],
+      "steps": 6400,
+      "transits": 24.0,
+      "ramp": 3.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50288,
+      "max_Mach_frames": 0.1432638,
+      "max_abs_drho_over_rho_frames": 0.11678432,
+      "late_max_abs_drho_over_rho_upper": 0.0012695522,
+      "upper_pressure_std_Pa": 0.50757366,
+      "wall": {
+        "links": 6842,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.027926334,
+        "max_mass_residual_over_throughput": 4.5954478e-18
+      },
+      "diagnostics": {
+        "mean_normal": 0.15511271,
+        "mean_chordwise": 0.12590008,
+        "mean_CM_quarter": 0.010936058,
+        "upstream_mean_w_over_U": 0.013275107,
+        "upstream_probe_over_c": [
+          -0.5,
+          1.28125,
+          0.03125
+        ]
+      },
+      "last": [
+        0.14354954,
+        0.13893996,
+        3.6324e-05,
+        2.6574553e-05
+      ],
+      "previous": [
+        0.14417808,
+        0.13942616,
+        0.00051613595,
+        0.00038147642
+      ],
+      "change": [
+        -0.00062854254,
+        -0.00048620209,
+        -0.00047981195,
+        -0.00035490186
+      ],
+      "signed_error": [
+        -0.0094504576,
+        0.015939955
+      ],
+      "percent_error": [
+        -6.1767697,
+        12.959313
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.16666667,
+        "bin_spacing_Hz": 15.625,
+        "CL_bin": 11,
+        "CL_Hz": 171.875,
+        "St": 1.8333333,
+        "previous_CL_bin": 1,
+        "CD_bin": 1,
+        "wake_bin": 11,
+        "upper_pressure_bin": 1
+      },
+      "checks": {
+        "wall_volume_m3": 0.00010322732,
+        "frames": 17,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 1.7347235e-18,
+        "tip_quads": 256,
+        "thickness_over_c": 0.11891869,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 1.110223e-16,
+        "max_summary_error": 3.3306691e-16
+      },
+      "workers": 5,
+      "elapsed_s": 105.12524,
+      "binary_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "history_sha256": "f6a527d2883e61dee06ab04baa746d3b01a6a50cb1f961c697bb5783dcb623ab"
+    },
+    {
+      "run": "sharp-rec-rad-fixed-re1000-24",
+      "method": "sharp",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+      "n": 24,
+      "grid": [
+        217,
+        144,
+        120
+      ],
+      "body": [
+        32,
+        32,
+        4
+      ],
+      "steps": 9600,
+      "transits": 24.0,
+      "ramp": 3.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50432,
+      "max_Mach_frames": 0.13869985,
+      "max_abs_drho_over_rho_frames": 0.11670037,
+      "late_max_abs_drho_over_rho_upper": 0.0011966898,
+      "upper_pressure_std_Pa": 0.50824217,
+      "wall": {
+        "links": 15582,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.010305605,
+        "max_mass_residual_over_throughput": 1.7232929e-18
+      },
+      "diagnostics": {
+        "mean_normal": 0.14808101,
+        "mean_chordwise": 0.12340631,
+        "mean_CM_quarter": 0.013815632,
+        "upstream_mean_w_over_U": 0.0073956009,
+        "upstream_probe_over_c": [
+          -0.5,
+          1.2708333,
+          -0.020833333
+        ]
+      },
+      "last": [
+        0.13676194,
+        0.13584282,
+        2.9871209e-05,
+        2.5404921e-05
+      ],
+      "previous": [
+        0.13729513,
+        0.13633307,
+        0.00050453286,
+        0.00039199793
+      ],
+      "change": [
+        -0.00053318732,
+        -0.00049024645,
+        -0.00047466165,
+        -0.00036659301
+      ],
+      "signed_error": [
+        -0.016238056,
+        0.012842819
+      ],
+      "percent_error": [
+        -10.613109,
+        10.441317
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.16666667,
+        "bin_spacing_Hz": 15.625,
+        "CL_bin": 11,
+        "CL_Hz": 171.875,
+        "St": 1.8333333,
+        "previous_CL_bin": 1,
+        "CD_bin": 1,
+        "wake_bin": 1,
+        "upper_pressure_bin": 1
+      },
+      "checks": {
+        "wall_volume_m3": 0.00010322732,
+        "frames": 17,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 3.469447e-18,
+        "tip_quads": 256,
+        "thickness_over_c": 0.11891869,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 5.5511151e-17,
+        "max_summary_error": 2.7755576e-16
+      },
+      "workers": 5,
+      "elapsed_s": 376.55714,
+      "binary_sha256": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+      "history_sha256": "8401469ceb8aeb9f60e50193af95ac912e063ec6a2edaf26c7ced0b1514cd3c1",
+      "coarser_n": 16,
+      "minus_coarser": [
+        -0.0067875987,
+        -0.0030971359,
+        -6.4527907e-06,
+        -1.169632e-06
+      ]
+    },
+    {
+      "run": "ref-d-sharp-rec-rad-fixed-re1000-16",
+      "method": "sharp 2:1 28,16,26 to 80,80,54",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "f1c90d6a3f550daaf51a966acf92ffedb93eab19bcff582fde54d439d1f627b1",
+      "n": 16,
+      "grid": [
+        145,
+        96,
+        80
+      ],
+      "body": [
+        32,
+        32,
+        4
+      ],
+      "steps": 6400,
+      "transits": 24.0,
+      "ramp": 3.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50288,
+      "max_Mach_frames": 0.14301076,
+      "max_abs_drho_over_rho_frames": 0.1167828,
+      "late_max_abs_drho_over_rho_upper": 0.0012712318,
+      "upper_pressure_std_Pa": 0.50642911,
+      "wall": {
+        "links": 6842,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.027807441,
+        "max_mass_residual_over_throughput": 4.5954478e-18
+      },
+      "diagnostics": {
+        "mean_normal": 0.15446807,
+        "mean_chordwise": 0.12578437,
+        "mean_CM_quarter": 0.010987828,
+        "upstream_mean_w_over_U": 0.012964518,
+        "upstream_probe_over_c": [
+          -0.5,
+          1.28125,
+          0.03125
+        ]
+      },
+      "last": [
+        0.14291744,
+        0.13876851,
+        3.9716582e-05,
+        2.6398009e-05
+      ],
+      "previous": [
+        0.14353374,
+        0.13924997,
+        0.00050882086,
+        0.00037782184
+      ],
+      "change": [
+        -0.0006162995,
+        -0.00048146734,
+        -0.00046910428,
+        -0.00035142383
+      ],
+      "signed_error": [
+        -0.01008256,
+        0.015768506
+      ],
+      "percent_error": [
+        -6.5899087,
+        12.819924
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.16666667,
+        "bin_spacing_Hz": 15.625,
+        "CL_bin": 11,
+        "CL_Hz": 171.875,
+        "St": 1.8333333,
+        "previous_CL_bin": 1,
+        "CD_bin": 1,
+        "wake_bin": 11,
+        "upper_pressure_bin": 1
+      },
+      "checks": {
+        "wall_volume_m3": 0.00010322732,
+        "frames": 17,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 3.469447e-18,
+        "tip_quads": 256,
+        "thickness_over_c": 0.11891869,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 1.110223e-16,
+        "max_summary_error": 1.3877788e-16
+      },
+      "workers": 1,
+      "elapsed_s": 214.15568,
+      "binary_sha256": "b29c9370b597aee9adb2acc8635d6f93504e9996b244186598b799a55f84590d",
+      "history_sha256": "69b5f578b8d716457b49c2cb4cfed75b459845bda428386525f9a27e8baa9de2"
+    },
+    {
+      "run": "ref-d-sharp-rec-rad-fixed-re1000-24",
+      "method": "sharp 2:1 42,24,40 to 120,120,80",
+      "surface_sha256": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb",
+      "flow_sha256": "f1c90d6a3f550daaf51a966acf92ffedb93eab19bcff582fde54d439d1f627b1",
+      "n": 24,
+      "grid": [
+        217,
+        144,
+        120
+      ],
+      "body": [
+        32,
+        32,
+        4
+      ],
+      "steps": 9600,
+      "transits": 24.0,
+      "ramp": 3.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50432,
+      "max_Mach_frames": 0.13869104,
+      "max_abs_drho_over_rho_frames": 0.11668297,
+      "late_max_abs_drho_over_rho_upper": 0.0011980591,
+      "upper_pressure_std_Pa": 0.5073591,
+      "wall": {
+        "links": 15582,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.010304079,
+        "max_mass_residual_over_throughput": 1.7232929e-18
+      },
+      "diagnostics": {
+        "mean_normal": 0.14815862,
+        "mean_chordwise": 0.12341577,
+        "mean_CM_quarter": 0.013806296,
+        "upstream_mean_w_over_U": 0.0073940822,
+        "upstream_probe_over_c": [
+          -0.5,
+          1.2708333,
+          -0.020833333
+        ]
+      },
+      "last": [
+        0.13683844,
+        0.13585901,
+        3.3123493e-05,
+        2.5348193e-05
+      ],
+      "previous": [
+        0.13736758,
+        0.136348,
+        0.0005026551,
+        0.00039123468
+      ],
+      "change": [
+        -0.00052913657,
+        -0.00048898781,
+        -0.0004695316,
+        -0.00036588648
+      ],
+      "signed_error": [
+        -0.016161559,
+        0.012859015
+      ],
+      "percent_error": [
+        -10.56311,
+        10.454484
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.16666667,
+        "bin_spacing_Hz": 15.625,
+        "CL_bin": 11,
+        "CL_Hz": 171.875,
+        "St": 1.8333333,
+        "previous_CL_bin": 1,
+        "CD_bin": 1,
+        "wake_bin": 1,
+        "upper_pressure_bin": 1
+      },
+      "checks": {
+        "wall_volume_m3": 0.00010322732,
+        "frames": 17,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 3.469447e-18,
+        "tip_quads": 256,
+        "thickness_over_c": 0.11891869,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 5.5511151e-17,
+        "max_summary_error": 4.7184479e-16
+      },
+      "workers": 1,
+      "elapsed_s": 870.30558,
+      "binary_sha256": "b29c9370b597aee9adb2acc8635d6f93504e9996b244186598b799a55f84590d",
+      "history_sha256": "5885f4991fef282b1e87379906ea3fda039550f46d4c8f86e1c04cae5fd4f011"
+    },
+    {
+      "run": "m-band-sharp-rec-rad-fixed-re1000-16",
+      "method": "sharp mass band",
+      "surface_sha256": "69f95114b1a68aad8265c789e0a846b60748732d85465858869b02879526f76b",
+      "flow_sha256": "6c1ce97cf659d743f056f7d9c20841ec197760188439629250dbe710ad31718f",
+      "n": 16,
+      "grid": [
+        145,
+        96,
+        80
+      ],
+      "body": [
+        32,
+        32,
+        4
+      ],
+      "steps": 6400,
+      "transits": 24.0,
+      "ramp": 3.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50288,
+      "max_Mach_frames": 0.1432631,
+      "max_abs_drho_over_rho_frames": 0.11605397,
+      "late_max_abs_drho_over_rho_upper": 0.0012695507,
+      "upper_pressure_std_Pa": 0.50757311,
+      "wall": {
+        "links": 6842,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.027926336,
+        "max_mass_residual_over_throughput": 4.5954478e-18
+      },
+      "diagnostics": {
+        "mean_normal": 0.15511282,
+        "mean_chordwise": 0.1259001,
+        "mean_CM_quarter": 0.010936045,
+        "upstream_mean_w_over_U": 0.013275112,
+        "upstream_probe_over_c": [
+          -0.5,
+          1.28125,
+          0.03125
+        ]
+      },
+      "last": [
+        0.14354965,
+        0.13893998,
+        3.6374842e-05,
+        2.6591698e-05
+      ],
+      "previous": [
+        0.1441791,
+        0.13942639,
+        0.000516701,
+        0.0003815988
+      ],
+      "change": [
+        -0.00062944429,
+        -0.00048640526,
+        -0.00048032615,
+        -0.0003550071
+      ],
+      "signed_error": [
+        -0.0094503463,
+        0.015939983
+      ],
+      "percent_error": [
+        -6.1766969,
+        12.959335
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.16666667,
+        "bin_spacing_Hz": 15.625,
+        "CL_bin": 11,
+        "CL_Hz": 171.875,
+        "St": 1.8333333,
+        "previous_CL_bin": 1,
+        "CD_bin": 1,
+        "wake_bin": 11,
+        "upper_pressure_bin": 1
+      },
+      "checks": {
+        "wall_volume_m3": 0.00010322732,
+        "frames": 17,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 3.469447e-18,
+        "tip_quads": 256,
+        "thickness_over_c": 0.11891869,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 1.110223e-16,
+        "max_summary_error": 2.220446e-16
+      },
+      "workers": 1,
+      "elapsed_s": 576.65268,
+      "binary_sha256": "55ed8c3a9eb15e124e2156b916980b57eaf8c6fd2804bfb9b71ff451b0e1b970",
+      "history_sha256": "146b6c7460d46d22f9d6bfb4eb43dcb8fbf4ecd9e8865be8b19b4302e3c35fe7"
+    },
+    {
+      "run": "m-global-sharp-rec-rad-fixed-re1000-16",
+      "method": "sharp mass global",
+      "surface_sha256": "9f3be264f6981bbf65e28b037ae62723d12ab6e658f3abe14db238085fd8be52",
+      "flow_sha256": "6c1ce97cf659d743f056f7d9c20841ec197760188439629250dbe710ad31718f",
+      "n": 16,
+      "grid": [
+        145,
+        96,
+        80
+      ],
+      "body": [
+        32,
+        32,
+        4
+      ],
+      "steps": 6400,
+      "transits": 24.0,
+      "ramp": 3.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50288,
+      "max_Mach_frames": 0.14203965,
+      "max_abs_drho_over_rho_frames": 0.11719873,
+      "late_max_abs_drho_over_rho_upper": 0.0019249246,
+      "upper_pressure_std_Pa": 0.48135511,
+      "wall": {
+        "links": 6842,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.025701537,
+        "max_mass_residual_over_throughput": 9.1908957e-18
+      },
+      "diagnostics": {
+        "mean_normal": 0.10034303,
+        "mean_chordwise": 0.12222937,
+        "mean_CM_quarter": 0.014254134,
+        "upstream_mean_w_over_U": 0.010854868,
+        "upstream_probe_over_c": [
+          -0.5,
+          1.28125,
+          0.03125
+        ]
+      },
+      "last": [
+        0.089308205,
+        0.13050972,
+        7.2145362e-05,
+        4.0947165e-05
+      ],
+      "previous": [
+        0.090285073,
+        0.13115732,
+        0.00072058903,
+        0.00048428095
+      ],
+      "change": [
+        -0.00097686782,
+        -0.00064759683,
+        -0.00064844367,
+        -0.00044333379
+      ],
+      "signed_error": [
+        -0.063691795,
+        0.0075097212
+      ],
+      "percent_error": [
+        -41.628624,
+        6.1054644
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.16666667,
+        "bin_spacing_Hz": 15.625,
+        "CL_bin": 11,
+        "CL_Hz": 171.875,
+        "St": 1.8333333,
+        "previous_CL_bin": 1,
+        "CD_bin": 1,
+        "wake_bin": 1,
+        "upper_pressure_bin": 1
+      },
+      "checks": {
+        "wall_volume_m3": 0.00010322732,
+        "frames": 17,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 3.469447e-18,
+        "tip_quads": 256,
+        "thickness_over_c": 0.11891869,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 1.110223e-16,
+        "max_summary_error": 5.8286709e-16
+      },
+      "workers": 1,
+      "elapsed_s": 2062.1736,
+      "binary_sha256": "873c6deda747c54fcc4d5f8b800f9299ae55530015d2d9b82dc7b5978a26cde6",
+      "history_sha256": "e4706c56f92464f12305d6214c94514db4fd9d84c467521c09b1cb3a75eccd93"
+    },
+    {
+      "run": "m-local-sharp-rec-rad-fixed-re1000-16",
+      "method": "sharp mass local",
+      "surface_sha256": "529dd866833c9a0f64b17cebbf37c7d8a29eb5bea88e0712f6717c19061b0f75",
+      "flow_sha256": "f1c90d6a3f550daaf51a966acf92ffedb93eab19bcff582fde54d439d1f627b1",
+      "n": 16,
+      "grid": [
+        145,
+        96,
+        80
+      ],
+      "body": [
+        32,
+        32,
+        4
+      ],
+      "steps": 6400,
+      "transits": 24.0,
+      "ramp": 3.0,
+      "offset_dx": 0,
+      "clearance": [
+        2.5,
+        5.5,
+        1.75,
+        2.5
+      ],
+      "boundary": "radiation",
+      "collision": "recursive",
+      "U_lattice": 0.06,
+      "Mach": 0.10392305,
+      "tau": 0.50288,
+      "max_Mach_frames": 0.14221664,
+      "max_abs_drho_over_rho_frames": 0.11197364,
+      "late_max_abs_drho_over_rho_upper": 0.00090294965,
+      "upper_pressure_std_Pa": 0.50536418,
+      "wall": {
+        "links": 6842,
+        "fallback_links": 0,
+        "skin_panels": 0,
+        "mean_mass_defect_over_throughput": 0.033088258,
+        "max_mass_residual_over_throughput": 0.0
+      },
+      "diagnostics": {
+        "mean_normal": 0.15040756,
+        "mean_chordwise": 0.14671049,
+        "mean_CM_quarter": 0.0083043634,
+        "upstream_mean_w_over_U": 0.013017082,
+        "upstream_probe_over_c": [
+          -0.5,
+          1.28125,
+          0.03125
+        ]
+      },
+      "last": [
+        0.13704855,
+        0.15926109,
+        4.0700226e-05,
+        3.3512129e-05
+      ],
+      "previous": [
+        0.13782019,
+        0.15988039,
+        0.00063043387,
+        0.00048540758
+      ],
+      "change": [
+        -0.00077163804,
+        -0.0006193015,
+        -0.00058973364,
+        -0.00045189545
+      ],
+      "signed_error": [
+        -0.015951447,
+        0.036261091
+      ],
+      "percent_error": [
+        -10.425782,
+        29.480562
+      ],
+      "spectrum": {
+        "bin_spacing_St": 0.16666667,
+        "bin_spacing_Hz": 15.625,
+        "CL_bin": 11,
+        "CL_Hz": 171.875,
+        "St": 1.8333333,
+        "previous_CL_bin": 1,
+        "CD_bin": 1,
+        "wake_bin": 11,
+        "upper_pressure_bin": 1
+      },
+      "checks": {
+        "wall_volume_m3": 0.00010322732,
+        "frames": 17,
+        "max_nodal_force_error_N": 0.0,
+        "max_nodal_CM_error": 1.7347235e-18,
+        "tip_quads": 256,
+        "thickness_over_c": 0.11891869,
+        "nose_cap_over_c": 0.0078556203,
+        "tail_cap_over_c": 0.00084965617,
+        "max_history_error": 1.110223e-16,
+        "max_summary_error": 2.220446e-16
+      },
+      "workers": 1,
+      "elapsed_s": 444.16424,
+      "binary_sha256": "76189349f4a638d153f80d1c49f29715cef56e4aee2c8139e9ada548abc30d63",
+      "history_sha256": "df876b346060cfaa4db0c38a3d00d568ab92e7ab234b21d56f983263f4552005"
+    }
+  ],
+  "paired_repeats": []
+}

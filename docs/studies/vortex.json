@@ -1,0 +1,849 @@
+{
+  "goland": [
+    {
+      "m": 6,
+      "n": 6,
+      "wake_chords": 15,
+      "mirror_root": true,
+      "coordinates": 8,
+      "speed_m_s": 171.5856432462382,
+      "omega_rad_s": 66.43977873002001,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.3540653665501949,
+      "residual": 6.733691490437395e-16,
+      "lower_growth_per_s": -0.4724764602737175,
+      "upper_growth_per_s": 0.4531078881786202,
+      "divergence_m_s": 322.8716763745556,
+      "reference_m_s": 164.5,
+      "deviation_percent": 4.3073819126068
+    },
+    {
+      "m": 12,
+      "n": 6,
+      "wake_chords": 15,
+      "mirror_root": true,
+      "coordinates": 8,
+      "speed_m_s": 168.18097204592127,
+      "omega_rad_s": 67.81719973667485,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.3687221371409561,
+      "residual": 1.9846815215558458e-15,
+      "lower_growth_per_s": -0.4796764952390436,
+      "upper_growth_per_s": 0.46430661353943936,
+      "divergence_m_s": 322.30831564153647,
+      "reference_m_s": 164.5,
+      "deviation_percent": 2.237672976243932
+    },
+    {
+      "m": 18,
+      "n": 6,
+      "wake_chords": 15,
+      "mirror_root": true,
+      "coordinates": 8,
+      "speed_m_s": 166.85998167474222,
+      "omega_rad_s": 68.34911403325839,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.37455613529814935,
+      "residual": 2.4271852890831576e-13,
+      "lower_growth_per_s": -0.4751370998827354,
+      "upper_growth_per_s": 0.46272660800913057,
+      "divergence_m_s": 322.20495299460754,
+      "reference_m_s": 164.5,
+      "deviation_percent": 1.4346393159527127
+    },
+    {
+      "m": 6,
+      "n": 12,
+      "wake_chords": 15,
+      "mirror_root": true,
+      "coordinates": 8,
+      "speed_m_s": 174.62428868849597,
+      "omega_rad_s": 66.1509575315382,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.34639187950961964,
+      "residual": 8.577132461592226e-14,
+      "lower_growth_per_s": -0.4821717260848682,
+      "upper_growth_per_s": 0.4613411788230507,
+      "divergence_m_s": 326.99445124600163,
+      "reference_m_s": 168.0,
+      "deviation_percent": 3.9430289812476094
+    },
+    {
+      "m": 6,
+      "n": 18,
+      "wake_chords": 15,
+      "mirror_root": true,
+      "coordinates": 8,
+      "speed_m_s": 175.81885451685534,
+      "omega_rad_s": 66.02262196331493,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.34337094101285676,
+      "residual": 3.5146249921256685e-13,
+      "lower_growth_per_s": -0.48666359448283697,
+      "upper_growth_per_s": 0.4651090340849138,
+      "divergence_m_s": 328.8186366291062,
+      "reference_m_s": 169.0,
+      "deviation_percent": 4.034825157902566
+    }
+  ],
+  "sensitivities": [
+    {
+      "m": 6,
+      "n": 18,
+      "wake_chords": 30,
+      "mirror_root": true,
+      "coordinates": 8,
+      "speed_m_s": 175.79857679873209,
+      "omega_rad_s": 66.02617574952865,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.34342903227533084,
+      "residual": 3.3725062047702044e-13,
+      "lower_growth_per_s": -0.48606479517326767,
+      "upper_growth_per_s": 0.4644888067453028,
+      "divergence_m_s": 328.6085018455685
+    },
+    {
+      "m": 6,
+      "n": 18,
+      "wake_chords": 15,
+      "mirror_root": true,
+      "coordinates": 12,
+      "speed_m_s": 175.81897921953498,
+      "omega_rad_s": 66.02233150506052,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.34336918685465573,
+      "residual": 3.515891992511139e-13,
+      "lower_growth_per_s": -0.4866635230884081,
+      "upper_growth_per_s": 0.46510833106611527,
+      "divergence_m_s": 328.8154111173561
+    },
+    {
+      "m": 6,
+      "n": 18,
+      "wake_chords": 15,
+      "mirror_root": false,
+      "coordinates": 8,
+      "speed_m_s": 176.29247105915528,
+      "omega_rad_s": 66.610462335084,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.3454974928496113,
+      "residual": 1.1662441975160287e-13,
+      "lower_growth_per_s": -0.4716648557137868,
+      "upper_growth_per_s": 0.4532036506202358,
+      "divergence_m_s": 336.96009240816863
+    },
+    {
+      "m": 12,
+      "n": 18,
+      "wake_chords": 15,
+      "mirror_root": true,
+      "coordinates": 8,
+      "speed_m_s": 172.56416576276393,
+      "omega_rad_s": 67.36071946576786,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.35693761568190585,
+      "residual": 1.4316295151666063e-15,
+      "lower_growth_per_s": -0.49734247311902674,
+      "upper_growth_per_s": 0.47936085025318675,
+      "divergence_m_s": 328.07668020354737
+    },
+    {
+      "m": 18,
+      "n": 18,
+      "wake_chords": 15,
+      "mirror_root": true,
+      "coordinates": 8,
+      "speed_m_s": 171.30618541284187,
+      "omega_rad_s": 67.87841120229173,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.36232211378587303,
+      "residual": 1.1485134043351908e-15,
+      "lower_growth_per_s": -0.49397402416720143,
+      "upper_growth_per_s": 0.47896425427771255,
+      "divergence_m_s": 327.94464217093315
+    },
+    {
+      "m": 24,
+      "n": 18,
+      "wake_chords": 15,
+      "mirror_root": true,
+      "coordinates": 8,
+      "speed_m_s": 170.6348726367644,
+      "omega_rad_s": 68.15337755811625,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.36522105637692703,
+      "residual": 5.98777151482325e-16,
+      "lower_growth_per_s": -0.4904514744456438,
+      "upper_growth_per_s": 0.4773288325442535,
+      "divergence_m_s": 327.8988104493693
+    },
+    {
+      "m": 12,
+      "n": 24,
+      "wake_chords": 30,
+      "mirror_root": true,
+      "coordinates": 12,
+      "speed_m_s": 173.20468266784977,
+      "omega_rad_s": 67.28629840432382,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.3552247567053466,
+      "residual": 3.8957475736487245e-15,
+      "lower_growth_per_s": -0.5005366685329264,
+      "upper_growth_per_s": 0.4818296713722242,
+      "divergence_m_s": 328.8509430279127
+    },
+    {
+      "m": 18,
+      "n": 36,
+      "wake_chords": 30,
+      "mirror_root": true,
+      "coordinates": 12,
+      "speed_m_s": 172.65857574468995,
+      "omega_rad_s": 67.71927430610589,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.35864134844404116,
+      "residual": 1.4369144924893016e-15,
+      "lower_growth_per_s": -0.5014105058863655,
+      "upper_growth_per_s": 0.48502661147484954,
+      "divergence_m_s": 329.7715612287782
+    },
+    {
+      "m": 24,
+      "n": 36,
+      "wake_chords": 30,
+      "mirror_root": true,
+      "coordinates": 12,
+      "speed_m_s": 171.99960185580017,
+      "omega_rad_s": 67.99160329670883,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.3614631742382374,
+      "residual": 5.393640294293385e-16,
+      "lower_growth_per_s": -0.498286773245578,
+      "upper_growth_per_s": 0.48377467909993177,
+      "divergence_m_s": 329.721248974687
+    }
+  ],
+  "comparison": {
+    "speed_5_percent": true,
+    "frequency_10_percent": true,
+    "root_and_direction": true
+  },
+  "classical": [
+    {
+      "m": 2,
+      "k": 0.37,
+      "wake_chords": 128,
+      "lift_slope": 6.2588078642603415,
+      "cp_over_c": 0.24999858059387903,
+      "complex_relative_norm": 0.27744361346765384
+    },
+    {
+      "m": 4,
+      "k": 0.37,
+      "wake_chords": 128,
+      "lift_slope": 6.258796019279183,
+      "cp_over_c": 0.2499982240088527,
+      "complex_relative_norm": 0.13487277016171262
+    },
+    {
+      "m": 8,
+      "k": 0.37,
+      "wake_chords": 128,
+      "lift_slope": 6.258790096782287,
+      "cp_over_c": 0.24999813429986179,
+      "complex_relative_norm": 0.0668129300687313
+    },
+    {
+      "m": 16,
+      "k": 0.37,
+      "wake_chords": 128,
+      "lift_slope": 6.2587871355341305,
+      "cp_over_c": 0.24999811162918256,
+      "complex_relative_norm": 0.03330260897842988
+    },
+    {
+      "m": 32,
+      "k": 0.37,
+      "wake_chords": 128,
+      "lift_slope": 6.258785654910298,
+      "cp_over_c": 0.249998105844533,
+      "complex_relative_norm": 0.01663581161332339
+    },
+    {
+      "m": 64,
+      "k": 0.37,
+      "wake_chords": 128,
+      "lift_slope": 6.25878491459854,
+      "cp_over_c": 0.2499981043404775,
+      "complex_relative_norm": 0.008318918980151246
+    },
+    {
+      "m": 32,
+      "k": 0.37,
+      "wake_chords": 256,
+      "lift_slope": 6.2709490264648435,
+      "cp_over_c": 0.24999952504899836,
+      "complex_relative_norm": 0.01662691737416601
+    },
+    {
+      "m": 32,
+      "k": 0.37,
+      "wake_chords": 512,
+      "lift_slope": 6.277057164891953,
+      "cp_over_c": 0.24999988108494536,
+      "complex_relative_norm": 0.016624660087291517
+    }
+  ],
+  "spring_wing": [
+    {
+      "m": 4,
+      "n": 8,
+      "wake_chords": 15,
+      "mirror_root": false,
+      "coordinates": 8,
+      "speed_m_s": 11.262152757615631,
+      "omega_rad_s": 62.253872987858,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.2211082528453933,
+      "residual": 3.901141097783738e-14,
+      "lower_growth_per_s": -0.6236167613065373,
+      "upper_growth_per_s": 0.6021612109637201,
+      "divergence_m_s": 15.768986989926747
+    },
+    {
+      "m": 8,
+      "n": 16,
+      "wake_chords": 20,
+      "mirror_root": false,
+      "coordinates": 8,
+      "speed_m_s": 11.172266143427253,
+      "omega_rad_s": 64.48378469962111,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.23087092223472502,
+      "residual": 1.9312930227194332e-12,
+      "lower_growth_per_s": -0.5892255317216173,
+      "upper_growth_per_s": 0.5828216255825777,
+      "divergence_m_s": 15.958027615498994
+    },
+    {
+      "m": 12,
+      "n": 24,
+      "wake_chords": 30,
+      "mirror_root": false,
+      "coordinates": 8,
+      "speed_m_s": 11.127856326620453,
+      "omega_rad_s": 65.4111579647377,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.23512581774895425,
+      "residual": 3.8298791092016564e-16,
+      "lower_growth_per_s": -0.5617878026243054,
+      "upper_growth_per_s": 0.5623571330999583,
+      "divergence_m_s": 16.042274933946146
+    },
+    {
+      "m": 18,
+      "n": 36,
+      "wake_chords": 30,
+      "mirror_root": false,
+      "coordinates": 8,
+      "speed_m_s": 11.092185942126813,
+      "omega_rad_s": 66.09331830831347,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.2383419053851193,
+      "residual": 2.959163627742895e-16,
+      "lower_growth_per_s": -0.5386940186744935,
+      "upper_growth_per_s": 0.5440165758498607,
+      "divergence_m_s": 16.10595664560853
+    },
+    {
+      "m": 4,
+      "n": 8,
+      "wake_chords": 15,
+      "mirror_root": true,
+      "coordinates": 8,
+      "speed_m_s": 10.268257457885756,
+      "omega_rad_s": 61.84627847467594,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.2409221963057796,
+      "residual": 5.100105739582596e-16,
+      "lower_growth_per_s": -0.644765691003542,
+      "upper_growth_per_s": 0.614225965039599,
+      "divergence_m_s": 14.153582238870342
+    },
+    {
+      "m": 8,
+      "n": 16,
+      "wake_chords": 20,
+      "mirror_root": true,
+      "coordinates": 8,
+      "speed_m_s": 10.092774098107162,
+      "omega_rad_s": 64.22327908039816,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.25453172123387896,
+      "residual": 2.9097784883527245e-16,
+      "lower_growth_per_s": -0.6466335509139937,
+      "upper_growth_per_s": 0.6255255012823029,
+      "divergence_m_s": 14.231528131319296
+    },
+    {
+      "m": 12,
+      "n": 24,
+      "wake_chords": 30,
+      "mirror_root": true,
+      "coordinates": 8,
+      "speed_m_s": 10.015640259276676,
+      "omega_rad_s": 65.19952204659681,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.2603908301766641,
+      "residual": 3.1213601154724817e-16,
+      "lower_growth_per_s": -0.629297587396933,
+      "upper_growth_per_s": 0.6151483405749566,
+      "divergence_m_s": 14.265297473590294
+    },
+    {
+      "m": 18,
+      "n": 36,
+      "wake_chords": 30,
+      "mirror_root": true,
+      "coordinates": 8,
+      "speed_m_s": 9.95764144404135,
+      "omega_rad_s": 65.9123538204597,
+      "growth_per_s": 0.0,
+      "reduced_frequency": 0.26477094677837243,
+      "residual": 5.975806225877e-16,
+      "lower_growth_per_s": -0.6112527060081407,
+      "upper_growth_per_s": 0.6028463140556548,
+      "divergence_m_s": 14.29225571598759
+    }
+  ],
+  "spring_mass_kg": 0.019301945263655692,
+  "releases": {
+    "goland-155": {
+      "method": "Linear unsteady vortex lattice, planar wake and attached incompressible flow",
+      "neutral": {
+        "speed_m_s": 175.81885451685534,
+        "omega_rad_s": 66.02262196331493,
+        "growth_per_s": 0.0,
+        "reduced_frequency": 0.34337094101285676,
+        "residual": 3.5146249921256685e-13
+      },
+      "pole": {
+        "speed_m_s": 155.0,
+        "omega_rad_s": 70.63787233175002,
+        "growth_per_s": -6.939917843774212,
+        "reduced_frequency": 0.4167178739364659,
+        "residual": 4.3261783026989295e-13
+      },
+      "adjacent_poles": [
+        {
+          "speed_m_s": 174.06066597168677,
+          "omega_rad_s": 66.1874818640096,
+          "growth_per_s": -0.48666359448283697,
+          "reduced_frequency": 0.3477053996007061,
+          "residual": 1.8095514801811782e-16
+        },
+        {
+          "speed_m_s": 177.5770430620239,
+          "omega_rad_s": 65.86850249090996,
+          "growth_per_s": 0.4651090340849138,
+          "reduced_frequency": 0.3391776191286784,
+          "residual": 1.705721149392759e-16
+        }
+      ],
+      "decay_to_growth_below_divergence": true,
+      "divergence_m_s": 328.8186366291062,
+      "tip_pitch_fits": {
+        "middle": {
+          "frequency_Hz": 11.210930743962516,
+          "growth_per_s": -6.8412244989133475,
+          "damping_ratio": 0.09666598327319616,
+          "cycles": 9.810360015407095,
+          "relative_fit_error": 0.0371461989897641,
+          "at_bound": false
+        },
+        "late": {
+          "frequency_Hz": 11.244520504803756,
+          "growth_per_s": -6.890857898932776,
+          "damping_ratio": 0.09707258304049876,
+          "cycles": 9.83975343993266,
+          "relative_fit_error": 0.10194600496802915,
+          "at_bound": false
+        }
+      },
+      "peak_tip_m": 0.0016784960216816843,
+      "peak_pitch_deg": 0.03164218021934282,
+      "max_energy_error_J": 8.326672684688674e-16,
+      "max_scaled_equilibrium_error": 4.127276402557716e-16,
+      "max_scaled_projection_error": 6.3852019863067e-16,
+      "max_lift_error_N": 6.536993168992922e-13,
+      "max_shed_error_m2_s": 5.551115123125783e-16,
+      "max_stored_energy_J": 0.21888439038492305
+    },
+    "goland-neutral": {
+      "method": "Linear unsteady vortex lattice, planar wake and attached incompressible flow",
+      "neutral": {
+        "speed_m_s": 175.81885451685534,
+        "omega_rad_s": 66.02262196331493,
+        "growth_per_s": 0.0,
+        "reduced_frequency": 0.34337094101285676,
+        "residual": 3.5146249921256685e-13
+      },
+      "pole": {
+        "speed_m_s": 175.81885451685534,
+        "omega_rad_s": 66.02262196330497,
+        "growth_per_s": -1.333821142554587e-11,
+        "reduced_frequency": 0.3433709410128049,
+        "residual": 3.3380234985102603e-16
+      },
+      "adjacent_poles": [
+        {
+          "speed_m_s": 174.06066597168677,
+          "omega_rad_s": 66.1874818640096,
+          "growth_per_s": -0.48666359448283697,
+          "reduced_frequency": 0.3477053996007061,
+          "residual": 1.8095514801811782e-16
+        },
+        {
+          "speed_m_s": 177.5770430620239,
+          "omega_rad_s": 65.86850249090996,
+          "growth_per_s": 0.4651090340849138,
+          "reduced_frequency": 0.3391776191286784,
+          "residual": 1.705721149392759e-16
+        }
+      ],
+      "decay_to_growth_below_divergence": true,
+      "divergence_m_s": 328.8186366291062,
+      "tip_pitch_fits": {
+        "middle": {
+          "frequency_Hz": 10.507828091412408,
+          "growth_per_s": 5.054701047114845e-06,
+          "damping_ratio": -7.656012741182659e-08,
+          "cycles": 9.199280336498306,
+          "relative_fit_error": 0.0004194612885385858,
+          "at_bound": false
+        },
+        "late": {
+          "frequency_Hz": 10.507825851477506,
+          "growth_per_s": -1.1513975651728742e-06,
+          "damping_ratio": 1.74394414745148e-08,
+          "cycles": 9.199278375504186,
+          "relative_fit_error": 9.850763605849926e-05,
+          "at_bound": false
+        }
+      },
+      "peak_tip_m": 0.0023559140714125857,
+      "peak_pitch_deg": 0.05099162402313501,
+      "max_energy_error_J": 1.0824674490095276e-15,
+      "max_scaled_equilibrium_error": 1.0216323178090721e-15,
+      "max_scaled_projection_error": 1.8304245694079207e-15,
+      "max_lift_error_N": 1.4779288903810084e-12,
+      "max_shed_error_m2_s": 3.3306690738754696e-16,
+      "max_stored_energy_J": 0.42348339247336164
+    },
+    "goland-180": {
+      "method": "Linear unsteady vortex lattice, planar wake and attached incompressible flow",
+      "neutral": {
+        "speed_m_s": 175.81885451685534,
+        "omega_rad_s": 66.02262196331493,
+        "growth_per_s": 0.0,
+        "reduced_frequency": 0.34337094101285676,
+        "residual": 3.5146249921256685e-13
+      },
+      "pole": {
+        "speed_m_s": 180.0,
+        "omega_rad_s": 65.66938509852797,
+        "growth_per_s": 1.0747408211631615,
+        "reduced_frequency": 0.3336004763005221,
+        "residual": 5.555155118409965e-15
+      },
+      "adjacent_poles": [
+        {
+          "speed_m_s": 174.06066597168677,
+          "omega_rad_s": 66.1874818640096,
+          "growth_per_s": -0.48666359448283697,
+          "reduced_frequency": 0.3477053996007061,
+          "residual": 1.8095514801811782e-16
+        },
+        {
+          "speed_m_s": 177.5770430620239,
+          "omega_rad_s": 65.86850249090996,
+          "growth_per_s": 0.4651090340849138,
+          "reduced_frequency": 0.3391776191286784,
+          "residual": 1.705721149392759e-16
+        }
+      ],
+      "decay_to_growth_below_divergence": true,
+      "divergence_m_s": 328.8186366291062,
+      "tip_pitch_fits": {
+        "middle": {
+          "frequency_Hz": 10.451609143658454,
+          "growth_per_s": 1.074733324647733,
+          "damping_ratio": -0.01636362558894099,
+          "cycles": 9.13219800536301,
+          "relative_fit_error": 0.000147561628855518,
+          "at_bound": false
+        },
+        "late": {
+          "frequency_Hz": 10.451606983813633,
+          "growth_per_s": 1.0747407697346445,
+          "damping_ratio": -0.016363742296344488,
+          "cycles": 9.14989417266959,
+          "relative_fit_error": 2.509106250713662e-05,
+          "at_bound": false
+        }
+      },
+      "peak_tip_m": 0.006686795644152351,
+      "peak_pitch_deg": 0.3036029766303863,
+      "max_energy_error_J": 9.769962616701378e-15,
+      "max_scaled_equilibrium_error": 4.0865292712362885e-15,
+      "max_scaled_projection_error": 6.8108821187271465e-15,
+      "max_lift_error_N": 4.774847184307873e-12,
+      "max_shed_error_m2_s": 1.3322676295501878e-15,
+      "max_stored_energy_J": 8.339115067898337
+    },
+    "goland-fine": {
+      "method": "Linear unsteady vortex lattice, planar wake and attached incompressible flow",
+      "neutral": {
+        "speed_m_s": 171.30618541284187,
+        "omega_rad_s": 67.87841120229173,
+        "growth_per_s": 0.0,
+        "reduced_frequency": 0.36232211378587303,
+        "residual": 1.1485134043351908e-15
+      },
+      "pole": {
+        "speed_m_s": 171.30618541284187,
+        "omega_rad_s": 67.87841120229173,
+        "growth_per_s": -5.77987017156374e-14,
+        "reduced_frequency": 0.36232211378587303,
+        "residual": 7.930588996453549e-16
+      },
+      "adjacent_poles": [
+        {
+          "speed_m_s": 169.59312355871344,
+          "omega_rad_s": 68.14891032183256,
+          "growth_per_s": -0.49397402416720143,
+          "reduced_frequency": 0.36744039080517316,
+          "residual": 7.39589529819882e-16
+        },
+        {
+          "speed_m_s": 173.0192472669703,
+          "omega_rad_s": 67.63131624253131,
+          "growth_per_s": 0.47896425427771255,
+          "reduced_frequency": 0.3574288788619438,
+          "residual": 1.2420024990261537e-16
+        }
+      ],
+      "decay_to_growth_below_divergence": true,
+      "divergence_m_s": 327.94464217093315,
+      "tip_pitch_fits": {
+        "middle": {
+          "frequency_Hz": 10.803164459260062,
+          "growth_per_s": -2.2200203903465202e-05,
+          "damping_ratio": 3.27059002221863e-07,
+          "cycles": 9.444286091927475,
+          "relative_fit_error": 0.002063197103467722,
+          "at_bound": false
+        },
+        "late": {
+          "frequency_Hz": 10.803179809595527,
+          "growth_per_s": 5.408215655228152e-05,
+          "damping_ratio": -7.967508363340731e-07,
+          "cycles": 9.450706770244974,
+          "relative_fit_error": 0.0016283537028684246,
+          "at_bound": false
+        }
+      },
+      "peak_tip_m": 0.0021953179499817864,
+      "peak_pitch_deg": 0.055280332837498135,
+      "max_energy_error_J": 2.220446049250313e-15,
+      "max_scaled_equilibrium_error": 2.5966488077647247e-15,
+      "max_scaled_projection_error": 3.618281125573797e-15,
+      "max_lift_error_N": 3.751665644813329e-12,
+      "max_shed_error_m2_s": 9.992007221626409e-16,
+      "max_stored_energy_J": 0.37351969836203336
+    },
+    "finite-spring-11.0": {
+      "method": "Linear unsteady vortex lattice, planar wake and attached incompressible flow",
+      "neutral": {
+        "speed_m_s": 11.172266143427253,
+        "omega_rad_s": 64.48378469962111,
+        "growth_per_s": 0.0,
+        "reduced_frequency": 0.23087092223472502,
+        "residual": 1.9312930227194332e-12
+      },
+      "pole": {
+        "speed_m_s": 11.0,
+        "omega_rad_s": 65.29443705996884,
+        "growth_per_s": -0.9096308386583214,
+        "reduced_frequency": 0.23743431658170489,
+        "residual": 8.90885761358278e-16
+      },
+      "adjacent_poles": [
+        {
+          "speed_m_s": 11.06054348199298,
+          "omega_rad_s": 64.99975132005443,
+          "growth_per_s": -0.5892255317216173,
+          "reduced_frequency": 0.2350689237861655,
+          "residual": 3.9575284556608575e-16
+        },
+        {
+          "speed_m_s": 11.283988804861526,
+          "omega_rad_s": 64.00088220440024,
+          "growth_per_s": 0.5828216255825777,
+          "reduced_frequency": 0.22687325665132346,
+          "residual": 5.008517378121408e-16
+        }
+      ],
+      "decay_to_growth_below_divergence": true,
+      "divergence_m_s": 15.958027615498994,
+      "tip_pitch_fits": {
+        "middle": {
+          "frequency_Hz": 10.39268948372423,
+          "growth_per_s": -0.8966188295035828,
+          "damping_ratio": 0.013729638373506247,
+          "cycles": 4.412169080817469,
+          "relative_fit_error": 0.002734716124398601,
+          "at_bound": false
+        },
+        "late": {
+          "frequency_Hz": 10.39200622986137,
+          "growth_per_s": -0.9099983195712976,
+          "damping_ratio": 0.013935390738696402,
+          "cycles": 4.41187900849569,
+          "relative_fit_error": 9.361843613787105e-05,
+          "at_bound": false
+        }
+      },
+      "peak_tip_m": 1.489893847708901e-05,
+      "peak_pitch_deg": 0.006100381101436518,
+      "max_energy_error_J": 5.37667398159468e-24,
+      "max_scaled_equilibrium_error": 4.912300562199855e-19,
+      "max_scaled_projection_error": 1.667756363709827e-19,
+      "max_lift_error_N": 9.486769009248164e-19,
+      "max_shed_error_m2_s": 1.0842021724855044e-19,
+      "max_stored_energy_J": 3.007369784615788e-09
+    },
+    "finite-spring-neutral": {
+      "method": "Linear unsteady vortex lattice, planar wake and attached incompressible flow",
+      "neutral": {
+        "speed_m_s": 11.172266143427253,
+        "omega_rad_s": 64.48378469962111,
+        "growth_per_s": 0.0,
+        "reduced_frequency": 0.23087092223472502,
+        "residual": 1.9312930227194332e-12
+      },
+      "pole": {
+        "speed_m_s": 11.172266143427253,
+        "omega_rad_s": 64.48378469972754,
+        "growth_per_s": -6.377444961279778e-11,
+        "reduced_frequency": 0.23087092223510608,
+        "residual": 3.2562568922503455e-16
+      },
+      "adjacent_poles": [
+        {
+          "speed_m_s": 11.06054348199298,
+          "omega_rad_s": 64.99975132005443,
+          "growth_per_s": -0.5892255317216173,
+          "reduced_frequency": 0.2350689237861655,
+          "residual": 3.9575284556608575e-16
+        },
+        {
+          "speed_m_s": 11.283988804861526,
+          "omega_rad_s": 64.00088220440024,
+          "growth_per_s": 0.5828216255825777,
+          "reduced_frequency": 0.22687325665132346,
+          "residual": 5.008517378121408e-16
+        }
+      ],
+      "decay_to_growth_below_divergence": true,
+      "divergence_m_s": 15.958027615498994,
+      "tip_pitch_fits": {
+        "middle": {
+          "frequency_Hz": 10.263299700221255,
+          "growth_per_s": 0.005541438490457791,
+          "damping_ratio": -8.59321417185877e-05,
+          "cycles": 4.363543881805164,
+          "relative_fit_error": 0.0013851537523828518,
+          "at_bound": false
+        },
+        "late": {
+          "frequency_Hz": 10.262933197625507,
+          "growth_per_s": -0.00014233943109189217,
+          "damping_ratio": 2.207363491399226e-06,
+          "cycles": 4.3633880595836505,
+          "relative_fit_error": 3.6383907463427157e-05,
+          "at_bound": false
+        }
+      },
+      "peak_tip_m": 1.5821487654637567e-05,
+      "peak_pitch_deg": 0.006668099951037435,
+      "max_energy_error_J": 7.858215819253763e-24,
+      "max_scaled_equilibrium_error": 6.746832562280664e-19,
+      "max_scaled_projection_error": 2.350020330682029e-19,
+      "max_lift_error_N": 1.0842021724855044e-18,
+      "max_shed_error_m2_s": 2.168404344971009e-19,
+      "max_stored_energy_J": 3.3863431293280694e-09
+    },
+    "finite-spring-11.35": {
+      "method": "Linear unsteady vortex lattice, planar wake and attached incompressible flow",
+      "neutral": {
+        "speed_m_s": 11.172266143427253,
+        "omega_rad_s": 64.48378469962111,
+        "growth_per_s": 0.0,
+        "reduced_frequency": 0.23087092223472502,
+        "residual": 1.9312930227194332e-12
+      },
+      "pole": {
+        "speed_m_s": 11.35,
+        "omega_rad_s": 63.729548866226786,
+        "growth_per_s": 0.9227632490233741,
+        "reduced_frequency": 0.22459752904397104,
+        "residual": 8.010051705312829e-16
+      },
+      "adjacent_poles": [
+        {
+          "speed_m_s": 11.06054348199298,
+          "omega_rad_s": 64.99975132005443,
+          "growth_per_s": -0.5892255317216173,
+          "reduced_frequency": 0.2350689237861655,
+          "residual": 3.9575284556608575e-16
+        },
+        {
+          "speed_m_s": 11.283988804861526,
+          "omega_rad_s": 64.00088220440024,
+          "growth_per_s": 0.5828216255825777,
+          "reduced_frequency": 0.22687325665132346,
+          "residual": 5.008517378121408e-16
+        }
+      ],
+      "decay_to_growth_below_divergence": true,
+      "divergence_m_s": 15.958027615498994,
+      "tip_pitch_fits": {
+        "middle": {
+          "frequency_Hz": 10.14300902420808,
+          "growth_per_s": 0.9251506808732074,
+          "damping_ratio": -0.014515100173357798,
+          "cycles": 4.307427620853123,
+          "relative_fit_error": 0.0006473550227899723,
+          "at_bound": false
+        },
+        "late": {
+          "frequency_Hz": 10.142878255390853,
+          "growth_per_s": 0.9227213347476393,
+          "damping_ratio": -0.014477179689208112,
+          "cycles": 4.307372087311358,
+          "relative_fit_error": 1.2543430063238182e-05,
+          "at_bound": false
+        }
+      },
+      "peak_tip_m": 1.684845554930966e-05,
+      "peak_pitch_deg": 0.013107632043771375,
+      "max_energy_error_J": 1.2562805553149108e-23,
+      "max_scaled_equilibrium_error": 2.8806700827715195e-19,
+      "max_scaled_projection_error": 3.9419695869505003e-19,
+      "max_lift_error_N": 2.2768245622195593e-18,
+      "max_shed_error_m2_s": 2.710505431213761e-19,
+      "max_stored_energy_J": 6.329665056885967e-09
+    }
+  }
+}

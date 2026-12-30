@@ -1,0 +1,523 @@
+{
+  "cycle_run": "dyn-n30-u020-e112x6-m8q3-i6",
+  "results": [
+    {
+      "run": "dyn-n10-u040-e112x6-m8q3-i6",
+      "cells": 10,
+      "dt_ms": 0.4,
+      "modes": 8,
+      "enrich": 3,
+      "sweeps": 6,
+      "duration_s": 35.0,
+      "start_s": 33.50044269418355,
+      "end_s": 34.52974862876861,
+      "passed": false,
+      "metrics": {
+        "tip_x_m": {
+          "amplitude": 0.010630897383802596,
+          "midrange": -0.011799399675732096,
+          "frequency_Hz": 3.886115535270685,
+          "reference_amplitude": 0.0127,
+          "reference_midrange": -0.01485,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": -16.292146584231524,
+          "amplitude_pass": false
+        },
+        "tip_z_m": {
+          "amplitude": 0.07406938150157383,
+          "midrange": 0.0012895861684498605,
+          "frequency_Hz": 1.9432178159594717,
+          "reference_amplitude": 0.0817,
+          "reference_midrange": 0.0013,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -9.339802323655045,
+          "amplitude_pass": true
+        },
+        "drag_N_m": {
+          "amplitude": 103.37392426775746,
+          "midrange": 232.31781814909345,
+          "frequency_Hz": 3.8861091461142707,
+          "reference_amplitude": 77.65,
+          "reference_midrange": 215.06,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": 33.12804155538629,
+          "amplitude_pass": false
+        },
+        "lift_N_m": {
+          "amplitude": 210.45639081400645,
+          "midrange": 1.056144276661385,
+          "frequency_Hz": 1.9429874818719086,
+          "reference_amplitude": 237.8,
+          "reference_midrange": 0.61,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -11.498574089988878,
+          "amplitude_pass": false
+        },
+        "raw_drag_N_m": {
+          "amplitude": 110.07538877935013,
+          "midrange": 231.47707736707054,
+          "frequency_Hz": 3.8861181470192143,
+          "reference_amplitude": 77.65,
+          "reference_midrange": 215.06,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": 41.75838864050241,
+          "amplitude_pass": false
+        },
+        "raw_lift_N_m": {
+          "amplitude": 185.34463207103596,
+          "midrange": 0.0863741297701921,
+          "frequency_Hz": 1.9429857164314068,
+          "reference_amplitude": 237.8,
+          "reference_midrange": 0.61,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -22.058607203096734,
+          "amplitude_pass": false
+        }
+      }
+    },
+    {
+      "run": "dyn-n10-u020-e112x6-m8q3-i6",
+      "cells": 10,
+      "dt_ms": 0.2,
+      "modes": 8,
+      "enrich": 3,
+      "sweeps": 6,
+      "duration_s": 35.0,
+      "start_s": 33.96357085803407,
+      "end_s": 34.98896098473368,
+      "passed": false,
+      "metrics": {
+        "tip_x_m": {
+          "amplitude": 0.010139467041718192,
+          "midrange": -0.011059527575490736,
+          "frequency_Hz": 3.9009376904132633,
+          "reference_amplitude": 0.0127,
+          "reference_midrange": -0.01485,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": -20.16167683686463,
+          "amplitude_pass": false
+        },
+        "tip_z_m": {
+          "amplitude": 0.07023144667188722,
+          "midrange": 0.0012906671300834671,
+          "frequency_Hz": 1.9506168452510952,
+          "reference_amplitude": 0.0817,
+          "reference_midrange": 0.0013,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -14.037396974434246,
+          "amplitude_pass": false
+        },
+        "drag_N_m": {
+          "amplitude": 79.7661587922944,
+          "midrange": 233.58027944203724,
+          "frequency_Hz": 3.900943912608515,
+          "reference_amplitude": 77.65,
+          "reference_midrange": 215.06,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": 2.725252791106758,
+          "amplitude_pass": true
+        },
+        "lift_N_m": {
+          "amplitude": 203.04475226974947,
+          "midrange": 1.3046527765182816,
+          "frequency_Hz": 1.9503855013608713,
+          "reference_amplitude": 237.8,
+          "reference_midrange": 0.61,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -14.615327052250016,
+          "amplitude_pass": false
+        },
+        "raw_drag_N_m": {
+          "amplitude": 87.52724790808152,
+          "midrange": 234.2985749848051,
+          "frequency_Hz": 3.900952328960509,
+          "reference_amplitude": 77.65,
+          "reference_midrange": 215.06,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": 12.720216237065696,
+          "amplitude_pass": false
+        },
+        "raw_lift_N_m": {
+          "amplitude": 177.19268506491727,
+          "midrange": 1.4738054047523406,
+          "frequency_Hz": 1.9503840278330644,
+          "reference_amplitude": 237.8,
+          "reference_midrange": 0.61,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -25.486675750665576,
+          "amplitude_pass": false
+        }
+      }
+    },
+    {
+      "run": "dyn-n20-u040-e112x6-m8q3-i6",
+      "cells": 20,
+      "dt_ms": 0.2,
+      "modes": 8,
+      "enrich": 3,
+      "sweeps": 6,
+      "duration_s": 35.0,
+      "start_s": 33.75488155750393,
+      "end_s": 34.778402378226396,
+      "passed": false,
+      "metrics": {
+        "tip_x_m": {
+          "amplitude": 0.011955443279771856,
+          "midrange": -0.013715058344537042,
+          "frequency_Hz": 3.9080475142244615,
+          "reference_amplitude": 0.0127,
+          "reference_midrange": -0.01485,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": -5.862651340379077,
+          "amplitude_pass": true
+        },
+        "tip_z_m": {
+          "amplitude": 0.07938934873616829,
+          "midrange": 0.0013044445454516024,
+          "frequency_Hz": 1.9541715328879603,
+          "reference_amplitude": 0.0817,
+          "reference_midrange": 0.0013,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -2.8282145212138343,
+          "amplitude_pass": true
+        },
+        "drag_N_m": {
+          "amplitude": 95.46396073979119,
+          "midrange": 226.80545406358894,
+          "frequency_Hz": 3.9080355694004614,
+          "reference_amplitude": 77.65,
+          "reference_midrange": 215.06,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": 22.94135317423205,
+          "amplitude_pass": false
+        },
+        "lift_N_m": {
+          "amplitude": 240.42253156883822,
+          "midrange": 0.6174225665949962,
+          "frequency_Hz": 1.9539458747585596,
+          "reference_amplitude": 237.8,
+          "reference_midrange": 0.61,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": 1.102830769065699,
+          "amplitude_pass": true
+        },
+        "raw_drag_N_m": {
+          "amplitude": 103.0132056326999,
+          "midrange": 226.0691216437848,
+          "frequency_Hz": 3.908046408972219,
+          "reference_amplitude": 77.65,
+          "reference_midrange": 215.06,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": 32.66349727327737,
+          "amplitude_pass": false
+        },
+        "raw_lift_N_m": {
+          "amplitude": 217.52085248949095,
+          "midrange": 1.0175852104484875,
+          "frequency_Hz": 1.9539448628690301,
+          "reference_amplitude": 237.8,
+          "reference_midrange": 0.61,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -8.527816446807845,
+          "amplitude_pass": true
+        }
+      }
+    },
+    {
+      "run": "dyn-n20-u020-e112x6-m8q3-i6",
+      "cells": 20,
+      "dt_ms": 0.1,
+      "modes": 8,
+      "enrich": 3,
+      "sweeps": 6,
+      "duration_s": 35.0,
+      "start_s": 33.77309398810899,
+      "end_s": 34.796660058853256,
+      "passed": true,
+      "metrics": {
+        "tip_x_m": {
+          "amplitude": 0.011786846903189312,
+          "midrange": -0.013411999352598986,
+          "frequency_Hz": 3.9078889236862713,
+          "reference_amplitude": 0.0127,
+          "reference_midrange": -0.01485,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": -7.190181864651091,
+          "amplitude_pass": true
+        },
+        "tip_z_m": {
+          "amplitude": 0.07718265184625125,
+          "midrange": 0.0013417904304535086,
+          "frequency_Hz": 1.9540940899425878,
+          "reference_amplitude": 0.0817,
+          "reference_midrange": 0.0013,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -5.529189906669208,
+          "amplitude_pass": true
+        },
+        "drag_N_m": {
+          "amplitude": 80.58742004906345,
+          "midrange": 225.54276567400018,
+          "frequency_Hz": 3.907874386012196,
+          "reference_amplitude": 77.65,
+          "reference_midrange": 215.06,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": 3.7828976806998593,
+          "amplitude_pass": true
+        },
+        "lift_N_m": {
+          "amplitude": 222.7141967551921,
+          "midrange": 0.22626390213912373,
+          "frequency_Hz": 1.9538582062936425,
+          "reference_amplitude": 237.8,
+          "reference_midrange": 0.61,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -6.343903803535711,
+          "amplitude_pass": true
+        },
+        "raw_drag_N_m": {
+          "amplitude": 90.04418918389025,
+          "midrange": 226.51600966292523,
+          "frequency_Hz": 3.907885047385694,
+          "reference_amplitude": 77.65,
+          "reference_midrange": 215.06,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": 15.961608736497412,
+          "amplitude_pass": false
+        },
+        "raw_lift_N_m": {
+          "amplitude": 195.1076093799952,
+          "midrange": 0.10555630439017705,
+          "frequency_Hz": 1.953856480439955,
+          "reference_amplitude": 237.8,
+          "reference_midrange": 0.61,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -17.953065862070982,
+          "amplitude_pass": false
+        }
+      }
+    },
+    {
+      "run": "dyn-n30-u020-e112x6-m8q3-i6",
+      "cells": 30,
+      "dt_ms": 0.06666666666666667,
+      "modes": 8,
+      "enrich": 3,
+      "sweeps": 6,
+      "duration_s": 35.0,
+      "start_s": 33.81315014911266,
+      "end_s": 34.83869769043055,
+      "passed": true,
+      "metrics": {
+        "tip_x_m": {
+          "amplitude": 0.012541943635795649,
+          "midrange": -0.014552224552536443,
+          "frequency_Hz": 3.9003442560186836,
+          "reference_amplitude": 0.0127,
+          "reference_midrange": -0.01485,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": -1.2445383008216626,
+          "amplitude_pass": true
+        },
+        "tip_z_m": {
+          "amplitude": 0.08058013013140874,
+          "midrange": 0.001295663642926402,
+          "frequency_Hz": 1.9503175073867314,
+          "reference_amplitude": 0.0817,
+          "reference_midrange": 0.0013,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -1.3707097534776613,
+          "amplitude_pass": true
+        },
+        "drag_N_m": {
+          "amplitude": 84.91495666200338,
+          "midrange": 227.76475596564262,
+          "frequency_Hz": 3.900322764595538,
+          "reference_amplitude": 77.65,
+          "reference_midrange": 215.06,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": 9.356029184807957,
+          "amplitude_pass": true
+        },
+        "lift_N_m": {
+          "amplitude": 241.52054365882242,
+          "midrange": 1.3226669754716056,
+          "frequency_Hz": 1.9500834834387502,
+          "reference_amplitude": 237.8,
+          "reference_midrange": 0.61,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": 1.564568401523303,
+          "amplitude_pass": true
+        },
+        "raw_drag_N_m": {
+          "amplitude": 94.34267936584472,
+          "midrange": 229.26188491180386,
+          "frequency_Hz": 3.900333322611225,
+          "reference_amplitude": 77.65,
+          "reference_midrange": 215.06,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": 21.497333375202455,
+          "amplitude_pass": false
+        },
+        "raw_lift_N_m": {
+          "amplitude": 213.0549343212499,
+          "midrange": 1.6792477222902136,
+          "frequency_Hz": 1.9500821264341395,
+          "reference_amplitude": 237.8,
+          "reference_midrange": 0.61,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -10.405830815285999,
+          "amplitude_pass": false
+        }
+      }
+    },
+    {
+      "run": "dyn-n20-u020-e112x6-m12q5-i6",
+      "cells": 20,
+      "dt_ms": 0.1,
+      "modes": 12,
+      "enrich": 5,
+      "sweeps": 6,
+      "duration_s": 35.0,
+      "start_s": 33.78530059341409,
+      "end_s": 34.809382271858325,
+      "passed": false,
+      "metrics": {
+        "tip_x_m": {
+          "amplitude": 0.011832296858933633,
+          "midrange": -0.013337050107812188,
+          "frequency_Hz": 3.9059266608397043,
+          "reference_amplitude": 0.0127,
+          "reference_midrange": -0.01485,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": -6.83230819737296,
+          "amplitude_pass": true
+        },
+        "tip_z_m": {
+          "amplitude": 0.0770939539470112,
+          "midrange": 0.001337915050492064,
+          "frequency_Hz": 1.9531048468189343,
+          "reference_amplitude": 0.0817,
+          "reference_midrange": 0.0013,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -5.637755266816158,
+          "amplitude_pass": true
+        },
+        "drag_N_m": {
+          "amplitude": 80.26420688150009,
+          "midrange": 224.51928483775893,
+          "frequency_Hz": 3.9059129087936655,
+          "reference_amplitude": 77.65,
+          "reference_midrange": 215.06,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": 3.3666540650355126,
+          "amplitude_pass": true
+        },
+        "lift_N_m": {
+          "amplitude": 220.0399501176683,
+          "midrange": 1.1024199581394782,
+          "frequency_Hz": 1.9528674858266226,
+          "reference_amplitude": 237.8,
+          "reference_midrange": 0.61,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -7.468481868095756,
+          "amplitude_pass": true
+        },
+        "raw_drag_N_m": {
+          "amplitude": 88.98937289429203,
+          "midrange": 225.53895090709727,
+          "frequency_Hz": 3.905924086823724,
+          "reference_amplitude": 77.65,
+          "reference_midrange": 215.06,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": 14.603184667472014,
+          "amplitude_pass": false
+        },
+        "raw_lift_N_m": {
+          "amplitude": 193.90548484275212,
+          "midrange": 1.0966775450910689,
+          "frequency_Hz": 1.9528657008360235,
+          "reference_amplitude": 237.8,
+          "reference_midrange": 0.61,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -18.45858501145833,
+          "amplitude_pass": false
+        }
+      }
+    },
+    {
+      "run": "dyn-n20-u020-e112x6-m8q3-i16",
+      "cells": 20,
+      "dt_ms": 0.1,
+      "modes": 8,
+      "enrich": 3,
+      "sweeps": 16,
+      "duration_s": 35.0,
+      "start_s": 33.72245412126048,
+      "end_s": 34.74399557759967,
+      "passed": false,
+      "metrics": {
+        "tip_x_m": {
+          "amplitude": 0.011439983759757638,
+          "midrange": -0.012969841558398193,
+          "frequency_Hz": 3.915643222118035,
+          "reference_amplitude": 0.0127,
+          "reference_midrange": -0.01485,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": -9.921387718443796,
+          "amplitude_pass": true
+        },
+        "tip_z_m": {
+          "amplitude": 0.07592799937703357,
+          "midrange": 0.0013082879215160423,
+          "frequency_Hz": 1.9579712505503009,
+          "reference_amplitude": 0.0817,
+          "reference_midrange": 0.0013,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -7.06487224353296,
+          "amplitude_pass": true
+        },
+        "drag_N_m": {
+          "amplitude": 79.3025336526526,
+          "midrange": 224.67400998341077,
+          "frequency_Hz": 3.9156328352094425,
+          "reference_amplitude": 77.65,
+          "reference_midrange": 215.06,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": 2.1281824245364955,
+          "amplitude_pass": true
+        },
+        "lift_N_m": {
+          "amplitude": 219.91577889573165,
+          "midrange": 2.4432589595650427,
+          "frequency_Hz": 1.9577408820366506,
+          "reference_amplitude": 237.8,
+          "reference_midrange": 0.61,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -7.520698529969872,
+          "amplitude_pass": true
+        },
+        "raw_drag_N_m": {
+          "amplitude": 87.6377594009828,
+          "midrange": 225.15894828616416,
+          "frequency_Hz": 3.9156433852188837,
+          "reference_amplitude": 77.65,
+          "reference_midrange": 215.06,
+          "reference_frequency_Hz": 3.86,
+          "amplitude_error_pct": 12.862536253680346,
+          "amplitude_pass": false
+        },
+        "raw_lift_N_m": {
+          "amplitude": 192.94235337817418,
+          "midrange": 2.2794943824411718,
+          "frequency_Hz": 1.9577396756927732,
+          "reference_amplitude": 237.8,
+          "reference_midrange": 0.61,
+          "reference_frequency_Hz": 1.93,
+          "amplitude_error_pct": -18.86360244820262,
+          "amplitude_pass": false
+        }
+      }
+    }
+  ]
+}

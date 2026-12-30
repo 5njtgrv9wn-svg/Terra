@@ -1,0 +1,26 @@
+{
+  "kind": "sleeve-design",
+  "tube_case": {
+    "inner_m": 0.020,
+    "outer_m": 0.026,
+    "jacket_m": 0.035,
+    "length_m": 0.12,
+    "shape": [4, 12, 10],
+    "material": "al-6061-t6",
+    "dt_s": 2e-6,
+    "steps": 110,
+    "damping_s": 3e-7,
+    "bore": {
+      "rho_kg_m3": 1000.0, "sound_speed_m_s": 1480.0,
+      "inlet": {"peak_Pa": 40000.0, "start_s": 0.0, "duration_s": 0.00010},
+      "outlet": null
+    },
+    "annulus": {
+      "rho_kg_m3": 850.0, "sound_speed_m_s": 1300.0,
+      "drag_per_s": 250.0, "inlet": null, "outlet": 0.0
+    },
+    "controls": {"rtol": 1e-6, "velocity_atol": 1e-10, "displacement_atol": 1e-14}
+  },
+  "design": {"volume_fraction": 0.8, "filter_radius_m": 0.004, "iterations": 120},
+  "samples": 8
+}

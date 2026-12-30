@@ -1,0 +1,8 @@
+{
+  "kind": "wing-stress",
+  "steps": [600, 700, 800, 900, 1300, 2000, 4600, 7300],
+  "max_moves": 6,
+  "active_fraction": 0.75,
+  "near_best": 0.02,
+  "target_Pa": 20000
+}

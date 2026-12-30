@@ -1,0 +1,50 @@
+{
+  "kind": "beam-wing",
+  "chord_m": 0.3048,
+  "span_m": 1.2192,
+  "alpha_deg": 0,
+  "shape": [
+    16,
+    32,
+    2
+  ],
+  "displaced_mass": true,
+  "rho_kg_m3": 1.225,
+  "nu_m2_s": 1.5e-05,
+  "speed_m_s": 27.7368,
+  "cells_per_chord": 16,
+  "boundary": "radiation",
+  "collision": "recursive",
+  "lattice_speed": 0.06,
+  "clearance": [
+    1.5,
+    3.5,
+    1.0,
+    1.5
+  ],
+  "cs": 0.16,
+  "ib_iterations": 4,
+  "steps": 36400,
+  "ramp_steps": 971,
+  "gust_amplitude_m_s": 0.02,
+  "gust_frequency_Hz": 8.0,
+  "gust_cycles": 1,
+  "threads": 1,
+  "snapshots": 121,
+  "controls": {
+    "rtol": 1e-05,
+    "omega": 0.9,
+    "velocity_atol": 1e-09,
+    "force_atol": 1e-10
+  },
+  "beam_shapes": 4,
+  "modal_damping": 0.0,
+  "beam": {
+    "axis": 0.10668,
+    "offset": 0.04572,
+    "radius": 0.071628,
+    "line_mass": 1.7857967322834642,
+    "EI": 160.8381885055291,
+    "GJ": 32.167637701105825
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "kind": "flag-dynamic",
+  "cells_per_diameter": 20,
+  "lattice_speed": 0.04,
+  "elements": [112, 6],
+  "modes": 8,
+  "enrich": 3,
+  "duration_s": 35,
+  "threads": 1,
+  "ib_iterations": 6,
+  "displaced_mass": true,
+  "correct_pressure": true,
+  "snapshots": 41,
+  "snapshot_window_s": 1.2,
+  "checkpoint_s": 2,
+  "controls": {
+    "rtol": 1e-5,
+    "displacement_atol": 1e-11,
+    "velocity_atol": 1e-8,
+    "force_atol": 1e-8,
+    "omega": 0.85
+  }
+}

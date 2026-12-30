@@ -1,0 +1,5825 @@
+{
+  "orbits_sha256": "68db5bc6f058c3dd56b377644c5779962a7df104bc20ca2c60ba45eeffa91e04",
+  "audit_sha256": "30a9276c4c1cbf91dc26cf80f02bebbf009b3f984066d78715a89982e9618e8c",
+  "sources": {
+    "driver_sha256": "d7243ea66f6c37ca719044f63fe8398c9a0d9b71e19c75d37612b7e99b2aa4e4",
+    "source_sha256": {
+      "__init__.py": "37af4d526f6caa5db9f30cf723f1f0a74443185b28faf8c7646e41c3aa3fb354",
+      "__main__.py": "935a1c1166b0c1ea35a82256345000bf2c73ded718d77773bc27a71ecce28f7d",
+      "acoustics.py": "ac471d3f768982d563f5652341eec6e71f917b706d21fc42e59dfbe996ac2873",
+      "benchmark.py": "81153d4d0cca0794b704d447b433eaad3e46528cebdcce82104fc47a6cea1ca2",
+      "blade.py": "d9fc538a330fac4a79b77a7b8d1d5845b6f5e0ce6f4ac40ca6d1b00e45651162",
+      "blade_beam.py": "f9a98a090a681e66b695e9fed60a244b015afd881b91ac2d57ae67e72f451459",
+      "bore.py": "de11ddcbef871fa721974c1f30608399193c58a907689ee30d960c97b74c65ce",
+      "cavity.py": "54f0e466b1afa6d0ec74874be1fc11c60188ed53d9f60e524a84a9904d26222c",
+      "cli.py": "7d4d86410d532aaa74cca05e887ac7b7711ce22975808cc4c5161d021a1510e4",
+      "coupling.py": "62de9d5ed149537b98d63cf1fbd111085beda03b93edd1c6d4c277411d532dfb",
+      "crossflow.py": "2030eb947fa4b3683c5210d8987eac3494c090947d55a2ac09f6060f0b3e5d80",
+      "custom_design.py": "0c5e1edd1906a2a05a8afdaf77f1e252bc469ae314d961193785f3498702e081",
+      "data/atomic_weights.csv": "81c06775707673117c423dd86f6a0598bc34d45a37c7f9f9129fbf42890421c9",
+      "data/crystals.csv": "7bf047032d05925bd15a8daa32a033f975a819eaf412e8f1442b2093be85b4fb",
+      "data/isotropic.csv": "381826eeb25dfabe1a087d7497fcb93b1e3fb89e36213a48b78cb1067cb13732",
+      "data/lame.csv": "d06f51fa0cedb8db1bc04022e96dc04d919f2bcc0d2ad88bd8bb744b87deb245",
+      "data/orthotropic.csv": "2b006e241cf255523d61a2fe3e7e2d8b910b9610424b459dccaca46ab0bff337",
+      "data/sources.csv": "c4b5cd2d3c10a42ec8913db90bd302b126575803da4ac4d6bee60a76b6c11722",
+      "data/transverse.csv": "28687cfe61d35e3851478be1a048f51fa8db7798be5bc5662eb5c4b1e5218c64",
+      "data/wood.csv": "758687c3e60412e1249d264e2d98fbb01857176c6c43d6e7e334859db062d12d",
+      "design.py": "9e7d3f30f40d605649ab1d6af0fb688863e71154e2af9dab809550bdb526f9e9",
+      "enclosed.py": "8ccc743525414798bed8a1813b490d04b6a52edb10f73c151eec0f670f334cae",
+      "envelope.py": "7e6f52f1bfa8c9f1c890a69dafbd4e84883182bc624baf18e4c2abfd4997a71e",
+      "evolve.py": "c69713819e319de6d4a9f7de73cc0e002df8ea908367dd0ab37f958dc21b5445",
+      "excitation.py": "1bb32539fb043549f649dc98da7724550e7d5f995ea4cf38d913286db02e72fb",
+      "finite.py": "4814e385b2fb3f1eb38c85b794dd105e4cf50e4de90021558591b60a779fb23d",
+      "finite_csm.py": "950696183ef45c3b3751d2caced4faf2d46d9f5d5d66f6c109d02088fa5d80e0",
+      "finite_dynamics.py": "5f66172dba3e9a206518f0e246b3fddb204f10e283333045c3ad491d2406f373",
+      "finite_transient.py": "1f433c1a1ddacdb19778b6649211950e081a5c78a20365e72140cc3b8f45c201",
+      "fixed.py": "660563a6ffa58ed5d1d0f7b7fe8d15f7567ff144122b27e1b5cd480e2dd70d91",
+      "flag.py": "348646f731bb42d05f92b255766f8804d6d78fe71126cd047fb1aa7485f3d11f",
+      "flag_compare.py": "754bbed40fe8398498dfffd88457816a0764551b99a44caab07daa90df25c21f",
+      "flag_diagnostics.py": "817b8564add2bdde7d676cdb6eb08d3629c0f6b66cfa63d199e7ea02fa43cc76",
+      "flag_dynamic.py": "02e6f04ecf48ee3f63c4e3595fdb3096f329970b42a380b309d092b38499b392",
+      "flag_plane.py": "06affee85f055a6a6e1ccc0b72b5b3de1db74b1aea5b2e32f9ad7fbfde7cdfbd",
+      "flapping.py": "c3aa09b46ad00cdb7b9b53abc2081de5b95701e47ac7d46920b0a3d76a0316fe",
+      "flutter.py": "61cd2ef4efb9dc7944ce4b6cdcef70f685b48d6a4a29ba94cdb94fb133f0c161",
+      "harmonic_design.py": "7f7a98d0111b1b147ed3e5b34a9045abcee9ad1ad885a0c9c1e4f27d2e5ffa98",
+      "hydrofoil.py": "e142bff00927baa9ff784d483b23359e0f9f39413f40be36f033409050f7745e",
+      "interface.py": "00f5fce1baeaac72fab5bf5c045ab1d7080dfe0afaaa04cbdea1c54bde0d7860",
+      "layup.py": "b94576d40fbe6ed3be36a7d62ddcccd0ed77b5db4bc9164db1adf4cbceb2d5b3",
+      "link_retry.py": "d0a50d658ab3b3aebcea1529f4044075b61d24225b382d61f661fc7cd0a19ec1",
+      "loads.py": "c32bf2eb2d13e5000c78cfd9cf93bce9c0652afe7881c117f75b5dc62ae59348",
+      "manifold.py": "927c4b28c29c7ae95ee1d6bab38d3cfc6df2742266b27e7d4eb875fe70af7949",
+      "materials.py": "69df2f8b9edc846b48f6d65061a0832bbed42944044242b4a662b321520d21c6",
+      "mesh.py": "f0a31a7e0f12777851d130362533ce1a83e3ae19f98c83669f1322bfab12ad78",
+      "mount.py": "df69853aad585ba612f8f547e8798ab6b1f83a0bb20a14757e8b434c5a176b67",
+      "output.py": "6521448e721b23ba8d9292cdf77365663c1617f57f85d63e1c7119e4c9d1aa89",
+      "panel_audit.py": "856e7c49925c9f09c33eab0bd82513594765849f1d7b494bdf73bed3eff97f06",
+      "pitch.py": "d82d693f9cc71eedce1ec2fa40cc35c416b4685ffd72ecec8bfaedc0e7879947",
+      "plunge.py": "1fefc017767f53c23f1abe113dec4a2f1e85e26644d0e7452eec43ff657313c5",
+      "plunge_added.py": "24cf41706d2f4adc60f43f411768e4d5daea20386ef92ca788755eb89b2e92ce",
+      "plunge_image.py": "fe52312c0016626646652d3edf301748260920d0ef120535733f58556bc49a08",
+      "plunge_plate.py": "f93c8f989b65bdfbe46109d1760acb1ab6f8173b7d06f7d3d34bc2a9123e8b69",
+      "plunge_response.py": "53613c079254514f185a6de0cd70bbc69d389aa70149ed026cb46885a6745a24",
+      "ply.py": "e875b0370d2674b643040c09ee8c51727207c3d15a6db4efc16a5ada85eb96ad",
+      "pockets.py": "c3b6a9c45c09e1e3a7ac24606823cd0fbef363dd010dc0ae502e80a0702a52c7",
+      "profile.py": "6b2293eba8d8ea7d124cb5b8d6d5e740b3f6b5c397de430e79635b8b005b9b15",
+      "refinement.py": "dcaaaa45787cbfb15ee016f67d4f6305425f0cd9b5a67556fec46f255eacfc86",
+      "response.py": "ed861179cfd244a0ffe58673ab3c9a7febedb5a7c51ce8a46b106f76931cea02",
+      "rotating.py": "5905bd456155507ba29f51f94aeb48f8c6fa1a59025063c7330e36d3afc740d6",
+      "sandwich.py": "9e80231a36fe72674037ce6f6a8cdec779106c1e21263963714ae170d331598a",
+      "sections.py": "eb4eb3d780730d3e8b493316d817b719c92ccbaefe42b2525e8d6bca14ed46b9",
+      "sharp.py": "e4cadb9030e39fa5f36ac77c6de18b21548035b802fb01c00c5fe958ce2ceed4",
+      "shear.py": "b1a4a011f798f431e412f7410ca50a28cf301e3e077dca546555de4f8dbec440",
+      "shell.py": "8714b45216b2977a56541a5c45fec5329097c1ee81ee8b09faf9c773e55f3902",
+      "solid.py": "949b37a074a134eb4f4d5276931977476ae707e408ea5b292c80e880be59332e",
+      "solid_agard.py": "e1efb02c56603f0def823acd61ae93bfeaa5ffd3670c22ef914b0c8d4fe3f0ec",
+      "solid_archive.py": "2de83e52bf2d49a9c30a6100ffae0ca821853e8eefdc2a79f7714f384c4d26c4",
+      "solid_hex.py": "de27caa6964070d03976cd832210f857d0e031a60b09017d18c14555df54673f",
+      "span.py": "3c1f1c2033fcc01a17b78da8b6db00980850ab5d7804b40c1e04d64373cb5156",
+      "square_flag.py": "a9b000337a9b1a392280e21bf21208590a2345f9cbb121b27666f15da3ede847",
+      "statics.py": "3c21f6d015aa29c9b0f43f9957c663612e3219e3ba16b6d37026398bb3d84010",
+      "stress_design.py": "1f5321f186e329a8b7286ea5d562262f6485c29d5ce5770c4deadce5f9fb501b",
+      "study.py": "72c3e8fad495710c706f898fde2a2e3084ac7786bc2357ceebb413538a5a2a31",
+      "sweep.py": "1834dd1fe46c0f4357b78b08d6d451e1d790c31137d10e5bd40ec479089bc1dd",
+      "topology.py": "406b8283eb5fe321278bb28eab9347104fa0ce2382fc8facfcdaf33ee5a2a66a",
+      "tube.py": "6b0cce0f89f857830a104615df65b24bbd0ba1377b1a43529943eaa7ce9b9d40",
+      "viewer.py": "1b407f94a30bfd3e6e7d65900200a7b47b9937806c1ea88b7bcafb4a1ad6ab2d",
+      "vortex.py": "140c818979985a466110413e6792daf6875bf1e1c9703a32b44e83607531ed5d",
+      "wake.py": "6257df5b07aef7c3d0df475265ec54b6a7d8ce27b786651cae0e65135374259f",
+      "wing.py": "bb978a9f782a77668efc7360dcce9616eca63c6273408321e62c65c47b0c2ed6",
+      "wing_clearance.py": "81dee4ab72e70d2befb9b1ee4184cb7c3b595b528c7a0195bcecc337e3572bef"
+    },
+    "astra_sha256": {
+      "astra_les.py": "69e3a547f4e2dc26413f8dbca1334d909254c238b477f36c4ccb4d65e9c5f33a",
+      "flow.cpp": "9213440bf8fe3b1b82b64f7f8c5203cda042531d0abbb7787669699409ae5ea5",
+      "lattice.h": "06614599632666a8d01adb9fb5c624a3a5e3e4588b56b23c1461a4bdcc55a547",
+      "build/libastra_les.so": "e3ea92e0ca214681cf7136b583860594d44ce5da7d01ab8e000eff93f0f689bc",
+      "radiation.h": "293a5179fb5f9fa0b30962a11d21db2d0cd798a579b75a1eb813957e2c4243b7",
+      "refinement.h": "f6ce1c79b3d9239963fc7ecb0207944fafec9b6a62e60d3d6971ce0043856b53",
+      "reflux.h": "fb9e1832469c01180e80d02efe22d92ba2a354f5c7e50a71c29c874f687ab617",
+      "skin.h": "c6b388ae280bf695993a37ba3b0d45ceffb449b116a43e563345c62f3b1ae0c5",
+      "surface.h": "f7ad54953b2893aa6fb1936212f99cf8fdffe2d7b415cb8e88f9033db3f22485",
+      "trace.h": "506b135f7d24c385d4e835bcba10de21302516263cbc4833595c852c836681fa",
+      "wale.h": "a5d8e25efab0622675e022a55afb5dd3014d771edc313a51a6feb2f9a86f037d"
+    }
+  },
+  "midpoints": [
+    0.0625,
+    -0.0625,
+    0.3125,
+    -0.3125,
+    0.1875,
+    -0.1875,
+    0.4375,
+    -0.4375
+  ],
+  "split_absolute_numerators": [
+    [
+      1,
+      5
+    ],
+    [
+      3,
+      7
+    ]
+  ],
+  "summary": {
+    "fitted": {
+      "methods": {
+        "roma": {
+          "center": 0.3495821900137542,
+          "mean": 0.2583482602263266,
+          "mean_minus_center": -0.09123392978742756,
+          "minimum": 0.15982844972741939,
+          "maximum": 0.3505745850066253,
+          "rms_spread": 0.0686886489756199,
+          "mean_by_abs_offset": [
+            0.3504709813629,
+            0.28113067003118164,
+            0.2412989215198304,
+            0.16049246799139438
+          ],
+          "max_pair_difference": 0.001328036527949994,
+          "split_means": [
+            0.29588495144136523,
+            0.220811569011288
+          ],
+          "half_split_difference": 0.03753669121503861,
+          "signs_opposing_center": 0,
+          "midpoint_reverses_center": false,
+          "split_means_agree_in_sign": true,
+          "mean_periods": [
+            0.26222750668531547,
+            0.2596553181386383,
+            0.25870261338607464,
+            0.2583894909476703,
+            0.2579526763452349
+          ],
+          "max_period_range": 0.022767216023376446,
+          "max_previous_two_drift": 0.01607495168534498,
+          "max_timing_shift": 0.00045499855371666786,
+          "residual_maximum": [
+            0.16927700261536852,
+            0.4437992401240063
+          ],
+          "max_nodal_check": 3.027642601621805e-05,
+          "temporal_screen": {
+            "center_range": [
+              0.3426259849363423,
+              0.3533129885987077
+            ],
+            "split_ranges": [
+              [
+                0.2884428963675929,
+                0.3039868753752046
+              ],
+              [
+                0.21046800946806038,
+                0.2303662616908411
+              ]
+            ],
+            "pooled_range": [
+              0.24945545291782664,
+              0.26717656853302285
+            ],
+            "opposite_offsets": [],
+            "reversal_survives_screen": false
+          },
+          "components": {
+            "plunge_work": {
+              "center": 0.3216924692709778,
+              "mean": 0.15569186086404369,
+              "mean_minus_center": -0.1660006084069341,
+              "minimum": 0.01692274374180569,
+              "maximum": 0.31638316490134144,
+              "rms_spread": 0.11252503595781398,
+              "mean_by_abs_offset": [
+                0.3159871917884052,
+                0.19720177901589975,
+                0.09264935389713688,
+                0.016929118754732908
+              ],
+              "max_pair_difference": 0.000858766705449765,
+              "split_means": [
+                0.20431827284277101,
+                0.10706544888531633
+              ],
+              "half_split_difference": 0.048626411978727344,
+              "signs_opposing_center": 0,
+              "midpoint_reverses_center": false,
+              "split_means_agree_in_sign": true
+            },
+            "pitch_work": {
+              "center": 0.02788972074277656,
+              "mean": 0.10265639936228291,
+              "mean_minus_center": 0.07476667861950635,
+              "minimum": 0.03419142010528414,
+              "maximum": 0.14890504969704002,
+              "rms_spread": 0.04687151531031293,
+              "mean_by_abs_offset": [
+                0.03448378957449488,
+                0.08392889101528221,
+                0.14864956762269307,
+                0.14356334923666147
+              ],
+              "max_pair_difference": 0.0013152865020953086,
+              "split_means": [
+                0.09156667859859398,
+                0.11374612012597185
+              ],
+              "half_split_difference": 0.011089720763688936,
+              "signs_opposing_center": 0,
+              "midpoint_reverses_center": false,
+              "split_means_agree_in_sign": true
+            }
+          }
+        },
+        "sharp": {
+          "center": -0.045552929851866014,
+          "mean": 0.016676783580321694,
+          "mean_minus_center": 0.06222971343218771,
+          "minimum": -0.171849495684007,
+          "maximum": 0.3726171582327054,
+          "rms_spread": 0.2160235938846449,
+          "mean_by_abs_offset": [
+            -0.13920508997647846,
+            -0.1718472390086092,
+            0.0051454178870260405,
+            0.3726140454193484
+          ],
+          "max_pair_difference": 1.442795938703511e-05,
+          "split_means": [
+            -0.0670298360447262,
+            0.10038340320536959
+          ],
+          "half_split_difference": 0.0837066196250479,
+          "signs_opposing_center": 4,
+          "midpoint_reverses_center": true,
+          "split_means_agree_in_sign": false,
+          "mean_periods": [
+            0.016024863679082117,
+            0.016807411034230314,
+            0.016673790002988416,
+            0.0166784947287237,
+            0.016678066009253235
+          ],
+          "max_period_range": 2.3364242507123434e-05,
+          "max_previous_two_drift": 0.001674967082764156,
+          "max_timing_shift": 0.0008243598564371402,
+          "residual_maximum": [
+            0.4344834892373208,
+            0.9044442415630813
+          ],
+          "max_nodal_check": 5.463076493406049e-07,
+          "temporal_screen": {
+            "center_range": [
+              -0.04577200431255308,
+              -0.04533381186763101
+            ],
+            "split_ranges": [
+              [
+                -0.06716838230003631,
+                -0.06689122574575923
+              ],
+              [
+                0.09985593319850006,
+                0.10091077730091678
+              ]
+            ],
+            "pooled_range": [
+              0.016343775449231872,
+              0.017009775777578777
+            ],
+            "opposite_offsets": [
+              -0.4375,
+              -0.3125,
+              0.3125,
+              0.4375
+            ],
+            "reversal_survives_screen": false
+          },
+          "components": {
+            "plunge_work": {
+              "center": -0.07125722832641548,
+              "mean": 0.046071396270976214,
+              "mean_minus_center": 0.1173286245973917,
+              "minimum": -0.16623417070860924,
+              "maximum": 0.47260515948306747,
+              "rms_spread": 0.2596765019281036,
+              "mean_by_abs_offset": [
+                -0.1604857446514138,
+                -0.16623330145017023,
+                0.03840120376718871,
+                0.4726034274183002
+              ],
+              "max_pair_difference": 9.12317908055571e-06,
+              "split_means": [
+                -0.06104227044211254,
+                0.15318506298406498
+              ],
+              "half_split_difference": 0.10711366671308875,
+              "signs_opposing_center": 4,
+              "midpoint_reverses_center": true,
+              "split_means_agree_in_sign": false
+            },
+            "pitch_work": {
+              "center": 0.02570429847454999,
+              "mean": -0.029394612690654444,
+              "mean_minus_center": -0.055098911165204434,
+              "minimum": -0.09999076274753929,
+              "maximum": 0.021285320969197663,
+              "rms_spread": 0.04508889380171617,
+              "mean_by_abs_offset": [
+                0.021280654674935257,
+                -0.005613937558439568,
+                -0.03325578588016278,
+                -0.09998938199895067
+              ],
+              "max_pair_difference": 9.332588524809532e-06,
+              "split_means": [
+                -0.005987565602613761,
+                -0.05280165977869512
+              ],
+              "half_split_difference": 0.02340704708804068,
+              "signs_opposing_center": 6,
+              "midpoint_reverses_center": true,
+              "split_means_agree_in_sign": true
+            }
+          }
+        },
+        "bao5": {
+          "center": 0.3013615502492351,
+          "mean": 0.2950508573329262,
+          "mean_minus_center": -0.006310692916308924,
+          "minimum": 0.28245970793735425,
+          "maximum": 0.3073335640392237,
+          "rms_spread": 0.007353102174115907,
+          "mean_by_abs_offset": [
+            0.29746908439495245,
+            0.2960974863501157,
+            0.286374524059227,
+            0.3002623345274097
+          ],
+          "max_pair_difference": 0.014142459023627929,
+          "split_means": [
+            0.29192180422708974,
+            0.2981799104387627
+          ],
+          "half_split_difference": 0.0031290531058364712,
+          "signs_opposing_center": 0,
+          "midpoint_reverses_center": false,
+          "split_means_agree_in_sign": true,
+          "mean_periods": [
+            0.3025854981837083,
+            0.29652921333154625,
+            0.2955256402211171,
+            0.2942947461150679,
+            0.2953321856625936
+          ],
+          "max_period_range": 0.017992469256407406,
+          "max_previous_two_drift": 0.015745428976788822,
+          "max_timing_shift": 0.00016253973381102904,
+          "residual_maximum": [
+            0.21666021227549384,
+            0.4429651306713862
+          ],
+          "max_nodal_check": 6.619390085788046e-05,
+          "temporal_screen": {
+            "center_range": [
+              0.2948018362343737,
+              0.3079031450859441
+            ],
+            "split_ranges": [
+              [
+                0.2842782954930901,
+                0.29948029502474655
+              ],
+              [
+                0.2930550546651799,
+                0.3038636512968356
+              ]
+            ],
+            "pooled_range": [
+              0.288666675079135,
+              0.3016719731607911
+            ],
+            "opposite_offsets": [],
+            "reversal_survives_screen": false
+          },
+          "components": {
+            "plunge_work": {
+              "center": 0.16753118730290792,
+              "mean": 0.1747461848005058,
+              "mean_minus_center": 0.00721499749759788,
+              "minimum": 0.1667524990055597,
+              "maximum": 0.1882171522160158,
+              "rms_spread": 0.0066675642670465125,
+              "mean_by_abs_offset": [
+                0.16824536549059288,
+                0.17230357341521607,
+                0.17292012540360532,
+                0.18551567489260895
+              ],
+              "max_pair_difference": 0.0054029546468136735,
+              "split_means": [
+                0.17058274544709912,
+                0.1789096241539125
+              ],
+              "half_split_difference": 0.004163439353406698,
+              "signs_opposing_center": 0,
+              "midpoint_reverses_center": false,
+              "split_means_agree_in_sign": true
+            },
+            "pitch_work": {
+              "center": 0.13383036294632725,
+              "mean": 0.12030467253242036,
+              "mean_minus_center": -0.013525690413906888,
+              "minimum": 0.10971057142034903,
+              "maximum": 0.13069768152576697,
+              "rms_spread": 0.007559039379800257,
+              "mean_by_abs_offset": [
+                0.12922371890435946,
+                0.12379391293489987,
+                0.11345439865562137,
+                0.11474665963480077
+              ],
+              "max_pair_difference": 0.009742857217093254,
+              "split_means": [
+                0.1213390587799904,
+                0.11927028628485033
+              ],
+              "half_split_difference": 0.001034386247570039,
+              "signs_opposing_center": 0,
+              "midpoint_reverses_center": false,
+              "split_means_agree_in_sign": true
+            }
+          }
+        }
+      },
+      "paired_difference": {
+        "roma_minus_sharp": {
+          "center": 0.3951351198656202,
+          "mean": 0.2416714766460049,
+          "mean_minus_center": -0.1534636432196153,
+          "minimum": -0.212782482878572,
+          "maximum": 0.4897856433970266,
+          "rms_spread": 0.2793365892210702,
+          "mean_by_abs_offset": [
+            0.4896760713393784,
+            0.45297790903979085,
+            0.23615350363280438,
+            -0.212121577427954
+          ],
+          "max_pair_difference": 0.0013218109012359536,
+          "split_means": [
+            0.3629147874860914,
+            0.1204281658059184
+          ],
+          "half_split_difference": 0.1212433108400865,
+          "signs_opposing_center": 2,
+          "midpoint_reverses_center": false,
+          "split_means_agree_in_sign": true,
+          "temporal_screen": {
+            "center_range": [
+              0.3879597968039733,
+              0.39908499291126076
+            ],
+            "split_ranges": [
+              [
+                0.35533412211335214,
+                0.3711552576752409
+              ],
+              [
+                0.10955723216714361,
+                0.130510328492341
+              ]
+            ],
+            "pooled_range": [
+              0.23244567714024789,
+              0.2508327930837909
+            ],
+            "opposite_offsets": [
+              -0.4375,
+              0.4375
+            ],
+            "reversal_survives_screen": false
+          }
+        },
+        "bao5_minus_sharp": {
+          "center": 0.34691448010110115,
+          "mean": 0.2783740737526045,
+          "mean_minus_center": -0.06854040634849667,
+          "minimum": -0.07941982759039562,
+          "maximum": 0.4736706863643836,
+          "rms_spread": 0.21454571889494234,
+          "mean_by_abs_offset": [
+            0.4366741743714309,
+            0.4679447253587249,
+            0.2812291061722009,
+            -0.07235171089193868
+          ],
+          "max_pair_difference": 0.014136233396913889,
+          "split_means": [
+            0.3589516402718159,
+            0.1977965072333931
+          ],
+          "half_split_difference": 0.08057756651921141,
+          "signs_opposing_center": 2,
+          "midpoint_reverses_center": false,
+          "split_means_agree_in_sign": true,
+          "temporal_screen": {
+            "center_range": [
+              0.34013564810200475,
+              0.35367514939849715
+            ],
+            "split_ranges": [
+              [
+                0.3511695212388493,
+                0.3666486773247829
+              ],
+              [
+                0.1921442773642631,
+                0.20400771809833554
+              ]
+            ],
+            "pooled_range": [
+              0.27165689930155623,
+              0.2853281977115592
+            ],
+            "opposite_offsets": [
+              -0.4375,
+              0.4375
+            ],
+            "reversal_survives_screen": false
+          }
+        },
+        "roma_minus_bao5": {
+          "center": 0.04822063976451907,
+          "mean": -0.036702597106599594,
+          "mean_minus_center": -0.08492323687111866,
+          "minimum": -0.1461770777838543,
+          "maximum": 0.05607232971811299,
+          "rms_spread": 0.06948196146810308,
+          "mean_by_abs_offset": [
+            0.05300189696794755,
+            -0.014966816318934012,
+            -0.04507560253939656,
+            -0.13976986653601534
+          ],
+          "max_pair_difference": 0.012814422495677935,
+          "split_means": [
+            0.003963147214275493,
+            -0.07736834142747467
+          ],
+          "half_split_difference": 0.04066574432087508,
+          "signs_opposing_center": 6,
+          "midpoint_reverses_center": true,
+          "split_means_agree_in_sign": false,
+          "temporal_screen": {
+            "center_range": [
+              0.0347228398503982,
+              0.05851115236433396
+            ],
+            "split_ranges": [
+              [
+                -0.011037398657153683,
+                0.019708579882114483
+              ],
+              [
+                -0.0933956418287752,
+                -0.0626887929743388
+              ]
+            ],
+            "pooled_range": [
+              -0.05221652024296444,
+              -0.021490106546112157
+            ],
+            "opposite_offsets": [
+              -0.4375,
+              -0.3125,
+              0.1875,
+              0.3125,
+              0.4375
+            ],
+            "reversal_survives_screen": false
+          }
+        }
+      }
+    },
+    "below": {
+      "methods": {
+        "sharp": {
+          "center": 0.29831266952727115,
+          "mean": 0.8215419598969035,
+          "mean_minus_center": 0.5232292903696323,
+          "minimum": 0.2413058394277977,
+          "maximum": 2.4678791607196633,
+          "rms_spread": 0.9507478187231498,
+          "mean_by_abs_offset": [
+            0.30209811626576855,
+            0.2749005435838444,
+            0.24130609292435837,
+            2.467863086813643
+          ],
+          "max_pair_difference": 3.214781204086137e-05,
+          "split_means": [
+            0.27170210459506344,
+            1.3713818151987436
+          ],
+          "half_split_difference": 0.5498398553018401,
+          "signs_opposing_center": 0,
+          "midpoint_reverses_center": false,
+          "split_means_agree_in_sign": true,
+          "mean_periods": [
+            0.8237331229947091,
+            0.8214281612924826,
+            0.8215375916883993,
+            0.8215440494680405,
+            0.8215442385342744
+          ],
+          "max_period_range": 7.511341343935385e-05,
+          "max_previous_two_drift": 0.006647385901314973,
+          "max_timing_shift": 0.004259560901291426,
+          "residual_maximum": [
+            0.2773069137425471,
+            0.4558429831349907
+          ],
+          "max_nodal_check": 1.8986371483897813e-06,
+          "temporal_screen": {
+            "center_range": [
+              0.2982865819108029,
+              0.29833847212089765
+            ],
+            "split_ranges": [
+              [
+                0.27168433244871576,
+                0.2717196171436318
+              ],
+              [
+                1.3692518717020001,
+                1.373510600590444
+              ]
+            ],
+            "pooled_range": [
+              0.8204681020753579,
+              0.8226151088670379
+            ],
+            "opposite_offsets": [],
+            "reversal_survives_screen": false
+          }
+        }
+      },
+      "paired_difference": {}
+    },
+    "above": {
+      "methods": {
+        "sharp": {
+          "center": -0.13780526304138385,
+          "mean": 0.8021827946155142,
+          "mean_minus_center": 0.9399880576568981,
+          "minimum": 0.24136716869424385,
+          "maximum": 2.3904662160414536,
+          "rms_spread": 0.9172390065247672,
+          "mean_by_abs_offset": [
+            0.3020167867931097,
+            0.2748954188563972,
+            0.2413674117496362,
+            2.390451561062914
+          ],
+          "max_pair_difference": 2.9309957079615145e-05,
+          "split_means": [
+            0.27169209927137294,
+            1.3326734899596555
+          ],
+          "half_split_difference": 0.5304906953441413,
+          "signs_opposing_center": 8,
+          "midpoint_reverses_center": true,
+          "split_means_agree_in_sign": true,
+          "mean_periods": [
+            0.8041824694849103,
+            0.8020601472911673,
+            0.8021787780194225,
+            0.8021846359923723,
+            0.8021849698347496
+          ],
+          "max_period_range": 6.856802022392472e-05,
+          "max_previous_two_drift": 0.006077894191268474,
+          "max_timing_shift": 0.004119591751153617,
+          "residual_maximum": [
+            0.960138574761847,
+            0.778792138079537
+          ],
+          "max_nodal_check": 1.835445394782198e-06,
+          "temporal_screen": {
+            "center_range": [
+              -0.13805767522138437,
+              -0.13755271919534504
+            ],
+            "split_ranges": [
+              [
+                0.27167440884252714,
+                0.2717095301120003
+              ],
+              [
+                1.3306135104517276,
+                1.3347323393051813
+              ]
+            ],
+            "pooled_range": [
+              0.8011439596471274,
+              0.8032209347085908
+            ],
+            "opposite_offsets": [
+              -0.4375,
+              -0.3125,
+              -0.1875,
+              -0.0625,
+              0.0625,
+              0.1875,
+              0.3125,
+              0.4375
+            ],
+            "reversal_survives_screen": true
+          }
+        }
+      },
+      "paired_difference": {}
+    }
+  },
+  "mirror_defects": [
+    {
+      "group": "fitted",
+      "method": "roma",
+      "abs_offset": 0.0625,
+      "CL_rms": 0.0026071712190907422,
+      "CM_rms": 0.00047157986447960316,
+      "work_difference": 0.0002072072874506059
+    },
+    {
+      "group": "fitted",
+      "method": "sharp",
+      "abs_offset": 0.0625,
+      "CL_rms": 1.658728829520752e-05,
+      "CM_rms": 1.8916489054418984e-06,
+      "work_difference": -1.1936827845754339e-05
+    },
+    {
+      "group": "fitted",
+      "method": "bao5",
+      "abs_offset": 0.0625,
+      "CL_rms": 0.006989421842126309,
+      "CM_rms": 0.002200839518560499,
+      "work_difference": -0.005933658212880277
+    },
+    {
+      "group": "fitted",
+      "method": "roma",
+      "abs_offset": 0.3125,
+      "CL_rms": 0.001032367998481789,
+      "CM_rms": 0.00030754108783813964,
+      "work_difference": 2.1803443471218875e-05
+    },
+    {
+      "group": "fitted",
+      "method": "sharp",
+      "abs_offset": 0.3125,
+      "CL_rms": 1.0589548418967675e-05,
+      "CM_rms": 1.1301170022713007e-06,
+      "work_difference": 1.442795938703511e-05
+    },
+    {
+      "group": "fitted",
+      "method": "bao5",
+      "abs_offset": 0.3125,
+      "CL_rms": 0.006903484138296068,
+      "CM_rms": 0.0021890611678851905,
+      "work_difference": 0.007829632243745444
+    },
+    {
+      "group": "fitted",
+      "method": "roma",
+      "abs_offset": 0.1875,
+      "CL_rms": 0.0010120217247480752,
+      "CM_rms": 0.00028518313852024003,
+      "work_difference": -3.1571380436190566e-05
+    },
+    {
+      "group": "fitted",
+      "method": "sharp",
+      "abs_offset": 0.1875,
+      "CL_rms": 1.3941261363501572e-05,
+      "CM_rms": 1.6277923807914473e-06,
+      "work_difference": -4.513350795626314e-06
+    },
+    {
+      "group": "fitted",
+      "method": "bao5",
+      "abs_offset": 0.1875,
+      "CL_rms": 0.006978072874049512,
+      "CM_rms": 0.0022136007014349124,
+      "work_difference": 0.011447408660521796
+    },
+    {
+      "group": "fitted",
+      "method": "roma",
+      "abs_offset": 0.4375,
+      "CL_rms": 0.0016975651122891108,
+      "CM_rms": 0.0003835674687386489,
+      "work_difference": -0.001328036527949994
+    },
+    {
+      "group": "fitted",
+      "method": "sharp",
+      "abs_offset": 0.4375,
+      "CL_rms": 9.382822771606052e-06,
+      "CM_rms": 1.1695943012884585e-06,
+      "work_difference": -6.2256267140403665e-06
+    },
+    {
+      "group": "fitted",
+      "method": "bao5",
+      "abs_offset": 0.4375,
+      "CL_rms": 0.006986450541457449,
+      "CM_rms": 0.002190943406722917,
+      "work_difference": -0.014142459023627929
+    },
+    {
+      "group": "below",
+      "method": "sharp",
+      "abs_offset": 0.0625,
+      "CL_rms": 3.4699547039098105e-09,
+      "CM_rms": 3.476015586776297e-10,
+      "work_difference": 6.701512850204594e-08
+    },
+    {
+      "group": "below",
+      "method": "sharp",
+      "abs_offset": 0.3125,
+      "CL_rms": 3.7001319574618717e-09,
+      "CM_rms": 8.492484624638712e-10,
+      "work_difference": -5.069931213186329e-07
+    },
+    {
+      "group": "below",
+      "method": "sharp",
+      "abs_offset": 0.1875,
+      "CL_rms": 1.4104364589833853e-08,
+      "CM_rms": 3.71271473655029e-09,
+      "work_difference": -4.7456725477124095e-07
+    },
+    {
+      "group": "below",
+      "method": "sharp",
+      "abs_offset": 0.4375,
+      "CL_rms": 2.097485363488416e-06,
+      "CM_rms": 4.0535504414478286e-07,
+      "work_difference": 3.214781204086137e-05
+    },
+    {
+      "group": "above",
+      "method": "sharp",
+      "abs_offset": 0.0625,
+      "CL_rms": 3.4174325707574074e-09,
+      "CM_rms": 3.4234713754956293e-10,
+      "work_difference": 6.287093173851233e-08
+    },
+    {
+      "group": "above",
+      "method": "sharp",
+      "abs_offset": 0.3125,
+      "CL_rms": 3.668912063135297e-09,
+      "CM_rms": 8.480616793850861e-10,
+      "work_difference": -4.861107846809709e-07
+    },
+    {
+      "group": "above",
+      "method": "sharp",
+      "abs_offset": 0.1875,
+      "CL_rms": 1.3397337743296492e-08,
+      "CM_rms": 3.4450180965679536e-09,
+      "work_difference": -4.706855889491379e-07
+    },
+    {
+      "group": "above",
+      "method": "sharp",
+      "abs_offset": 0.4375,
+      "CL_rms": 2.1137993138267037e-06,
+      "CM_rms": 3.8247787708126677e-07,
+      "work_difference": 2.9309957079615145e-05
+    }
+  ],
+  "records": [
+    {
+      "group": "fitted",
+      "index": 0,
+      "height_cells": 0.0,
+      "method": "roma",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.3216924692709778,
+      "pitch_work": 0.02788972074277656,
+      "gain": {
+        "real": [
+          4.8918632277024345,
+          0.32276688058885283
+        ],
+        "imag": [
+          1.413412169262406,
+          0.02788972074277656
+        ],
+        "magnitude": [
+          5.091960310014832,
+          0.32396959074605886
+        ],
+        "phase_deg": [
+          16.115658494685178,
+          4.938561249050933
+        ]
+      },
+      "name": "fitted-roma-center",
+      "history_sha256": "c74576dca6fc4d45a80815fa96f8ddc46533a0804bb964a87874206861bcdd17",
+      "samples_sha256": "7828391b58e61c063ed0a3a919827509944ae6813e19ccc27c969a94649e4f29",
+      "work": 0.3495821900137542,
+      "direct_wall_work": 0.34958641300556886,
+      "cycle_work": [
+        0.33675799996672323,
+        0.33830581715457186,
+        0.3426259849363423,
+        0.352807596506213,
+        0.3533129885987077
+      ],
+      "half_step_work": [
+        0.35003685455916683,
+        0.3491271914600375
+      ],
+      "mean_slip_m_s": 0.05003196750562321,
+      "mean_CD": 0.14000536056018995,
+      "residual_fraction": [
+        0.0992023259518574,
+        0.40094450591955744
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          508.71188550093336,
+          508.71188550093336
+        ],
+        "cycles_per_step": [
+          0.011304708566687409,
+          0.011304708566687409
+        ],
+        "Strouhal_chord": [
+          4.521883426674964,
+          4.521883426674964
+        ],
+        "cycle_rms": [
+          [
+            0.0021583386601400968,
+            0.00048293779889461037
+          ],
+          [
+            0.002937238590924323,
+            0.0008243742202635949
+          ],
+          [
+            0.0030088472940910656,
+            0.0009110216574245793
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.13592212151153102,
+        "peak_density_departure": 0.019825508949249837,
+        "max_sgs_ratio": 48.91504968531388
+      }
+    },
+    {
+      "group": "fitted",
+      "index": 0,
+      "height_cells": 0.0,
+      "method": "sharp",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": -0.07125722832641548,
+      "pitch_work": 0.02570429847454999,
+      "gain": {
+        "real": [
+          1.6493051858007024,
+          0.6318874693128316
+        ],
+        "imag": [
+          1.8468350604892738,
+          0.02570429847454999
+        ],
+        "magnitude": [
+          2.4760871019739006,
+          0.632410060668427
+        ],
+        "phase_deg": [
+          48.233739985898126,
+          2.329427868937739
+        ]
+      },
+      "name": "fitted-sharp-center",
+      "history_sha256": "14400d3dc4bbc87e333151cf5b536dd4eecf4da74af55c5744c370ddd3b2a654",
+      "samples_sha256": "329acae9b8ae005333a671cdbd2b8fb265b8483d16897c08dfad1b2b632e7392",
+      "work": -0.045552929851866014,
+      "direct_wall_work": -0.04555295534011062,
+      "cycle_work": [
+        -0.04696693482811695,
+        -0.04547638741035035,
+        -0.04556791901934791,
+        -0.04554425745311421,
+        -0.045546613083134346
+      ],
+      "half_step_work": [
+        -0.04577200431255308,
+        -0.04533381186763101
+      ],
+      "switched_sites": 24.0,
+      "steps_with_switch": 24,
+      "fallback_links": 0.0,
+      "mean_CD": 0.11043578622732954,
+      "residual_fraction": [
+        0.4344834892373208,
+        0.24284501866721286
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          406.03609209707525,
+          406.03609209707525
+        ],
+        "cycles_per_step": [
+          0.009023024268823895,
+          0.009023024268823895
+        ],
+        "Strouhal_chord": [
+          3.6092097075295575,
+          3.6092097075295575
+        ],
+        "cycle_rms": [
+          [
+            0.006418804899998646,
+            0.0008511687693844021
+          ],
+          [
+            0.006421743446149462,
+            0.0008509296655227475
+          ],
+          [
+            0.006421675843303626,
+            0.0008509835186582295
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 6.56344695175065e-10,
+      "sampled": {
+        "max_lattice_mach": 0.13092046087336248,
+        "peak_density_departure": 0.020788862986750534,
+        "max_sgs_ratio": 70.0893523503073
+      },
+      "changes_per_cycle": 8.0,
+      "work_on_switch_steps": -0.0012771154244061557,
+      "work_on_regular_steps": -0.04427581442745987,
+      "absolute_work_fraction_on_switch_steps": 0.004977354276071032
+    },
+    {
+      "group": "fitted",
+      "index": 0,
+      "height_cells": 0.0,
+      "method": "bao5",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.16753118730290792,
+      "pitch_work": 0.13383036294632725,
+      "gain": {
+        "real": [
+          3.752625750411191,
+          0.5361121455476956
+        ],
+        "imag": [
+          1.688469879645233,
+          0.13383036294632725
+        ],
+        "magnitude": [
+          4.114988524542729,
+          0.5525638412437962
+        ],
+        "phase_deg": [
+          24.225057196960297,
+          14.016358539546724
+        ]
+      },
+      "name": "fitted-bao5-center",
+      "history_sha256": "ec7a555ec09234452d209b89878c03af5339573d2a744a2e31c46a8b6213e5fe",
+      "samples_sha256": "c9aa3cf5d6fc20dddca7dc73b4ac215e6d266c8aef4afa895d1bdf4af1eb9559",
+      "work": 0.3013615502492351,
+      "direct_wall_work": 0.30131921449089594,
+      "cycle_work": [
+        0.3077075000230889,
+        0.29662856335819787,
+        0.2948018362343737,
+        0.3013796694273877,
+        0.3079031450859441
+      ],
+      "half_step_work": [
+        0.30148952109505,
+        0.3012332914675264
+      ],
+      "mean_slip_m_s": 0.05136389946363683,
+      "mean_CD": 0.1511312944092523,
+      "residual_fraction": [
+        0.21442987211856715,
+        0.42898354848232456
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          98.00871188550093,
+          98.00871188550093
+        ],
+        "cycles_per_step": [
+          0.0021779713752333543,
+          0.0021779713752333543
+        ],
+        "Strouhal_chord": [
+          0.8711885500933416,
+          0.8711885500933416
+        ],
+        "cycle_rms": [
+          [
+            0.004776061030747685,
+            0.001342999767643113
+          ],
+          [
+            0.004876418765556774,
+            0.0014286400178861835
+          ],
+          [
+            0.0049148965581112935,
+            0.0014576190986854802
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.13795776097077414,
+        "peak_density_departure": 0.019941915452576175,
+        "max_sgs_ratio": 48.096916919403306
+      }
+    },
+    {
+      "group": "fitted",
+      "index": 1,
+      "height_cells": 0.0625,
+      "method": "roma",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.31638316490134144,
+      "pitch_work": 0.03419142010528414,
+      "gain": {
+        "real": [
+          4.821705126944183,
+          0.34138056289567176
+        ],
+        "imag": [
+          1.3984455267184637,
+          0.03419142010528414
+        ],
+        "magnitude": [
+          5.0204073761397785,
+          0.3430885336640992
+        ],
+        "phase_deg": [
+          16.173814559692662,
+          5.719460666535712
+        ]
+      },
+      "name": "fitted-roma-up1",
+      "history_sha256": "f36f3697c2327b43f983cf655a246ddd264846e2c32c4e40cdbaf3bd83d43ab6",
+      "samples_sha256": "1525361eb11fa7b93a4a73bcc3d33e00a716d1fe62c3b73454c948e37aa27293",
+      "work": 0.3505745850066253,
+      "direct_wall_work": 0.35058980803341416,
+      "cycle_work": [
+        0.33875995840469064,
+        0.3433295396767894,
+        0.34764821650874295,
+        0.3561884241215313,
+        0.34788711438960257
+      ],
+      "half_step_work": [
+        0.35100054429141153,
+        0.35014829076535153
+      ],
+      "mean_slip_m_s": 0.05004419309872072,
+      "mean_CD": 0.14048810797912448,
+      "residual_fraction": [
+        0.11263674536877895,
+        0.43938046821847704
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          308.0273802115743,
+          513.3789670192906
+        ],
+        "cycles_per_step": [
+          0.006845052893590541,
+          0.01140842148931757
+        ],
+        "Strouhal_chord": [
+          2.7380211574362163,
+          4.563368595727027
+        ],
+        "cycle_rms": [
+          [
+            0.0029792371264819755,
+            0.000804062136628821
+          ],
+          [
+            0.0031010630325721505,
+            0.0009378800572080904
+          ],
+          [
+            0.0030957536908766837,
+            0.0009565926757991404
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.1361767048809169,
+        "peak_density_departure": 0.02016496988714267,
+        "max_sgs_ratio": 51.11905883279983
+      }
+    },
+    {
+      "group": "fitted",
+      "index": 1,
+      "height_cells": 0.0625,
+      "method": "sharp",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": -0.16048704677107462,
+      "pitch_work": 0.021275988380672854,
+      "gain": {
+        "real": [
+          1.2601499790734834,
+          0.658950757565992
+        ],
+        "imag": [
+          2.2196265121155645,
+          0.021275988380672854
+        ],
+        "magnitude": [
+          2.552394919099552,
+          0.6592941442014855
+        ],
+        "phase_deg": [
+          60.41509495158458,
+          1.8493050981991794
+        ]
+      },
+      "name": "fitted-sharp-up1",
+      "history_sha256": "65b9fbcedea8b176a9a90c921143f7f19435435abf9b4a2015f1c15a75fe94e1",
+      "samples_sha256": "74272cd4762816b4f6619e172d87b0ce7badca320675f81b8e7bffa1edcd7412",
+      "work": -0.13921105839040132,
+      "direct_wall_work": -0.1392109332300022,
+      "cycle_work": [
+        -0.1380273739729532,
+        -0.13884673467164527,
+        -0.13922631302003283,
+        -0.13920391337364688,
+        -0.1392029487775257
+      ],
+      "half_step_work": [
+        -0.13946865917176862,
+        -0.13895332459982884
+      ],
+      "switched_sites": 24.0,
+      "steps_with_switch": 24,
+      "fallback_links": 0.0,
+      "mean_CD": 0.1107964752831862,
+      "residual_fraction": [
+        0.23639176399278466,
+        0.1375424276206629
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          406.03609209707525,
+          406.03609209707525
+        ],
+        "cycles_per_step": [
+          0.009023024268823895,
+          0.009023024268823895
+        ],
+        "Strouhal_chord": [
+          3.6092097075295575,
+          3.6092097075295575
+        ],
+        "cycle_rms": [
+          [
+            0.003341593442174915,
+            0.0004919856599531177
+          ],
+          [
+            0.0033360297779952996,
+            0.000492215478742994
+          ],
+          [
+            0.003336303306027027,
+            0.0004921881707102175
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 6.548830765386066e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1308710579313358,
+        "peak_density_departure": 0.021217090275853057,
+        "max_sgs_ratio": 75.99759358650266
+      },
+      "changes_per_cycle": 8.0,
+      "work_on_switch_steps": -0.0011934041968235552,
+      "work_on_regular_steps": -0.13801765419357775,
+      "absolute_work_fraction_on_switch_steps": 0.0028266612565609945
+    },
+    {
+      "group": "fitted",
+      "index": 1,
+      "height_cells": 0.0625,
+      "method": "bao5",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.1667524990055597,
+      "pitch_work": 0.127749756282952,
+      "gain": {
+        "real": [
+          3.755642369422054,
+          0.5365604831509809
+        ],
+        "imag": [
+          1.6967913611846754,
+          0.127749756282952
+        ],
+        "magnitude": [
+          4.121158881963792,
+          0.551558838483772
+        ],
+        "phase_deg": [
+          24.313352913197626,
+          13.392220893261545
+        ]
+      },
+      "name": "fitted-bao5-up1",
+      "history_sha256": "b2b2eafa02ae7fe1da50f5982b5aaf1fef8232d362bd8d02acc580b100e983b6",
+      "samples_sha256": "3ded5c6664e3856e45f0014681266b39e040166b68a5e3719736c0f70b8703ef",
+      "work": 0.2945022552885123,
+      "direct_wall_work": 0.29444985174309146,
+      "cycle_work": [
+        0.31389775541818365,
+        0.2940381519206051,
+        0.28506498965249694,
+        0.2953843173041337,
+        0.30305745890890434
+      ],
+      "half_step_work": [
+        0.2946310210212132,
+        0.29437320817362944
+      ],
+      "mean_slip_m_s": 0.05137373488886894,
+      "mean_CD": 0.15118453888264244,
+      "residual_fraction": [
+        0.21666021227549384,
+        0.4366435986435758
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          98.00871188550093,
+          98.00871188550093
+        ],
+        "cycles_per_step": [
+          0.0021779713752333543,
+          0.0021779713752333543
+        ],
+        "Strouhal_chord": [
+          0.8711885500933416,
+          0.8711885500933416
+        ],
+        "cycle_rms": [
+          [
+            0.004954459482834487,
+            0.0014423185394310178
+          ],
+          [
+            0.004897493384338404,
+            0.0014359249091887172
+          ],
+          [
+            0.004897297400982725,
+            0.001438833214574691
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.13815799590161904,
+        "peak_density_departure": 0.02008795075079095,
+        "max_sgs_ratio": 49.10849852563946
+      }
+    },
+    {
+      "group": "fitted",
+      "index": -1,
+      "height_cells": -0.0625,
+      "method": "roma",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.3155912186754689,
+      "pitch_work": 0.03477615904370563,
+      "gain": {
+        "real": [
+          4.812111209074758,
+          0.34173035957236825
+        ],
+        "imag": [
+          1.396901462106544,
+          0.03477615904370563
+        ],
+        "magnitude": [
+          5.010763213657011,
+          0.3434952982084226
+        ],
+        "phase_deg": [
+          16.187415429135328,
+          5.81069619037147
+        ]
+      },
+      "name": "fitted-roma-down1",
+      "history_sha256": "059a73f459bac1ad549857b0531693615c77ca488483a672790b0f23af962c65",
+      "samples_sha256": "9a43adb3dfaca171b27dd9fc7a19c0322e01f90b93d9742b1f861d0aa997f0c1",
+      "work": 0.3503673777191747,
+      "direct_wall_work": 0.3503790664875501,
+      "cycle_work": [
+        0.3372224228284866,
+        0.3439330483771341,
+        0.3503228195635843,
+        0.34357230224675744,
+        0.3572070113471818
+      ],
+      "half_step_work": [
+        0.35079160883420607,
+        0.34994281184563103
+      ],
+      "mean_slip_m_s": 0.0500458675993114,
+      "mean_CD": 0.14053041682805054,
+      "residual_fraction": [
+        0.1137579071651053,
+        0.4437992401240063
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          308.0273802115743,
+          513.3789670192906
+        ],
+        "cycles_per_step": [
+          0.006845052893590541,
+          0.01140842148931757
+        ],
+        "Strouhal_chord": [
+          2.7380211574362163,
+          4.563368595727027
+        ],
+        "cycle_rms": [
+          [
+            0.003001209288725925,
+            0.000835915649089235
+          ],
+          [
+            0.003120987042786141,
+            0.0009350504260303081
+          ],
+          [
+            0.003128489133650596,
+            0.0009672227472586957
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.13617670488091568,
+        "peak_density_departure": 0.02016496988714156,
+        "max_sgs_ratio": 50.23400041943447
+      }
+    },
+    {
+      "group": "fitted",
+      "index": -1,
+      "height_cells": -0.0625,
+      "method": "sharp",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": -0.16048444253175295,
+      "pitch_work": 0.021285320969197663,
+      "gain": {
+        "real": [
+          1.260144572530702,
+          0.6589512641775086
+        ],
+        "imag": [
+          2.2196023823655198,
+          0.021285320969197663
+        ],
+        "magnitude": [
+          2.5523712659958533,
+          0.6592949517855409
+        ],
+        "phase_deg": [
+          60.41493306738991,
+          1.8501143000806592
+        ]
+      },
+      "name": "fitted-sharp-down1",
+      "history_sha256": "ba17cb57d4253e1b488813570fda7c42058fc04da6040f25b76dd87553e94761",
+      "samples_sha256": "18ea53672e9ffda34445abfc8045d110849c82f1656b84dd625d029a42e38a2a",
+      "work": -0.13919912156255557,
+      "direct_wall_work": -0.1391996678702049,
+      "cycle_work": [
+        -0.13956905409147438,
+        -0.13809071277440832,
+        -0.13919392690786025,
+        -0.1392004839225805,
+        -0.13920295385722528
+      ],
+      "half_step_work": [
+        -0.13945672598273232,
+        -0.13894138414457713
+      ],
+      "switched_sites": 24.0,
+      "steps_with_switch": 24,
+      "fallback_links": 0.0,
+      "mean_CD": 0.11079647160487606,
+      "residual_fraction": [
+        0.23616565133952758,
+        0.13747135268457217
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          406.03609209707525,
+          406.03609209707525
+        ],
+        "cycles_per_step": [
+          0.009023024268823895,
+          0.009023024268823895
+        ],
+        "Strouhal_chord": [
+          3.6092097075295575,
+          3.6092097075295575
+        ],
+        "cycle_rms": [
+          [
+            0.003331565622374573,
+            0.0004912223541765777
+          ],
+          [
+            0.00333580320900255,
+            0.0004922056713711876
+          ],
+          [
+            0.003336321328635389,
+            0.0004921848591348345
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 6.5488341712175e-10,
+      "sampled": {
+        "max_lattice_mach": 0.13087105793601328,
+        "peak_density_departure": 0.021217090268627725,
+        "max_sgs_ratio": 72.75979447307994
+      },
+      "changes_per_cycle": 8.0,
+      "work_on_switch_steps": -0.001193537145453423,
+      "work_on_regular_steps": -0.13800558441710212,
+      "absolute_work_fraction_on_switch_steps": 0.002827341342513503
+    },
+    {
+      "group": "fitted",
+      "index": -1,
+      "height_cells": -0.0625,
+      "method": "bao5",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.1697382319756261,
+      "pitch_work": 0.13069768152576697,
+      "gain": {
+        "real": [
+          3.761255726860651,
+          0.5346613683646979
+        ],
+        "imag": [
+          1.6784622969006666,
+          0.13069768152576697
+        ],
+        "magnitude": [
+          4.118771701000082,
+          0.5504040904443044
+        ],
+        "phase_deg": [
+          24.048842240097756,
+          13.736539345614206
+        ]
+      },
+      "name": "fitted-bao5-down1",
+      "history_sha256": "db673a56b70e4f6308fc2fda3aaefb97ed9a57818eaf98da614dcc48aaa941b7",
+      "samples_sha256": "1a26ff00ba1167d4e2ac19a7549733d9d143ec95ea15a84bf841f615ee1deba1",
+      "work": 0.3004359135013926,
+      "direct_wall_work": 0.3005021074022505,
+      "cycle_work": [
+        0.30253917068378244,
+        0.3058594119601562,
+        0.3078699038753012,
+        0.3022629692026222,
+        0.2911748674262559
+      ],
+      "half_step_work": [
+        0.3005653952563062,
+        0.3003061446949856
+      ],
+      "mean_slip_m_s": 0.0513737113532718,
+      "mean_CD": 0.1511831316832131,
+      "residual_fraction": [
+        0.21665527275847155,
+        0.43701775612651567
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          98.00871188550093,
+          98.00871188550093
+        ],
+        "cycles_per_step": [
+          0.0021779713752333543,
+          0.0021779713752333543
+        ],
+        "Strouhal_chord": [
+          0.8711885500933416,
+          0.8711885500933416
+        ],
+        "cycle_rms": [
+          [
+            0.004907022607413516,
+            0.0014334736721565036
+          ],
+          [
+            0.004918912306697128,
+            0.0014384619277036886
+          ],
+          [
+            0.004914632499279264,
+            0.0014406630061392911
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.13815799590161892,
+        "peak_density_departure": 0.020087950750791395,
+        "max_sgs_ratio": 48.7366877295867
+      }
+    },
+    {
+      "group": "fitted",
+      "index": 5,
+      "height_cells": 0.3125,
+      "method": "roma",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.09291573769321954,
+      "pitch_work": 0.14839408554834613,
+      "gain": {
+        "real": [
+          3.355655104317716,
+          0.5734515842262258
+        ],
+        "imag": [
+          1.9436532208141881,
+          0.14839408554834613
+        ],
+        "magnitude": [
+          3.877912972452439,
+          0.5923407162075708
+        ],
+        "phase_deg": [
+          30.08016144572049,
+          14.508374086809356
+        ]
+      },
+      "name": "fitted-roma-up5",
+      "history_sha256": "16dac460ec1d08e75bcc24d6e71fe36e18ae29f6c8ecc7e83ca37f3106b95f98",
+      "samples_sha256": "da2d8a1a3fe452dbf5b199505cad00cfc37fd2e9c491c7d12c81a3eb062598ec",
+      "work": 0.24130982324156602,
+      "direct_wall_work": 0.2412988533493234,
+      "cycle_work": [
+        0.2593112200536513,
+        0.25284318383030424,
+        0.22974456848441177,
+        0.24617719783139014,
+        0.2480077034088951
+      ],
+      "half_step_work": [
+        0.24137628919162196,
+        0.24124312673203804
+      ],
+      "mean_slip_m_s": 0.052828195353632895,
+      "mean_CD": 0.14288646289286583,
+      "residual_fraction": [
+        0.16018980700514068,
+        0.28788119156654374
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          102.67579340385811,
+          102.67579340385811
+        ],
+        "cycles_per_step": [
+          0.0022816842978635138,
+          0.0022816842978635138
+        ],
+        "Strouhal_chord": [
+          0.9126737191454054,
+          0.9126737191454054
+        ],
+        "cycle_rms": [
+          [
+            0.0033603282689877835,
+            0.000936437406626796
+          ],
+          [
+            0.0033718648742330094,
+            0.0009735136841731417
+          ],
+          [
+            0.003416367131032939,
+            0.0009611738038336771
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.13709793939908121,
+        "peak_density_departure": 0.02080555750950408,
+        "max_sgs_ratio": 55.25047022595375
+      }
+    },
+    {
+      "group": "fitted",
+      "index": 5,
+      "height_cells": 0.3125,
+      "method": "sharp",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.03840576535672899,
+      "pitch_work": -0.033253133490009135,
+      "gain": {
+        "real": [
+          2.708079805349021,
+          0.5666068661446018
+        ],
+        "imag": [
+          1.8474735250945393,
+          -0.033253133490009135
+        ],
+        "magnitude": [
+          3.2782395669115516,
+          0.5675818105340507
+        ],
+        "phase_deg": [
+          34.30211855309236,
+          -3.3587331733491013
+        ]
+      },
+      "name": "fitted-sharp-up5",
+      "history_sha256": "ca038fdf0b23b8eadf0a3ee360236863b50fd4da247160b8afd0d25d96b53c76",
+      "samples_sha256": "0008387017475b5a5e03274d4a2757c2c3842444669e3f7539f16957fc8f6407",
+      "work": 0.0051526318667195585,
+      "direct_wall_work": 0.005152722535621709,
+      "cycle_work": [
+        0.003886960142230538,
+        0.0054686653678314365,
+        0.005165736637303915,
+        0.005146311647053252,
+        0.005145847315802421
+      ],
+      "half_step_work": [
+        0.005133139243380824,
+        0.005172119566976767
+      ],
+      "switched_sites": 36.0,
+      "steps_with_switch": 36,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10213359625810926,
+      "residual_fraction": [
+        0.3851508091748989,
+        0.4521657141114219
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          28.00248911014312
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0006222775357809583
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.24891101431238327
+        ],
+        "cycle_rms": [
+          [
+            0.007352146092357095,
+            0.0015466241836164345
+          ],
+          [
+            0.007355597160021253,
+            0.00154675135862471
+          ],
+          [
+            0.007355854294137267,
+            0.001546764334364089
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 9.262884094501384e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1347065390409568,
+        "peak_density_departure": 0.022529084460501947,
+        "max_sgs_ratio": 105.663790876641
+      },
+      "changes_per_cycle": 12.0,
+      "work_on_switch_steps": -0.0009967342636817908,
+      "work_on_regular_steps": 0.0061493661304012764,
+      "absolute_work_fraction_on_switch_steps": 0.004279655097458677
+    },
+    {
+      "group": "fitted",
+      "index": 5,
+      "height_cells": 0.3125,
+      "method": "bao5",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.17309111429020538,
+      "pitch_work": 0.11719822589089371,
+      "gain": {
+        "real": [
+          3.870169224333593,
+          0.5254119396347519
+        ],
+        "imag": [
+          1.738976224399366,
+          0.11719822589089371
+        ],
+        "magnitude": [
+          4.2429056239804765,
+          0.5383243729042232
+        ],
+        "phase_deg": [
+          24.195728525566135,
+          12.574525077162301
+        ]
+      },
+      "name": "fitted-bao5-up5",
+      "history_sha256": "07290ad99fbaade7f5c5521e2ce7fa1b86df07b39dbbd3a6ce994c1000fe9579",
+      "samples_sha256": "4dcb6bc1855dca9f02d35082e196811672cf2921f74276f4a7eaae76cfa58e32",
+      "work": 0.2902893401810997,
+      "direct_wall_work": 0.29022532876529317,
+      "cycle_work": [
+        0.2899028861447496,
+        0.27862058521080596,
+        0.28397091413254016,
+        0.290855650947324,
+        0.296041455463433
+      ],
+      "half_step_work": [
+        0.2904479614155306,
+        0.29013044158971674
+      ],
+      "mean_slip_m_s": 0.05151475788740023,
+      "mean_CD": 0.15096346236197897,
+      "residual_fraction": [
+        0.20900753379764808,
+        0.44081874086705347
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          98.00871188550093,
+          98.00871188550093
+        ],
+        "cycles_per_step": [
+          0.0021779713752333543,
+          0.0021779713752333543
+        ],
+        "Strouhal_chord": [
+          0.8711885500933416,
+          0.8711885500933416
+        ],
+        "cycle_rms": [
+          [
+            0.004866263339439788,
+            0.0014092871687531466
+          ],
+          [
+            0.004875209104884873,
+            0.0014178724154313212
+          ],
+          [
+            0.004882383733245189,
+            0.0014361540890271071
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.1375865947116185,
+        "peak_density_departure": 0.02074725316682846,
+        "max_sgs_ratio": 52.739839451692525
+      }
+    },
+    {
+      "group": "fitted",
+      "index": -5,
+      "height_cells": -0.3125,
+      "method": "roma",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.09238297010105423,
+      "pitch_work": 0.14890504969704002,
+      "gain": {
+        "real": [
+          3.3497426099009973,
+          0.573763802968217
+        ],
+        "imag": [
+          1.943042560972128,
+          0.14890504969704002
+        ],
+        "magnitude": [
+          3.872491439155866,
+          0.5927711324126952
+        ],
+        "phase_deg": [
+          30.116188535226424,
+          14.54862735253625
+        ]
+      },
+      "name": "fitted-roma-down5",
+      "history_sha256": "84e5db5c817526577816dff8122deb9d4654bdcc830b445a1e557c39d78965a4",
+      "samples_sha256": "4c83845ee1bb9b1825710fdb8342dfe3a26f0ea9d53a7f47231ed7850e1595b1",
+      "work": 0.2412880197980948,
+      "direct_wall_work": 0.24131829622411102,
+      "cycle_work": [
+        0.24700733924223373,
+        0.23839088712156986,
+        0.2545443626232101,
+        0.23651319854061315,
+        0.23280649823045935
+      ],
+      "half_step_work": [
+        0.24135336073957941,
+        0.24122244831796988
+      ],
+      "mean_slip_m_s": 0.05282819222368776,
+      "mean_CD": 0.14288432524219977,
+      "residual_fraction": [
+        0.1603373484596898,
+        0.28791961162336815
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          102.67579340385811,
+          102.67579340385811
+        ],
+        "cycles_per_step": [
+          0.0022816842978635138,
+          0.0022816842978635138
+        ],
+        "Strouhal_chord": [
+          0.9126737191454054,
+          0.9126737191454054
+        ],
+        "cycle_rms": [
+          [
+            0.003322531514014243,
+            0.0009413584910748492
+          ],
+          [
+            0.0033579204330400343,
+            0.0009675431661635972
+          ],
+          [
+            0.003462199847291519,
+            0.0009648835785437595
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.13709793939908127,
+        "peak_density_departure": 0.02080555750950408,
+        "max_sgs_ratio": 55.25047022595375
+      }
+    },
+    {
+      "group": "fitted",
+      "index": -5,
+      "height_cells": -0.3125,
+      "method": "sharp",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.03839664217764843,
+      "pitch_work": -0.03325843827031642,
+      "gain": {
+        "real": [
+          2.708076770240173,
+          0.5666078848599155
+        ],
+        "imag": [
+          1.8475406884886212,
+          -0.03325843827031642
+        ],
+        "magnitude": [
+          3.278274910549061,
+          0.5675831383168529
+        ],
+        "phase_deg": [
+          34.303118132418426,
+          -3.359261729931888
+        ]
+      },
+      "name": "fitted-sharp-down5",
+      "history_sha256": "016fa5d448fa5ca7fa443fd3278c92d30bc9e41193c511ea8597e2fd74fc8716",
+      "samples_sha256": "992dc03cd9c8ab230a1d0ba32408bd9b1fb8a12fb18414fca46aa28817e86d5f",
+      "work": 0.005138203907332523,
+      "direct_wall_work": 0.005138199995239547,
+      "cycle_work": [
+        0.004933306719481494,
+        0.004864663543383961,
+        0.0051247679121015285,
+        0.005143938299598555,
+        0.005145905510296006
+      ],
+      "half_step_work": [
+        0.0051187167109748785,
+        0.005157686194392254
+      ],
+      "switched_sites": 36.0,
+      "steps_with_switch": 36,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10213360359745124,
+      "residual_fraction": [
+        0.3852909995184346,
+        0.45219419139570693
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          28.00248911014312
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0006222775357809583
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.24891101431238327
+        ],
+        "cycle_rms": [
+          [
+            0.007361057763193772,
+            0.0015469778566240336
+          ],
+          [
+            0.007356330080383287,
+            0.0015467768761692753
+          ],
+          [
+            0.007355877741582442,
+            0.0015467633417845825
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 9.262835486944615e-10,
+      "sampled": {
+        "max_lattice_mach": 0.13330969834350845,
+        "peak_density_departure": 0.022529084450849446,
+        "max_sgs_ratio": 102.35100561872575
+      },
+      "changes_per_cycle": 12.0,
+      "work_on_switch_steps": -0.0009972214695053627,
+      "work_on_regular_steps": 0.006135425376838005,
+      "absolute_work_fraction_on_switch_steps": 0.004279853042825582
+    },
+    {
+      "group": "fitted",
+      "index": -5,
+      "height_cells": -0.3125,
+      "method": "bao5",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.17274913651700527,
+      "pitch_work": 0.10971057142034903,
+      "gain": {
+        "real": [
+          3.8761420436968663,
+          0.5237818136421956
+        ],
+        "imag": [
+          1.7463042962267548,
+          0.10971057142034903
+        ],
+        "magnitude": [
+          4.25135929297143,
+          0.5351483885649728
+        ],
+        "phase_deg": [
+          24.252821569648823,
+          11.830062592607138
+        ]
+      },
+      "name": "fitted-bao5-down5",
+      "history_sha256": "841f92741be7fcb4c8a6c65a634e984bd23e050ccaa6bda35b08f6cb6db3baaf",
+      "samples_sha256": "e42fc5656a93dc9ecad1c20e6d66130b3c5f7788193b5adaadb6d5d7f2509b65",
+      "work": 0.28245970793735425,
+      "direct_wall_work": 0.28251038514725957,
+      "cycle_work": [
+        0.29318254276756067,
+        0.29545354625037507,
+        0.29095236185134765,
+        0.27952435119964775,
+        0.27690241076106736
+      ],
+      "half_step_work": [
+        0.28262143448410093,
+        0.2822977115144789
+      ],
+      "mean_slip_m_s": 0.05151472655858555,
+      "mean_CD": 0.150963462091016,
+      "residual_fraction": [
+        0.2091254088341945,
+        0.4429651306713862
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          98.00871188550093,
+          98.00871188550093
+        ],
+        "cycles_per_step": [
+          0.0021779713752333543,
+          0.0021779713752333543
+        ],
+        "Strouhal_chord": [
+          0.8711885500933416,
+          0.8711885500933416
+        ],
+        "cycle_rms": [
+          [
+            0.0048989025200074825,
+            0.0014120273944743494
+          ],
+          [
+            0.004893109053309052,
+            0.0014193508093385528
+          ],
+          [
+            0.004869587378871141,
+            0.0014324982508112504
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.137586594711618,
+        "peak_density_departure": 0.020747253166828905,
+        "max_sgs_ratio": 52.739839451692525
+      }
+    },
+    {
+      "group": "fitted",
+      "index": 3,
+      "height_cells": 0.1875,
+      "method": "roma",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.19763116236862463,
+      "pitch_work": 0.08348372197233814,
+      "gain": {
+        "real": [
+          4.032717765954271,
+          0.47231374350905087
+        ],
+        "imag": [
+          1.680332846122421,
+          0.08348372197233814
+        ],
+        "magnitude": [
+          4.368790571039207,
+          0.47963507392796884
+        ],
+        "phase_deg": [
+          22.620273850807898,
+          10.023771447296351
+        ]
+      },
+      "name": "fitted-roma-up3",
+      "history_sha256": "6d1b7fd81857fc44362daa6d7d564c40ec8ef36bae9c7f3946169c0215b8620d",
+      "samples_sha256": "2ceeb7a1187aad3d500ee23a142336fd0d12c5e80ffe2a7b151b5f67bf02a45f",
+      "work": 0.28111488434096354,
+      "direct_wall_work": 0.28111382077095604,
+      "cycle_work": [
+        0.28541654480098444,
+        0.2801923077128745,
+        0.27731370264311317,
+        0.2930282506626136,
+        0.2730026997171616
+      ],
+      "half_step_work": [
+        0.2813403084027702,
+        0.28088919168793824
+      ],
+      "mean_slip_m_s": 0.05059996063563634,
+      "mean_CD": 0.14133561731532535,
+      "residual_fraction": [
+        0.1422474321189549,
+        0.3483555728667101
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          308.0273802115743,
+          513.3789670192906
+        ],
+        "cycles_per_step": [
+          0.006845052893590541,
+          0.01140842148931757
+        ],
+        "Strouhal_chord": [
+          2.7380211574362163,
+          4.563368595727027
+        ],
+        "cycle_rms": [
+          [
+            0.0033022788015986877,
+            0.0009123182777592879
+          ],
+          [
+            0.0034274579847939635,
+            0.0009891242417210278
+          ],
+          [
+            0.0033937215068254654,
+            0.0009713792315564598
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.1362497533555222,
+        "peak_density_departure": 0.0206457903127939,
+        "max_sgs_ratio": 54.00606153184162
+      }
+    },
+    {
+      "group": "fitted",
+      "index": 3,
+      "height_cells": 0.1875,
+      "method": "sharp",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": -0.16623417070860924,
+      "pitch_work": -0.005615324975398604,
+      "gain": {
+        "real": [
+          1.3187201278847245,
+          0.6483445802327852
+        ],
+        "imag": [
+          2.3097374651328817,
+          -0.005615324975398604
+        ],
+        "magnitude": [
+          2.6596822993596008,
+          0.6483688969959971
+        ],
+        "phase_deg": [
+          60.27625144613784,
+          -0.49622744922002854
+        ]
+      },
+      "name": "fitted-sharp-up3",
+      "history_sha256": "4a22da6233488933d2e9fc4f8805675e8772611d6b71c5f50a54cbe508db7fc2",
+      "samples_sha256": "21a3f170f42d410d8573a5eb7c20d6fa8bf47f8bdcfd9b73a95e79a6c53e7769",
+      "work": -0.171849495684007,
+      "direct_wall_work": -0.1718493616135212,
+      "cycle_work": [
+        -0.17360636001121113,
+        -0.1715075000674326,
+        -0.1718540712898802,
+        -0.17184663055784608,
+        -0.17184778520429725
+      ],
+      "half_step_work": [
+        -0.17208007516356152,
+        -0.17161875201085303
+      ],
+      "switched_sites": 36.0,
+      "steps_with_switch": 36,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10912521047141735,
+      "residual_fraction": [
+        0.43096330891333773,
+        0.21048763108291868
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          434.0385812072184,
+          434.0385812072184
+        ],
+        "cycles_per_step": [
+          0.009645301804604853,
+          0.009645301804604853
+        ],
+        "Strouhal_chord": [
+          3.8581207218419413,
+          3.8581207218419413
+        ],
+        "cycle_rms": [
+          [
+            0.006828018643717637,
+            0.0007504006697490414
+          ],
+          [
+            0.006828359867655037,
+            0.0007504423167132652
+          ],
+          [
+            0.006828026067902628,
+            0.0007504228213080236
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 7.827223146080786e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1313978525515788,
+        "peak_density_departure": 0.02217252234554179,
+        "max_sgs_ratio": 88.45186245343017
+      },
+      "changes_per_cycle": 12.0,
+      "work_on_switch_steps": -0.0007166179857555734,
+      "work_on_regular_steps": -0.17113287769825147,
+      "absolute_work_fraction_on_switch_steps": 0.00468891623079264
+    },
+    {
+      "group": "fitted",
+      "index": 3,
+      "height_cells": 0.1875,
+      "method": "bao5",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.17315584913693083,
+      "pitch_work": 0.1286653415434465,
+      "gain": {
+        "real": [
+          3.801458399565244,
+          0.5337328532165475
+        ],
+        "imag": [
+          1.6841775966480537,
+          0.1286653415434465
+        ],
+        "magnitude": [
+          4.157828777219711,
+          0.5490223389964823
+        ],
+        "phase_deg": [
+          23.894999724174404,
+          13.553520624370506
+        ]
+      },
+      "name": "fitted-bao5-up3",
+      "history_sha256": "fcaf148fd5b8cbec55f9482fd4ff770b52c2966675a9960dcc8399ba796820f4",
+      "samples_sha256": "797eadb5bdcb14982d0e2f1cab8eaa365c9542aa6406d5ccb462f0bd9cd09434",
+      "work": 0.30182119068037655,
+      "direct_wall_work": 0.3017667056437452,
+      "cycle_work": [
+        0.29686328266032164,
+        0.28891596743993636,
+        0.29641625944882416,
+        0.3016829233418028,
+        0.3073643892505052
+      ],
+      "half_step_work": [
+        0.30195731229225886,
+        0.3016847806934384
+      ],
+      "mean_slip_m_s": 0.05142247741004752,
+      "mean_CD": 0.15110296594006192,
+      "residual_fraction": [
+        0.2142583432841868,
+        0.4375956012135366
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          98.00871188550093,
+          98.00871188550093
+        ],
+        "cycles_per_step": [
+          0.0021779713752333543,
+          0.0021779713752333543
+        ],
+        "Strouhal_chord": [
+          0.8711885500933416,
+          0.8711885500933416
+        ],
+        "cycle_rms": [
+          [
+            0.004874829185626763,
+            0.0014234993019412465
+          ],
+          [
+            0.0048934237805125244,
+            0.0014346951431184795
+          ],
+          [
+            0.004939283926691063,
+            0.0014504931126229574
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.1381876823773947,
+        "peak_density_departure": 0.020324278271091734,
+        "max_sgs_ratio": 51.20444443583727
+      }
+    },
+    {
+      "group": "fitted",
+      "index": -3,
+      "height_cells": -0.1875,
+      "method": "roma",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.19677239566317486,
+      "pitch_work": 0.08437406005822629,
+      "gain": {
+        "real": [
+          4.020190200042905,
+          0.47296870809603075
+        ],
+        "imag": [
+          1.6769796877113452,
+          0.08437406005822629
+        ],
+        "magnitude": [
+          4.3559373408621775,
+          0.48043561571633875
+        ],
+        "phase_deg": [
+          22.642939461352896,
+          10.114735104564845
+        ]
+      },
+      "name": "fitted-roma-down3",
+      "history_sha256": "886d171c95650d3536bec823aad0900c58a3cb0edbe08dcc466a8eead0fa3dac",
+      "samples_sha256": "ea13140595b94ba1d58151ef15bf9ff26b44454ba580095484272902216f96e6",
+      "work": 0.28114645572139974,
+      "direct_wall_work": 0.2811530443815551,
+      "cycle_work": [
+        0.27326014455515996,
+        0.28289903418161766,
+        0.2831459283543617,
+        0.27267859377016707,
+        0.2876148450396747
+      ],
+      "half_step_work": [
+        0.28136929382637543,
+        0.280923348995045
+      ],
+      "mean_slip_m_s": 0.050599962430772784,
+      "mean_CD": 0.1413347624155595,
+      "residual_fraction": [
+        0.14288437870178058,
+        0.3485008240981719
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          308.0273802115743,
+          513.3789670192906
+        ],
+        "cycles_per_step": [
+          0.006845052893590541,
+          0.01140842148931757
+        ],
+        "Strouhal_chord": [
+          2.7380211574362163,
+          4.563368595727027
+        ],
+        "cycle_rms": [
+          [
+            0.00332778840678356,
+            0.000918279860688349
+          ],
+          [
+            0.0034310163153503177,
+            0.00097767922432306
+          ],
+          [
+            0.0033814629628626846,
+            0.000983361522936103
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.13624975335552217,
+        "peak_density_departure": 0.020645790312793677,
+        "max_sgs_ratio": 53.776110818810125
+      }
+    },
+    {
+      "group": "fitted",
+      "index": -3,
+      "height_cells": -0.1875,
+      "method": "sharp",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": -0.16623243219173123,
+      "pitch_work": -0.005612550141480531,
+      "gain": {
+        "real": [
+          1.3187183926682435,
+          0.6483452070673896
+        ],
+        "imag": [
+          2.3097228379225268,
+          -0.005612550141480531
+        ],
+        "magnitude": [
+          2.659668736362182,
+          0.6483694997810637
+        ],
+        "phase_deg": [
+          60.27612767320402,
+          -0.49598176931319415
+        ]
+      },
+      "name": "fitted-sharp-down3",
+      "history_sha256": "980c3f164c18ee84c43bf8183a8c6cf68ff4e195a7a4d4e39751a01d7d6f9193",
+      "samples_sha256": "8d74e04db8f2e6e5597414bda4d39132811e9a7e67c741900f9de66f0324ec7e",
+      "work": -0.17184498233321138,
+      "direct_wall_work": -0.17184544912829644,
+      "cycle_work": [
+        -0.1731008654730548,
+        -0.17307969438791673,
+        -0.17184269083975193,
+        -0.1718447451127654,
+        -0.17184751104711807
+      ],
+      "half_step_work": [
+        -0.1720755641321015,
+        -0.17161423634503326
+      ],
+      "switched_sites": 36.0,
+      "steps_with_switch": 36,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10912521237591051,
+      "residual_fraction": [
+        0.4309915772566152,
+        0.2105097701460939
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          434.0385812072184,
+          434.0385812072184
+        ],
+        "cycles_per_step": [
+          0.009645301804604853,
+          0.009645301804604853
+        ],
+        "Strouhal_chord": [
+          3.8581207218419413,
+          3.8581207218419413
+        ],
+        "cycle_rms": [
+          [
+            0.006829241996309524,
+            0.0007505846364590134
+          ],
+          [
+            0.0068285836467611395,
+            0.0007504995144209258
+          ],
+          [
+            0.006828124580982353,
+            0.0007504315097627668
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 7.827199256021911e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1313978525663789,
+        "peak_density_departure": 0.022172522337968292,
+        "max_sgs_ratio": 84.93342753399894
+      },
+      "changes_per_cycle": 12.0,
+      "work_on_switch_steps": -0.0007166350897181581,
+      "work_on_regular_steps": -0.17112834724349335,
+      "absolute_work_fraction_on_switch_steps": 0.0046894770204001495
+    },
+    {
+      "group": "fitted",
+      "index": -3,
+      "height_cells": -0.1875,
+      "method": "bao5",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.1714512976935013,
+      "pitch_work": 0.11892248432635324,
+      "gain": {
+        "real": [
+          3.807324099670082,
+          0.532325195005814
+        ],
+        "imag": [
+          1.7018103222838532,
+          0.11892248432635324
+        ],
+        "magnitude": [
+          4.170356720109261,
+          0.5454472206513932
+        ],
+        "phase_deg": [
+          24.083846210201745,
+          12.593203916974975
+        ]
+      },
+      "name": "fitted-bao5-down3",
+      "history_sha256": "9152205d5e57eaa364fae87360cb0e0188d42a2998de2f288ca1482ec397c5e0",
+      "samples_sha256": "22ca622cbe9a3870680c28bb83a2c4310374bd9bd0955a0caf7d978b68134224",
+      "work": 0.29037378201985475,
+      "direct_wall_work": 0.29043698662973183,
+      "cycle_work": [
+        0.30515531643039134,
+        0.30613721357029977,
+        0.29655903811967044,
+        0.2882722777157948,
+        0.2862900302240985
+      ],
+      "half_step_work": [
+        0.29051382354404653,
+        0.2902334630580318
+      ],
+      "mean_slip_m_s": 0.051422449652388506,
+      "mean_CD": 0.1511031898927005,
+      "residual_fraction": [
+        0.21371824648429655,
+        0.4397378291559195
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          98.00871188550093,
+          98.00871188550093
+        ],
+        "cycles_per_step": [
+          0.0021779713752333543,
+          0.0021779713752333543
+        ],
+        "Strouhal_chord": [
+          0.8711885500933416,
+          0.8711885500933416
+        ],
+        "cycle_rms": [
+          [
+            0.0049027375076391875,
+            0.001425346214305701
+          ],
+          [
+            0.00491191626619789,
+            0.0014359473370034433
+          ],
+          [
+            0.0048984450480135605,
+            0.001445358953519479
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.13818768237739446,
+        "peak_density_departure": 0.02032427827109151,
+        "max_sgs_ratio": 51.15173510792998
+      }
+    },
+    {
+      "group": "fitted",
+      "index": 7,
+      "height_cells": 0.4375,
+      "method": "roma",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.01692274374180569,
+      "pitch_work": 0.1429057059856138,
+      "gain": {
+        "real": [
+          2.9362973953485527,
+          0.5321835646419772
+        ],
+        "imag": [
+          2.191646592263326,
+          0.1429057059856138
+        ],
+        "magnitude": [
+          3.6640356411080592,
+          0.5510366478541043
+        ],
+        "phase_deg": [
+          36.73758741994693,
+          15.030888807013039
+        ]
+      },
+      "name": "fitted-roma-up7",
+      "history_sha256": "691b6fa06a9577781dffdc9b59418868dccf610b46be4e520c56ac9706e2e01c",
+      "samples_sha256": "8197b7f9daf4a83eaf8f5c7727d73b9567e9d0b8f15bcbcd68479e7b22994bd3",
+      "work": 0.15982844972741939,
+      "direct_wall_work": 0.15982875085264583,
+      "cycle_work": [
+        0.1799907968504982,
+        0.17181600597503072,
+        0.16743617874794692,
+        0.1455721880951602,
+        0.16647698233915129
+      ],
+      "half_step_work": [
+        0.15990665910766655,
+        0.15975008763907972
+      ],
+      "mean_slip_m_s": 0.05468513382415222,
+      "mean_CD": 0.14355536592997892,
+      "residual_fraction": [
+        0.16927700261536852,
+        0.30848832477856103
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          102.67579340385811,
+          102.67579340385811
+        ],
+        "cycles_per_step": [
+          0.0022816842978635138,
+          0.0022816842978635138
+        ],
+        "Strouhal_chord": [
+          0.9126737191454054,
+          0.9126737191454054
+        ],
+        "cycle_rms": [
+          [
+            0.0033189474519088086,
+            0.0009121404779768257
+          ],
+          [
+            0.0034174380561954104,
+            0.0009802852195934077
+          ],
+          [
+            0.003411369105857222,
+            0.0009876256055554155
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.1372407850695805,
+        "peak_density_departure": 0.02087129028759538,
+        "max_sgs_ratio": 55.02068741284214
+      }
+    },
+    {
+      "group": "fitted",
+      "index": 7,
+      "height_cells": 0.4375,
+      "method": "sharp",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.47260169535353286,
+      "pitch_work": -0.09999076274753929,
+      "gain": {
+        "real": [
+          5.4262405012073955,
+          -0.06050427203546805
+        ],
+        "imag": [
+          0.6851043234021303,
+          -0.09999076274753929
+        ],
+        "magnitude": [
+          5.469319327931747,
+          0.11687138045465456
+        ],
+        "phase_deg": [
+          7.195954258110054,
+          -121.17807426381535
+        ]
+      },
+      "name": "fitted-sharp-up7",
+      "history_sha256": "d02a864caa8b58462e5389348b24466773fa7c7b2e54e4a3d47224e13faa61a3",
+      "samples_sha256": "c4d39890cf0dca5bf83615f4516716d2649c219ecbe74d63f486a88e39e3b1e7",
+      "work": 0.3726109326059914,
+      "direct_wall_work": 0.3726106247099843,
+      "cycle_work": [
+        0.36938016493872355,
+        0.3724917661077355,
+        0.3725982458201859,
+        0.37261746209820945,
+        0.3726170898995854
+      ],
+      "half_step_work": [
+        0.37343493645131637,
+        0.37178657274955423
+      ],
+      "switched_sites": 24.0,
+      "steps_with_switch": 24,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10411981935682915,
+      "residual_fraction": [
+        0.23835790288163727,
+        0.9044442415630813
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          28.00248911014312
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0006222775357809583
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.24891101431238327
+        ],
+        "cycle_rms": [
+          [
+            0.007218109104749929,
+            0.0013321625639634905
+          ],
+          [
+            0.007214663868693603,
+            0.0013318766939430513
+          ],
+          [
+            0.007214437192626665,
+            0.0013318650173820966
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 8.107371933939172e-10,
+      "sampled": {
+        "max_lattice_mach": 0.13277371028207302,
+        "peak_density_departure": 0.023292004349775963,
+        "max_sgs_ratio": 89.97621334371209
+      },
+      "changes_per_cycle": 8.0,
+      "work_on_switch_steps": 0.00045206831427158404,
+      "work_on_regular_steps": 0.3721588642917198,
+      "absolute_work_fraction_on_switch_steps": 0.00331470275588987
+    },
+    {
+      "group": "fitted",
+      "index": 7,
+      "height_cells": 0.4375,
+      "method": "bao5",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.1828141975692021,
+      "pitch_work": 0.11037690744639372,
+      "gain": {
+        "real": [
+          3.941973782865258,
+          0.5293034130274026
+        ],
+        "imag": [
+          1.7215900700882054,
+          0.11037690744639372
+        ],
+        "magnitude": [
+          4.3015148115778175,
+          0.5406895271224391
+        ],
+        "phase_deg": [
+          23.59248205074591,
+          11.779219357852513
+        ]
+      },
+      "name": "fitted-bao5-up7",
+      "history_sha256": "2a41756fccf221c4ccd8c642c96771dc3f8873a2d94af57eeb19e23ea5f1d0c7",
+      "samples_sha256": "201ae54e390e7e079bf77ed975cd03ed613dfbbdc7b67c9e2d4cf8bc8e580acf",
+      "work": 0.29319110501559575,
+      "direct_wall_work": 0.293148038832351,
+      "cycle_work": [
+        0.3184577670783184,
+        0.29941530090645097,
+        0.2918557376895514,
+        0.2877023165392742,
+        0.3000152608179619
+      ],
+      "half_step_work": [
+        0.29335336461996486,
+        0.2930285652817847
+      ],
+      "mean_slip_m_s": 0.05160018492915718,
+      "mean_CD": 0.1508953310002614,
+      "residual_fraction": [
+        0.20706523940043506,
+        0.43698532160861764
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          98.00871188550093,
+          98.00871188550093
+        ],
+        "cycles_per_step": [
+          0.0021779713752333543,
+          0.0021779713752333543
+        ],
+        "Strouhal_chord": [
+          0.8711885500933416,
+          0.8711885500933416
+        ],
+        "cycle_rms": [
+          [
+            0.004869542343991177,
+            0.001403995386912052
+          ],
+          [
+            0.004948943286663704,
+            0.0014236883295885986
+          ],
+          [
+            0.004862943897439625,
+            0.0014083428962862906
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.13674614005562616,
+        "peak_density_departure": 0.021038921597664073,
+        "max_sgs_ratio": 53.47076478566187
+      }
+    },
+    {
+      "group": "fitted",
+      "index": -7,
+      "height_cells": -0.4375,
+      "method": "roma",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.016935493767660126,
+      "pitch_work": 0.14422099248770912,
+      "gain": {
+        "real": [
+          2.9336415464305867,
+          0.5323072746394504
+        ],
+        "imag": [
+          2.189450347708881,
+          0.14422099248770912
+        ],
+        "magnitude": [
+          3.6605936059642272,
+          0.5514986213112587
+        ],
+        "phase_deg": [
+          36.73490410723622,
+          15.159527099880458
+        ]
+      },
+      "name": "fitted-roma-down7",
+      "history_sha256": "c6e92162af1ff00de77db1874f858ecefaa00894bae1634cf5ac700004b74e38",
+      "samples_sha256": "5b639fa4209b1e9e9bd4a8cc23a7ea3182a1cb613e9cd25abca2af6a731ae3b8",
+      "work": 0.16115648625536938,
+      "direct_wall_work": 0.16116948965530706,
+      "cycle_work": [
+        0.17685162674681906,
+        0.16383853823378589,
+        0.1594651301632261,
+        0.17338577231312913,
+        0.15061855628975268
+      ],
+      "half_step_work": [
+        0.16123401108515836,
+        0.16107880744861489
+      ],
+      "mean_slip_m_s": 0.054685190693752994,
+      "mean_CD": 0.14355565406107146,
+      "residual_fraction": [
+        0.16920067340956402,
+        0.3083961171578174
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          102.67579340385811,
+          102.67579340385811
+        ],
+        "cycles_per_step": [
+          0.0022816842978635138,
+          0.0022816842978635138
+        ],
+        "Strouhal_chord": [
+          0.9126737191454054,
+          0.9126737191454054
+        ],
+        "cycle_rms": [
+          [
+            0.003292319934099488,
+            0.0009207926141069601
+          ],
+          [
+            0.003405387749629285,
+            0.0009780528750421241
+          ],
+          [
+            0.0034350281383101026,
+            0.0009832239545511329
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.13724078506958032,
+        "peak_density_departure": 0.020871290287594713,
+        "max_sgs_ratio": 55.02068741284338
+      }
+    },
+    {
+      "group": "fitted",
+      "index": -7,
+      "height_cells": -0.4375,
+      "method": "sharp",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.47260515948306747,
+      "pitch_work": -0.09998800125036206,
+      "gain": {
+        "real": [
+          5.426246454939395,
+          -0.0605047521965968
+        ],
+        "imag": [
+          0.6850826156849947,
+          -0.09998800125036206
+        ],
+        "magnitude": [
+          5.469322515637211,
+          0.11686926641514435
+        ],
+        "phase_deg": [
+          7.195720829857732,
+          -121.17897654633886
+        ]
+      },
+      "name": "fitted-sharp-down7",
+      "history_sha256": "4b4436581caf7045425a7717da0aa2e5c5ffdaf1186cde2eecdf15b970b1eb8b",
+      "samples_sha256": "d8b9c2aeb73c09df6879bf0e7690086b922da35ecf39533c7b182f0cb2f6724d",
+      "work": 0.3726171582327054,
+      "direct_wall_work": 0.3726171021171299,
+      "cycle_work": [
+        0.3743021311809148,
+        0.3731588351562946,
+        0.3726185717118412,
+        0.37261601875176714,
+        0.3726168842345083
+      ],
+      "half_step_work": [
+        0.37344116110823705,
+        0.37179279934010906
+      ],
+      "switched_sites": 24.0,
+      "steps_with_switch": 24,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10411981971230756,
+      "residual_fraction": [
+        0.23830865361426265,
+        0.904430721624
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          28.00248911014312
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0006222775357809583
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.24891101431238327
+        ],
+        "cycle_rms": [
+          [
+            0.0072135479814774755,
+            0.0013317764629903624
+          ],
+          [
+            0.00721448610170889,
+            0.001331860918688758
+          ],
+          [
+            0.007214447185757572,
+            0.0013318664382381976
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 8.107371598580814e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1327737102810341,
+        "peak_density_departure": 0.02329200434967693,
+        "max_sgs_ratio": 89.9762133600891
+      },
+      "changes_per_cycle": 8.0,
+      "work_on_switch_steps": 0.0004517703592991581,
+      "work_on_regular_steps": 0.37216538787340625,
+      "absolute_work_fraction_on_switch_steps": 0.003314656087741119
+    },
+    {
+      "group": "fitted",
+      "index": -7,
+      "height_cells": -0.4375,
+      "method": "bao5",
+      "amplitude_rad": 0.007602062088166483,
+      "plunge_work": 0.1882171522160158,
+      "pitch_work": 0.11911641182320781,
+      "gain": {
+        "real": [
+          3.9446722766252966,
+          0.5279700492392762
+        ],
+        "imag": [
+          1.6825265010406447,
+          0.11911641182320781
+        ],
+        "magnitude": [
+          4.288511955991294,
+          0.5412403278206084
+        ],
+        "phase_deg": [
+          23.09976884705839,
+          12.71375791772102
+        ]
+      },
+      "name": "fitted-bao5-down7",
+      "history_sha256": "5b773e733a09d49b6ec121541a0e5cd51430a1c85b9fa1d3bdcc25d0a8e57079",
+      "samples_sha256": "f93148315b09b71abd160387c33bdaf83aa8e4c48eaaab07e541e8982d5b5c6c",
+      "work": 0.3073335640392237,
+      "direct_wall_work": 0.3073893993773948,
+      "cycle_work": [
+        0.30068526428635883,
+        0.30379352939374077,
+        0.31151591699920483,
+        0.30867316266994343,
+        0.3018116124485227
+      ],
+      "half_step_work": [
+        0.30749350825832894,
+        0.30717332617826376
+      ],
+      "mean_slip_m_s": 0.05160017280211697,
+      "mean_CD": 0.15089398544929492,
+      "residual_fraction": [
+        0.20820128386687825,
+        0.4366597879462445
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          98.00871188550093,
+          98.00871188550093
+        ],
+        "cycles_per_step": [
+          0.0021779713752333543,
+          0.0021779713752333543
+        ],
+        "Strouhal_chord": [
+          0.8711885500933416,
+          0.8711885500933416
+        ],
+        "cycle_rms": [
+          [
+            0.004938973496953254,
+            0.0014084560927092001
+          ],
+          [
+            0.004888455088595503,
+            0.0014164373132729189
+          ],
+          [
+            0.004893866882596599,
+            0.0014116094122356227
+          ]
+        ]
+      },
+      "sampled": {
+        "max_lattice_mach": 0.13674614005562621,
+        "peak_density_departure": 0.02103892159766385,
+        "max_sgs_ratio": 53.470764785660634
+      }
+    },
+    {
+      "group": "below",
+      "index": 1,
+      "height_cells": 0.0625,
+      "method": "sharp",
+      "amplitude_rad": 0.0008167141886241734,
+      "plunge_work": 0.2721296102746622,
+      "pitch_work": 0.029968539498671287,
+      "gain": {
+        "real": [
+          3.4889947979804323,
+          0.4972583330181897
+        ],
+        "imag": [
+          0.682572100313593,
+          0.029968539498671287
+        ],
+        "magnitude": [
+          3.5551356334830646,
+          0.4981605796484827
+        ],
+        "phase_deg": [
+          11.069296030976368,
+          3.448904391582212
+        ]
+      },
+      "name": "below-sharp-up1",
+      "history_sha256": "b80c2ccde4738728fabde467c842147910b2602cca04173a76e63dff4ad4a4c6",
+      "samples_sha256": "3b17df3c2c40c3c60ad4ab2096ddd506ffbfb0b9cd4d8a530387dd9bc9cf2790",
+      "work": 0.30209814977333277,
+      "direct_wall_work": 0.3020979573543028,
+      "cycle_work": [
+        0.3015435317497874,
+        0.3020988967189884,
+        0.3020982222185956,
+        0.3020981289643679,
+        0.30209809813703714
+      ],
+      "half_step_work": [
+        0.30212838529925345,
+        0.3020676256077356
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.11086516416111837,
+      "residual_fraction": [
+        0.0015882187984389677,
+        0.002430900415133491
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          42.00373366521468
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0009334163036714375
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.37336652146857496
+        ],
+        "cycle_rms": [
+          [
+            3.260586140174016e-06,
+            6.993380186121011e-07
+          ],
+          [
+            3.260885619381724e-06,
+            6.99352228945889e-07
+          ],
+          [
+            3.2608830599976172e-06,
+            6.993516970236622e-07
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 5.655682010558962e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1308710579313358,
+        "peak_density_departure": 0.021217090275853057,
+        "max_sgs_ratio": 72.01146847244748
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 0.30209814977333244,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [],
+        "work_on_line_changes": 0.0,
+        "lift_N": {
+          "steps": [
+            3161,
+            3160,
+            3159,
+            3162
+          ],
+          "peak_jumps": [
+            7.401932611594321e-08,
+            7.40188973422139e-08,
+            7.401043838714701e-08,
+            7.401032091351636e-08
+          ],
+          "median_jump": 5.1625858976489284e-08
+        },
+        "drag_N": {
+          "steps": [
+            1745,
+            1746,
+            2280,
+            2281
+          ],
+          "peak_jumps": [
+            4.377369020860597e-09,
+            3.5096838052993407e-09,
+            3.35036201993405e-09,
+            3.288178119977697e-09
+          ],
+          "median_jump": 1.5060808281931737e-09
+        },
+        "moment_Nm": {
+          "steps": [
+            1749,
+            1748,
+            1750,
+            1751
+          ],
+          "peak_jumps": [
+            8.375195244475427e-10,
+            8.373056616277756e-10,
+            8.372665640323921e-10,
+            8.322618807496075e-10
+          ],
+          "median_jump": 5.842960416426168e-10
+        },
+        "mass_error_kg": {
+          "steps": [
+            1868,
+            1869,
+            1867,
+            1870
+          ],
+          "peak_jumps": [
+            1.598933129673897e-14,
+            1.598928824653758e-14,
+            1.598917793879757e-14,
+            1.598904949388186e-14
+          ],
+          "median_jump": 1.0856769445691781e-14
+        }
+      }
+    },
+    {
+      "group": "below",
+      "index": -1,
+      "height_cells": -0.0625,
+      "method": "sharp",
+      "amplitude_rad": 0.0008167141886241734,
+      "plunge_work": 0.2721294962184941,
+      "pitch_work": 0.029968586539709192,
+      "gain": {
+        "real": [
+          3.488992958199131,
+          0.49725848970018466
+        ],
+        "imag": [
+          0.6825715159098326,
+          0.029968586539709192
+        ],
+        "magnitude": [
+          3.5551337157263956,
+          0.4981607388766167
+        ],
+        "phase_deg": [
+          11.069292480535774,
+          3.4489087080935334
+        ]
+      },
+      "name": "below-sharp-down1",
+      "history_sha256": "8a0376f2b846832c2c06ae1b5b3505caf87e4a46f17c2e4dd7794836e575ddc8",
+      "samples_sha256": "31ab4fe830c64f2095b692e301229e719fc6df4ee9e58280d24f170c07cc569c",
+      "work": 0.30209808275820427,
+      "direct_wall_work": 0.3020978900610871,
+      "cycle_work": [
+        0.3015105779986664,
+        0.3020972477323856,
+        0.30209806390557103,
+        0.302098095806789,
+        0.3020980885622497
+      ],
+      "half_step_work": [
+        0.3021283178359377,
+        0.3020675590408548
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.11086516404931882,
+      "residual_fraction": [
+        0.0015883182623105752,
+        0.0024309124209961914
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          42.00373366521468
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0009334163036714375
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.37336652146857496
+        ],
+        "cycle_rms": [
+          [
+            3.261235013788761e-06,
+            6.993565828591828e-07
+          ],
+          [
+            3.260874685807872e-06,
+            6.993471507227574e-07
+          ],
+          [
+            3.2608524694524116e-06,
+            6.993492436468228e-07
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 5.655681865528668e-10,
+      "sampled": {
+        "max_lattice_mach": 0.13087105793601328,
+        "peak_density_departure": 0.021217090268627725,
+        "max_sgs_ratio": 72.01146838187671
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 0.3020980827582044,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [],
+        "work_on_line_changes": 0.0,
+        "lift_N": {
+          "steps": [
+            1554,
+            1553,
+            1555,
+            1552
+          ],
+          "peak_jumps": [
+            7.402055138239997e-08,
+            7.402006643774175e-08,
+            7.401159909600514e-08,
+            7.401154963708727e-08
+          ],
+          "median_jump": 5.162320909574043e-08
+        },
+        "drag_N": {
+          "steps": [
+            138,
+            139,
+            673,
+            674
+          ],
+          "peak_jumps": [
+            4.375519878276751e-09,
+            3.5078322716160237e-09,
+            3.3519865722062697e-09,
+            3.289868648120517e-09
+          ],
+          "median_jump": 1.505886688241663e-09
+        },
+        "moment_Nm": {
+          "steps": [
+            142,
+            141,
+            143,
+            144
+          ],
+          "peak_jumps": [
+            8.375299109417248e-10,
+            8.373144362055536e-10,
+            8.372788425118812e-10,
+            8.322756880333574e-10
+          ],
+          "median_jump": 5.842855716281274e-10
+        },
+        "mass_error_kg": {
+          "steps": [
+            261,
+            262,
+            260,
+            263
+          ],
+          "peak_jumps": [
+            1.5989494979652172e-14,
+            1.5989440909130276e-14,
+            1.598933379399724e-14,
+            1.598920719307391e-14
+          ],
+          "median_jump": 1.0856796432459266e-14
+        }
+      }
+    },
+    {
+      "group": "below",
+      "index": 5,
+      "height_cells": 0.3125,
+      "method": "sharp",
+      "amplitude_rad": 0.0008167141886241734,
+      "plunge_work": 0.25267558528643225,
+      "pitch_work": -0.011369745858637002,
+      "gain": {
+        "real": [
+          3.3807233108077845,
+          0.5156254442440313
+        ],
+        "imag": [
+          0.7453331348931181,
+          -0.011369745858637002
+        ],
+        "magnitude": [
+          3.4619086623145843,
+          0.5157507827165604
+        ],
+        "phase_deg": [
+          12.432860457838213,
+          -1.2631899940017324
+        ]
+      },
+      "name": "below-sharp-up5",
+      "history_sha256": "e992f64de9e8a8c37da28150f38ed0425be957977f9cdf8fdaaa551606bcb842",
+      "samples_sha256": "7e1bb64cc7d52558c1b981a2deb6356e45d49efc1cf7bc7719a722e72e366c33",
+      "work": 0.2413058394277977,
+      "direct_wall_work": 0.24130568576180056,
+      "cycle_work": [
+        0.2411252526279696,
+        0.24130399618951084,
+        0.24130554538699314,
+        0.24130593391009764,
+        0.24130603898629488
+      ],
+      "half_step_work": [
+        0.24131062952338994,
+        0.2413008187765356
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.1013249986529351,
+      "residual_fraction": [
+        0.002100281081355837,
+        0.005562591406250233
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          28.00248911014312
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0006222775357809583
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.24891101431238327
+        ],
+        "cycle_rms": [
+          [
+            4.198444307868509e-06,
+            1.657053823542703e-06
+          ],
+          [
+            4.1992256704995035e-06,
+            1.6567596644407065e-06
+          ],
+          [
+            4.199423119019924e-06,
+            1.6566871158079569e-06
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 7.435987494973544e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1327225010328706,
+        "peak_density_departure": 0.022529084460501947,
+        "max_sgs_ratio": 102.35100571423331
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 0.24130583942779849,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [],
+        "work_on_line_changes": 0.0,
+        "lift_N": {
+          "steps": [
+            3111,
+            3110,
+            3112,
+            3109
+          ],
+          "peak_jumps": [
+            7.209255867973718e-08,
+            7.209236711666319e-08,
+            7.209198459728894e-08,
+            7.209142482386991e-08
+          ],
+          "median_jump": 5.075767305775885e-08
+        },
+        "drag_N": {
+          "steps": [
+            1689,
+            1690,
+            1691,
+            1688
+          ],
+          "peak_jumps": [
+            3.127240307421869e-09,
+            3.1272355714099392e-09,
+            3.127199795123492e-09,
+            3.1271938322283838e-09
+          ],
+          "median_jump": 2.130351401145522e-09
+        },
+        "moment_Nm": {
+          "steps": [
+            1614,
+            1615,
+            1613,
+            1616
+          ],
+          "peak_jumps": [
+            8.620759787559198e-10,
+            8.620759330889855e-10,
+            8.620738391828823e-10,
+            8.620737637673038e-10
+          ],
+          "median_jump": 6.040950306483756e-10
+        },
+        "mass_error_kg": {
+          "steps": [
+            1599,
+            1598,
+            1600,
+            1597
+          ],
+          "peak_jumps": [
+            1.5363397403527708e-14,
+            1.536338463785611e-14,
+            1.5363350239136746e-14,
+            1.5363317029903104e-14
+          ],
+          "median_jump": 1.0828783511339097e-14
+        }
+      }
+    },
+    {
+      "group": "below",
+      "index": -5,
+      "height_cells": -0.3125,
+      "method": "sharp",
+      "amplitude_rad": 0.0008167141886241734,
+      "plunge_work": 0.2526758435360973,
+      "pitch_work": -0.011369497115181088,
+      "gain": {
+        "real": [
+          3.3807268871609595,
+          0.5156266163250356
+        ],
+        "imag": [
+          0.745333992339627,
+          -0.011369497115181088
+        ],
+        "magnitude": [
+          3.4619123394028857,
+          0.5157519490292378
+        ],
+        "phase_deg": [
+          12.432861572767212,
+          -1.2631594969231172
+        ]
+      },
+      "name": "below-sharp-down5",
+      "history_sha256": "cf3fa96c6ad4281571b226917a7d7a4e17a99dc33323d1a5d267a5c75337b3b5",
+      "samples_sha256": "0a6fc51df5cd2f5a0db5871e6547767305106ab24e8621dd74273a9271877a96",
+      "work": 0.24130634642091903,
+      "direct_wall_work": 0.24130619262865124,
+      "cycle_work": [
+        0.24112641149057099,
+        0.2413091589249855,
+        0.24130668429319158,
+        0.24130624012413449,
+        0.24130611484542241
+      ],
+      "half_step_work": [
+        0.2413111359159461,
+        0.241301326369737
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10132499863854695,
+      "residual_fraction": [
+        0.002100226356988392,
+        0.0055625990575147045
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          28.00248911014312
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0006222775357809583
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.24891101431238327
+        ],
+        "cycle_rms": [
+          [
+            4.198152705142167e-06,
+            1.6570659544166849e-06
+          ],
+          [
+            4.199204504795634e-06,
+            1.656764430682343e-06
+          ],
+          [
+            4.199420993402336e-06,
+            1.6566882946873427e-06
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 7.435987501709657e-10,
+      "sampled": {
+        "max_lattice_mach": 0.13272250103295033,
+        "peak_density_departure": 0.022529084450849446,
+        "max_sgs_ratio": 102.35100561872575
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 0.24130634642091997,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [],
+        "work_on_line_changes": 0.0,
+        "lift_N": {
+          "steps": [
+            1504,
+            1503,
+            1505,
+            1502
+          ],
+          "peak_jumps": [
+            7.209197804789466e-08,
+            7.209172578782203e-08,
+            7.209146674779952e-08,
+            7.209072319181234e-08
+          ],
+          "median_jump": 5.075627138129515e-08
+        },
+        "drag_N": {
+          "steps": [
+            84,
+            83,
+            85,
+            82
+          ],
+          "peak_jumps": [
+            3.1301062512322647e-09,
+            3.130098342194257e-09,
+            3.13008059206997e-09,
+            3.1300361601638987e-09
+          ],
+          "median_jump": 2.131372221726366e-09
+        },
+        "moment_Nm": {
+          "steps": [
+            1,
+            8,
+            7,
+            9
+          ],
+          "peak_jumps": [
+            8.631992085169393e-10,
+            8.621042132075414e-10,
+            8.621034405745801e-10,
+            8.621027336154713e-10
+          ],
+          "median_jump": 6.04117482064712e-10
+        },
+        "mass_error_kg": {
+          "steps": [
+            1,
+            3206,
+            3205,
+            3207
+          ],
+          "peak_jumps": [
+            1.5372531685028553e-14,
+            1.536359175633347e-14,
+            1.5363571251249868e-14,
+            1.536353573139058e-14
+          ],
+          "median_jump": 1.0828797424568699e-14
+        }
+      }
+    },
+    {
+      "group": "below",
+      "index": 3,
+      "height_cells": 0.1875,
+      "method": "sharp",
+      "amplitude_rad": 0.0008167141886241734,
+      "plunge_work": 0.22182121051513426,
+      "pitch_work": 0.05307909578508299,
+      "gain": {
+        "real": [
+          3.212076242265234,
+          0.5089518622996021
+        ],
+        "imag": [
+          0.8473018985479804,
+          0.05307909578508299
+        ],
+        "magnitude": [
+          3.321950374916482,
+          0.5117122126230672
+        ],
+        "phase_deg": [
+          14.77723385694056,
+          5.953909949324261
+        ]
+      },
+      "name": "below-sharp-up3",
+      "history_sha256": "e390e1424ccd9ab48a7240a7059c803af6bd1318f94b9296a3efaf77d7e340f0",
+      "samples_sha256": "97809c61584c17fb4af8426080b9562e2f87e0a6d415e773668cfa472c965804",
+      "work": 0.27490030630021706,
+      "direct_wall_work": 0.2749001292208374,
+      "cycle_work": [
+        0.2745979434389311,
+        0.2748977228648289,
+        0.27490000037539564,
+        0.27490043235309447,
+        0.27490048617216173
+      ],
+      "half_step_work": [
+        0.2749003149732444,
+        0.2749000349736917
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10898297246472691,
+      "residual_fraction": [
+        0.002158604121923756,
+        0.0016242596436389341
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          28.00248911014312
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0006222775357809583
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.24891101431238327
+        ],
+        "cycle_rms": [
+          [
+            4.1433681988537915e-06,
+            4.801207033198787e-07
+          ],
+          [
+            4.140443368343844e-06,
+            4.800000082856983e-07
+          ],
+          [
+            4.1396745689405e-06,
+            4.798649113978363e-07
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 5.881416977311727e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1313978525515788,
+        "peak_density_departure": 0.02217252234554179,
+        "max_sgs_ratio": 84.03494419252367
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 0.2749003063002171,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [],
+        "work_on_line_changes": 0.0,
+        "lift_N": {
+          "steps": [
+            1490,
+            1491,
+            1489,
+            1492
+          ],
+          "peak_jumps": [
+            6.918231618309456e-08,
+            6.918213168714848e-08,
+            6.91818124460143e-08,
+            6.918126046443103e-08
+          ],
+          "median_jump": 4.868399172248364e-08
+        },
+        "drag_N": {
+          "steps": [
+            425,
+            426,
+            424,
+            427
+          ],
+          "peak_jumps": [
+            3.4054505693246334e-09,
+            3.096905656398141e-09,
+            3.0406169630736724e-09,
+            2.910661797304523e-09
+          ],
+          "median_jump": 1.5081592771512553e-09
+        },
+        "moment_Nm": {
+          "steps": [
+            3159,
+            3160,
+            3158,
+            3161
+          ],
+          "peak_jumps": [
+            8.490408554508362e-10,
+            8.490399505164107e-10,
+            8.490355521538365e-10,
+            8.490325251782614e-10
+          ],
+          "median_jump": 6.009294077450647e-10
+        },
+        "mass_error_kg": {
+          "steps": [
+            309,
+            308,
+            310,
+            307
+          ],
+          "peak_jumps": [
+            1.2907618233329006e-14,
+            1.2907613908621968e-14,
+            1.290757647528713e-14,
+            1.2907551865112943e-14
+          ],
+          "median_jump": 9.035336945069512e-15
+        }
+      }
+    },
+    {
+      "group": "below",
+      "index": -3,
+      "height_cells": -0.1875,
+      "method": "sharp",
+      "amplitude_rad": 0.0008167141886241734,
+      "plunge_work": 0.2218217886405316,
+      "pitch_work": 0.053078992226941374,
+      "gain": {
+        "real": [
+          3.212085207937423,
+          0.5089529554578052
+        ],
+        "imag": [
+          0.8473045764189835,
+          0.053078992226941374
+        ],
+        "magnitude": [
+          3.3219597270693924,
+          0.5117132891425259
+        ],
+        "phase_deg": [
+          14.777239074359507,
+          5.953885720335424
+        ]
+      },
+      "name": "below-sharp-down3",
+      "history_sha256": "b695ce38dbb072cddbd9af2edf0d7e46443c847d84f3f1beac182412fe171c5b",
+      "samples_sha256": "587fd6c536adfb43be1bed8d4714f73617f4736522a5514f78ee7b768629e1ed",
+      "work": 0.27490078086747183,
+      "direct_wall_work": 0.27490060544624445,
+      "cycle_work": [
+        0.27471651909243067,
+        0.2749053940768871,
+        0.2749013475730391,
+        0.2749005713952107,
+        0.27490042363416933
+      ],
+      "half_step_work": [
+        0.27490078989243283,
+        0.2749005091885613
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10898297407401349,
+      "residual_fraction": [
+        0.0021583634836639474,
+        0.0016236020613829177
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          28.00248911014312
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0006222775357809583
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.24891101431238327
+        ],
+        "cycle_rms": [
+          [
+            4.142295607554237e-06,
+            4.797025007903633e-07
+          ],
+          [
+            4.140233439210596e-06,
+            4.798748811223415e-07
+          ],
+          [
+            4.13960754025894e-06,
+            4.798283064030257e-07
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 5.881416979829123e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1313978525663789,
+        "peak_density_departure": 0.022172522337968292,
+        "max_sgs_ratio": 84.03494410685886
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 0.2749007808674713,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [],
+        "work_on_line_changes": 0.0,
+        "lift_N": {
+          "steps": [
+            3097,
+            3098,
+            3096,
+            3099
+          ],
+          "peak_jumps": [
+            6.918299102760643e-08,
+            6.91828449212535e-08,
+            6.918245341555086e-08,
+            6.918201754841529e-08
+          ],
+          "median_jump": 4.867988186074072e-08
+        },
+        "drag_N": {
+          "steps": [
+            2032,
+            2033,
+            2031,
+            2034
+          ],
+          "peak_jumps": [
+            3.386562568352333e-09,
+            3.0787450880798845e-09,
+            3.0212228738744906e-09,
+            2.893180680706847e-09
+          ],
+          "median_jump": 1.5285851886559856e-09
+        },
+        "moment_Nm": {
+          "steps": [
+            1553,
+            1552,
+            1554,
+            1551
+          ],
+          "peak_jumps": [
+            8.490500817038511e-10,
+            8.49047813058239e-10,
+            8.49045904981847e-10,
+            8.490393411439678e-10
+          ],
+          "median_jump": 6.008365230039945e-10
+        },
+        "mass_error_kg": {
+          "steps": [
+            1916,
+            1915,
+            1917,
+            1914
+          ],
+          "peak_jumps": [
+            1.29073318266948e-14,
+            1.2907310802038376e-14,
+            1.2907296496053079e-14,
+            1.2907243773732184e-14
+          ],
+          "median_jump": 9.035884106019562e-15
+        }
+      }
+    },
+    {
+      "group": "below",
+      "index": 7,
+      "height_cells": 0.4375,
+      "method": "sharp",
+      "amplitude_rad": 0.0008167141886241734,
+      "plunge_work": 2.8717251633058565,
+      "pitch_work": -0.40384600258618797,
+      "gain": {
+        "real": [
+          20.625361051206088,
+          -2.2314365121822
+        ],
+        "imag": [
+          -5.5951661964819746,
+          -0.40384600258618797
+        ],
+        "magnitude": [
+          21.37080726736507,
+          2.2676861559097423
+        ],
+        "phase_deg": [
+          -15.177697034032205,
+          -169.74163240399022
+        ]
+      },
+      "name": "below-sharp-up7",
+      "history_sha256": "7cf2d4abda139fec7265aeaf4b917548c8eb8d344ebcd9a9bdc774ed7f058af5",
+      "samples_sha256": "9e9352b1a86566256172966c8e8b312218acdab581845e251c004ad1504f76ab",
+      "work": 2.4678791607196633,
+      "direct_wall_work": 2.467877262082515,
+      "cycle_work": [
+        2.4743738931564137,
+        2.4666949306172854,
+        2.467893676170688,
+        2.4678714550486185,
+        2.4678723509397003
+      ],
+      "half_step_work": [
+        2.472136352712082,
+        2.4636196107921045
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10399609392773515,
+      "residual_fraction": [
+        0.27729999284225815,
+        0.4558376150600432
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          462.0410703173615,
+          42.00373366521468
+        ],
+        "cycles_per_step": [
+          0.010267579340385812,
+          0.0009334163036714375
+        ],
+        "Strouhal_chord": [
+          4.107031736154324,
+          0.37336652146857496
+        ],
+        "cycle_rms": [
+          [
+            0.00356182297228202,
+            0.0006706593821422724
+          ],
+          [
+            0.003562163854758223,
+            0.0006707173073562886
+          ],
+          [
+            0.0035621728336121096,
+            0.0006707194989501878
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 7.789781718400311e-10,
+      "sampled": {
+        "max_lattice_mach": 0.13277371028207302,
+        "peak_density_departure": 0.023292004349775963,
+        "max_sgs_ratio": 89.97621334371209
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 2.467879160719663,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [
+          {
+            "normal": "x-z",
+            "bound": "max",
+            "levels": [
+              23.5,
+              23.5
+            ],
+            "projection_range": [
+              23.486282947174054,
+              23.51509942797282
+            ],
+            "steps": [
+              1560,
+              3117
+            ]
+          }
+        ],
+        "work_on_line_changes": 0.0046687728599125065,
+        "lift_N": {
+          "steps": [
+            1562,
+            1564,
+            3119,
+            3121
+          ],
+          "peak_jumps": [
+            7.306555810939722e-05,
+            4.8619607071357014e-05,
+            4.464182800584474e-05,
+            1.757884503244308e-05
+          ],
+          "median_jump": 1.5247149365000103e-06
+        },
+        "drag_N": {
+          "steps": [
+            1562,
+            3119,
+            1563,
+            1564
+          ],
+          "peak_jumps": [
+            4.9591966234446274e-05,
+            3.301394837034442e-05,
+            2.143095978481284e-05,
+            1.8612868017067177e-05
+          ],
+          "median_jump": 4.5796247056303224e-08
+        },
+        "moment_Nm": {
+          "steps": [
+            1562,
+            1564,
+            3119,
+            3121
+          ],
+          "peak_jumps": [
+            3.0302273781187246e-06,
+            2.2008329504538484e-06,
+            1.935387469987387e-06,
+            7.340502199302467e-07
+          ],
+          "median_jump": 1.0704574528518812e-08
+        },
+        "mass_error_kg": {
+          "steps": [
+            1561,
+            1560,
+            3118,
+            3117
+          ],
+          "peak_jumps": [
+            4.6033585422377384e-11,
+            3.80727831029398e-11,
+            2.964273026593296e-11,
+            2.7236999531796206e-11
+          ],
+          "median_jump": 1.5628593883316434e-14
+        }
+      }
+    },
+    {
+      "group": "below",
+      "index": -7,
+      "height_cells": -0.4375,
+      "method": "sharp",
+      "amplitude_rad": 0.0008167141886241734,
+      "plunge_work": 2.8717146741217854,
+      "pitch_work": -0.4038676612141553,
+      "gain": {
+        "real": [
+          20.6253729641048,
+          -2.231436926183814
+        ],
+        "imag": [
+          -5.595076803574509,
+          -0.4038676612141553
+        ],
+        "magnitude": [
+          21.370795360639313,
+          2.267690420518475
+        ],
+        "phase_deg": [
+          -15.177457366676638,
+          -169.7410957845694
+        ]
+      },
+      "name": "below-sharp-down7",
+      "history_sha256": "c1188579f142ff381a787881f1a2c8b638016bc78119e86ac93ca99bcecd435a",
+      "samples_sha256": "37add32176ec0196fb1ef119042e10d187b272172e21e56122ca3a5e387803ba",
+      "work": 2.4678470129076224,
+      "direct_wall_work": 2.4678458549457547,
+      "cycle_work": [
+        2.480870854402903,
+        2.468117943214989,
+        2.46779719358372,
+        2.4678715381420115,
+        2.4678723069971595
+      ],
+      "half_step_work": [
+        2.4721042159044937,
+        2.463587452006331
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.1039960929621039,
+      "residual_fraction": [
+        0.2773069137425471,
+        0.4558429831349907
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          462.0410703173615,
+          42.00373366521468
+        ],
+        "cycles_per_step": [
+          0.010267579340385812,
+          0.0009334163036714375
+        ],
+        "Strouhal_chord": [
+          4.107031736154324,
+          0.37336652146857496
+        ],
+        "cycle_rms": [
+          [
+            0.0035620702039610946,
+            0.0006706902773511464
+          ],
+          [
+            0.003562194859430135,
+            0.0006707201086802814
+          ],
+          [
+            0.0035621775779751488,
+            0.0006707194978088478
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 7.789784595118884e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1327737102810341,
+        "peak_density_departure": 0.02329200434967693,
+        "max_sgs_ratio": 89.9762133600891
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 2.4678470129076233,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [
+          {
+            "normal": "x+z",
+            "bound": "max",
+            "levels": [
+              23.5,
+              23.5
+            ],
+            "projection_range": [
+              23.486282947174054,
+              23.51509942797282
+            ],
+            "steps": [
+              1510,
+              3167
+            ]
+          }
+        ],
+        "work_on_line_changes": 0.004668535150608211,
+        "lift_N": {
+          "steps": [
+            3169,
+            3171,
+            1512,
+            1514
+          ],
+          "peak_jumps": [
+            7.306491866767141e-05,
+            4.8620302969711905e-05,
+            4.4642007360564344e-05,
+            1.7578562711554517e-05
+          ],
+          "median_jump": 1.523778628009743e-06
+        },
+        "drag_N": {
+          "steps": [
+            3169,
+            1512,
+            3170,
+            3171
+          ],
+          "peak_jumps": [
+            4.959199818756026e-05,
+            3.3013931465121753e-05,
+            2.1430983171470686e-05,
+            1.861284523181541e-05
+          ],
+          "median_jump": 4.577221301798034e-08
+        },
+        "moment_Nm": {
+          "steps": [
+            3169,
+            3171,
+            1512,
+            1514
+          ],
+          "peak_jumps": [
+            3.030225123036414e-06,
+            2.2008384238815922e-06,
+            1.9353941129361264e-06,
+            7.340401222207223e-07
+          ],
+          "median_jump": 1.0697295955360366e-08
+        },
+        "mass_error_kg": {
+          "steps": [
+            3168,
+            3167,
+            1511,
+            1510
+          ],
+          "peak_jumps": [
+            4.6033596891342663e-11,
+            3.807278902670163e-11,
+            2.964273425625678e-11,
+            2.7236997565818364e-11
+          ],
+          "median_jump": 1.5620726151869907e-14
+        }
+      }
+    },
+    {
+      "group": "above",
+      "index": 1,
+      "height_cells": 0.0625,
+      "method": "sharp",
+      "amplitude_rad": 0.0008500494616292419,
+      "plunge_work": 0.2720258886877822,
+      "pitch_work": 0.02999092954079307,
+      "gain": {
+        "real": [
+          3.4882262178249395,
+          0.49738008882513496
+        ],
+        "imag": [
+          0.682755512796984,
+          0.02999092954079307
+        ],
+        "magnitude": [
+          3.554416581800163,
+          0.4982834621120994
+        ],
+        "phase_deg": [
+          11.074576241814508,
+          3.450632044496767
+        ]
+      },
+      "name": "above-sharp-up1",
+      "history_sha256": "a08618c37434e160d8f3ca8c89e346f5b94d6466d32c7c5b40c6de866eacea65",
+      "samples_sha256": "f070047f9ddc90e802303b8d7b49b12be66ee470b378e30e8bfe95b71f0a61c1",
+      "work": 0.30201681822857557,
+      "direct_wall_work": 0.3020166259015556,
+      "cycle_work": [
+        0.30146204290314377,
+        0.30201758968021714,
+        0.3020168903840078,
+        0.30201679743941406,
+        0.302016766862304
+      ],
+      "half_step_work": [
+        0.30204685483430166,
+        0.3019864930608792
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.11086508328552758,
+      "residual_fraction": [
+        0.00162071934669855,
+        0.002484088514635054
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          28.00248911014312
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0006222775357809583
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.24891101431238327
+        ],
+        "cycle_rms": [
+          [
+            3.4625108926857227e-06,
+            7.439971364106507e-07
+          ],
+          [
+            3.462691816491199e-06,
+            7.440047590674297e-07
+          ],
+          [
+            3.4626830885016667e-06,
+            7.440039806311284e-07
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 5.659148000406903e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1308710579313358,
+        "peak_density_departure": 0.021217090275853057,
+        "max_sgs_ratio": 72.01146847244748
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 0.30201681822857535,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [],
+        "work_on_line_changes": 0.0,
+        "lift_N": {
+          "steps": [
+            3143,
+            3144,
+            3141,
+            3145
+          ],
+          "peak_jumps": [
+            7.747609300293168e-08,
+            7.740819969086557e-08,
+            7.737271999392638e-08,
+            7.73708482594966e-08
+          ],
+          "median_jump": 5.3803617164587935e-08
+        },
+        "drag_N": {
+          "steps": [
+            1735,
+            2255,
+            1736,
+            2256
+          ],
+          "peak_jumps": [
+            4.550216062661552e-09,
+            3.788445272767671e-09,
+            3.736528379023538e-09,
+            3.5739668110840866e-09
+          ],
+          "median_jump": 1.5859671308442874e-09
+        },
+        "moment_Nm": {
+          "steps": [
+            1740,
+            1739,
+            1738,
+            1741
+          ],
+          "peak_jumps": [
+            8.747466701486894e-10,
+            8.742479773601176e-10,
+            8.736075995552671e-10,
+            8.698049435756558e-10
+          ],
+          "median_jump": 6.110247712284871e-10
+        },
+        "mass_error_kg": {
+          "steps": [
+            1862,
+            1861,
+            1863,
+            1860
+          ],
+          "peak_jumps": [
+            1.665482570596704e-14,
+            1.6654708427472613e-14,
+            1.6654656589407792e-14,
+            1.66544098742081e-14
+          ],
+          "median_jump": 1.1255224481660037e-14
+        }
+      }
+    },
+    {
+      "group": "above",
+      "index": -1,
+      "height_cells": -0.0625,
+      "method": "sharp",
+      "amplitude_rad": 0.0008500494616292419,
+      "plunge_work": 0.27202577959039054,
+      "pitch_work": 0.02999097576725392,
+      "gain": {
+        "real": [
+          3.4882244460875924,
+          0.4973802399803017
+        ],
+        "imag": [
+          0.6827549443616633,
+          0.02999097576725392
+        ],
+        "magnitude": [
+          3.5544147338673624,
+          0.49828361577552843
+        ],
+        "phase_deg": [
+          11.07457273542771,
+          3.4506363041465353
+        ]
+      },
+      "name": "above-sharp-down1",
+      "history_sha256": "d2ad0e7e89dba0735deaddcdc0879bb7591ef4d6a5f584d03bacf95c62347766",
+      "samples_sha256": "ad207283f75ca3a537b15be5dd36ee47e1b228df50c90507cbcd78b40ce392c8",
+      "work": 0.30201675535764383,
+      "direct_wall_work": 0.30201656277525624,
+      "cycle_work": [
+        0.3014301055257071,
+        0.3020160004927478,
+        0.30201674282752755,
+        0.3020167655814005,
+        0.3020167576640053
+      ],
+      "half_step_work": [
+        0.30204679153092656,
+        0.30198643062245256
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.11086508334103481,
+      "residual_fraction": [
+        0.0016207416403650394,
+        0.0024840747504694598
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          28.00248911014312
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0006222775357809583
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.24891101431238327
+        ],
+        "cycle_rms": [
+          [
+            3.462741749207036e-06,
+            7.439957661438834e-07
+          ],
+          [
+            3.462630602685903e-06,
+            7.439970088159228e-07
+          ],
+          [
+            3.462650937119916e-06,
+            7.440014220066037e-07
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 5.659147855798977e-10,
+      "sampled": {
+        "max_lattice_mach": 0.13087105793601328,
+        "peak_density_departure": 0.021217090268627725,
+        "max_sgs_ratio": 72.01146838187671
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 0.3020167553576437,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [],
+        "work_on_line_changes": 0.0,
+        "lift_N": {
+          "steps": [
+            1536,
+            1537,
+            1534,
+            1538
+          ],
+          "peak_jumps": [
+            7.74761070599381e-08,
+            7.74082949555905e-08,
+            7.737256676229164e-08,
+            7.737101973155896e-08
+          ],
+          "median_jump": 5.38020759647894e-08
+        },
+        "drag_N": {
+          "steps": [
+            128,
+            648,
+            129,
+            649
+          ],
+          "peak_jumps": [
+            4.54847450936241e-09,
+            3.7894802705929626e-09,
+            3.7349559189794185e-09,
+            3.5751312030176535e-09
+          ],
+          "median_jump": 1.5861526633147507e-09
+        },
+        "moment_Nm": {
+          "steps": [
+            133,
+            132,
+            131,
+            134
+          ],
+          "peak_jumps": [
+            8.747376832527858e-10,
+            8.74237940232298e-10,
+            8.735961434439728e-10,
+            8.697973751516189e-10
+          ],
+          "median_jump": 6.110171854480039e-10
+        },
+        "mass_error_kg": {
+          "steps": [
+            255,
+            254,
+            256,
+            253
+          ],
+          "peak_jumps": [
+            1.6654986927397535e-14,
+            1.665487588646531e-14,
+            1.66548269876834e-14,
+            1.665457250246602e-14
+          ],
+          "median_jump": 1.125521722449433e-14
+        }
+      }
+    },
+    {
+      "group": "above",
+      "index": 5,
+      "height_cells": 0.3125,
+      "method": "sharp",
+      "amplitude_rad": 0.0008500494616292419,
+      "plunge_work": 0.25273911241188446,
+      "pitch_work": -0.011371943717640345,
+      "gain": {
+        "real": [
+          3.38111644928939,
+          0.5156226711465762
+        ],
+        "imag": [
+          0.7451594687843178,
+          -0.011371943717640345
+        ],
+        "magnitude": [
+          3.4622552011043637,
+          0.5157480587498584
+        ],
+        "phase_deg": [
+          12.428653212532337,
+          -1.2634408919055484
+        ]
+      },
+      "name": "above-sharp-up5",
+      "history_sha256": "3baffc5b03403de7c861e2e12b358372684eae8e6f2372bd95883244cd16cd5c",
+      "samples_sha256": "731cd7d9e28dd4e057e28fc1be4b3a361ae7c918389232bcaa33c4d97361587b",
+      "work": 0.24136716869424385,
+      "direct_wall_work": 0.24136701492006793,
+      "cycle_work": [
+        0.24118654925357533,
+        0.2413652916547294,
+        0.24136688808309165,
+        0.24136725859667568,
+        0.2413673594029649
+      ],
+      "half_step_work": [
+        0.2413719942745186,
+        0.2413621124997076
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10132503351748941,
+      "residual_fraction": [
+        0.0022037188993077154,
+        0.005802313546891431
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          28.00248911014312
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0006222775357809583
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.24891101431238327
+        ],
+        "cycle_rms": [
+          [
+            4.585476291676139e-06,
+            1.7989853368048994e-06
+          ],
+          [
+            4.586343243230606e-06,
+            1.7986963006550434e-06
+          ],
+          [
+            4.586543933101873e-06,
+            1.798624234753814e-06
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 7.439208198276294e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1327225010328706,
+        "peak_density_departure": 0.022529084460501947,
+        "max_sgs_ratio": 102.35100571423331
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 0.24136716869424402,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [],
+        "work_on_line_changes": 0.0,
+        "lift_N": {
+          "steps": [
+            3117,
+            3116,
+            3118,
+            3119
+          ],
+          "peak_jumps": [
+            7.484570323712178e-08,
+            7.484538054331868e-08,
+            7.484537825603156e-08,
+            7.48444098284365e-08
+          ],
+          "median_jump": 5.275251442588653e-08
+        },
+        "drag_N": {
+          "steps": [
+            1679,
+            1678,
+            1680,
+            1677
+          ],
+          "peak_jumps": [
+            3.27409827613305e-09,
+            3.274091265248122e-09,
+            3.274049895128986e-09,
+            3.2740496160553467e-09
+          ],
+          "median_jump": 2.2219523789250226e-09
+        },
+        "moment_Nm": {
+          "steps": [
+            1615,
+            1616,
+            1614,
+            1617
+          ],
+          "peak_jumps": [
+            8.98241759013664e-10,
+            8.982403410254532e-10,
+            8.982396098030856e-10,
+            8.982353323324418e-10
+          ],
+          "median_jump": 6.254560743314363e-10
+        },
+        "mass_error_kg": {
+          "steps": [
+            1598,
+            1599,
+            1597,
+            1600
+          ],
+          "peak_jumps": [
+            1.599200015497051e-14,
+            1.5991987372445106e-14,
+            1.599193987159843e-14,
+            1.5991919629144673e-14
+          ],
+          "median_jump": 1.1247705215607884e-14
+        }
+      }
+    },
+    {
+      "group": "above",
+      "index": -5,
+      "height_cells": -0.3125,
+      "method": "sharp",
+      "amplitude_rad": 0.0008500494616292419,
+      "plunge_work": 0.25273936091885907,
+      "pitch_work": -0.011371706113834135,
+      "gain": {
+        "real": [
+          3.381119885725023,
+          0.5156237970633044
+        ],
+        "imag": [
+          0.7451602899339402,
+          -0.011371706113834135
+        ],
+        "magnitude": [
+          3.4622587337372153,
+          0.5157491791538976
+        ],
+        "phase_deg": [
+          12.428654243569229,
+          -1.2634117444049437
+        ]
+      },
+      "name": "above-sharp-down5",
+      "history_sha256": "adbcd4b6132abb7bebbf481990e69d2ae507456984d1a20dcbd63c8f138be726",
+      "samples_sha256": "f27b1c36166e2542d717761f8d240806c3ab101d73b063f51958d94dcb906d78",
+      "work": 0.24136765480502853,
+      "direct_wall_work": 0.2413675009503085,
+      "cycle_work": [
+        0.24118562718102482,
+        0.24137032874360428,
+        0.24136797857172046,
+        0.2413675533645982,
+        0.24136743247875642
+      ],
+      "half_step_work": [
+        0.24137247980825433,
+        0.2413625991870692
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10132503351076338,
+      "residual_fraction": [
+        0.0022036903201128545,
+        0.005802333977121002
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          28.00248911014312
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0006222775357809583
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.24891101431238327
+        ],
+        "cycle_rms": [
+          [
+            4.5853427075901134e-06,
+            1.7990090236834837e-06
+          ],
+          [
+            4.586317681134766e-06,
+            1.7987019890669767e-06
+          ],
+          [
+            4.586538671167221e-06,
+            1.7986255810674807e-06
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 7.439208204830942e-10,
+      "sampled": {
+        "max_lattice_mach": 0.13272250103295033,
+        "peak_density_departure": 0.022529084450849446,
+        "max_sgs_ratio": 102.35100561872575
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 0.24136765480502964,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [],
+        "work_on_line_changes": 0.0,
+        "lift_N": {
+          "steps": [
+            1510,
+            1511,
+            1509,
+            1512
+          ],
+          "peak_jumps": [
+            7.484551751930696e-08,
+            7.48452580076023e-08,
+            7.484512878772531e-08,
+            7.48443562196264e-08
+          ],
+          "median_jump": 5.275121602000502e-08
+        },
+        "drag_N": {
+          "steps": [
+            73,
+            74,
+            72,
+            75
+          ],
+          "peak_jumps": [
+            3.2762897826579124e-09,
+            3.2762659380163733e-09,
+            3.2762550476392316e-09,
+            3.27620586931289e-09
+          ],
+          "median_jump": 2.222089137693395e-09
+        },
+        "moment_Nm": {
+          "steps": [
+            1,
+            8,
+            9,
+            7
+          ],
+          "peak_jumps": [
+            8.992785806762269e-10,
+            8.982698217598487e-10,
+            8.982691004316731e-10,
+            8.982668442908084e-10
+          ],
+          "median_jump": 6.254781397595173e-10
+        },
+        "mass_error_kg": {
+          "steps": [
+            1,
+            3206,
+            3205,
+            3204
+          ],
+          "peak_jumps": [
+            1.600081604751915e-14,
+            1.5992178568522855e-14,
+            1.599217497080418e-14,
+            1.599212504156202e-14
+          ],
+          "median_jump": 1.1247712165786185e-14
+        }
+      }
+    },
+    {
+      "group": "above",
+      "index": 3,
+      "height_cells": 0.1875,
+      "method": "sharp",
+      "amplitude_rad": 0.0008500494616292419,
+      "plunge_work": 0.22181454842797305,
+      "pitch_work": 0.05308063508562575,
+      "gain": {
+        "real": [
+          3.2121388976734466,
+          0.5089820579657867
+        ],
+        "imag": [
+          0.8474022146390932,
+          0.05308063508562575
+        ],
+        "magnitude": [
+          3.322036545753527,
+          0.5117424050752301
+        ],
+        "phase_deg": [
+          14.778631174391974,
+          5.953730680960453
+        ]
+      },
+      "name": "above-sharp-up3",
+      "history_sha256": "6c682e6581895ed55a5dcb8dac647c62a05fdd0d61d045c18822478de66ef361",
+      "samples_sha256": "068d325c298c5be142c90a4a5ff45a775e2336b519ec695fa13b508c77fac56a",
+      "work": 0.2748951835136027,
+      "direct_wall_work": 0.27489500704628284,
+      "cycle_work": [
+        0.27459538369918224,
+        0.2748922797588717,
+        0.2748947560717395,
+        0.27489533768214336,
+        0.27489545678691335
+      ],
+      "half_step_work": [
+        0.27489518086985354,
+        0.27489492350874023
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10898278660795967,
+      "residual_fraction": [
+        0.0022332145681301803,
+        0.00167681102978958
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          28.00248911014312
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0006222775357809583
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.24891101431238327
+        ],
+        "cycle_rms": [
+          [
+            4.461096316219927e-06,
+            5.158026444194531e-07
+          ],
+          [
+            4.458687294365886e-06,
+            5.158141279098379e-07
+          ],
+          [
+            4.458068048335661e-06,
+            5.157262141066712e-07
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 5.884362736721907e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1313978525515788,
+        "peak_density_departure": 0.02217252234554179,
+        "max_sgs_ratio": 84.03494419252367
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 0.2748951835136024,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [],
+        "work_on_line_changes": 0.0,
+        "lift_N": {
+          "steps": [
+            1468,
+            1469,
+            1467,
+            1470
+          ],
+          "peak_jumps": [
+            7.176156524113346e-08,
+            7.176123072594881e-08,
+            7.176117146253649e-08,
+            7.176023760293877e-08
+          ],
+          "median_jump": 5.064463548279884e-08
+        },
+        "drag_N": {
+          "steps": [
+            393,
+            394,
+            392,
+            395
+          ],
+          "peak_jumps": [
+            3.895288703571753e-09,
+            3.531213026196703e-09,
+            3.4027641015229454e-09,
+            3.3250527452927114e-09
+          ],
+          "median_jump": 1.5779727931220996e-09
+        },
+        "moment_Nm": {
+          "steps": [
+            3163,
+            3162,
+            3164,
+            3161
+          ],
+          "peak_jumps": [
+            8.833254795678563e-10,
+            8.83322751554254e-10,
+            8.8332201859801e-10,
+            8.833141963325984e-10
+          ],
+          "median_jump": 6.260720992914966e-10
+        },
+        "mass_error_kg": {
+          "steps": [
+            394,
+            395,
+            393,
+            396
+          ],
+          "peak_jumps": [
+            1.354442840470942e-14,
+            1.3527364113902416e-14,
+            1.3506675248345741e-14,
+            1.3503172358481622e-14
+          ],
+          "median_jump": 9.406109286444755e-15
+        }
+      }
+    },
+    {
+      "group": "above",
+      "index": -3,
+      "height_cells": -0.1875,
+      "method": "sharp",
+      "amplitude_rad": 0.0008500494616292419,
+      "plunge_work": 0.22181509379431452,
+      "pitch_work": 0.05308056040488288,
+      "gain": {
+        "real": [
+          3.2121474481678662,
+          0.5089831413858068
+        ],
+        "imag": [
+          0.847404814158094,
+          0.05308056040488288
+        ],
+        "magnitude": [
+          3.322045476484277,
+          0.5117434749050158
+        ],
+        "phase_deg": [
+          14.778636907669256,
+          5.953709782599283
+        ]
+      },
+      "name": "above-sharp-down3",
+      "history_sha256": "9421e48a1c113e064535c7010e71c9bfe54726139d918ad82993e23bd4078d1f",
+      "samples_sha256": "f392030158f35c4bc7b25fc01b615f3c0a8e4cf11d9b44698716d79a05a5a6ee",
+      "work": 0.27489565419919165,
+      "direct_wall_work": 0.2748954776899371,
+      "cycle_work": [
+        0.2747073285189081,
+        0.2748999073763313,
+        0.2748961728481335,
+        0.2748954527663752,
+        0.27489533698308366
+      ],
+      "half_step_work": [
+        0.2748956518557425,
+        0.27489539389359885
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10898278832483835,
+      "residual_fraction": [
+        0.0022331581960660404,
+        0.0016764643149530826
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          28.00248911014312,
+          28.00248911014312
+        ],
+        "cycles_per_step": [
+          0.0006222775357809583,
+          0.0006222775357809583
+        ],
+        "Strouhal_chord": [
+          0.24891101431238327,
+          0.24891101431238327
+        ],
+        "cycle_rms": [
+          [
+            4.460863498254838e-06,
+            5.155581913925548e-07
+          ],
+          [
+            4.458648392362283e-06,
+            5.157511155931065e-07
+          ],
+          [
+            4.4580381167917735e-06,
+            5.15716951892801e-07
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 5.884362732422224e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1313978525663789,
+        "peak_density_departure": 0.022172522337968292,
+        "max_sgs_ratio": 84.03494410685886
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 0.2748956541991925,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [],
+        "work_on_line_changes": 0.0,
+        "lift_N": {
+          "steps": [
+            3075,
+            3074,
+            3076,
+            3073
+          ],
+          "peak_jumps": [
+            7.176017469015614e-08,
+            7.175988347513313e-08,
+            7.175974812550232e-08,
+            7.175880088988555e-08
+          ],
+          "median_jump": 5.064031368660915e-08
+        },
+        "drag_N": {
+          "steps": [
+            2000,
+            2001,
+            1999,
+            2002
+          ],
+          "peak_jumps": [
+            3.869440189704226e-09,
+            3.5056789233697816e-09,
+            3.3768544163183256e-09,
+            3.2998166462749196e-09
+          ],
+          "median_jump": 1.6002445828947748e-09
+        },
+        "moment_Nm": {
+          "steps": [
+            1557,
+            1556,
+            1558,
+            1555
+          ],
+          "peak_jumps": [
+            8.833600490381827e-10,
+            8.833599887633181e-10,
+            8.83354308178362e-10,
+            8.833537465692599e-10
+          ],
+          "median_jump": 6.259541615020386e-10
+        },
+        "mass_error_kg": {
+          "steps": [
+            2001,
+            2002,
+            2000,
+            2003
+          ],
+          "peak_jumps": [
+            1.35444348096723e-14,
+            1.3527389244166413e-14,
+            1.3506675403752299e-14,
+            1.3503211719147287e-14
+          ],
+          "median_jump": 9.406710110375152e-15
+        }
+      }
+    },
+    {
+      "group": "above",
+      "index": 7,
+      "height_cells": 0.4375,
+      "method": "sharp",
+      "amplitude_rad": 0.0008500494616292419,
+      "plunge_work": 2.7813559752707486,
+      "pitch_work": -0.3908897592292971,
+      "gain": {
+        "real": [
+          20.040896027918322,
+          -2.1413917358650902
+        ],
+        "imag": [
+          -5.368048829201367,
+          -0.3908897592292971
+        ],
+        "magnitude": [
+          20.74737240795862,
+          2.1767759118250187
+        ],
+        "phase_deg": [
+          -14.99495022991793,
+          -169.6551220219438
+        ]
+      },
+      "name": "above-sharp-up7",
+      "history_sha256": "b70c92eec08cdd928c4caee947ff3251fe274323b20cc0a923cf24bc630d410f",
+      "samples_sha256": "4f1cace2d83f652d22a37fbd08136ef193fad3740ba1b5c3ce665603fcb7848f",
+      "work": 2.3904662160414536,
+      "direct_wall_work": 2.390464380596059,
+      "cycle_work": [
+        2.3964819291489503,
+        2.389300969720327,
+        2.3904790847197006,
+        2.3904591935743666,
+        2.3904603698302864
+      ],
+      "half_step_work": [
+        2.3945835136930835,
+        2.3863466344188673
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10399757320752263,
+      "residual_fraction": [
+        0.27485483295805924,
+        0.45629678483672664
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          42.00373366521468,
+          42.00373366521468
+        ],
+        "cycles_per_step": [
+          0.0009334163036714375,
+          0.0009334163036714375
+        ],
+        "Strouhal_chord": [
+          0.37336652146857496,
+          0.37336652146857496
+        ],
+        "cycle_rms": [
+          [
+            0.0035646879800137,
+            0.0006709000086144196
+          ],
+          [
+            0.003565068885561083,
+            0.0006709607611792635
+          ],
+          [
+            0.003565078106047268,
+            0.0006709627046619511
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 7.7893139822526e-10,
+      "sampled": {
+        "max_lattice_mach": 0.13277371028207302,
+        "peak_density_departure": 0.023292004349775963,
+        "max_sgs_ratio": 89.97621334371209
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 2.390466216041453,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [
+          {
+            "normal": "x-z",
+            "bound": "max",
+            "levels": [
+              23.5,
+              23.5
+            ],
+            "projection_range": [
+              23.485694465457346,
+              23.51568712892716
+            ],
+            "steps": [
+              1559,
+              3118
+            ]
+          }
+        ],
+        "work_on_line_changes": 0.004513209458821872,
+        "lift_N": {
+          "steps": [
+            1561,
+            1563,
+            3120,
+            3122
+          ],
+          "peak_jumps": [
+            7.303454741700477e-05,
+            4.8679358147637455e-05,
+            4.4656370267175035e-05,
+            1.755484514502875e-05
+          ],
+          "median_jump": 1.537395146004888e-06
+        },
+        "drag_N": {
+          "steps": [
+            1561,
+            3120,
+            1562,
+            1563
+          ],
+          "peak_jumps": [
+            4.959984951002092e-05,
+            3.3013326682686684e-05,
+            2.1434138433211805e-05,
+            1.8616100361278478e-05
+          ],
+          "median_jump": 4.677742938309637e-08
+        },
+        "moment_Nm": {
+          "steps": [
+            1561,
+            1563,
+            3120,
+            3122
+          ],
+          "peak_jumps": [
+            3.030458645556418e-06,
+            2.2015878941692395e-06,
+            1.935187538360121e-06,
+            7.337806057086314e-07
+          ],
+          "median_jump": 1.0767119641201785e-08
+        },
+        "mass_error_kg": {
+          "steps": [
+            1560,
+            1559,
+            3119,
+            3118
+          ],
+          "peak_jumps": [
+            4.6041917578402856e-11,
+            3.807942041142179e-11,
+            2.963678901462304e-11,
+            2.723160938456486e-11
+          ],
+          "median_jump": 1.6247273261779805e-14
+        }
+      }
+    },
+    {
+      "group": "above",
+      "index": -7,
+      "height_cells": -0.4375,
+      "method": "sharp",
+      "amplitude_rad": 0.0008500494616292419,
+      "plunge_work": 2.7813464623863373,
+      "pitch_work": -0.39090955630195545,
+      "gain": {
+        "real": [
+          20.040907529427603,
+          -2.1413921431099974
+        ],
+        "imag": [
+          -5.367967205495253,
+          -0.39090955630195545
+        ],
+        "magnitude": [
+          20.747362399166324,
+          2.1767798675523946
+        ],
+        "phase_deg": [
+          -14.994724275963417,
+          -169.6546113316068
+        ]
+      },
+      "name": "above-sharp-down7",
+      "history_sha256": "691473b483ecb42de960e44a8778cdf88d83c40151b2f8f2654849cda1a4a75e",
+      "samples_sha256": "b7f228a8a94f025d2cc0de3f4932bba2d3c3784196cdacd44bacc429185d871b",
+      "work": 2.390436906084374,
+      "direct_wall_work": 2.390435788515061,
+      "cycle_work": [
+        2.4024107896487914,
+        2.3906188109025095,
+        2.3903917106494585,
+        2.390458728934005,
+        2.3904602786696825
+      ],
+      "half_step_work": [
+        2.3945542138925946,
+        2.3863173143332204
+      ],
+      "switched_sites": 0.0,
+      "steps_with_switch": 0,
+      "fallback_links": 0.0,
+      "mean_CD": 0.10399757227641127,
+      "residual_fraction": [
+        0.27486260510835503,
+        0.4563032711700612
+      ],
+      "residual_spectrum": {
+        "resolution_Hz": 4.667081518357187,
+        "frequency_Hz": [
+          42.00373366521468,
+          42.00373366521468
+        ],
+        "cycles_per_step": [
+          0.0009334163036714375,
+          0.0009334163036714375
+        ],
+        "Strouhal_chord": [
+          0.37336652146857496,
+          0.37336652146857496
+        ],
+        "cycle_rms": [
+          [
+            0.003564974956877352,
+            0.0006709374066000985
+          ],
+          [
+            0.0035650987699098694,
+            0.0006709631621142243
+          ],
+          [
+            0.00356508323351054,
+            0.0006709627018384132
+          ]
+        ]
+      },
+      "peak_provisional_mass_error_kg": 7.789313335874603e-10,
+      "sampled": {
+        "max_lattice_mach": 0.1327737102810341,
+        "peak_density_departure": 0.02329200434967693,
+        "max_sgs_ratio": 89.9762133600891
+      },
+      "changes_per_cycle": 0.0,
+      "work_on_switch_steps": 0.0,
+      "work_on_regular_steps": 2.3904369060843744,
+      "absolute_work_fraction_on_switch_steps": 0.0,
+      "posthoc_geometry": {
+        "lines": [
+          {
+            "normal": "x+z",
+            "bound": "max",
+            "levels": [
+              23.5,
+              23.5
+            ],
+            "projection_range": [
+              23.485694465457346,
+              23.51568712892716
+            ],
+            "steps": [
+              1511,
+              3166
+            ]
+          }
+        ],
+        "work_on_line_changes": 0.004512943293624033,
+        "lift_N": {
+          "steps": [
+            3168,
+            3170,
+            1513,
+            1515
+          ],
+          "peak_jumps": [
+            7.303393105997404e-05,
+            4.868002154299563e-05,
+            4.465652132843416e-05,
+            1.7554576562985182e-05
+          ],
+          "median_jump": 1.5365043360949203e-06
+        },
+        "drag_N": {
+          "steps": [
+            3168,
+            1513,
+            3169,
+            3170
+          ],
+          "peak_jumps": [
+            4.959987056990956e-05,
+            3.301329084414925e-05,
+            2.143417663706508e-05,
+            1.8616087895277807e-05
+          ],
+          "median_jump": 4.672497162989432e-08
+        },
+        "moment_Nm": {
+          "steps": [
+            3168,
+            3170,
+            1513,
+            1515
+          ],
+          "peak_jumps": [
+            3.030456717354275e-06,
+            2.2015927313592464e-06,
+            1.935194192461984e-06,
+            7.337705548848388e-07
+          ],
+          "median_jump": 1.0778325209119498e-08
+        },
+        "mass_error_kg": {
+          "steps": [
+            3167,
+            3166,
+            1512,
+            1511
+          ],
+          "peak_jumps": [
+            4.604192711757603e-11,
+            3.80794254493864e-11,
+            2.963678843015573e-11,
+            2.7231603734402943e-11
+          ],
+          "median_jump": 1.6258004177638757e-14
+        }
+      }
+    }
+  ],
+  "replay_sha256": "6dfc721ade8cbd9a451f2ccd20615954f393937805cbc5e4304e0d0ae9c8d600",
+  "fitted_center_parity": {
+    "roma": {
+      "work_change": 0.0,
+      "same_history": true,
+      "same_samples": true
+    },
+    "sharp": {
+      "work_change": 0.0,
+      "same_history": true,
+      "same_samples": true
+    },
+    "bao5": {
+      "work_change": 0.0,
+      "same_history": true,
+      "same_samples": true
+    }
+  },
+  "bracket_sha256": "f50cddd22acc0c8bdac3789fa79b7eef0f4f1f436b1c1346b54569d94860aa56",
+  "center_references": {
+    "below": {
+      "work": 0.29831266952727115,
+      "history_sha256": "5e2044b847d663320912362532fd5d48c4d182616b891d9bb360949332255c18"
+    },
+    "above": {
+      "work": -0.13780526304138385,
+      "history_sha256": "2d2f034c7351b08fc18eaf28e934710d9362e943fd551d74fe49a7e2fb6562c7"
+    }
+  },
+  "bracket_difference": {
+    "center": -0.436117932568655,
+    "mean": -0.019359165281389333,
+    "mean_minus_center": 0.4167587672872657,
+    "minimum": -0.0774129446782097,
+    "maximum": 6.132926644614178e-05,
+    "rms_spread": 0.03351658395572612,
+    "mean_by_abs_offset": [
+      -8.132947265881985e-05,
+      -5.124727447264332e-06,
+      6.131882527782295e-05,
+      -0.07741152575072907
+    ],
+    "max_pair_difference": 2.8378549612462223e-06,
+    "split_means": [
+      -1.0005323690498447e-05,
+      -0.03870832523908817
+    ],
+    "half_split_difference": 0.019349159957698835,
+    "signs_opposing_center": 2,
+    "midpoint_reverses_center": false,
+    "split_means_agree_in_sign": true,
+    "temporal_screen": {
+      "center_range": [
+        -0.43639614734228205,
+        -0.4358393011061479
+      ],
+      "split_ranges": [
+        [
+          -4.520830110465307e-05,
+          2.5197663284536043e-05
+        ],
+        [
+          -0.04289709013871644,
+          -0.03451953239681886
+        ]
+      ],
+      "pooled_range": [
+        -0.021471149219910547,
+        -0.017247167366767163
+      ],
+      "opposite_offsets": [
+        -0.3125,
+        0.3125
+      ],
+      "reversal_survives_screen": false
+    }
+  }
+}

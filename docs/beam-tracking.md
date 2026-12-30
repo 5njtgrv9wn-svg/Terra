@@ -1,0 +1,117 @@
+# Tracking the cantilever mode across releases
+
+The sharp-wall [cantilever releases](beam-wing.md) show a change of sign in a twist-dominated oscillation between 91% and 92% of 27.7368 m/s. Across 18 matched fits the weakest dry-mass shape correlation between those two speeds is **0.99977**. The strongest competing shape scores 0.343. A switch between fitted poles is unlikely to explain this sign change.
+
+The [combined screen](../tools/beam_growth.py) still reports **uncertain at 91%**. Its earliest quarter-chord tip fit has a 21.1% residual, above the 20% descriptive criterion. The shape result cannot promote that case to verified decay or establish a flutter speed.
+
+![Cantilever frequencies, growth and shape correlations by speed](figures/beam-tracking.png)
+
+The table uses rank 6 and 0.55–1.50 s. The rate range spans 18 fits. Dry 1 gives the first dry mode’s share of the tracked shape in the mass norm. The displacement residual includes all retained pole pairs and a trend. The last column follows the original combined motion and load checks.
+
+| Speed | m/s | Hz | Rate (s⁻¹) | Rate range (s⁻¹) | Dry 1 | Residual | Screen |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| 70% | 19.416 | 10.808 | −1.486 | −1.491 to −1.409 | 4.9% | 6.38% | uncertain |
+| 80% | 22.189 | 10.423 | −1.090 | −1.095 to −0.974 | 9.4% | 4.39% | uncertain |
+| 90% | 24.963 | 9.952 | −0.220 | −0.228 to −0.184 | 16.9% | 1.46% | uncertain |
+| 91% | 25.240 | 9.900 | −0.094 | −0.102 to −0.069 | 17.9% | 1.25% | uncertain |
+| 92% | 25.518 | 9.847 | +0.041 | +0.026 to +0.058 | 18.9% | 1.06% | growth |
+| 95% | 26.350 | 9.681 | +0.510 | +0.480 to +0.510 | 22.2% | 0.59% | growth |
+| 97% | 26.905 | 9.567 | +0.882 | +0.841 to +0.883 | 24.7% | 0.36% | growth |
+| 100% | 27.737 | 9.390 | +1.552 | +1.539 to +1.554 | 28.7% | 0.15% | growth |
+
+## Which motion is being followed?
+
+All 126 adjacent-speed comparisons agree in both directions. The weakest match is 0.9845 from 90% to 80%. Of those 126 comparisons, 114 offer a competing pole at the lower speed. The strongest competitor scores 0.415. Matching by stiffness, closest frequency or largest twist would give the same selections across these releases.
+
+At 70%, the 0.55–1.50 s rank-6 fit contains two substantial oscillations. The 4.126 Hz pair decays at −3.016 s⁻¹ and the 10.808 Hz pair at −1.486 s⁻¹. In the six fits beginning at 0.35 s, selecting by the largest mass-weighted displacement alone would pick the lower frequency. Across all windows a fit using only the tracked pair misses 58–77% of the mass-weighted motion at this speed. Other poles matter even when twist is well described.
+
+At 91%, the tracked rate ranges from −0.1025 to −0.0687 s⁻¹. At 92% it ranges from +0.0261 to +0.0583 s⁻¹. The two reference fits give 9.900 and 9.847 Hz respectively. These windows overlap. Their ranges describe sensitivity to analysis choices, without independent repetitions or statistical confidence bounds.
+
+Similar shapes at neighboring speeds still allow a substantial change from one end of the sweep to the other. Directly comparing 70% with 100% gives a mass-weighted score of 0.874–0.884. In the reference fits the phase of nose-up tip twist relative to downward tip-axis motion changes from −165.5° to −107.5°. Increasing the speed changes how the first two dry modes participate.
+
+## How to repeat the analysis
+
+Use the completed small-pulse directories from [the matched release study](beam-wing.md#matched-speeds-and-walls). Generate the case inputs, if needed, with `python -m tools.beam_study --generate runs/tracking-inputs --walls sharp --control small --levels 16 --speeds 70 80 90 91 92 95 97 100`. Follow the linked pilot and release instructions separately. The following commands read the completed histories without starting a flow solver.
+
+```sh
+export OPENBLAS_NUM_THREADS=1 VECLIB_MAXIMUM_THREADS=1 OMP_NUM_THREADS=1
+python -m tools.beam_tracking runs --orbit docs/studies/beam-orbit.json \
+  --out runs/beam-tracking.json
+python -m tools.beam_tracking runs/beam-tracking.json --plot \
+  --out runs/beam-tracking.png
+python -m pytest -q tests/test_beam_tracking.py
+```
+
+The [analysis tool](../tools/beam_tracking.py) expects `cantilever-sharp-<percent>-16-small` folders. All runs start at rest with a 0.0002 m/s, one-cycle 8 Hz transverse gust. The analysis checks the exact cases, clocks, completion, endpoint equilibrium, displacement and velocity updates, tip motion and root loads. All six input digests for each of the eight releases in the [tracking report](studies/beam-tracking.json) match the corresponding files in the [release archive](studies/beam-wing.json).
+
+The compact report retains complete complex shapes for the reference fit. Use `--full` for all shapes and `--partial` to identify gaps in an incomplete release matrix. A partial run requires the anchor release and ignores unfinished time histories.
+
+## Identification and matching
+
+1. Solve $K\Phi=M\Phi\Omega^2$ with $\Phi^T M\Phi=I$ using the dry beam stiffness and consistent mass. The first three dry frequencies are 3.511, 12.072 and 21.043 Hz. The eight coordinates comprise four semichord-scaled bending amplitudes followed by four nose-up twist amplitudes. Recover mass-normalized dry motion $x=\Phi^T M q$ and conjugate load $F=\Phi^T Q$.
+2. Use the first two dry motion channels in Terra's [joint matrix pencil](../terra/response.py), following [Hua and Sarkar](https://intra.ece.ucr.edu/~yhua/MPM.pdf). Fit the six combinations of starts **0.35, 0.55, 0.75 s** and stops **1.25, 1.50 s**, each at ranks **4, 6, 8**. Use 0.55–1.50 s and rank 6 as the reference. The earlier stop is an additional sensitivity check. The archive includes the actual first and last accepted timestamps.
+3. The pencil estimates positive-frequency poles $s=\sigma+i2\pi f$ using uniformly averaged blocks. Keep the existing pencil limits of 1.5 cycles or more, at least four blocks per cycle and at most 40 e-foldings in magnitude. The four-block limit excludes the highest dry frequency of 145.7 Hz in the reference window. At every native time sample, fit the retained pole pairs plus an offset and linear trend simultaneously to all eight dry coordinates. Fit velocities and endpoint forces separately on that same basis. The displacement convention is $\operatorname{Re}\{A\exp[s(t-\bar t)]\}$, with $A$ mapped back into the original eight coordinates. There is no frequency band chosen around an expected flutter mode.
+4. Start at 100% speed with the pole contributing the largest norm of tip twist. At the next lower speed choose the highest mass-weighted modal assurance criterion (MAC), then require the reverse comparison to select the starting pole. This is a complex weighted form of [Allemang's criterion, §3.1](https://www.researchgate.net/publication/241159992_The_Modal_Assurance_Criterion_MAC_Twenty_Years_of_Use_and_Abuse).
+
+$$
+\operatorname{MAC}_M(A,B)=
+\frac{|A^H M B|^2}{(A^H M A)(B^H M B)} .
+$$
+
+The score is unchanged by arbitrary nonzero complex scaling of either vector, including a time-origin shift. Ties to $10^{-12}$, numerically zero correlation or a failed reverse match stop continuation. No frequency or growth prior breaks ties. A single available pole has no runner-up. The report records all candidates, alternative choices by stiffness-weighted MAC, nearest frequency, twist and displacement magnitude, and skipped releases in partial reports. The four-channel motion and load screen is recomputed separately with its existing thresholds.
+
+## Residuals and sensitivity
+
+Measure residuals against the norm of the linearly detrended signal. For displacement, use either the dry mass norm $\|x\|_2$ or stiffness norm $\|\Omega x\|_2$ over samples and coordinates. Refit the selected pair alone with trend for the single-pair residual. A pair's strength is its reconstructed signal norm from the simultaneous fit divided by the detrended record norm. These strengths can exceed one because the fitted components can partially cancel.
+
+The dry modal mass shares of a complex shape are $|(\Phi^T M A)_j|^2/(A^H M A)$. Multiplying the numerator by $\omega_j^2$ and changing the denominator to $A^H K A$ gives stiffness shares. They describe the fitted shape. They do not give the time-averaged energy fractions of a multi-frequency record.
+
+Across all 144 fits the first two dry modes carry 99.12–99.71% of the tracked shape by mass and 96.33–99.04% by stiffness. At each speed the lowest mass-weighted correlation with its reference fit exceeds 0.9996.
+
+For each fitted amplitude check the independently fitted velocity against $DA$ and the fitted force against $(K+DC+D^2M)A$, with $D=2\tanh(s\Delta t/2)/\Delta t$ from the native Newmark step. Normalize by the predicted magnitude using the mass norm for velocity and inverse-stiffness norm for load. These tests address the quality of a fitted exponential. The complete recorded trajectory obeys a separate per-step equilibrium check.
+
+The velocity and force mismatches reach 1.58% and 8.45% respectively. The relative norms of the full-record discrete equilibrium and kinematic defects are below $3\times10^{-14}$. The difference measures the effect of fitting a small family of exponentials.
+
+### Does the fitted load supply the expected work?
+
+Let $a,V,F$ be the fitted displacement, velocity and force amplitudes of one pole in the mass-normalized dry basis, with $a=\Phi^T M A$ and $C_m=\Phi^T C\Phi$. Average over an arbitrary common phase at a fixed time. Divide the net input power by twice the structural energy to obtain
+
+$$
+g_W=\frac{\operatorname{Re}\{V^H(F-C_m V)\}}
+{\|V\|_2^2+\|\Omega a\|_2^2}.
+$$
+
+An exact Newmark pole satisfies $V=Da$ and $F-C_m V=\Omega^2 a+DV$, so $g_W=\operatorname{Re}D$. This check uses the **fitted** $V,F$ in the numerator. It can expose errors in load phase even if the displacement fit looks good. It omits cross terms between poles and shares the same recorded trajectory. Use the [combined screen](beam-growth.md) for integrated work on the actual motion.
+
+All 144 estimates of $g_W$ agree in sign with the tracked pole. Across all 18 fits at 91%, $g_W$ ranges from −0.1092 to −0.0811 s⁻¹. At 92% it ranges from +0.0327 to +0.0527 s⁻¹. The largest absolute difference from $\operatorname{Re}D$ at those two speeds is 0.0351 s⁻¹ at rank 4, 0.0131 s⁻¹ at rank 6 and less than 0.00007 s⁻¹ at rank 8.
+
+### Changing which modes seed the fit
+
+As an additional observability check after the initial fits, repeat the 0.55–1.50 s rank-8 pencil with the first **four** dry motion channels. Match its poles to the two-channel rank-8 result by dry-mass MAC. Neither this check nor the archived vortex comparison affects the tracked choices.
+
+All eight matches exceed 0.99998. The largest differences between the two-channel and four-channel fits are 0.0086 Hz and 0.0343 s⁻¹, both at 80%. Some weaker poles are unreliable. For instance, the four-channel fit at 100% also finds 20.76 Hz near the third dry mode. Its fitted force differs from the predicted force by 108%.
+
+The original joint fit of twist, axis motion and clamp loads shows a larger sensitivity at 80%. For 0.75–1.50 s at rank 4 the two dry channels give −1.095 s⁻¹ and the joint fit gives −0.824 s⁻¹. At rank 8 they give −1.091 and −1.088 s⁻¹. All three single-tone quarter-chord tip fits at 80% exceed the original residual limit.
+
+## Comparison with the vortex-lattice shape
+
+The optional `--orbit` input uses the six fields of `reference` in the [prescribed-orbit archive](studies/beam-orbit.json). It checks unit positive tip twist and the dry beam equation with the 12 × 24 [neutral lattice](neutral-mode.md) clock. The stored digest covers only those six fields, serialized as sorted compact JSON. Additional prescribed-flow cases do not change it.
+
+That lattice gives a neutral motion at 26.992 m/s and 7.121 Hz, with 81.3% of its modal mass share in the first dry shape. At 27.737 m/s the tracked 9.390 Hz component has 28.7% in that shape. Its MAC against the lattice shape is 0.718 by mass and 0.874 by stiffness. A weak 5.190 Hz competitor gives 0.865 by mass and 0.694 by stiffness. It represents just 0.26% of the detrended mass-weighted displacement norm. A high score on one metric would be insufficient to identify this weak pole with the lattice solution.
+
+These are different speeds and aerodynamic models. The measured 7.8 Hz was a pooled average for several [tunnel configurations](molyneux.md). The histories here come from one 16-cell-per-chord grid, one wall treatment and one gust amplitude. Mode continuity over those histories cannot establish convergence in time step, grid, wall model, excitation or structural resolution.
+
+## Matching grids at the same speed
+
+Use the 90% release on the uniform 16-cell grid as the reference for a separate comparison. The two uniform grids are U16 and U24. The optional B16, B24 and B32 runs keep a fine grid around the wing and coarsen the exterior by 2:1, with the exact bounds in [the grid controls](../tools/beam_grid.py). After those histories are complete, run
+
+~~~sh
+python -m tools.beam_tracking runs --grids runs/beam-tracking.json \
+  --out runs/beam-tracking-uniform.json
+python -m tools.beam_tracking runs --grids runs/beam-tracking.json \
+  --boxes 16 24 32 --out runs/beam-tracking-boxes.json
+~~~
+
+Give the tool the speed report produced from the **same** U16 trajectory. It checks all six U16 file digests, its candidate frequencies and rates, the declared input and box bounds, the common Terra and ASTRA source and build identities, and each dry operator. The optional refinement driver has its own digest. The separate [grid diagnostics](../tools/beam_grid.py) cover pilot agreement, interface fluxes and inlet comparisons.
+
+For each rank and interval, start from the U16 pole selected in the speed sweep. Compare each other grid directly with U16, then require every pair of grids to select the same poles reciprocally. A pair can disagree even if both match U16. Report all links and compute rate differences only for consistent pairs, second grid minus first. Each exponential fit uses the grid's native clock and its own $D$. No force or motion is interpolated between grids. Thin-wing resolution, wall alignment, time step and the placement of the coarse interface can all affect the result.

@@ -1,0 +1,22 @@
+{
+  "dry_first_Hz": 101.8210765567024,
+  "immersed_first_Hz": [
+    54.681706798220326,
+    54.62225608265961
+  ],
+  "shift_fraction": -0.00108721397047995,
+  "rigid_CL": 0.3117018448538461,
+  "rigid_CD": 0.25257165980321145,
+  "first_peak_m": 4.125233316078341e-05,
+  "first_peak_time_s": 0.009258040428621186,
+  "motion_Hz": 55.77963823771754,
+  "checks": {
+    "still_frequency": true,
+    "still_time_step": true,
+    "rigid_lift": false,
+    "rigid_drag": false,
+    "peak_height": true,
+    "peak_time": true,
+    "motion_frequency": true
+  }
+}

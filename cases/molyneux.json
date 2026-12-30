@@ -1,0 +1,57 @@
+{
+  "study": "Molyneux, ARC R&M 2796, untapered wing at zero sweep and incidence",
+  "source": "https://reports.aerade.cranfield.ac.uk/bitstream/handle/1826.2/3348/arc-rm-2796.pdf?isAllowed=y&sequence=1",
+  "input": {
+    "span_ft": 4.0,
+    "chord_ft": 1.0,
+    "axis_over_c": 0.35,
+    "mass_lbm_per_ft": 1.2,
+    "station_over_span": 0.7,
+    "bending_lbf_ft_per_rad": 417.0,
+    "torsion_lbf_ft_per_rad": 27.8,
+    "mass_axes_over_c": [0.40, 0.45, 0.50],
+    "radius_over_c": [0.259, 0.249, 0.235],
+    "alternate_radius_over_c": [0.179, 0.209, 0.235]
+  },
+  "controls": {
+    "reference": {"m":12, "n":24, "wake_chords":20, "count":4, "rho":1.225, "mirror":false},
+    "direct": {"m":4, "n":10, "wake_chords":8},
+    "k_scan": [0.015, 2.0, 145],
+    "contour_samples": 8192,
+    "speed_ratios": [0.60, 0.95, 0.99, 1.01, 1.05],
+    "release_ratios": [0.95, 1.0, 1.05],
+    "duration_s": 2.5,
+    "incidence_deg": 0.000005,
+    "fit_starts_s": [1.0, 1.25]
+  },
+  "measurements": {
+    "zero_sweep_speed_ft_s": [117,103,91],
+    "still_air_modified_tip_Hz": [[3.6,14.9,23.3],[3.6,14.5,22.6],[3.5,13.9,21.6]],
+    "still_air_description": ["flexure", "torsion", "flexure"],
+    "pooled_frequency_Hz": 7.8,
+    "pooled_frequency_scope": "Fig. 9 mean across inertia axes and sweep angles for taper 1:1"
+  },
+  "loring_companion": {
+    "experiment": "https://doi.org/10.4271/440156",
+    "geometry_and_measured_modes": "https://purehost.bath.ac.uk/ws/portalfiles/portal/346632734/240187257_Redacted.pdf#page=133",
+    "density_and_inertia_check": "https://doi.org/10.3390/aerospace7110161",
+    "input": {
+      "span_m": 2.0574,
+      "chord_m": 0.3048,
+      "axis_over_c": 0.30,
+      "mass_axis_over_c": 0.423,
+      "axis_radius_over_c": 0.2795,
+      "mass_kg_per_m": 8.047,
+      "EI_Nm2": 677.3,
+      "GJ_Nm2": 1018.9,
+      "air_kg_per_m3": 1.11,
+      "mirror": true
+    },
+    "measurements": {
+      "speed_m_s": 90.3,
+      "frequency_Hz": 10.2,
+      "dry_Hz": [1.29,7.70,18.1,21.00],
+      "dry_description": ["flexure", "flexure", "torsion", "flexure"]
+    }
+  }
+}

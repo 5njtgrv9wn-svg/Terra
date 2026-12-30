@@ -1,0 +1,3651 @@
+{
+  "runs": [
+    {
+      "run": "layer-shear-128",
+      "kind": "shear",
+      "marker_kernel": "roma",
+      "astra_sha256": {
+        "astra_les.py": "248d87ff9aac468ec8e1c914d1e98e329598fd7c6f81b4022983b4d2cb9cb485",
+        "flow.cpp": "63b900dd85633032916685611aa24f9aba4ae763749ac6e3f5090b615f8d319a",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "9dbd32c2e9a511e5aacfdbd1aa991f913fe0b644a270b84903c5b62e5fd8172b",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed"
+      },
+      "n": 128,
+      "periods": 8,
+      "dt_s": 9.765625e-05,
+      "dx_m": 0.0003125,
+      "steps": 40960,
+      "full_solid_error": 0.03568394795990274,
+      "solid_departure_from_plane_mean": 6.062644300317397e-11,
+      "max_ratio": 0.9997843129684385,
+      "max_iterations": 6,
+      "max_slip_m_s": 2.2881800139458488e-12,
+      "continuum_error": {
+        "solid": 0.035683947959902804,
+        "fluid": {
+          "wall": 0.03568460692112668,
+          "traction": 0.049570077800917496,
+          "velocity": 0.049073287951844076
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 1.5140557131268696e-07,
+        "fluid": {
+          "wall": 1.5537369124966065e-07,
+          "traction": 2.37365454349551e-07,
+          "velocity": 1.3780507886206473e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.035684087502136176,
+          "fluid": {
+            "wall": 0.03568475036360434,
+            "traction": 0.049570316123567784,
+            "velocity": 0.04907356964826954
+          }
+        },
+        "linear": {
+          "solid": 0.006774053023107151,
+          "fluid": {
+            "wall": 0.006773415586308995,
+            "traction": 0.00940262652984552,
+            "velocity": 0.009269225625113285
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 2.502200293048926e-10,
+        "kinetic_J": 3.460598425487577e-11,
+        "damping_W": 7.902632647898484e-10,
+        "supply_W": 3.574834030883194e-09,
+        "solid_residual_W": -2.0679515313825692e-25,
+        "total_residual_W": -5.997059441009451e-23,
+        "fluid": {
+          "kinetic_J": 1.1106157233866036e-10,
+          "viscous_W": 2.784570766093406e-09,
+          "to_solid_W": -2.784570766093346e-09
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 2.6064849025366116e-10,
+        "kinetic_J": 3.604609804777343e-11,
+        "damping_W": 8.231994023149348e-10,
+        "supply_W": 3.724352109657807e-09,
+        "solid_residual_W": 1.7155611060661499e-16,
+        "total_residual_W": -1.510928212466806e-11,
+        "fluid": {
+          "kinetic_J": 1.2216932491374602e-10,
+          "viscous_W": 2.91626198946754e-09,
+          "to_solid_W": -2.9011525357867615e-09
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 8.231993160868766e-10,
+        "fluid": {
+          "predictor_loss_W": 2.867172847074116e-09,
+          "projection_loss_W": 3.398033622489084e-11,
+          "endpoint_to_solid_W": -2.901153183298748e-09,
+          "time_quadrature_W": -1.0922710661393397e-15,
+          "recovered_traction_error": 4.347042012042975e-15,
+          "unsupported_impulse_fraction": 3.0138398363591365e-14
+        },
+        "supply_W": 3.724351407114542e-09,
+        "residual_W": -2.754511439801582e-22
+      },
+      "departure_from_replay": {
+        "solid": 5.061396996137137e-10,
+        "fluid": {
+          "wall": 5.038852483357276e-10,
+          "traction": 6.621003209519723e-10,
+          "velocity": 6.961384441200243e-10
+        }
+      },
+      "history_relative_l2": {
+        "fluid_wall": 1.490390513440803e-09,
+        "fluid_traction": 3.057585695325733e-07
+      },
+      "fluid": {
+        "displacement_m": {
+          "amplitude": 7.206867319415668e-05,
+          "exact_amplitude": 7.061207175377277e-05,
+          "phase_deg": -55.33362477786619,
+          "exact_phase_deg": -53.68216532765119,
+          "complex_error": 0.03568460692112668,
+          "phase_error_deg": -1.6514594502150004,
+          "last_period_change": 1.4727164605479404e-07
+        },
+        "traction_Pa": {
+          "amplitude": 0.09326822653055891,
+          "exact_amplitude": 0.08886643804860281,
+          "phase_deg": -98.72094473941691,
+          "exact_phase_deg": -98.61320523093498,
+          "complex_error": 0.049570077800917496,
+          "phase_error_deg": -0.10773950848194135,
+          "last_period_change": 2.2377000825643888e-07
+        },
+        "nearest_plane_vs_wall": 0.018490211674007533,
+        "gather_vs_wall": 7.509966233325723e-10,
+        "roma_bias": {
+          "real": -0.24441358538341176,
+          "imag": 0.007954522517825136,
+          "limit": -0.25277777777777777
+        },
+        "linear_bias": {
+          "real": 0.0491183233644088,
+          "imag": -0.000886109196088225,
+          "limit": 0.050000000000000044
+        },
+        "half_plane_linear_bias": {
+          "real": -0.218943880049598,
+          "imag": 0.005834988285266518,
+          "limit": -0.22499999999999998
+        }
+      }
+    },
+    {
+      "run": "layer-shear-16",
+      "kind": "shear",
+      "marker_kernel": "roma",
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "n": 16,
+      "periods": 8,
+      "dt_s": 0.00625,
+      "dx_m": 0.0025,
+      "steps": 640,
+      "full_solid_error": 0.3046898936889326,
+      "solid_departure_from_plane_mean": 2.640214312099216e-10,
+      "max_ratio": 0.9950958551386124,
+      "max_iterations": 6,
+      "max_slip_m_s": 3.7174966392782016e-12,
+      "continuum_error": {
+        "solid": 0.30468989368893273,
+        "fluid": {
+          "wall": 0.30470631788805375,
+          "traction": 0.42334173306056705,
+          "velocity": 0.37885984286858304
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 2.50725003297552e-07,
+        "fluid": {
+          "wall": 2.5178583707842757e-07,
+          "traction": 2.887080055291683e-07,
+          "velocity": 1.018474774087513e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.3046900983682249,
+          "fluid": {
+            "wall": 0.3047065253722656,
+            "traction": 0.42334206335634483,
+            "velocity": 0.37886029754457096
+          }
+        },
+        "linear": {
+          "solid": 0.04431808603111584,
+          "fluid": {
+            "wall": 0.04430510807098849,
+            "traction": 0.06145713658974457,
+            "velocity": 0.05498028728797483
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 2.502200293048926e-10,
+        "kinetic_J": 3.460598425487577e-11,
+        "damping_W": 7.902632647898484e-10,
+        "supply_W": 3.574834030883194e-09,
+        "solid_residual_W": -2.0679515313825692e-25,
+        "total_residual_W": -5.997059441009451e-23,
+        "fluid": {
+          "kinetic_J": 1.1106157233866036e-10,
+          "viscous_W": 2.784570766093406e-09,
+          "to_solid_W": -2.784570766093346e-09
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 3.1810187141508106e-10,
+        "kinetic_J": 4.387364177259251e-11,
+        "damping_W": 1.0056864520931547e-09,
+        "supply_W": 4.662262754528302e-09,
+        "solid_residual_W": 2.375269940810231e-16,
+        "total_residual_W": 3.873621905564132e-11,
+        "fluid": {
+          "kinetic_J": 2.0493911118360448e-10,
+          "viscous_W": 3.617840083379506e-09,
+          "to_solid_W": -3.656576064908153e-09
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 1.0041368425717293e-09,
+        "fluid": {
+          "predictor_loss_W": 3.1688127782517636e-09,
+          "projection_loss_W": 4.877642875392986e-10,
+          "endpoint_to_solid_W": -3.6565770657910645e-09,
+          "time_quadrature_W": -5.636003386466225e-12,
+          "recovered_traction_error": 7.336465485648016e-16,
+          "unsupported_impulse_fraction": 3.5945246590700964e-16
+        },
+        "supply_W": 4.655077904976328e-09,
+        "residual_W": 2.481541837659083e-24
+      },
+      "departure_from_replay": {
+        "solid": 7.077807921532654e-08,
+        "fluid": {
+          "wall": 7.077808006045457e-08,
+          "traction": 7.886770235834866e-08,
+          "velocity": 7.354872065930066e-08
+        }
+      },
+      "history_relative_l2": {
+        "fluid_wall": 6.571442423450612e-08,
+        "fluid_traction": 7.292641508363841e-08
+      },
+      "fluid": {
+        "displacement_m": {
+          "amplitude": 7.962742712057995e-05,
+          "exact_amplitude": 7.061207175377277e-05,
+          "phase_deg": -68.65230049891925,
+          "exact_phase_deg": -53.68216532765119,
+          "complex_error": 0.30470631788805375,
+          "phase_error_deg": -14.97013517126806,
+          "last_period_change": 1.6030681093217929e-06
+        },
+        "traction_Pa": {
+          "amplitude": 0.12493377776194163,
+          "exact_amplitude": 0.08886643804860281,
+          "phase_deg": -104.4336973451859,
+          "exact_phase_deg": -98.61320523093498,
+          "complex_error": 0.42334173306056705,
+          "phase_error_deg": -5.820492114250947,
+          "last_period_change": 1.762962894282698e-06
+        },
+        "nearest_plane_vs_wall": 0.13686974163541338,
+        "gather_vs_wall": 1.1315273905892601e-15,
+        "roma_bias": {
+          "real": -0.18933018731663137,
+          "imag": 0.045449086280012485,
+          "limit": -0.25277777777777777
+        },
+        "linear_bias": {
+          "real": 0.042055686690894156,
+          "imag": -0.006690663471493261,
+          "limit": 0.050000000000000044
+        },
+        "half_plane_linear_bias": {
+          "real": -0.1781004176436562,
+          "imag": 0.03668954473683428,
+          "limit": -0.22499999999999998
+        }
+      }
+    },
+    {
+      "run": "layer-shear-32",
+      "kind": "shear",
+      "marker_kernel": "roma",
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "n": 32,
+      "periods": 8,
+      "dt_s": 0.0015625,
+      "dx_m": 0.00125,
+      "steps": 2560,
+      "full_solid_error": 0.14826960444181228,
+      "solid_departure_from_plane_mean": 1.6587867204954857e-10,
+      "max_ratio": 0.9998664252423597,
+      "max_iterations": 6,
+      "max_slip_m_s": 2.449776828029335e-12,
+      "continuum_error": {
+        "solid": 0.1482696044418124,
+        "fluid": {
+          "wall": 0.14827804710491768,
+          "traction": 0.20603019746610696,
+          "velocity": 0.1964675843859724
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 1.5466076336141802e-07,
+        "fluid": {
+          "wall": 1.5811536622115322e-07,
+          "traction": 2.192238658413152e-07,
+          "velocity": 1.193564796578027e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.14826973521030143,
+          "fluid": {
+            "wall": 0.1482781814487858,
+            "traction": 0.20603042915739816,
+            "velocity": 0.19646787296407495
+          }
+        },
+        "linear": {
+          "solid": 0.02504181159047436,
+          "fluid": {
+            "wall": 0.025034512053701045,
+            "traction": 0.03470506907448529,
+            "velocity": 0.032730520366267654
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 2.502200293048926e-10,
+        "kinetic_J": 3.460598425487577e-11,
+        "damping_W": 7.902632647898484e-10,
+        "supply_W": 3.574834030883194e-09,
+        "solid_residual_W": -2.0679515313825692e-25,
+        "total_residual_W": -5.997059441009451e-23,
+        "fluid": {
+          "kinetic_J": 1.1106157233866036e-10,
+          "viscous_W": 2.784570766093406e-09,
+          "to_solid_W": -2.784570766093346e-09
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 2.903013191754513e-10,
+        "kinetic_J": 4.011337471529001e-11,
+        "damping_W": 9.169098524523495e-10,
+        "supply_W": 4.1668136212630825e-09,
+        "solid_residual_W": 1.9360180403757816e-16,
+        "total_residual_W": -3.645754565805053e-11,
+        "fluid": {
+          "kinetic_J": 1.5784809688074794e-10,
+          "viscous_W": 3.2863613144687833e-09,
+          "to_solid_W": -3.249903575208929e-09
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 9.168217567621042e-10,
+        "fluid": {
+          "predictor_loss_W": 3.0710460782110552e-09,
+          "projection_loss_W": 1.7885815375283383e-10,
+          "endpoint_to_solid_W": -3.249904231963878e-09,
+          "time_quadrature_W": -3.1322498654443176e-13,
+          "recovered_traction_error": 1.1523415402776566e-15,
+          "unsupported_impulse_fraction": 3.0403325965790275e-15
+        },
+        "supply_W": 4.1664127637394385e-09,
+        "residual_W": -1.075334796318936e-23
+      },
+      "departure_from_replay": {
+        "solid": 6.5422765273128665e-09,
+        "fluid": {
+          "wall": 6.542276883934656e-09,
+          "traction": 8.130585877791897e-09,
+          "velocity": 7.401664121279195e-09
+        }
+      },
+      "history_relative_l2": {
+        "fluid_wall": 6.218451326406222e-09,
+        "fluid_traction": 7.830661007829313e-09
+      },
+      "fluid": {
+        "displacement_m": {
+          "amplitude": 7.606034572402256e-05,
+          "exact_amplitude": 7.061207175377277e-05,
+          "phase_deg": -60.676730751560655,
+          "exact_phase_deg": -53.68216532765119,
+          "complex_error": 0.14827804710491768,
+          "phase_error_deg": -6.994565423909467,
+          "last_period_change": 3.8374796641453937e-07
+        },
+        "traction_Pa": {
+          "amplitude": 0.1069902666625126,
+          "exact_amplitude": 0.08886643804860281,
+          "phase_deg": -100.1401659511744,
+          "exact_phase_deg": -98.61320523093498,
+          "complex_error": 0.20603019746610696,
+          "phase_error_deg": -1.5269607202394169,
+          "last_period_change": 4.826055129910607e-07
+        },
+        "nearest_plane_vs_wall": 0.071585606834055,
+        "gather_vs_wall": 4.803586589211259e-16,
+        "roma_bias": {
+          "real": -0.21980663402828365,
+          "imag": 0.02748984712856381,
+          "limit": -0.25277777777777777
+        },
+        "linear_bias": {
+          "real": 0.04636394297770602,
+          "imag": -0.003556186808754136,
+          "limit": 0.050000000000000044
+        },
+        "half_plane_linear_bias": {
+          "real": -0.2009889600369684,
+          "imag": 0.021010478354344803,
+          "limit": -0.22499999999999998
+        }
+      }
+    },
+    {
+      "run": "layer-shear-64",
+      "kind": "shear",
+      "marker_kernel": "roma",
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "n": 64,
+      "periods": 8,
+      "dt_s": 0.000390625,
+      "dx_m": 0.000625,
+      "steps": 10240,
+      "full_solid_error": 0.07237270788986085,
+      "solid_departure_from_plane_mean": 4.5266973857372246e-11,
+      "max_ratio": 0.9997806800873213,
+      "max_iterations": 6,
+      "max_slip_m_s": 1.976581877728122e-12,
+      "continuum_error": {
+        "solid": 0.07237270788986087,
+        "fluid": {
+          "wall": 0.07237521319388968,
+          "traction": 0.10054827153278172,
+          "velocity": 0.0984204079460887
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 1.4983988585322916e-07,
+        "fluid": {
+          "wall": 1.5362582741522752e-07,
+          "traction": 2.2812938526124374e-07,
+          "velocity": 1.3124731741733775e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.07237284503141006,
+          "fluid": {
+            "wall": 0.07237535408946459,
+            "traction": 0.10054850784069284,
+            "velocity": 0.09842069207823212
+          }
+        },
+        "linear": {
+          "solid": 0.013201174000109462,
+          "fluid": {
+            "wall": 0.013198850510633204,
+            "traction": 0.018312338095493184,
+            "velocity": 0.017788964239905784
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 2.502200293048926e-10,
+        "kinetic_J": 3.460598425487577e-11,
+        "damping_W": 7.902632647898484e-10,
+        "supply_W": 3.574834030883194e-09,
+        "solid_residual_W": -2.0679515313825692e-25,
+        "total_residual_W": -5.997059441009451e-23,
+        "fluid": {
+          "kinetic_J": 1.1106157233866036e-10,
+          "viscous_W": 2.784570766093406e-09,
+          "to_solid_W": -2.784570766093346e-09
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 2.709255889491168e-10,
+        "kinetic_J": 3.746072891414167e-11,
+        "damping_W": 8.556605195089488e-10,
+        "supply_W": 3.874021323416952e-09,
+        "solid_residual_W": 1.76470903064182e-16,
+        "total_residual_W": -2.707516134555963e-11,
+        "fluid": {
+          "kinetic_J": 1.337463303791562e-10,
+          "viscous_W": 3.0454359652535626e-09,
+          "to_solid_W": -3.0183606274371e-09
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 8.556556003811307e-10,
+        "fluid": {
+          "predictor_loss_W": 2.9436693345598697e-09,
+          "projection_loss_W": 7.469193815716099e-11,
+          "endpoint_to_solid_W": -3.0183612727170013e-09,
+          "time_quadrature_W": -1.8182355886157678e-14,
+          "recovered_traction_error": 3.04129643907863e-15,
+          "unsupported_impulse_fraction": 7.278536631654214e-15
+        },
+        "supply_W": 3.873998690742245e-09,
+        "residual_W": -3.0605682664462024e-23
+      },
+      "departure_from_replay": {
+        "solid": 6.68766187387113e-10,
+        "fluid": {
+          "wall": 6.687781318943608e-10,
+          "traction": 8.786314494309823e-10,
+          "velocity": 8.19031856943533e-10
+        }
+      },
+      "history_relative_l2": {
+        "fluid_wall": 6.42862272289395e-10,
+        "fluid_traction": 2.914029019982694e-09
+      },
+      "fluid": {
+        "displacement_m": {
+          "amplitude": 7.347624093558164e-05,
+          "exact_amplitude": 7.061207175377277e-05,
+          "phase_deg": -57.049399230032236,
+          "exact_phase_deg": -53.68216532765119,
+          "complex_error": 0.07237521319388968,
+          "phase_error_deg": -3.3672339023810465,
+          "last_period_change": 1.7482635448600595e-07
+        },
+        "traction_Pa": {
+          "amplitude": 0.09777813602928127,
+          "exact_amplitude": 0.08886643804860281,
+          "phase_deg": -99.0126943204665,
+          "exact_phase_deg": -98.61320523093498,
+          "complex_error": 0.10054827153278172,
+          "phase_error_deg": -0.39948908953153334,
+          "last_period_change": 2.51382541857786e-07
+        },
+        "nearest_plane_vs_wall": 0.036582071703285673,
+        "gather_vs_wall": 8.224192911605366e-13,
+        "roma_bias": {
+          "real": -0.2361019059434369,
+          "imag": 0.015149886114048107,
+          "limit": -0.25277777777777777
+        },
+        "linear_bias": {
+          "real": 0.04822568068298505,
+          "imag": -0.0017816958911198724,
+          "limit": 0.050000000000000044
+        },
+        "half_plane_linear_bias": {
+          "real": -0.2129106304942824,
+          "imag": 0.011265367795339765,
+          "limit": -0.22499999999999998
+        }
+      }
+    },
+    {
+      "run": "layer-shear-96",
+      "kind": "shear",
+      "marker_kernel": "roma",
+      "astra_sha256": {
+        "astra_les.py": "248d87ff9aac468ec8e1c914d1e98e329598fd7c6f81b4022983b4d2cb9cb485",
+        "flow.cpp": "63b900dd85633032916685611aa24f9aba4ae763749ac6e3f5090b615f8d319a",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "9dbd32c2e9a511e5aacfdbd1aa991f913fe0b644a270b84903c5b62e5fd8172b",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed"
+      },
+      "n": 96,
+      "periods": 8,
+      "dt_s": 0.00017361111111111112,
+      "dx_m": 0.0004166666666666667,
+      "steps": 23040,
+      "full_solid_error": 0.047806888747327185,
+      "solid_departure_from_plane_mean": 3.773739487224601e-11,
+      "max_ratio": 0.9999366226994767,
+      "max_iterations": 6,
+      "max_slip_m_s": 2.079882601137153e-12,
+      "continuum_error": {
+        "solid": 0.04780688874732718,
+        "fluid": {
+          "wall": 0.04780804428165533,
+          "traction": 0.06641337575489364,
+          "velocity": 0.06550914784730427
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 1.5059292229588797e-07,
+        "fluid": {
+          "wall": 1.544974164535689e-07,
+          "traction": 2.3384892823483652e-07,
+          "velocity": 1.3557790289400011e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.04780702731589603,
+          "fluid": {
+            "wall": 0.04780818670105707,
+            "traction": 0.06641361314890001,
+            "velocity": 0.06550943020217868
+          }
+        },
+        "linear": {
+          "solid": 0.008954314885514153,
+          "fluid": {
+            "wall": 0.008953214099151573,
+            "traction": 0.012426248140250373,
+            "velocity": 0.01219044256698009
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 2.502200293048926e-10,
+        "kinetic_J": 3.460598425487577e-11,
+        "damping_W": 7.902632647898484e-10,
+        "supply_W": 3.574834030883194e-09,
+        "solid_residual_W": -2.0679515313825692e-25,
+        "total_residual_W": -5.997059441009451e-23,
+        "fluid": {
+          "kinetic_J": 1.1106157233866036e-10,
+          "viscous_W": 2.784570766093406e-09,
+          "to_solid_W": -2.784570766093346e-09
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 2.640990879781353e-10,
+        "kinetic_J": 3.6521601904772455e-11,
+        "damping_W": 8.340977883989137e-10,
+        "supply_W": 3.774301566990203e-09,
+        "solid_residual_W": 1.732076905403089e-16,
+        "total_residual_W": -1.9508176612154236e-11,
+        "fluid": {
+          "kinetic_J": 1.2598087196160104e-10,
+          "viscous_W": 2.9597119552034434e-09,
+          "to_solid_W": -2.9402036053835985e-09
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 8.340970230609318e-10,
+        "fluid": {
+          "predictor_loss_W": 2.8934352865487636e-09,
+          "projection_loss_W": 4.676896481727464e-11,
+          "endpoint_to_solid_W": -2.9402042513659564e-09,
+          "time_quadrature_W": -3.4985823339843756e-15,
+          "recovered_traction_error": 6.306222585985575e-15,
+          "unsupported_impulse_fraction": 1.2874715140430639e-14
+        },
+        "supply_W": 3.774297775844553e-09,
+        "residual_W": -8.35452418678558e-23
+      },
+      "departure_from_replay": {
+        "solid": 1.6528593031331885e-10,
+        "fluid": {
+          "wall": 1.6528531929237898e-10,
+          "traction": 2.2121470449620663e-10,
+          "velocity": 2.2317138207338483e-10
+        }
+      },
+      "history_relative_l2": {
+        "fluid_wall": 4.0524865075681924e-10,
+        "fluid_traction": 7.6975504837069e-08
+      },
+      "fluid": {
+        "displacement_m": {
+          "amplitude": 7.254427562901298e-05,
+          "exact_amplitude": 7.061207175377277e-05,
+          "phase_deg": -55.898329436233105,
+          "exact_phase_deg": -53.68216532765119,
+          "complex_error": 0.04780804428165533,
+          "phase_error_deg": -2.2161641085819217,
+          "last_period_change": 1.530525913030797e-07
+        },
+        "traction_Pa": {
+          "amplitude": 0.09476094759469515,
+          "exact_amplitude": 0.08886643804860281,
+          "phase_deg": -98.79780922692254,
+          "exact_phase_deg": -98.61320523093498,
+          "complex_error": 0.06641337575489364,
+          "phase_error_deg": -0.18460399598757316,
+          "last_period_change": 2.2899792320545608e-07
+        },
+        "nearest_plane_vs_wall": 0.024564860271522233,
+        "gather_vs_wall": 1.0374692190494573e-10,
+        "roma_bias": {
+          "real": -0.24163481783137833,
+          "imag": 0.010434488224275867,
+          "limit": -0.25277777777777777
+        },
+        "linear_bias": {
+          "real": 0.04882253680680487,
+          "imag": -0.0011841309536463063,
+          "limit": 0.04999999999999999
+        },
+        "half_plane_linear_bias": {
+          "real": -0.21692921040580376,
+          "imag": 0.007688846238480263,
+          "limit": -0.225
+        }
+      }
+    },
+    {
+      "run": "layer-shear-linear-16",
+      "kind": "shear",
+      "marker_kernel": "linear",
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "n": 16,
+      "periods": 8,
+      "dt_s": 0.00625,
+      "dx_m": 0.0025,
+      "steps": 640,
+      "full_solid_error": 0.04431817426676046,
+      "solid_departure_from_plane_mean": 7.108220795647989e-16,
+      "max_ratio": 5.755532122644054e-06,
+      "max_iterations": 4,
+      "max_slip_m_s": 5.475390254211818e-18,
+      "continuum_error": {
+        "solid": 0.04431817426676049,
+        "fluid": {
+          "wall": 0.04430519884119948,
+          "traction": 0.0614573010875217,
+          "velocity": 0.05498051039076207
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 1.4054575257628426e-07,
+        "fluid": {
+          "wall": 1.429892351327087e-07,
+          "traction": 2.235798744845694e-07,
+          "velocity": 1.4429118865337776e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.3046900983682249,
+          "fluid": {
+            "wall": 0.3047065253722656,
+            "traction": 0.42334206335634483,
+            "velocity": 0.37886029754457096
+          }
+        },
+        "linear": {
+          "solid": 0.04431808603111584,
+          "fluid": {
+            "wall": 0.04430510807098849,
+            "traction": 0.06145713658974457,
+            "velocity": 0.05498028728797483
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 2.502200293048926e-10,
+        "kinetic_J": 3.460598425487577e-11,
+        "damping_W": 7.902632647898484e-10,
+        "supply_W": 3.574834030883194e-09,
+        "solid_residual_W": -2.0679515313825692e-25,
+        "total_residual_W": -5.997059441009451e-23,
+        "fluid": {
+          "kinetic_J": 1.1106157233866036e-10,
+          "viscous_W": 2.784570766093406e-09,
+          "to_solid_W": -2.784570766093346e-09
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 2.400986468690098e-10,
+        "kinetic_J": 3.3115184195936724e-11,
+        "damping_W": 7.590774466302431e-10,
+        "supply_W": 3.398846456330237e-09,
+        "solid_residual_W": 1.629152096675235e-16,
+        "total_residual_W": -9.424894990718644e-11,
+        "fluid": {
+          "kinetic_J": 1.0094189194659122e-10,
+          "viscous_W": 2.7340179596071802e-09,
+          "to_solid_W": -2.639768846784784e-09
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 7.579076648080277e-10,
+        "fluid": {
+          "predictor_loss_W": 2.204319223638497e-09,
+          "projection_loss_W": 4.3545014297213463e-10,
+          "endpoint_to_solid_W": -2.6397693666106355e-09,
+          "time_quadrature_W": -4.06876398938653e-12,
+          "recovered_traction_error": 4.1155214259775077e-16,
+          "unsupported_impulse_fraction": 8.545564559064772e-16
+        },
+        "supply_W": 3.3936082674292767e-09,
+        "residual_W": 3.7223127564886245e-24
+      },
+      "departure_from_replay": {
+        "solid": 5.5782503322965035e-08,
+        "fluid": {
+          "wall": 5.578250605157929e-08,
+          "traction": 8.08278351962055e-08,
+          "velocity": 6.869801688998509e-08
+        }
+      },
+      "history_relative_l2": {
+        "fluid_wall": 5.376070173336504e-08,
+        "fluid_traction": 7.713809041482293e-08
+      },
+      "fluid": {
+        "displacement_m": {
+          "amplitude": 6.917902348641012e-05,
+          "exact_amplitude": 7.061207175377277e-05,
+          "phase_deg": -51.40224188432185,
+          "exact_phase_deg": -53.68216532765119,
+          "complex_error": 0.04430519884119948,
+          "phase_error_deg": 2.279923443329332,
+          "last_period_change": 1.3084117482668128e-07
+        },
+        "traction_Pa": {
+          "amplitude": 0.08346975243222565,
+          "exact_amplitude": 0.08886643804860281,
+          "phase_deg": -98.0551510378317,
+          "exact_phase_deg": -98.61320523093498,
+          "complex_error": 0.0614573010875217,
+          "phase_error_deg": 0.5580541931032672,
+          "last_period_change": 2.1528814767186579e-07
+        },
+        "nearest_plane_vs_wall": 2.1333933532552597e-15,
+        "gather_vs_wall": 2.1333933532552597e-15,
+        "roma_bias": {
+          "real": -0.18933018731663145,
+          "imag": 0.045449086280012485,
+          "limit": -0.25277777777777777
+        },
+        "linear_bias": {
+          "real": 0.042055686690894156,
+          "imag": -0.006690663471493261,
+          "limit": 0.050000000000000044
+        },
+        "half_plane_linear_bias": {
+          "real": -0.1781004176436562,
+          "imag": 0.03668954473683428,
+          "limit": -0.22499999999999998
+        }
+      }
+    },
+    {
+      "run": "layer-shear-linear-32",
+      "kind": "shear",
+      "marker_kernel": "linear",
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "n": 32,
+      "periods": 8,
+      "dt_s": 0.0015625,
+      "dx_m": 0.00125,
+      "steps": 2560,
+      "full_solid_error": 0.025041940233720406,
+      "solid_departure_from_plane_mean": 4.09642483501969e-10,
+      "max_ratio": 0.998553377782963,
+      "max_iterations": 5,
+      "max_slip_m_s": 3.676466597070729e-12,
+      "continuum_error": {
+        "solid": 0.025041940233720413,
+        "fluid": {
+          "wall": 0.0250346439399955,
+          "traction": 0.03470529077189572,
+          "velocity": 0.03273079183226081
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 1.4927966743138595e-07,
+        "fluid": {
+          "wall": 1.5270724848294634e-07,
+          "traction": 2.447790710517586e-07,
+          "velocity": 1.4762002548925832e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.14826973521030143,
+          "fluid": {
+            "wall": 0.1482781814487858,
+            "traction": 0.20603042915739816,
+            "velocity": 0.19646787296407495
+          }
+        },
+        "linear": {
+          "solid": 0.02504181159047436,
+          "fluid": {
+            "wall": 0.025034512053701045,
+            "traction": 0.03470506907448529,
+            "velocity": 0.032730520366267654
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 2.502200293048926e-10,
+        "kinetic_J": 3.460598425487577e-11,
+        "damping_W": 7.902632647898484e-10,
+        "supply_W": 3.574834030883194e-09,
+        "solid_residual_W": -2.0679515313825692e-25,
+        "total_residual_W": -5.997059441009451e-23,
+        "fluid": {
+          "kinetic_J": 1.1106157233866036e-10,
+          "viscous_W": 2.784570766093406e-09,
+          "to_solid_W": -2.784570766093346e-09
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 2.436685529566086e-10,
+        "kinetic_J": 3.366973319895798e-11,
+        "damping_W": 7.696213629800644e-10,
+        "supply_W": 3.4715352919758736e-09,
+        "solid_residual_W": 1.6469381817692354e-16,
+        "total_residual_W": -8.82153028155529e-11,
+        "fluid": {
+          "kinetic_J": 1.0441336941756142e-10,
+          "viscous_W": 2.790129231811362e-09,
+          "to_solid_W": -2.701913764301991e-09
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 7.695473898310845e-10,
+        "fluid": {
+          "predictor_loss_W": 2.471902564722253e-09,
+          "projection_loss_W": 2.3001182434375937e-10,
+          "endpoint_to_solid_W": -2.701914389066e-09,
+          "time_quadrature_W": -2.604098575692463e-13,
+          "recovered_traction_error": 7.015247939673351e-16,
+          "unsupported_impulse_fraction": 2.1358618549034797e-15
+        },
+        "supply_W": 3.471201369039515e-09,
+        "residual_W": -1.2821299494571929e-23
+      },
+      "departure_from_replay": {
+        "solid": 7.601421575600907e-09,
+        "fluid": {
+          "wall": 7.601421882546327e-09,
+          "traction": 1.0793376895247888e-08,
+          "velocity": 9.837434178834422e-09
+        }
+      },
+      "history_relative_l2": {
+        "fluid_wall": 7.347880571960997e-09,
+        "fluid_traction": 1.031707652944974e-08
+      },
+      "fluid": {
+        "displacement_m": {
+          "amplitude": 6.968407388845652e-05,
+          "exact_amplitude": 7.061207175377277e-05,
+          "phase_deg": -52.45320106309955,
+          "exact_phase_deg": -53.68216532765119,
+          "complex_error": 0.0250346439399955,
+          "phase_error_deg": 1.2289642645516343,
+          "last_period_change": 1.3479664133655058e-07
+        },
+        "traction_Pa": {
+          "amplitude": 0.08579262734311895,
+          "exact_amplitude": 0.08886643804860281,
+          "phase_deg": -98.44774672796675,
+          "exact_phase_deg": -98.61320523093498,
+          "complex_error": 0.03470529077189572,
+          "phase_error_deg": 0.16545850296822678,
+          "last_period_change": 2.172597808657441e-07
+        },
+        "nearest_plane_vs_wall": 1.878265043325571e-15,
+        "gather_vs_wall": 1.878265043325571e-15,
+        "roma_bias": {
+          "real": -0.21980663402828365,
+          "imag": 0.02748984712856381,
+          "limit": -0.25277777777777777
+        },
+        "linear_bias": {
+          "real": 0.04636394297770602,
+          "imag": -0.003556186808754136,
+          "limit": 0.050000000000000044
+        },
+        "half_plane_linear_bias": {
+          "real": -0.2009889600369684,
+          "imag": 0.021010478354344803,
+          "limit": -0.22499999999999998
+        }
+      }
+    },
+    {
+      "run": "layer-shear-linear-64",
+      "kind": "shear",
+      "marker_kernel": "linear",
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "n": 64,
+      "periods": 8,
+      "dt_s": 0.000390625,
+      "dx_m": 0.000625,
+      "steps": 10240,
+      "full_solid_error": 0.01320131057343584,
+      "solid_departure_from_plane_mean": 7.260120022018631e-11,
+      "max_ratio": 0.9998675627114088,
+      "max_iterations": 6,
+      "max_slip_m_s": 3.0055620621094584e-12,
+      "continuum_error": {
+        "solid": 0.013201310573435864,
+        "fluid": {
+          "wall": 0.013198990725442207,
+          "traction": 0.018312571092166215,
+          "velocity": 0.01778924216073072
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 1.523339810966012e-07,
+        "fluid": {
+          "wall": 1.5613998164680262e-07,
+          "traction": 2.4805911402438865e-07,
+          "velocity": 1.4691220442207255e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.07237284503141006,
+          "fluid": {
+            "wall": 0.07237535408946459,
+            "traction": 0.10054850784069284,
+            "velocity": 0.09842069207823212
+          }
+        },
+        "linear": {
+          "solid": 0.013201174000109462,
+          "fluid": {
+            "wall": 0.013198850510633204,
+            "traction": 0.018312338095493184,
+            "velocity": 0.017788964239905784
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 2.502200293048926e-10,
+        "kinetic_J": 3.460598425487577e-11,
+        "damping_W": 7.902632647898484e-10,
+        "supply_W": 3.574834030883194e-09,
+        "solid_residual_W": -2.0679515313825692e-25,
+        "total_residual_W": -5.997059441009451e-23,
+        "fluid": {
+          "kinetic_J": 1.1106157233866036e-10,
+          "viscous_W": 2.784570766093406e-09,
+          "to_solid_W": -2.784570766093346e-09
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 2.4652891895150817e-10,
+        "kinetic_J": 3.4087415054247296e-11,
+        "damping_W": 7.786088559676257e-10,
+        "supply_W": 3.5195720202327186e-09,
+        "solid_residual_W": 1.6593279721575114e-16,
+        "total_residual_W": -5.550466424848952e-11,
+        "fluid": {
+          "kinetic_J": 1.0728434259060028e-10,
+          "viscous_W": 2.7964678285135825e-09,
+          "to_solid_W": -2.7409629983322957e-09
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 7.78604373274642e-10,
+        "fluid": {
+          "predictor_loss_W": 2.6220429955187688e-09,
+          "projection_loss_W": 1.189206451219581e-10,
+          "endpoint_to_solid_W": -2.740963640640713e-09,
+          "time_quadrature_W": -1.6511335748847097e-14,
+          "recovered_traction_error": 1.0445282438505503e-15,
+          "unsupported_impulse_fraction": 6.499745820287383e-15
+        },
+        "supply_W": 3.5195515025796074e-09,
+        "residual_W": -1.2821299494571929e-23
+      },
+      "departure_from_replay": {
+        "solid": 9.89279351043608e-10,
+        "fluid": {
+          "wall": 9.892783415218971e-10,
+          "traction": 1.3893406193824143e-09,
+          "velocity": 1.3210817957668078e-09
+        }
+      },
+      "history_relative_l2": {
+        "fluid_wall": 9.579737760382878e-10,
+        "fluid_traction": 1.685221928925795e-09
+      },
+      "fluid": {
+        "displacement_m": {
+          "amplitude": 7.008996646177747e-05,
+          "exact_amplitude": 7.061207175377277e-05,
+          "phase_deg": -53.05338784728588,
+          "exact_phase_deg": -53.68216532765119,
+          "complex_error": 0.013198990725442207,
+          "phase_error_deg": 0.6287774803653049,
+          "last_period_change": 1.365994743474178e-07
+        },
+        "traction_Pa": {
+          "amplitude": 0.08724057330610657,
+          "exact_amplitude": 0.08886643804860281,
+          "phase_deg": -98.56762410667437,
+          "exact_phase_deg": -98.61320523093498,
+          "complex_error": 0.018312571092166215,
+          "phase_error_deg": 0.045581124260590765,
+          "last_period_change": 2.1768063307244667e-07
+        },
+        "nearest_plane_vs_wall": 1.6959472694106074e-12,
+        "gather_vs_wall": 1.6959472694106074e-12,
+        "roma_bias": {
+          "real": -0.2361019059434369,
+          "imag": 0.015149886114048107,
+          "limit": -0.25277777777777777
+        },
+        "linear_bias": {
+          "real": 0.04822568068298505,
+          "imag": -0.0017816958911198724,
+          "limit": 0.050000000000000044
+        },
+        "half_plane_linear_bias": {
+          "real": -0.2129106304942824,
+          "imag": 0.011265367795339765,
+          "limit": -0.22499999999999998
+        }
+      }
+    },
+    {
+      "run": "layer-shear-linear-96",
+      "kind": "shear",
+      "marker_kernel": "linear",
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "n": 96,
+      "periods": 8,
+      "dt_s": 0.00017361111111111112,
+      "dx_m": 0.0004166666666666667,
+      "steps": 23040,
+      "full_solid_error": 0.00895445284857385,
+      "solid_departure_from_plane_mean": 3.367059187695006e-11,
+      "max_ratio": 0.9999485569957579,
+      "max_iterations": 6,
+      "max_slip_m_s": 3.1804256413856804e-12,
+      "continuum_error": {
+        "solid": 0.00895445284857384,
+        "fluid": {
+          "wall": 0.008953355842134813,
+          "traction": 0.01242648312792851,
+          "velocity": 0.012190720501740126
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 1.5253260255254478e-07,
+        "fluid": {
+          "wall": 1.5646136966067114e-07,
+          "traction": 2.4768801276862894e-07,
+          "velocity": 1.4634368902866483e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.04780702731589603,
+          "fluid": {
+            "wall": 0.04780818670105707,
+            "traction": 0.06641361314890001,
+            "velocity": 0.06550943020217868
+          }
+        },
+        "linear": {
+          "solid": 0.008954314885514153,
+          "fluid": {
+            "wall": 0.008953214099151573,
+            "traction": 0.012426248140250373,
+            "velocity": 0.01219044256698009
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 2.502200293048926e-10,
+        "kinetic_J": 3.460598425487577e-11,
+        "damping_W": 7.902632647898484e-10,
+        "supply_W": 3.574834030883194e-09,
+        "solid_residual_W": -2.0679515313825692e-25,
+        "total_residual_W": -5.997059441009451e-23,
+        "fluid": {
+          "kinetic_J": 1.1106157233866036e-10,
+          "viscous_W": 2.784570766093406e-09,
+          "to_solid_W": -2.784570766093346e-09
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 2.476627547919109e-10,
+        "kinetic_J": 3.42486625174286e-11,
+        "damping_W": 7.821873131868507e-10,
+        "supply_W": 3.5371867740516946e-09,
+        "solid_residual_W": 1.664075674544933e-16,
+        "total_residual_W": -3.967315919453675e-11,
+        "fluid": {
+          "kinetic_J": 1.0843448109228852e-10,
+          "viscous_W": 2.7946726200593807e-09,
+          "to_solid_W": -2.7549992944572764e-09
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 7.821865916410725e-10,
+        "fluid": {
+          "predictor_loss_W": 2.6747677931363473e-09,
+          "projection_loss_W": 8.023214560543933e-11,
+          "endpoint_to_solid_W": -2.7549999387416828e-09,
+          "time_quadrature_W": -3.278205625113222e-15,
+          "recovered_traction_error": 2.8767412062531253e-15,
+          "unsupported_impulse_fraction": 1.0658346807475874e-14
+        },
+        "supply_W": 3.53718325217713e-09,
+        "residual_W": -1.0422475718168149e-22
+      },
+      "departure_from_replay": {
+        "solid": 2.9615864680130025e-10,
+        "fluid": {
+          "wall": 2.9614395850783026e-10,
+          "traction": 4.142214168503281e-10,
+          "velocity": 4.0021508246827515e-10
+        }
+      },
+      "history_relative_l2": {
+        "fluid_wall": 2.902412396401075e-10,
+        "fluid_traction": 8.456235224570623e-09
+      },
+      "fluid": {
+        "displacement_m": {
+          "amplitude": 7.025060156067105e-05,
+          "exact_amplitude": 7.061207175377277e-05,
+          "phase_deg": -53.260212797600275,
+          "exact_phase_deg": -53.68216532765119,
+          "complex_error": 0.008953355842134813,
+          "phase_error_deg": 0.42195253005091227,
+          "last_period_change": 1.3718423085538602e-07
+        },
+        "traction_Pa": {
+          "amplitude": 0.0877626474196905,
+          "exact_amplitude": 0.08886643804860281,
+          "phase_deg": -98.59150486014819,
+          "exact_phase_deg": -98.61320523093498,
+          "complex_error": 0.01242648312792851,
+          "phase_error_deg": 0.0217003707867774,
+          "last_period_change": 2.1776809770250957e-07
+        },
+        "nearest_plane_vs_wall": 4.041308712953128e-12,
+        "gather_vs_wall": 4.041308712953128e-12,
+        "roma_bias": {
+          "real": -0.24163481783137833,
+          "imag": 0.010434488224275867,
+          "limit": -0.25277777777777777
+        },
+        "linear_bias": {
+          "real": 0.04882253680680487,
+          "imag": -0.0011841309536463063,
+          "limit": 0.04999999999999999
+        },
+        "half_plane_linear_bias": {
+          "real": -0.21692921040580376,
+          "imag": 0.007688846238480263,
+          "limit": -0.225
+        }
+      }
+    },
+    {
+      "run": "layer-sandwich-12",
+      "kind": "sandwich",
+      "marker_kernel": "roma",
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "n": 12,
+      "periods": 8,
+      "dt_s": 0.0008680555555555555,
+      "dx_m": 0.0008333333333333334,
+      "steps": 4608,
+      "full_solid_error": 0.11112050882829494,
+      "solid_departure_from_plane_mean": 2.0560690901086215e-15,
+      "max_ratio": 0.9996417575421079,
+      "max_iterations": 6,
+      "max_slip_m_s": 1.630057505920989e-16,
+      "continuum_error": {
+        "solid": 0.11112050882829497,
+        "inside": {
+          "wall": 0.1190233125546236,
+          "traction": 0.31592066455091616,
+          "velocity": 0.29389229264640904
+        },
+        "outside": {
+          "wall": 0.10524522773343535,
+          "traction": 0.17491032540122484,
+          "velocity": 0.08380075863018847
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 4.118826465932196e-05,
+        "inside": {
+          "wall": 3.5772595365211066e-05,
+          "traction": 1.8790194899169533e-07,
+          "velocity": 9.494087556603755e-06
+        },
+        "outside": {
+          "wall": 5.238269528789104e-05,
+          "traction": 1.0425263299337753e-06,
+          "velocity": 1.3526978902358785e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.11113158406112512,
+          "inside": {
+            "wall": 0.11902414515156758,
+            "traction": 0.31592050174159775,
+            "velocity": 0.29388302420991647
+          },
+          "outside": {
+            "wall": 0.10527847432706026,
+            "traction": 0.1749107050499704,
+            "velocity": 0.08380086966191842
+          }
+        },
+        "linear": {
+          "solid": 0.0881612973658169,
+          "inside": {
+            "wall": 0.08664843996173355,
+            "traction": 0.05333377210839945,
+            "velocity": 0.06465458980779444
+          },
+          "outside": {
+            "wall": 0.09005822291849903,
+            "traction": 0.0786438158939277,
+            "velocity": 0.041860372267980776
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 3.5217053533411365e-12,
+        "kinetic_J": 8.749872428924904e-12,
+        "damping_W": 1.1122508369496204e-11,
+        "supply_W": 6.9200291424789135e-09,
+        "solid_residual_W": 2.1002632740604218e-26,
+        "total_residual_W": -2.3161057151484775e-23,
+        "inside": {
+          "kinetic_J": 3.8219431411740854e-12,
+          "viscous_W": 9.364638123009274e-11,
+          "to_solid_W": -9.36463812300922e-11
+        },
+        "outside": {
+          "kinetic_J": 2.6656364356648903e-10,
+          "viscous_W": 6.8152602528793474e-09,
+          "to_solid_W": 1.0476888959958842e-10
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 4.758281015014541e-12,
+        "kinetic_J": 9.82330190647961e-12,
+        "damping_W": 1.5028250436491583e-11,
+        "supply_W": 6.92120945494577e-09,
+        "solid_residual_W": -8.095541412300739e-15,
+        "total_residual_W": -2.541654278937321e-10,
+        "inside": {
+          "kinetic_J": 5.556563002320596e-12,
+          "viscous_W": 1.0369718717105118e-10,
+          "to_solid_W": -1.072629480008338e-10
+        },
+        "outside": {
+          "kinetic_J": 2.9719379469055373e-10,
+          "viscous_W": 7.0566494452319596e-09,
+          "to_solid_W": 1.2228310289591308e-10
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 1.5027824047678545e-11,
+        "inside": {
+          "predictor_loss_W": 1.0343533758297632e-10,
+          "projection_loss_W": 3.828455920602293e-12,
+          "endpoint_to_solid_W": -1.0726379350357831e-10,
+          "time_quadrature_W": -3.1908296892163956e-15,
+          "recovered_traction_error": 1.2430312078002856e-15,
+          "unsupported_impulse_fraction": 3.8221685893686926e-15
+        },
+        "outside": {
+          "predictor_loss_W": 6.501815188933534e-09,
+          "projection_loss_W": 2.970865779865625e-10,
+          "endpoint_to_solid_W": 1.2229206460475038e-10,
+          "time_quadrature_W": 3.63788318267328e-15,
+          "recovered_traction_error": 2.5279917492028178e-15,
+          "unsupported_impulse_fraction": 3.237657238627791e-15
+        },
+        "supply_W": 6.921193831524855e-09,
+        "residual_W": 8.271806125530277e-24
+      },
+      "snapshots": {
+        "mean_elastic_J": 4.7582814291037196e-12,
+        "mean_kinetic_J": 9.822927386344464e-12,
+        "peak_work_defect_J": 2.7788098702953273e-25,
+        "defect_over_peak_sampled_energy": 1.2136096867252247e-14,
+        "fluid_phasor_vs_all_steps": 1.8198262618306705e-07
+      },
+      "mirror_mismatch_m_s": 2.2876665839444144e-17,
+      "departure_from_replay": {
+        "solid": 4.081076142831877e-08,
+        "inside": {
+          "wall": 4.0453871138494123e-08,
+          "traction": 3.681497534118075e-08,
+          "velocity": 3.6929977218311734e-08
+        },
+        "outside": {
+          "wall": 4.1359662243005176e-08,
+          "traction": 3.9147894744767596e-08,
+          "velocity": 3.160494812900717e-08
+        }
+      },
+      "history_relative_l2": {
+        "inside_wall": 4.0431885952094514e-08,
+        "inside_traction": 4.2309852643307546e-08,
+        "outside_wall": 4.196537765726494e-08,
+        "outside_traction": 4.047204628997705e-08
+      },
+      "inside": {
+        "displacement_m": {
+          "amplitude": 2.557409426627081e-05,
+          "exact_amplitude": 2.3699204490089766e-05,
+          "phase_deg": 146.56658977603192,
+          "exact_phase_deg": 141.6603209712024,
+          "complex_error": 0.1190233125546236,
+          "phase_error_deg": 4.906268804829534,
+          "last_period_change": 9.310913517593179e-05
+        },
+        "traction_Pa": {
+          "amplitude": 0.010991058992432856,
+          "exact_amplitude": 0.009009049371695946,
+          "phase_deg": 109.16979301815635,
+          "exact_phase_deg": 97.38803115968562,
+          "complex_error": 0.31592066455091616,
+          "phase_error_deg": 11.78176185847074,
+          "last_period_change": 3.973060226527206e-07
+        },
+        "nearest_plane_vs_wall": 0.05659753861841235,
+        "gather_vs_wall": 3.675070870952911e-09,
+        "roma_bias": {
+          "real": -0.270490341012446,
+          "imag": 0.03302825482361496,
+          "limit": -0.3090277777777778
+        },
+        "linear_bias": {
+          "real": -0.05789667014623434,
+          "imag": 0.0044769528586945,
+          "limit": -0.06250000000000003
+        },
+        "half_plane_linear_bias": {
+          "real": -0.251041396704136,
+          "imag": 0.026775447292029166,
+          "limit": -0.28125
+        }
+      },
+      "outside": {
+        "displacement_m": {
+          "amplitude": 1.7589901795908205e-05,
+          "exact_amplitude": 1.703002440490203e-05,
+          "phase_deg": 160.16700333233388,
+          "exact_phase_deg": 154.52827510387687,
+          "complex_error": 0.10524522773343535,
+          "phase_error_deg": 5.638728228457024,
+          "last_period_change": 0.00013638742956836004
+        },
+        "traction_Pa": {
+          "amplitude": 0.026620864994863245,
+          "exact_amplitude": 0.02340344358579649,
+          "phase_deg": -44.391379226761906,
+          "exact_phase_deg": -50.20325817136069,
+          "complex_error": 0.17491032540122484,
+          "phase_error_deg": 5.81187894459878,
+          "last_period_change": 2.784366398763589e-06
+        },
+        "nearest_plane_vs_wall": 0.13907685549341023,
+        "gather_vs_wall": 2.5823667269206764e-09,
+        "roma_bias": {
+          "real": -0.19752612240633066,
+          "imag": 0.016410004178644272,
+          "limit": -0.21527777777777782
+        },
+        "linear_bias": {
+          "real": 0.12004037426321301,
+          "imag": -0.005323841292557211,
+          "limit": 0.12499999999999994
+        },
+        "half_plane_linear_bias": {
+          "real": -0.17536625375301568,
+          "imag": 0.011691108944018175,
+          "limit": -0.18750000000000003
+        }
+      }
+    },
+    {
+      "run": "layer-sandwich-16",
+      "kind": "sandwich",
+      "marker_kernel": "roma",
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "n": 16,
+      "periods": 8,
+      "dt_s": 0.00048828125,
+      "dx_m": 0.000625,
+      "steps": 8192,
+      "full_solid_error": 0.08253813592389601,
+      "solid_departure_from_plane_mean": 7.137083756473789e-11,
+      "max_ratio": 0.999197906540869,
+      "max_iterations": 6,
+      "max_slip_m_s": 6.5956732202289435e-12,
+      "continuum_error": {
+        "solid": 0.08253813592389606,
+        "inside": {
+          "wall": 0.08828974486996562,
+          "traction": 0.23378653253420195,
+          "velocity": 0.22234449852796814
+        },
+        "outside": {
+          "wall": 0.07870027605388255,
+          "traction": 0.129407573882804,
+          "velocity": 0.06411006345151254
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 4.664960498226579e-05,
+        "inside": {
+          "wall": 4.0715787270561546e-05,
+          "traction": 1.695347868810316e-07,
+          "velocity": 1.0998038635189578e-05
+        },
+        "outside": {
+          "wall": 5.897264640475467e-05,
+          "traction": 1.1798577268135996e-06,
+          "velocity": 1.495994862795758e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.08255040752941356,
+          "inside": {
+            "wall": 0.08829053980565116,
+            "traction": 0.23378639500202988,
+            "velocity": 0.2223344268790363
+          },
+          "outside": {
+            "wall": 0.0787371959210086,
+            "traction": 0.1294080220847484,
+            "velocity": 0.06411019474777539
+          }
+        },
+        "linear": {
+          "solid": 0.06729965656579429,
+          "inside": {
+            "wall": 0.0660839399390417,
+            "traction": 0.04035845802012152,
+            "velocity": 0.04730101475619456
+          },
+          "outside": {
+            "wall": 0.06881426729939026,
+            "traction": 0.05976078010594054,
+            "velocity": 0.03287228643012683
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 3.5217053533411365e-12,
+        "kinetic_J": 8.749872428924904e-12,
+        "damping_W": 1.1122508369496204e-11,
+        "supply_W": 6.9200291424789135e-09,
+        "solid_residual_W": 2.1002632740604218e-26,
+        "total_residual_W": -2.3161057151484775e-23,
+        "inside": {
+          "kinetic_J": 3.8219431411740854e-12,
+          "viscous_W": 9.364638123009274e-11,
+          "to_solid_W": -9.36463812300922e-11
+        },
+        "outside": {
+          "kinetic_J": 2.6656364356648903e-10,
+          "viscous_W": 6.8152602528793474e-09,
+          "to_solid_W": 1.0476888959958842e-10
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 4.41722066233542e-12,
+        "kinetic_J": 9.537185827511282e-12,
+        "damping_W": 1.3950878097300062e-11,
+        "supply_W": 6.91372038813071e-09,
+        "solid_residual_W": -8.745677762770993e-15,
+        "total_residual_W": -1.9961283203154844e-10,
+        "inside": {
+          "kinetic_J": 5.086268156606151e-12,
+          "viscous_W": 1.0120855530167747e-10,
+          "to_solid_W": -1.0362417140195295e-10
+        },
+        "outside": {
+          "kinetic_J": 2.895615007293788e-10,
+          "viscous_W": 6.998173786763281e-09,
+          "to_solid_W": 1.1756630382149024e-10
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 1.3950769400399466e-11,
+        "inside": {
+          "predictor_loss_W": 1.0102945400650101e-10,
+          "projection_loss_W": 2.5953127592824134e-12,
+          "endpoint_to_solid_W": -1.0362476676578115e-10,
+          "time_quadrature_W": -9.753534749344018e-16,
+          "recovered_traction_error": 1.5724764929823426e-15,
+          "unsupported_impulse_fraction": 7.642469292927389e-15
+        },
+        "outside": {
+          "predictor_loss_W": 6.5797645551956995e-09,
+          "projection_loss_W": 2.1636314106963156e-10,
+          "endpoint_to_solid_W": 1.1757566747706327e-10,
+          "time_quadrature_W": 1.106664356607789e-15,
+          "recovered_traction_error": 3.619612360024441e-15,
+          "unsupported_impulse_fraction": 5.676392818225677e-15
+        },
+        "supply_W": 6.913703363742478e-09,
+        "residual_W": 8.271806125530277e-23
+      },
+      "snapshots": {
+        "mean_elastic_J": 4.4172210882594235e-12,
+        "mean_kinetic_J": 9.536755142746682e-12,
+        "peak_work_defect_J": 3.659304858266812e-25,
+        "defect_over_peak_sampled_energy": 1.6620489743261905e-14,
+        "fluid_phasor_vs_all_steps": 2.085458580220458e-07
+      },
+      "mirror_mismatch_m_s": 2.749468946787459e-17,
+      "departure_from_replay": {
+        "solid": 1.717233358708882e-08,
+        "inside": {
+          "wall": 1.7014956749884455e-08,
+          "traction": 1.4695225132641583e-08,
+          "velocity": 1.4732384179376233e-08
+        },
+        "outside": {
+          "wall": 1.7388840993510186e-08,
+          "traction": 1.631165329937885e-08,
+          "velocity": 1.3843867835885456e-08
+        }
+      },
+      "history_relative_l2": {
+        "inside_wall": 1.7729467551685164e-08,
+        "inside_traction": 2.34527031079202e-08,
+        "outside_wall": 1.890430806196767e-08,
+        "outside_traction": 1.704609920647555e-08
+      },
+      "inside": {
+        "displacement_m": {
+          "amplitude": 2.5081160253962274e-05,
+          "exact_amplitude": 2.3699204490089766e-05,
+          "phase_deg": 145.3531401439732,
+          "exact_phase_deg": 141.6603209712024,
+          "complex_error": 0.08828974486996562,
+          "phase_error_deg": 3.692819172770799,
+          "last_period_change": 0.00010230495569411459
+        },
+        "traction_Pa": {
+          "amplitude": 0.01046046049601034,
+          "exact_amplitude": 0.009009049371695946,
+          "phase_deg": 106.40548138751245,
+          "exact_phase_deg": 97.38803115968562,
+          "complex_error": 0.23378653253420195,
+          "phase_error_deg": 9.017450227826824,
+          "last_period_change": 3.9120341327615365e-07
+        },
+        "nearest_plane_vs_wall": 0.04307172673960035,
+        "gather_vs_wall": 2.2283006368576027e-09,
+        "roma_bias": {
+          "real": -0.27994226209051953,
+          "imag": 0.026002408299029087,
+          "limit": -0.3090277777777778
+        },
+        "linear_bias": {
+          "real": -0.059042797537881185,
+          "imag": 0.00339572762548758,
+          "limit": -0.0625
+        },
+        "half_plane_linear_bias": {
+          "real": -0.25850253945034557,
+          "imag": 0.02087400919603923,
+          "limit": -0.28125
+        }
+      },
+      "outside": {
+        "displacement_m": {
+          "amplitude": 1.7440721875367376e-05,
+          "exact_amplitude": 1.703002440490203e-05,
+          "phase_deg": 158.7706770330603,
+          "exact_phase_deg": 154.52827510387687,
+          "complex_error": 0.07870027605388255,
+          "phase_error_deg": 4.242401929183457,
+          "last_period_change": 0.0001481943469397111
+        },
+        "traction_Pa": {
+          "amplitude": 0.025779550699060624,
+          "exact_amplitude": 0.02340344358579649,
+          "phase_deg": -45.8218019085253,
+          "exact_phase_deg": -50.20325817136069,
+          "complex_error": 0.129407573882804,
+          "phase_error_deg": 4.38145626283539,
+          "last_period_change": 2.992121969155711e-06
+        },
+        "nearest_plane_vs_wall": 0.10073822437397593,
+        "gather_vs_wall": 1.9668036345553743e-09,
+        "roma_bias": {
+          "real": -0.20190766642827568,
+          "imag": 0.012752550283875452,
+          "limit": -0.2152777777777778
+        },
+        "linear_bias": {
+          "real": 0.12130730706713196,
+          "imag": -0.003932171801938057,
+          "limit": 0.125
+        },
+        "half_plane_linear_bias": {
+          "real": -0.1783697971376547,
+          "imag": 0.008991965154143966,
+          "limit": -0.1875
+        }
+      }
+    },
+    {
+      "run": "layer-sandwich-24",
+      "kind": "sandwich",
+      "marker_kernel": "roma",
+      "astra_sha256": {
+        "astra_les.py": "248d87ff9aac468ec8e1c914d1e98e329598fd7c6f81b4022983b4d2cb9cb485",
+        "flow.cpp": "63b900dd85633032916685611aa24f9aba4ae763749ac6e3f5090b615f8d319a",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "9dbd32c2e9a511e5aacfdbd1aa991f913fe0b644a270b84903c5b62e5fd8172b",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed"
+      },
+      "n": 24,
+      "periods": 8,
+      "dt_s": 0.00021701388888888888,
+      "dx_m": 0.0004166666666666667,
+      "steps": 18432,
+      "full_solid_error": 0.05452360435786775,
+      "solid_departure_from_plane_mean": 2.4696643584201932e-15,
+      "max_ratio": 0.9999984077972973,
+      "max_iterations": 5,
+      "max_slip_m_s": 2.9096554923225544e-12,
+      "continuum_error": {
+        "solid": 0.054523604357867766,
+        "inside": {
+          "wall": 0.05822642444935262,
+          "traction": 0.15372196468514585,
+          "velocity": 0.14951131274585802
+        },
+        "outside": {
+          "wall": 0.05235209903171346,
+          "traction": 0.08507361999522287,
+          "velocity": 0.04358091397760373
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 5.25540326450755e-05,
+        "inside": {
+          "wall": 4.610308831474229e-05,
+          "traction": 1.597563761185325e-07,
+          "velocity": 1.2730845313407439e-05
+        },
+        "outside": {
+          "wall": 6.603855404496544e-05,
+          "traction": 1.3145882958081267e-06,
+          "velocity": 1.6532426802166642e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.054537173119705434,
+          "inside": {
+            "wall": 0.05822719935840646,
+            "traction": 0.15372184504612185,
+            "velocity": 0.14950041162983752
+          },
+          "outside": {
+            "wall": 0.052392913571978054,
+            "traction": 0.08507412496231756,
+            "velocity": 0.04358106005742987
+          }
+        },
+        "linear": {
+          "solid": 0.04566081864728948,
+          "inside": {
+            "wall": 0.0447943466352134,
+            "traction": 0.02714009017298425,
+            "velocity": 0.030488679019213167
+          },
+          "outside": {
+            "wall": 0.046733599766978565,
+            "traction": 0.04035804055995321,
+            "velocity": 0.02294809433275724
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 3.5217053533411365e-12,
+        "kinetic_J": 8.749872428924904e-12,
+        "damping_W": 1.1122508369496204e-11,
+        "supply_W": 6.9200291424789135e-09,
+        "solid_residual_W": 2.1002632740604218e-26,
+        "total_residual_W": -2.3161057151484775e-23,
+        "inside": {
+          "kinetic_J": 3.8219431411740854e-12,
+          "viscous_W": 9.364638123009274e-11,
+          "to_solid_W": -9.36463812300922e-11
+        },
+        "outside": {
+          "kinetic_J": 2.6656364356648903e-10,
+          "viscous_W": 6.8152602528793474e-09,
+          "to_solid_W": 1.0476888959958842e-10
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 4.098024213544416e-12,
+        "kinetic_J": 9.263062518887069e-12,
+        "damping_W": 1.2942696942765264e-11,
+        "supply_W": 6.911347159318946e-09,
+        "solid_residual_W": -9.398364102363355e-15,
+        "total_residual_W": -1.387595571252882e-10,
+        "inside": {
+          "kinetic_J": 4.640974503546182e-12,
+          "viscous_W": 9.869994903376696e-11,
+          "to_solid_W": -1.0015452307462497e-10
+        },
+        "outside": {
+          "kinetic_J": 2.8189677755691085e-10,
+          "viscous_W": 6.938464070467702e-09,
+          "to_solid_W": 1.1308782165328787e-10
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 1.2942696945172314e-11,
+        "inside": {
+          "predictor_loss_W": 9.859147572580672e-11,
+          "projection_loss_W": 1.5633396733637007e-12,
+          "endpoint_to_solid_W": -1.0015481539916458e-10,
+          "time_quadrature_W": -1.8621144128135412e-16,
+          "recovered_traction_error": 4.9021166605591035e-15,
+          "unsupported_impulse_fraction": 1.5739395786071524e-14
+        },
+        "outside": {
+          "predictor_loss_W": 6.658186177443066e-09,
+          "projection_loss_W": 1.4004489048356186e-10,
+          "endpoint_to_solid_W": 1.1309753640791126e-10,
+          "time_quadrature_W": 2.1027501449584067e-16,
+          "recovered_traction_error": 5.4990960451346425e-15,
+          "unsupported_impulse_fraction": 1.0431950473703882e-14
+        },
+        "supply_W": 6.911328604334369e-09,
+        "residual_W": -1.7453510924868884e-22
+      },
+      "snapshots": {
+        "mean_elastic_J": 4.098024645660298e-12,
+        "mean_kinetic_J": 9.262571331207581e-12,
+        "peak_work_defect_J": 9.111911435154445e-25,
+        "defect_over_peak_sampled_energy": 4.280854547179869e-14,
+        "fluid_phasor_vs_all_steps": 2.364074987382066e-07
+      },
+      "mirror_mismatch_m_s": 6.003769530138481e-17,
+      "departure_from_replay": {
+        "solid": 8.619426873279449e-09,
+        "inside": {
+          "wall": 8.118257060705956e-09,
+          "traction": 4.093774754633919e-09,
+          "velocity": 4.0998831416694495e-09
+        },
+        "outside": {
+          "wall": 9.356583419700109e-09,
+          "traction": 6.365132974518836e-09,
+          "velocity": 4.447309643562232e-09
+        }
+      },
+      "history_relative_l2": {
+        "inside_wall": 8.115543608112433e-09,
+        "inside_traction": 3.0254517860361113e-08,
+        "outside_wall": 9.343451630216375e-09,
+        "outside_traction": 2.3127910896684905e-08
+      },
+      "inside": {
+        "displacement_m": {
+          "amplitude": 2.4604178150414363e-05,
+          "exact_amplitude": 2.3699204490089766e-05,
+          "phase_deg": 144.13227412233388,
+          "exact_phase_deg": 141.6603209712024,
+          "complex_error": 0.05822642444935262,
+          "phase_error_deg": 2.471953151131504,
+          "last_period_change": 0.000111904788632329
+        },
+        "traction_Pa": {
+          "amplitude": 0.009953106018552014,
+          "exact_amplitude": 0.009009049371695946,
+          "phase_deg": 103.52180152428633,
+          "exact_phase_deg": 97.38803115968562,
+          "complex_error": 0.15372196468514585,
+          "phase_error_deg": 6.133770364600709,
+          "last_period_change": 3.794212588162283e-07
+        },
+        "nearest_plane_vs_wall": 0.029112194803322472,
+        "gather_vs_wall": 5.3870616953792156e-09,
+        "roma_bias": {
+          "real": -0.28954539763843923,
+          "imag": 0.01819602449084991,
+          "limit": -0.3090277777777778
+        },
+        "linear_bias": {
+          "real": -0.06019296749592672,
+          "imag": 0.0022900502060578675,
+          "limit": -0.06250000000000003
+        },
+        "half_plane_linear_bias": {
+          "real": -0.2660398355942772,
+          "imag": 0.014463614387789267,
+          "limit": -0.28125
+        }
+      },
+      "outside": {
+        "displacement_m": {
+          "amplitude": 1.7297826634196177e-05,
+          "exact_amplitude": 1.703002440490203e-05,
+          "phase_deg": 157.3673698882073,
+          "exact_phase_deg": 154.52827510387687,
+          "complex_error": 0.05235209903171346,
+          "phase_error_deg": 2.8390947843304297,
+          "last_period_change": 0.00016029838393631345
+        },
+        "traction_Pa": {
+          "amplitude": 0.02496240451576847,
+          "exact_amplitude": 0.02340344358579649,
+          "phase_deg": -47.26716933364331,
+          "exact_phase_deg": -50.20325817136069,
+          "complex_error": 0.08507361999522287,
+          "phase_error_deg": 2.936088837717383,
+          "last_period_change": 3.204470978387361e-06
+        },
+        "nearest_plane_vs_wall": 0.06479331371539307,
+        "gather_vs_wall": 9.420644654431827e-09,
+        "roma_bias": {
+          "real": -0.20633628364646828,
+          "imag": 0.008810003991435028,
+          "limit": -0.21527777777777782
+        },
+        "linear_bias": {
+          "real": 0.12255091385519126,
+          "imag": -0.0025762176932256353,
+          "limit": 0.12499999999999994
+        },
+        "half_plane_linear_bias": {
+          "real": -0.18139834981714734,
+          "imag": 0.006149799254758227,
+          "limit": -0.18750000000000003
+        }
+      }
+    },
+    {
+      "run": "layer-sandwich-32",
+      "kind": "sandwich",
+      "marker_kernel": "roma",
+      "astra_sha256": {
+        "astra_les.py": "248d87ff9aac468ec8e1c914d1e98e329598fd7c6f81b4022983b4d2cb9cb485",
+        "flow.cpp": "63b900dd85633032916685611aa24f9aba4ae763749ac6e3f5090b615f8d319a",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "9dbd32c2e9a511e5aacfdbd1aa991f913fe0b644a270b84903c5b62e5fd8172b",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed"
+      },
+      "n": 32,
+      "periods": 8,
+      "dt_s": 0.0001220703125,
+      "dx_m": 0.0003125,
+      "steps": 32768,
+      "full_solid_error": 0.040712030906902404,
+      "solid_departure_from_plane_mean": 4.3061612584576925e-11,
+      "max_ratio": 0.9999920666126295,
+      "max_iterations": 4,
+      "max_slip_m_s": 4.7191109314859254e-12,
+      "continuum_error": {
+        "solid": 0.04071203090690239,
+        "inside": {
+          "wall": 0.043437231062896584,
+          "traction": 0.11448421445747195,
+          "velocity": 0.11261481129228512
+        },
+        "outside": {
+          "wall": 0.03922755772161657,
+          "traction": 0.06335257053769235,
+          "velocity": 0.033001333587565684
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 5.566730694068988e-05,
+        "inside": {
+          "wall": 4.896056036742798e-05,
+          "traction": 1.5685809908773885e-07,
+          "velocity": 1.3699874872205624e-05
+        },
+        "outside": {
+          "wall": 6.974286296217734e-05,
+          "traction": 1.385095273681731e-06,
+          "velocity": 1.737116106934825e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.04072628927696626,
+          "inside": {
+            "wall": 0.04343800762366939,
+            "traction": 0.11448409790583125,
+            "velocity": 0.11260348324891249
+          },
+          "outside": {
+            "wall": 0.03927040097459089,
+            "traction": 0.06335310168543198,
+            "velocity": 0.03300148569993943
+          }
+        },
+        "linear": {
+          "solid": 0.03454613737059999,
+          "inside": {
+            "wall": 0.033874723706959084,
+            "traction": 0.02044208790724155,
+            "velocity": 0.022389662767174526
+          },
+          "outside": {
+            "wall": 0.035374873584995095,
+            "traction": 0.030462549409712762,
+            "velocity": 0.01761282224567375
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 3.5217053533411365e-12,
+        "kinetic_J": 8.749872428924904e-12,
+        "damping_W": 1.1122508369496204e-11,
+        "supply_W": 6.9200291424789135e-09,
+        "solid_residual_W": 2.1002632740604218e-26,
+        "total_residual_W": -2.3161057151484775e-23,
+        "inside": {
+          "kinetic_J": 3.8219431411740854e-12,
+          "viscous_W": 9.364638123009274e-11,
+          "to_solid_W": -9.36463812300922e-11
+        },
+        "outside": {
+          "kinetic_J": 2.6656364356648903e-10,
+          "viscous_W": 6.8152602528793474e-09,
+          "to_solid_W": 1.0476888959958842e-10
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 3.946357400904763e-12,
+        "kinetic_J": 9.130478121610489e-12,
+        "damping_W": 1.2463680527158564e-11,
+        "supply_W": 6.911927613191866e-09,
+        "solid_residual_W": -9.72439335431726e-15,
+        "total_residual_W": -1.0610442255533474e-10,
+        "inside": {
+          "kinetic_J": 4.427448653913609e-12,
+          "viscous_W": 9.743966310642121e-11,
+          "to_solid_W": -9.847654673767568e-11
+        },
+        "outside": {
+          "kinetic_J": 2.780593510965827e-10,
+          "viscous_W": 6.9081286921136205e-09,
+          "to_solid_W": 1.1093050287147993e-10
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 1.24636978951344e-11,
+        "inside": {
+          "predictor_loss_W": 9.736219991190918e-11,
+          "projection_loss_W": 1.1144691824440184e-12,
+          "endpoint_to_solid_W": -9.847666909435206e-11,
+          "time_quadrature_W": -5.793127871378008e-17,
+          "recovered_traction_error": 3.2411912460145823e-15,
+          "unsupported_impulse_fraction": 2.7274381952196298e-14
+        },
+        "outside": {
+          "predictor_loss_W": 6.69747907786718e-09,
+          "projection_loss_W": 1.0348879816863421e-10,
+          "endpoint_to_solid_W": 1.109403743215584e-10,
+          "time_quadrature_W": 6.526335430045423e-17,
+          "recovered_traction_error": 1.218897029783814e-14,
+          "unsupported_impulse_fraction": 2.2594072969328527e-14
+        },
+        "supply_W": 6.9119082503573675e-09,
+        "residual_W": -9.098986738083304e-24
+      },
+      "snapshots": {
+        "mean_elastic_J": 3.946357833339509e-12,
+        "mean_kinetic_J": 9.129955066037977e-12,
+        "peak_work_defect_J": 2.147115300943308e-24,
+        "defect_over_peak_sampled_energy": 1.0245344388446632e-13,
+        "fluid_phasor_vs_all_steps": 2.507255887953863e-07
+      },
+      "mirror_mismatch_m_s": 7.015126869160115e-17,
+      "departure_from_replay": {
+        "solid": 3.794743649151144e-09,
+        "inside": {
+          "wall": 3.6055088058217777e-09,
+          "traction": 1.546272420105321e-09,
+          "velocity": 1.5491286651278585e-09
+        },
+        "outside": {
+          "wall": 4.064071566410405e-09,
+          "traction": 2.8764343784573547e-09,
+          "velocity": 1.9486409455858796e-09
+        }
+      },
+      "history_relative_l2": {
+        "inside_wall": 5.0062086358674205e-09,
+        "inside_traction": 7.373657972749525e-08,
+        "outside_wall": 6.3558710007152236e-09,
+        "outside_traction": 4.3602754790964565e-08
+      },
+      "inside": {
+        "displacement_m": {
+          "amplitude": 2.437183645171914e-05,
+          "exact_amplitude": 2.3699204490089766e-05,
+          "phase_deg": 143.5182450218373,
+          "exact_phase_deg": 141.6603209712024,
+          "complex_error": 0.043437231062896584,
+          "phase_error_deg": 1.8579240506349122,
+          "last_period_change": 0.00011684769344619742
+        },
+        "traction_Pa": {
+          "amplitude": 0.009708234729524302,
+          "exact_amplitude": 0.009009049371695946,
+          "phase_deg": 102.0346089302092,
+          "exact_phase_deg": 97.38803115968562,
+          "complex_error": 0.11448421445747195,
+          "phase_error_deg": 4.64657777052358,
+          "last_period_change": 3.7119640646849633e-07
+        },
+        "nearest_plane_vs_wall": 0.021978776066199503,
+        "gather_vs_wall": 2.3072225690345296e-09,
+        "roma_bias": {
+          "real": -0.29439073170080376,
+          "imag": 0.013981422162509166,
+          "limit": -0.3090277777777778
+        },
+        "linear_bias": {
+          "real": -0.060769142819129325,
+          "imag": 0.0017276213928026642,
+          "limit": -0.0625
+        },
+        "half_plane_linear_bias": {
+          "real": -0.2698301240893925,
+          "imag": 0.011058542343165584,
+          "limit": -0.28125
+        }
+      },
+      "outside": {
+        "displacement_m": {
+          "amplitude": 1.7228711562075285e-05,
+          "exact_amplitude": 1.703002440490203e-05,
+          "phase_deg": 156.66185586701712,
+          "exact_phase_deg": 154.52827510387687,
+          "complex_error": 0.03922755772161657,
+          "phase_error_deg": 2.1335807631402597,
+          "last_period_change": 0.00016644705588728768
+        },
+        "traction_Pa": {
+          "amplitude": 0.02456312857594645,
+          "exact_amplitude": 0.02340344358579649,
+          "phase_deg": -47.995491016952975,
+          "exact_phase_deg": -50.20325817136069,
+          "complex_error": 0.06335257053769235,
+          "phase_error_deg": 2.2077671544077173,
+          "last_period_change": 3.3121893912531413e-06
+        },
+        "nearest_plane_vs_wall": 0.0477129694624678,
+        "gather_vs_wall": 4.9029088840933045e-09,
+        "roma_bias": {
+          "real": -0.20856402297845913,
+          "imag": 0.006726409108359089,
+          "limit": -0.2152777777777778
+        },
+        "linear_bias": {
+          "real": 0.12316648411282106,
+          "imag": -0.0019138858367873104,
+          "limit": 0.125
+        },
+        "half_plane_linear_bias": {
+          "real": -0.18291973736711264,
+          "imag": 0.00467224753004869,
+          "limit": -0.1875
+        }
+      }
+    },
+    {
+      "run": "layer-sandwich-8",
+      "kind": "sandwich",
+      "marker_kernel": "roma",
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "n": 8,
+      "periods": 8,
+      "dt_s": 0.001953125,
+      "dx_m": 0.00125,
+      "steps": 2048,
+      "full_solid_error": 0.170234114965145,
+      "solid_departure_from_plane_mean": 1.4383171096703453e-15,
+      "max_ratio": 0.9992479212905353,
+      "max_iterations": 6,
+      "max_slip_m_s": 1.0564043297914956e-17,
+      "continuum_error": {
+        "solid": 0.17023411496514504,
+        "inside": {
+          "wall": 0.18262410546419872,
+          "traction": 0.486049299086668,
+          "velocity": 0.4330876914099291
+        },
+        "outside": {
+          "wall": 0.15929707349666303,
+          "traction": 0.2692902987672651,
+          "velocity": 0.12068221941235055
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 3.157320358532075e-05,
+        "inside": {
+          "wall": 2.7174739697353748e-05,
+          "traction": 2.733701405231977e-07,
+          "velocity": 7.078878717287427e-06
+        },
+        "outside": {
+          "wall": 4.0625491037102836e-05,
+          "traction": 7.578199496584519e-07,
+          "velocity": 1.1113370392397917e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.17024304920760014,
+          "inside": {
+            "wall": 0.1826250092988943,
+            "traction": 0.4860490159809917,
+            "velocity": 0.4330798962268305
+          },
+          "outside": {
+            "wall": 0.15932362234845315,
+            "traction": 0.2692904832913517,
+            "velocity": 0.12068227199999283
+          }
+        },
+        "linear": {
+          "solid": 0.12759519719565598,
+          "inside": {
+            "wall": 0.12563342495605104,
+            "traction": 0.07851525774181083,
+            "velocity": 0.09998802965402044
+          },
+          "outside": {
+            "wall": 0.13008804447207234,
+            "traction": 0.11483293229144277,
+            "velocity": 0.05728952386677841
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 3.5217053533411365e-12,
+        "kinetic_J": 8.749872428924904e-12,
+        "damping_W": 1.1122508369496204e-11,
+        "supply_W": 6.9200291424789135e-09,
+        "solid_residual_W": 2.1002632740604218e-26,
+        "total_residual_W": -2.3161057151484775e-23,
+        "inside": {
+          "kinetic_J": 3.8219431411740854e-12,
+          "viscous_W": 9.364638123009274e-11,
+          "to_solid_W": -9.36463812300922e-11
+        },
+        "outside": {
+          "kinetic_J": 2.6656364356648903e-10,
+          "viscous_W": 6.8152602528793474e-09,
+          "to_solid_W": 1.0476888959958842e-10
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 5.5090331970229736e-12,
+        "kinetic_J": 1.0432158539310626e-11,
+        "damping_W": 1.740078004312787e-11,
+        "supply_W": 6.95359449675174e-09,
+        "solid_residual_W": -6.819457240776636e-15,
+        "total_residual_W": -3.429648605562959e-10,
+        "inside": {
+          "kinetic_J": 6.574773190899687e-12,
+          "viscous_W": 1.0861760503341267e-10,
+          "to_solid_W": -1.1516661286545387e-10
+        },
+        "outside": {
+          "kinetic_J": 3.122827277347793e-10,
+          "viscous_W": 7.170540972231496e-09,
+          "to_solid_W": 1.3256057345134096e-10
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 1.7398174000559328e-11,
+        "inside": {
+          "predictor_loss_W": 1.0815203621272371e-10,
+          "projection_loss_W": 7.015762659435378e-12,
+          "endpoint_to_solid_W": -1.151677988721588e-10,
+          "time_quadrature_W": -1.7343193909808142e-14,
+          "recovered_traction_error": 1.7627473355016207e-15,
+          "unsupported_impulse_fraction": 1.5408804660905965e-15
+        },
+        "outside": {
+          "predictor_loss_W": 6.348610512179419e-09,
+          "projection_loss_W": 4.724020475455275e-10,
+          "endpoint_to_solid_W": 1.3256859326969003e-10,
+          "time_quadrature_W": 1.996359088167423e-14,
+          "recovered_traction_error": 1.1841573352594124e-15,
+          "unsupported_impulse_fraction": 1.854180181389389e-15
+        },
+        "supply_W": 6.953581152994636e-09,
+        "residual_W": -1.6543612251060553e-24
+      },
+      "snapshots": {
+        "mean_elastic_J": 5.509033568018236e-12,
+        "mean_kinetic_J": 1.0431883274881373e-11,
+        "peak_work_defect_J": 1.0985992510469899e-25,
+        "defect_over_peak_sampled_energy": 4.45072472620975e-15,
+        "fluid_phasor_vs_all_steps": 1.335393121842855e-07
+      },
+      "mirror_mismatch_m_s": 2.0491421059976034e-17,
+      "departure_from_replay": {
+        "solid": 1.399823200907493e-07,
+        "inside": {
+          "wall": 1.3982075570954068e-07,
+          "traction": 1.3716534749298536e-07,
+          "velocity": 1.376990866810126e-07
+        },
+        "outside": {
+          "wall": 1.4021094454373363e-07,
+          "traction": 1.3901249558015277e-07,
+          "velocity": 9.875730161978535e-08
+        }
+      },
+      "history_relative_l2": {
+        "inside_wall": 1.393717037095678e-07,
+        "inside_traction": 1.402459518313418e-07,
+        "outside_wall": 1.4237957700580462e-07,
+        "outside_traction": 1.3849721490423666e-07
+      },
+      "inside": {
+        "displacement_m": {
+          "amplitude": 2.6605713288811642e-05,
+          "exact_amplitude": 2.3699204490089766e-05,
+          "phase_deg": 148.98264435634772,
+          "exact_phase_deg": 141.6603209712024,
+          "complex_error": 0.18262410546419872,
+          "phase_error_deg": 7.322323385145315,
+          "last_period_change": 7.601996038287341e-05
+        },
+        "traction_Pa": {
+          "amplitude": 0.01212023761196842,
+          "exact_amplitude": 0.009009049371695946,
+          "phase_deg": 114.34530036430797,
+          "exact_phase_deg": 97.38803115968562,
+          "complex_error": 0.486049299086668,
+          "phase_error_deg": 16.95726920462235,
+          "last_period_change": 3.949455109764978e-07
+        },
+        "nearest_plane_vs_wall": 0.08221787376935696,
+        "gather_vs_wall": 1.7864440148195254e-09,
+        "roma_bias": {
+          "real": -0.25217425046859165,
+          "imag": 0.04496871986555829,
+          "limit": -0.3090277777777778
+        },
+        "linear_bias": {
+          "real": -0.05562194747888504,
+          "imag": 0.006571630215519077,
+          "limit": -0.0625
+        },
+        "half_plane_linear_bias": {
+          "real": -0.2364241001679103,
+          "imag": 0.03716444675703299,
+          "limit": -0.28125
+        }
+      },
+      "outside": {
+        "displacement_m": {
+          "amplitude": 1.7908251490020332e-05,
+          "exact_amplitude": 1.703002440490203e-05,
+          "phase_deg": 162.95701834908513,
+          "exact_phase_deg": 154.52827510387687,
+          "complex_error": 0.15929707349666303,
+          "phase_error_deg": 8.428743245208274,
+          "last_period_change": 0.0001138405031305007
+        },
+        "traction_Pa": {
+          "amplitude": 0.0283723799779557,
+          "exact_amplitude": 0.02340344358579649,
+          "phase_deg": -41.57527947970938,
+          "exact_phase_deg": -50.20325817136069,
+          "complex_error": 0.2692902987672651,
+          "phase_error_deg": 8.627978691651313,
+          "last_period_change": 2.38477805358856e-06
+        },
+        "nearest_plane_vs_wall": 0.222947371483908,
+        "gather_vs_wall": 7.140782822420794e-10,
+        "roma_bias": {
+          "real": -0.18895018525843854,
+          "imag": 0.0229373710438871,
+          "limit": -0.2152777777777778
+        },
+        "linear_bias": {
+          "real": 0.11740382676867071,
+          "imag": -0.008184163241380937,
+          "limit": 0.125
+        },
+        "half_plane_linear_bias": {
+          "real": -0.1694590073050993,
+          "imag": 0.01669612566201767,
+          "limit": -0.1875
+        }
+      }
+    },
+    {
+      "run": "layer-sandwich-linear-12",
+      "kind": "sandwich",
+      "marker_kernel": "linear",
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "n": 12,
+      "periods": 8,
+      "dt_s": 0.0008680555555555555,
+      "dx_m": 0.0008333333333333334,
+      "steps": 4608,
+      "full_solid_error": 0.08815999659484934,
+      "solid_departure_from_plane_mean": 1.633186484324807e-15,
+      "max_ratio": 0.9989729456969692,
+      "max_iterations": 5,
+      "max_slip_m_s": 2.2919195555546912e-17,
+      "continuum_error": {
+        "solid": 0.08815999659484933,
+        "inside": {
+          "wall": 0.0866436680070473,
+          "traction": 0.05333349913530699,
+          "velocity": 0.06464306239015288
+        },
+        "outside": {
+          "wall": 0.09006416123407641,
+          "traction": 0.07864410561252337,
+          "velocity": 0.04186025174912061
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 7.63160026705533e-05,
+        "inside": {
+          "wall": 6.723319797482619e-05,
+          "traction": 3.846383713657725e-07,
+          "velocity": 1.775396960395144e-05
+        },
+        "outside": {
+          "wall": 9.485620276567484e-05,
+          "traction": 1.6521702094221564e-06,
+          "velocity": 2.1622532681818007e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.11113158406112512,
+          "inside": {
+            "wall": 0.11902414515156758,
+            "traction": 0.31592050174159775,
+            "velocity": 0.29388302420991647
+          },
+          "outside": {
+            "wall": 0.10527847432706026,
+            "traction": 0.1749107050499704,
+            "velocity": 0.08380086966191842
+          }
+        },
+        "linear": {
+          "solid": 0.0881612973658169,
+          "inside": {
+            "wall": 0.08664843996173355,
+            "traction": 0.05333377210839945,
+            "velocity": 0.06465458980779444
+          },
+          "outside": {
+            "wall": 0.09005822291849903,
+            "traction": 0.0786438158939277,
+            "velocity": 0.041860372267980776
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 3.5217053533411365e-12,
+        "kinetic_J": 8.749872428924904e-12,
+        "damping_W": 1.1122508369496204e-11,
+        "supply_W": 6.9200291424789135e-09,
+        "solid_residual_W": 2.1002632740604218e-26,
+        "total_residual_W": -2.3161057151484775e-23,
+        "inside": {
+          "kinetic_J": 3.8219431411740854e-12,
+          "viscous_W": 9.364638123009274e-11,
+          "to_solid_W": -9.36463812300922e-11
+        },
+        "outside": {
+          "kinetic_J": 2.6656364356648903e-10,
+          "viscous_W": 6.8152602528793474e-09,
+          "to_solid_W": 1.0476888959958842e-10
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 3.1984347040172285e-12,
+        "kinetic_J": 7.665384634726353e-12,
+        "damping_W": 1.0101731609601005e-11,
+        "supply_W": 6.885809596105898e-09,
+        "solid_residual_W": -1.0253156834997524e-14,
+        "total_residual_W": -5.427855702029623e-10,
+        "inside": {
+          "kinetic_J": 3.5251607021297113e-12,
+          "viscous_W": 7.854733018375662e-11,
+          "to_solid_W": -8.270786473087117e-11
+        },
+        "outside": {
+          "kinetic_J": 2.521304502910974e-10,
+          "viscous_W": 7.339946104515502e-09,
+          "to_solid_W": 9.279934318363718e-11
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 1.0101454578291998e-11,
+        "inside": {
+          "predictor_loss_W": 7.795644928577433e-11,
+          "projection_loss_W": 4.7506552040586165e-12,
+          "endpoint_to_solid_W": -8.270710448983304e-11,
+          "time_quadrature_W": -2.4603295846186725e-15,
+          "recovered_traction_error": 1.8288964277840543e-15,
+          "unsupported_impulse_fraction": 3.649060072436573e-15
+        },
+        "outside": {
+          "predictor_loss_W": 6.300728156853045e-09,
+          "projection_loss_W": 4.922484973472895e-10,
+          "endpoint_to_solid_W": 9.280885957008381e-11,
+          "time_quadrature_W": 2.7608315431120705e-15,
+          "recovered_traction_error": 2.5906856461458712e-15,
+          "unsupported_impulse_fraction": 3.600724290244097e-15
+        },
+        "supply_W": 6.885785513770391e-09,
+        "residual_W": -2.7296960214249913e-23
+      },
+      "snapshots": {
+        "mean_elastic_J": 3.1984350403696077e-12,
+        "mean_kinetic_J": 7.664694825366261e-12,
+        "peak_work_defect_J": 2.1810426307550534e-25,
+        "defect_over_peak_sampled_energy": 1.2426604931612387e-14,
+        "fluid_phasor_vs_all_steps": 2.9272842819726017e-07
+      },
+      "mirror_mismatch_m_s": 2.1412992906588713e-17,
+      "departure_from_replay": {
+        "solid": 7.04778655258554e-08,
+        "inside": {
+          "wall": 7.025474507378626e-08,
+          "traction": 6.837622485132238e-08,
+          "velocity": 6.850240961428217e-08
+        },
+        "outside": {
+          "wall": 7.081907241272293e-08,
+          "traction": 6.949063833506976e-08,
+          "velocity": 5.7040958966179e-08
+        }
+      },
+      "history_relative_l2": {
+        "inside_wall": 7.035825152569943e-08,
+        "inside_traction": 6.864030293593287e-08,
+        "outside_wall": 7.218910248294759e-08,
+        "outside_traction": 6.920596635209589e-08
+      },
+      "inside": {
+        "displacement_m": {
+          "amplitude": 2.2274833201197802e-05,
+          "exact_amplitude": 2.3699204490089766e-05,
+          "phase_deg": 137.9713641514243,
+          "exact_phase_deg": 141.6603209712024,
+          "complex_error": 0.0866436680070473,
+          "phase_error_deg": -3.6889568197780767,
+          "last_period_change": 0.0001480880215819333
+        },
+        "traction_Pa": {
+          "amplitude": 0.008684598183510337,
+          "exact_amplitude": 0.009009049371695946,
+          "phase_deg": 95.09227387170125,
+          "exact_phase_deg": 97.38803115968562,
+          "complex_error": 0.05333349913530699,
+          "phase_error_deg": -2.2957572879843693,
+          "last_period_change": 6.977843994350346e-07
+        },
+        "nearest_plane_vs_wall": 2.1370604639481137e-09,
+        "gather_vs_wall": 2.1370604639481137e-09,
+        "roma_bias": {
+          "real": -0.270490341012446,
+          "imag": 0.03302825482361496,
+          "limit": -0.3090277777777778
+        },
+        "linear_bias": {
+          "real": -0.05789667014623434,
+          "imag": 0.0044769528586945,
+          "limit": -0.06250000000000003
+        },
+        "half_plane_linear_bias": {
+          "real": -0.251041396704136,
+          "imag": 0.026775447292029166,
+          "limit": -0.28125
+        }
+      },
+      "outside": {
+        "displacement_m": {
+          "amplitude": 1.5877898375653614e-05,
+          "exact_amplitude": 1.703002440490203e-05,
+          "phase_deg": 150.99988111518527,
+          "exact_phase_deg": 154.52827510387687,
+          "complex_error": 0.09006416123407641,
+          "phase_error_deg": -3.5283939886916027,
+          "last_period_change": 0.00020899523780754705
+        },
+        "traction_Pa": {
+          "amplitude": 0.022220707782086832,
+          "exact_amplitude": 0.02340344358579649,
+          "phase_deg": -53.74699446596258,
+          "exact_phase_deg": -50.20325817136069,
+          "complex_error": 0.07864410561252337,
+          "phase_error_deg": -3.5437362946018913,
+          "last_period_change": 3.761746053565169e-06
+        },
+        "nearest_plane_vs_wall": 1.0965037452761128e-09,
+        "gather_vs_wall": 1.0965037452761128e-09,
+        "roma_bias": {
+          "real": -0.19752612240633066,
+          "imag": 0.016410004178644272,
+          "limit": -0.21527777777777782
+        },
+        "linear_bias": {
+          "real": 0.12004037426321301,
+          "imag": -0.005323841292557211,
+          "limit": 0.12499999999999994
+        },
+        "half_plane_linear_bias": {
+          "real": -0.17536625375301568,
+          "imag": 0.011691108944018175,
+          "limit": -0.18750000000000003
+        }
+      }
+    },
+    {
+      "run": "layer-sandwich-linear-16",
+      "kind": "sandwich",
+      "marker_kernel": "linear",
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "n": 16,
+      "periods": 8,
+      "dt_s": 0.00048828125,
+      "dx_m": 0.000625,
+      "steps": 8192,
+      "full_solid_error": 0.06729910715607669,
+      "solid_departure_from_plane_mean": 1.8513030020767278e-15,
+      "max_ratio": 0.993349946000865,
+      "max_iterations": 4,
+      "max_slip_m_s": 3.1759508570775985e-17,
+      "continuum_error": {
+        "solid": 0.06729910715607672,
+        "inside": {
+          "wall": 0.06607992982391477,
+          "traction": 0.04035824524597549,
+          "velocity": 0.047289517198232156
+        },
+        "outside": {
+          "wall": 0.06882095732967226,
+          "traction": 0.05976108004188356,
+          "velocity": 0.03287221667999274
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 7.35789855659912e-05,
+        "inside": {
+          "wall": 6.491554598812187e-05,
+          "traction": 3.0018237369129965e-07,
+          "velocity": 1.755689658482415e-05
+        },
+        "outside": {
+          "wall": 9.144643291580213e-05,
+          "traction": 1.6572762093442158e-06,
+          "velocity": 2.119314018525263e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.08255040752941356,
+          "inside": {
+            "wall": 0.08829053980565116,
+            "traction": 0.23378639500202988,
+            "velocity": 0.2223344268790363
+          },
+          "outside": {
+            "wall": 0.0787371959210086,
+            "traction": 0.1294080220847484,
+            "velocity": 0.06411019474777539
+          }
+        },
+        "linear": {
+          "solid": 0.06729965656579429,
+          "inside": {
+            "wall": 0.0660839399390417,
+            "traction": 0.04035845802012152,
+            "velocity": 0.047301014756194554
+          },
+          "outside": {
+            "wall": 0.06881426729939026,
+            "traction": 0.05976078010594054,
+            "velocity": 0.03287228643012683
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 3.5217053533411365e-12,
+        "kinetic_J": 8.749872428924904e-12,
+        "damping_W": 1.1122508369496204e-11,
+        "supply_W": 6.9200291424789135e-09,
+        "solid_residual_W": 2.1002632740604218e-26,
+        "total_residual_W": -2.3161057151484775e-23,
+        "inside": {
+          "kinetic_J": 3.8219431411740854e-12,
+          "viscous_W": 9.364638123009274e-11,
+          "to_solid_W": -9.36463812300922e-11
+        },
+        "outside": {
+          "kinetic_J": 2.6656364356648903e-10,
+          "viscous_W": 6.8152602528793474e-09,
+          "to_solid_W": 1.0476888959958842e-10
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 3.277959722651277e-12,
+        "kinetic_J": 7.923082927220515e-12,
+        "damping_W": 1.0352757988411078e-11,
+        "supply_W": 6.900558816932059e-09,
+        "solid_residual_W": -1.0358729789238058e-14,
+        "total_residual_W": -4.272897882019585e-10,
+        "inside": {
+          "kinetic_J": 3.6014003098321577e-12,
+          "viscous_W": 8.207571227371875e-11,
+          "to_solid_W": -8.525068197226606e-11
+        },
+        "outside": {
+          "kinetic_J": 2.5518223507376344e-10,
+          "viscous_W": 7.235420134871887e-09,
+          "to_solid_W": 9.55930812308879e-11
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 1.0352685191435412e-11,
+        "inside": {
+          "predictor_loss_W": 8.162330119904359e-11,
+          "projection_loss_W": 3.6266908410525907e-12,
+          "endpoint_to_solid_W": -8.524999204009609e-11,
+          "time_quadrature_W": -8.024035041967897e-16,
+          "recovered_traction_error": 1.7702902419524978e-15,
+          "unsupported_impulse_fraction": 5.073438227603213e-15
+        },
+        "outside": {
+          "predictor_loss_W": 6.4292713627359614e-09,
+          "projection_loss_W": 3.756612661089825e-10,
+          "endpoint_to_solid_W": 9.56027746756362e-11,
+          "time_quadrature_W": 8.99847607898734e-16,
+          "recovered_traction_error": 1.6562850564144515e-15,
+          "unsupported_impulse_fraction": 3.860454727103946e-15
+        },
+        "supply_W": 6.900535403520577e-09,
+        "residual_W": -2.481541837659083e-24
+      },
+      "snapshots": {
+        "mean_elastic_J": 3.277960083683885e-12,
+        "mean_kinetic_J": 7.922407056585129e-12,
+        "peak_work_defect_J": 2.9888361977013695e-25,
+        "defect_over_peak_sampled_energy": 1.648273089081341e-14,
+        "fluid_phasor_vs_all_steps": 2.970708936748413e-07
+      },
+      "mirror_mismatch_m_s": 1.9922214919421144e-17,
+      "departure_from_replay": {
+        "solid": 3.2331213506839785e-08,
+        "inside": {
+          "wall": 3.207299102243765e-08,
+          "traction": 2.8046397208129398e-08,
+          "velocity": 2.8090141726187426e-08
+        },
+        "outside": {
+          "wall": 3.26769301763952e-08,
+          "traction": 3.0878712943699506e-08,
+          "velocity": 2.556198053341179e-08
+        }
+      },
+      "history_relative_l2": {
+        "inside_wall": 3.20394755618397e-08,
+        "inside_traction": 2.812242862246725e-08,
+        "outside_wall": 3.313770630434655e-08,
+        "outside_traction": 3.100203628673155e-08
+      },
+      "inside": {
+        "displacement_m": {
+          "amplitude": 2.261989600040416e-05,
+          "exact_amplitude": 2.3699204490089766e-05,
+          "phase_deg": 138.85203693186742,
+          "exact_phase_deg": 141.6603209712024,
+          "complex_error": 0.06607992982391477,
+          "phase_error_deg": -2.8082840393349833,
+          "last_period_change": 0.00014408721368671095
+        },
+        "traction_Pa": {
+          "amplitude": 0.008763503285928497,
+          "exact_amplitude": 0.009009049371695946,
+          "phase_deg": 95.65885812633601,
+          "exact_phase_deg": 97.38803115968562,
+          "complex_error": 0.04035824524597549,
+          "phase_error_deg": -1.7291730333496154,
+          "last_period_change": 6.045338775323255e-07
+        },
+        "nearest_plane_vs_wall": 3.909861737443112e-09,
+        "gather_vs_wall": 3.909861737443112e-09,
+        "roma_bias": {
+          "real": -0.27994226209051953,
+          "imag": 0.026002408299029087,
+          "limit": -0.3090277777777778
+        },
+        "linear_bias": {
+          "real": -0.059042797537881185,
+          "imag": 0.00339572762548758,
+          "limit": -0.0625
+        },
+        "half_plane_linear_bias": {
+          "real": -0.25850253945034557,
+          "imag": 0.02087400919603923,
+          "limit": -0.28125
+        }
+      },
+      "outside": {
+        "displacement_m": {
+          "amplitude": 1.6154208093282475e-05,
+          "exact_amplitude": 1.703002440490203e-05,
+          "phase_deg": 151.83762586183423,
+          "exact_phase_deg": 154.52827510387687,
+          "complex_error": 0.06882095732967226,
+          "phase_error_deg": -2.6906492420426233,
+          "last_period_change": 0.00020300147007473341
+        },
+        "traction_Pa": {
+          "amplitude": 0.022511850743652355,
+          "exact_amplitude": 0.02340344358579649,
+          "phase_deg": -52.893355500016675,
+          "exact_phase_deg": -50.20325817136069,
+          "complex_error": 0.05976108004188356,
+          "phase_error_deg": -2.6900973286559817,
+          "last_period_change": 3.7338127256817582e-06
+        },
+        "nearest_plane_vs_wall": 7.600211248465435e-09,
+        "gather_vs_wall": 7.600211248465435e-09,
+        "roma_bias": {
+          "real": -0.20190766642827568,
+          "imag": 0.012752550283875452,
+          "limit": -0.2152777777777778
+        },
+        "linear_bias": {
+          "real": 0.12130730706713196,
+          "imag": -0.003932171801938057,
+          "limit": 0.125
+        },
+        "half_plane_linear_bias": {
+          "real": -0.1783697971376547,
+          "imag": 0.008991965154143966,
+          "limit": -0.1875
+        }
+      }
+    },
+    {
+      "run": "layer-sandwich-linear-24",
+      "kind": "sandwich",
+      "marker_kernel": "linear",
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "n": 24,
+      "periods": 8,
+      "dt_s": 0.00021701388888888888,
+      "dx_m": 0.0004166666666666667,
+      "steps": 18432,
+      "full_solid_error": 0.04566104402912687,
+      "solid_departure_from_plane_mean": 4.155268108781957e-15,
+      "max_ratio": 0.99980712663262,
+      "max_iterations": 4,
+      "max_slip_m_s": 5.78116532877179e-17,
+      "continuum_error": {
+        "solid": 0.04566104402912685,
+        "inside": {
+          "wall": 0.044791118527275214,
+          "traction": 0.027139920999254972,
+          "velocity": 0.030477147974664165
+        },
+        "outside": {
+          "wall": 0.04674107256534148,
+          "traction": 0.04035833700725068,
+          "velocity": 0.02294806483914276
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 7.088892460255251e-05,
+        "inside": {
+          "wall": 6.263757086143397e-05,
+          "traction": 2.3759727759508478e-07,
+          "velocity": 1.7379146839435377e-05
+        },
+        "outside": {
+          "wall": 8.8087926146745e-05,
+          "traction": 1.6490238308851834e-06,
+          "velocity": 2.081066612480995e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.054537173119705434,
+          "inside": {
+            "wall": 0.05822719935840646,
+            "traction": 0.15372184504612177,
+            "velocity": 0.14950041162983743
+          },
+          "outside": {
+            "wall": 0.052392913571978054,
+            "traction": 0.08507412496231756,
+            "velocity": 0.04358106005742987
+          }
+        },
+        "linear": {
+          "solid": 0.04566081864728948,
+          "inside": {
+            "wall": 0.0447943466352134,
+            "traction": 0.02714009017298425,
+            "velocity": 0.030488679019213167
+          },
+          "outside": {
+            "wall": 0.046733599766978565,
+            "traction": 0.04035804055995321,
+            "velocity": 0.02294809433275724
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 3.5217053533411365e-12,
+        "kinetic_J": 8.749872428924904e-12,
+        "damping_W": 1.1122508369496204e-11,
+        "supply_W": 6.9200291424789135e-09,
+        "solid_residual_W": 2.1002632740604218e-26,
+        "total_residual_W": -2.3161057151484775e-23,
+        "inside": {
+          "kinetic_J": 3.8219431411740854e-12,
+          "viscous_W": 9.364638123009274e-11,
+          "to_solid_W": -9.36463812300922e-11
+        },
+        "outside": {
+          "kinetic_J": 2.6656364356648903e-10,
+          "viscous_W": 6.8152602528793474e-09,
+          "to_solid_W": 1.0476888959958842e-10
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 3.3584284250183116e-12,
+        "kinetic_J": 8.189727015127714e-12,
+        "damping_W": 1.060684833567281e-11,
+        "supply_W": 6.911359810770906e-09,
+        "solid_residual_W": -1.0468351413114395e-14,
+        "total_residual_W": -2.987156042138171e-10,
+        "inside": {
+          "kinetic_J": 3.676738574696235e-12,
+          "viscous_W": 8.576401577221351e-11,
+          "to_solid_W": -8.791853340065034e-11
+        },
+        "outside": {
+          "kinetic_J": 2.5858205505850096e-10,
+          "viscous_W": 7.113704550876837e-09,
+          "to_solid_W": 9.851491338491003e-11
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 1.0606854075409629e-11,
+        "inside": {
+          "predictor_loss_W": 8.545644269096388e-11,
+          "projection_loss_W": 2.461473822375979e-12,
+          "endpoint_to_solid_W": -8.791791651334077e-11,
+          "time_quadrature_W": -1.6346015798796536e-16,
+          "recovered_traction_error": 1.8524094669386444e-15,
+          "unsupported_impulse_fraction": 1.0256376803151541e-14
+        },
+        "outside": {
+          "predictor_loss_W": 6.55796412574094e-09,
+          "projection_loss_W": 2.548480382101031e-10,
+          "endpoint_to_solid_W": 9.85247903094341e-11,
+          "time_quadrature_W": 1.8318083990613543e-16,
+          "recovered_traction_error": 4.659075096076499e-15,
+          "unsupported_impulse_fraction": 7.0781296259195505e-15
+        },
+        "supply_W": 6.911336954260419e-09,
+        "residual_W": -5.542110104105285e-23
+      },
+      "snapshots": {
+        "mean_elastic_J": 3.358428809407402e-12,
+        "mean_kinetic_J": 8.189066589246308e-12,
+        "peak_work_defect_J": 7.140895131805434e-25,
+        "defect_over_peak_sampled_energy": 3.812276307866855e-14,
+        "fluid_phasor_vs_all_steps": 2.9881432121954693e-07
+      },
+      "mirror_mismatch_m_s": 6.23416249179165e-17,
+      "departure_from_replay": {
+        "solid": 9.356517404966438e-09,
+        "inside": {
+          "wall": 9.296873195129243e-09,
+          "traction": 8.334363957647154e-09,
+          "velocity": 8.344611610775698e-09
+        },
+        "outside": {
+          "wall": 9.433947603342255e-09,
+          "traction": 9.016374904406995e-09,
+          "velocity": 7.990058400869385e-09
+        }
+      },
+      "history_relative_l2": {
+        "inside_wall": 9.558506699541249e-09,
+        "inside_traction": 6.879512306147568e-08,
+        "outside_wall": 9.980199717572817e-09,
+        "outside_traction": 6.228891169458466e-08
+      },
+      "inside": {
+        "displacement_m": {
+          "amplitude": 2.2972438978351946e-05,
+          "exact_amplitude": 2.3699204490089766e-05,
+          "phase_deg": 139.76034104713293,
+          "exact_phase_deg": 141.6603209712024,
+          "complex_error": 0.044791118527275214,
+          "phase_error_deg": -1.8999799240694428,
+          "last_period_change": 0.00014010289176804205
+        },
+        "traction_Pa": {
+          "amplitude": 0.008843903688227111,
+          "exact_amplitude": 0.009009049371695946,
+          "phase_deg": 96.23065650713623,
+          "exact_phase_deg": 97.38803115968562,
+          "complex_error": 0.027139920999254972,
+          "phase_error_deg": -1.1573746525493915,
+          "last_period_change": 5.131355721271104e-07
+        },
+        "nearest_plane_vs_wall": 9.201218967323038e-10,
+        "gather_vs_wall": 9.201218967323038e-10,
+        "roma_bias": {
+          "real": -0.28954539763843923,
+          "imag": 0.01819602449084991,
+          "limit": -0.3090277777777778
+        },
+        "linear_bias": {
+          "real": -0.06019296749592672,
+          "imag": 0.0022900502060578675,
+          "limit": -0.06250000000000003
+        },
+        "half_plane_linear_bias": {
+          "real": -0.26603983559427646,
+          "imag": 0.014463614387789267,
+          "limit": -0.28125
+        }
+      },
+      "outside": {
+        "displacement_m": {
+          "amplitude": 1.6438360054617452e-05,
+          "exact_amplitude": 1.703002440490203e-05,
+          "phase_deg": 152.70471396298888,
+          "exact_phase_deg": 154.52827510387687,
+          "complex_error": 0.04674107256534148,
+          "phase_error_deg": -1.8235611408879844,
+          "last_period_change": 0.00019703335965939457
+        },
+        "traction_Pa": {
+          "amplitude": 0.022806151872506893,
+          "exact_amplitude": 0.02340344358579649,
+          "phase_deg": -52.01794308649779,
+          "exact_phase_deg": -50.20325817136069,
+          "complex_error": 0.04035833700725068,
+          "phase_error_deg": -1.8146849151370996,
+          "last_period_change": 3.7042705486745158e-06
+        },
+        "nearest_plane_vs_wall": 1.1538482818684307e-09,
+        "gather_vs_wall": 1.1538482818684307e-09,
+        "roma_bias": {
+          "real": -0.20633628364646828,
+          "imag": 0.008810003991435028,
+          "limit": -0.21527777777777782
+        },
+        "linear_bias": {
+          "real": 0.12255091385519126,
+          "imag": -0.0025762176932256353,
+          "limit": 0.12499999999999994
+        },
+        "half_plane_linear_bias": {
+          "real": -0.18139834981714734,
+          "imag": 0.006149799254758227,
+          "limit": -0.18750000000000003
+        }
+      }
+    },
+    {
+      "run": "layer-sandwich-linear-8",
+      "kind": "sandwich",
+      "marker_kernel": "linear",
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "n": 8,
+      "periods": 8,
+      "dt_s": 0.001953125,
+      "dx_m": 0.00125,
+      "steps": 2048,
+      "full_solid_error": 0.1275924532042527,
+      "solid_departure_from_plane_mean": 1.566086307752344e-15,
+      "max_ratio": 0.9976634995654952,
+      "max_iterations": 5,
+      "max_slip_m_s": 1.3705426520787315e-17,
+      "continuum_error": {
+        "solid": 0.12759245320425272,
+        "inside": {
+          "wall": 0.12562718150195795,
+          "traction": 0.0785148137490985,
+          "velocity": 0.09997630840305802
+        },
+        "outside": {
+          "wall": 0.1300925549267101,
+          "traction": 0.11483314792206702,
+          "velocity": 0.057289267721840766
+        }
+      },
+      "departure_from_discrete": {
+        "solid": 8.196077370695469e-05,
+        "inside": {
+          "wall": 7.201911420137731e-05,
+          "traction": 6.369238594668033e-07,
+          "velocity": 1.8195024091084472e-05
+        },
+        "outside": {
+          "wall": 0.00010185544902710771,
+          "traction": 1.567337534510981e-06,
+          "velocity": 2.270836053019991e-06
+        }
+      },
+      "steady_limit_errors": {
+        "roma": {
+          "solid": 0.17024304920760014,
+          "inside": {
+            "wall": 0.1826250092988943,
+            "traction": 0.4860490159809917,
+            "velocity": 0.4330798962268305
+          },
+          "outside": {
+            "wall": 0.15932362234845315,
+            "traction": 0.2692904832913517,
+            "velocity": 0.12068227199999283
+          }
+        },
+        "linear": {
+          "solid": 0.12759519719565598,
+          "inside": {
+            "wall": 0.12563342495605104,
+            "traction": 0.07851525774181083,
+            "velocity": 0.09998802965402044
+          },
+          "outside": {
+            "wall": 0.13008804447207234,
+            "traction": 0.11483293229144277,
+            "velocity": 0.05728952386677841
+          }
+        }
+      },
+      "continuum": {
+        "elastic_J": 3.5217053533411365e-12,
+        "kinetic_J": 8.749872428924904e-12,
+        "damping_W": 1.1122508369496204e-11,
+        "supply_W": 6.9200291424789135e-09,
+        "solid_residual_W": 2.1002632740604218e-26,
+        "total_residual_W": -2.3161057151484775e-23,
+        "inside": {
+          "kinetic_J": 3.8219431411740854e-12,
+          "viscous_W": 9.364638123009274e-11,
+          "to_solid_W": -9.36463812300922e-11
+        },
+        "outside": {
+          "kinetic_J": 2.6656364356648903e-10,
+          "viscous_W": 6.8152602528793474e-09,
+          "to_solid_W": 1.0476888959958842e-10
+        }
+      },
+      "reconstructed": {
+        "elastic_J": 3.0427938983495053e-12,
+        "kinetic_J": 7.1762852856440785e-12,
+        "damping_W": 9.610939968625228e-12,
+        "supply_W": 6.845625248420294e-09,
+        "solid_residual_W": -1.0058459723440219e-14,
+        "total_residual_W": -7.367765041841146e-10,
+        "inside": {
+          "kinetic_J": 3.3724031766617488e-12,
+          "viscous_W": 7.194727527768009e-11,
+          "to_solid_W": -7.798371376176952e-11
+        },
+        "outside": {
+          "kinetic_J": 2.469557448331232e-10,
+          "viscous_W": 7.500843537358104e-09,
+          "to_solid_W": 8.758459527067131e-11
+        }
+      },
+      "discrete_steady": {
+        "damping_W": 9.609512173855933e-12,
+        "inside": {
+          "predictor_loss_W": 7.110042643552208e-11,
+          "projection_loss_W": 6.882392173909638e-12,
+          "endpoint_to_solid_W": -7.798281860943143e-11,
+          "time_quadrature_W": -1.1743483491232347e-14,
+          "recovered_traction_error": 1.3102610192063782e-15,
+          "unsupported_impulse_fraction": 2.079457120226052e-15
+        },
+        "outside": {
+          "predictor_loss_W": 6.044656873457973e-09,
+          "projection_loss_W": 7.133486807893736e-10,
+          "endpoint_to_solid_W": 8.759377810394282e-11,
+          "time_quadrature_W": 1.3190804146875422e-14,
+          "recovered_traction_error": 5.935225549007337e-16,
+          "unsupported_impulse_fraction": 1.8001866301096146e-15
+        },
+        "supply_W": 6.845599332351272e-09,
+        "residual_W": -1.819797347616661e-23
+      },
+      "snapshots": {
+        "mean_elastic_J": 3.0427941812817063e-12,
+        "mean_kinetic_J": 7.175572098417609e-12,
+        "peak_work_defect_J": 5.816113682013476e-26,
+        "defect_over_peak_sampled_energy": 3.5378647228082267e-15,
+        "fluid_phasor_vs_all_steps": 2.762043241459989e-07
+      },
+      "mirror_mismatch_m_s": 1.1926223897340549e-17,
+      "departure_from_replay": {
+        "solid": 2.3176617372994693e-07,
+        "inside": {
+          "wall": 2.3154725459030443e-07,
+          "traction": 2.2775633898918405e-07,
+          "velocity": 2.2829281399593282e-07
+        },
+        "outside": {
+          "wall": 2.3206730624754128e-07,
+          "traction": 2.304307317927666e-07,
+          "velocity": 1.7089170044314182e-07
+        }
+      },
+      "history_relative_l2": {
+        "inside_wall": 2.3174515971025384e-07,
+        "inside_traction": 2.2774726810238034e-07,
+        "outside_wall": 2.3644543284491479e-07,
+        "outside_traction": 2.2834851089885747e-07
+      },
+      "inside": {
+        "displacement_m": {
+          "amplitude": 2.1607192014906564e-05,
+          "exact_amplitude": 2.3699204490089766e-05,
+          "phase_deg": 136.29467889634947,
+          "exact_phase_deg": 141.6603209712024,
+          "complex_error": 0.12562718150195795,
+          "phase_error_deg": -5.365642074852909,
+          "last_period_change": 0.00015611877105621571
+        },
+        "traction_Pa": {
+          "amplitude": 0.008531609880570433,
+          "exact_amplitude": 0.009009049371695946,
+          "phase_deg": 93.97669233266599,
+          "exact_phase_deg": 97.38803115968562,
+          "complex_error": 0.0785148137490985,
+          "phase_error_deg": -3.4113388270196374,
+          "last_period_change": 8.894900650818354e-07
+        },
+        "nearest_plane_vs_wall": 2.5845714132613033e-09,
+        "gather_vs_wall": 2.5845714132613033e-09,
+        "roma_bias": {
+          "real": -0.25217425046859165,
+          "imag": 0.04496871986555829,
+          "limit": -0.3090277777777778
+        },
+        "linear_bias": {
+          "real": -0.05562194747888504,
+          "imag": 0.006571630215519077,
+          "limit": -0.0625
+        },
+        "half_plane_linear_bias": {
+          "real": -0.2364241001679103,
+          "imag": 0.03716444675703299,
+          "limit": -0.28125
+        }
+      },
+      "outside": {
+        "displacement_m": {
+          "amplitude": 1.534835338198482e-05,
+          "exact_amplitude": 1.703002440490203e-05,
+          "phase_deg": 149.4150548609032,
+          "exact_phase_deg": 154.52827510387687,
+          "complex_error": 0.1300925549267101,
+          "phase_error_deg": -5.113220242973661,
+          "last_period_change": 0.00022102593810912244
+        },
+        "traction_Pa": {
+          "amplitude": 0.021649167792931547,
+          "exact_amplitude": 0.02340344358579649,
+          "phase_deg": -55.3874266825161,
+          "exact_phase_deg": -50.20325817136069,
+          "complex_error": 0.11483314792206702,
+          "phase_error_deg": -5.18416851115541,
+          "last_period_change": 3.8124601005199364e-06
+        },
+        "nearest_plane_vs_wall": 1.3903504293630165e-09,
+        "gather_vs_wall": 1.3903504293630165e-09,
+        "roma_bias": {
+          "real": -0.18895018525843854,
+          "imag": 0.0229373710438871,
+          "limit": -0.2152777777777778
+        },
+        "linear_bias": {
+          "real": 0.11740382676867071,
+          "imag": -0.008184163241380937,
+          "limit": 0.125
+        },
+        "half_plane_linear_bias": {
+          "real": -0.1694590073050993,
+          "imag": 0.01669612566201767,
+          "limit": -0.1875
+        }
+      }
+    }
+  ],
+  "eight_period_orders": {
+    "shear": {
+      "roma": [
+        {
+          "coarse": 16,
+          "fine": 32,
+          "order": {
+            "solid": 1.039118775014555,
+            "fluid": {
+              "wall": 1.0391143942924228,
+              "traction": 1.0389669105969745,
+              "velocity": 0.9473729312112034
+            }
+          }
+        },
+        {
+          "coarse": 32,
+          "fine": 64,
+          "order": {
+            "solid": 1.0347052153446337,
+            "fluid": {
+              "wall": 1.0347374214567584,
+              "traction": 1.0349675247379901,
+              "velocity": 0.9972618972574465
+            }
+          }
+        },
+        {
+          "coarse": 64,
+          "fine": 96,
+          "order": {
+            "solid": 1.0226762106467453,
+            "fluid": {
+              "wall": 1.0227019724542477,
+              "traction": 1.0228733357405377,
+              "velocity": 1.0039295060413826
+            }
+          }
+        },
+        {
+          "coarse": 96,
+          "fine": 128,
+          "order": {
+            "solid": 1.0166389305489985,
+            "fluid": {
+              "wall": 1.0166587585223177,
+              "traction": 1.016785975737208,
+              "velocity": 1.0041464837387177
+            }
+          }
+        }
+      ],
+      "linear": [
+        {
+          "coarse": 16,
+          "fine": 32,
+          "order": {
+            "solid": 0.8235521035879345,
+            "fluid": {
+              "wall": 0.8235500602398669,
+              "traction": 0.8244287956513201,
+              "velocity": 0.7482717947489279
+            }
+          }
+        },
+        {
+          "coarse": 32,
+          "fine": 64,
+          "order": {
+            "solid": 0.9236651840016414,
+            "fluid": {
+              "wall": 0.923498319937823,
+              "traction": 0.9223212560576988,
+              "velocity": 0.8796434531956859
+            }
+          }
+        },
+        {
+          "coarse": 64,
+          "fine": 96,
+          "order": {
+            "solid": 0.9573331199784687,
+            "fluid": {
+              "wall": 0.9572018461682242,
+              "traction": 0.9563284975446474,
+              "velocity": 0.932062577833216
+            }
+          }
+        }
+      ]
+    },
+    "sandwich": {
+      "roma": [
+        {
+          "coarse": 8,
+          "fine": 12,
+          "order": {
+            "solid": 1.052024823969089,
+            "inside": {
+              "wall": 1.0558506405150856,
+              "traction": 1.0625302352108092,
+              "velocity": 0.9562521451266346
+            },
+            "outside": {
+              "wall": 1.02222782701997,
+              "traction": 1.0642507834659487,
+              "velocity": 0.8995071028382396
+            }
+          }
+        },
+        {
+          "coarse": 12,
+          "fine": 16,
+          "order": {
+            "solid": 1.0336231063423242,
+            "inside": {
+              "wall": 1.038283039232893,
+              "traction": 1.0465812939910928,
+              "velocity": 0.9697697602138681
+            },
+            "outside": {
+              "wall": 1.0103044091934215,
+              "traction": 1.0473593387614935,
+              "velocity": 0.9310302526088117
+            }
+          }
+        },
+        {
+          "coarse": 16,
+          "fine": 24,
+          "order": {
+            "solid": 1.022595326889829,
+            "inside": {
+              "wall": 1.0266843505533896,
+              "traction": 1.034029537783807,
+              "velocity": 0.9787671141329087
+            },
+            "outside": {
+              "wall": 1.005400026559574,
+              "traction": 1.034490770049907,
+              "velocity": 0.9519488565178652
+            }
+          }
+        },
+        {
+          "coarse": 24,
+          "fine": 32,
+          "order": {
+            "solid": 1.0153919723038485,
+            "inside": {
+              "wall": 1.01856311584432,
+              "traction": 1.0244246210663046,
+              "velocity": 0.985111140331046
+            },
+            "outside": {
+              "wall": 1.0032343248289282,
+              "traction": 1.0247476111466547,
+              "velocity": 0.9665924850365837
+            }
+          }
+        }
+      ],
+      "linear": [
+        {
+          "coarse": 8,
+          "fine": 12,
+          "order": {
+            "solid": 0.9117625926908338,
+            "inside": {
+              "wall": 0.9162680054132646,
+              "traction": 0.9537754891436423,
+              "velocity": 1.0754376740535987
+            },
+            "outside": {
+              "wall": 0.9069185777421616,
+              "traction": 0.9336130222777539,
+              "velocity": 0.7738682541025821
+            }
+          }
+        },
+        {
+          "coarse": 12,
+          "fine": 16,
+          "order": {
+            "solid": 0.938558091375043,
+            "inside": {
+              "wall": 0.9417996347386463,
+              "traction": 0.9690173460740175,
+              "velocity": 1.0865888836663906
+            },
+            "outside": {
+              "wall": 0.9351086973888176,
+              "traction": 0.9544497026595848,
+              "velocity": 0.8401945447142155
+            }
+          }
+        },
+        {
+          "coarse": 16,
+          "fine": 24,
+          "order": {
+            "solid": 0.9566827232477241,
+            "inside": {
+              "wall": 0.9590349128471116,
+              "traction": 0.9786044853443391,
+              "velocity": 1.0834754517201932
+            },
+            "outside": {
+              "wall": 0.9541759003118244,
+              "traction": 0.9681637584779111,
+              "velocity": 0.8863751868744801
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "identical": true,
+  "matching_files": {
+    "case.json": true,
+    "fields.npz": true,
+    "history.csv": true,
+    "restart/000350000-fluid.npz": true,
+    "restart/000350000-solid.npz": true,
+    "restart/index.json": true,
+    "summary.json": true,
+    "trace.npz": true
+  },
+  "records": [
+    {
+      "run": "dyn-n20-u020-e112x6-m8q3-i6",
+      "steps": 350000,
+      "astra_sha256": {
+        "astra_les.py": "248d87ff9aac468ec8e1c914d1e98e329598fd7c6f81b4022983b4d2cb9cb485",
+        "flow.cpp": "63b900dd85633032916685611aa24f9aba4ae763749ac6e3f5090b615f8d319a",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "9dbd32c2e9a511e5aacfdbd1aa991f913fe0b644a270b84903c5b62e5fd8172b",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed"
+      },
+      "sha256": {
+        "case.json": "001f7bb3f0d5c380d9de771cbebfa0f508160cfe0eb946e293a7062a50fc7ef5",
+        "history.csv": "7996f19e579f20bbfa53bd257ccf0d477ef539e1502fe66dd92b4d5a7c3ca037",
+        "trace.npz": "c9adebf4e74193c07391b7658fa7697540bb9af088e0d8df9db8b6353d5a9550",
+        "fields.npz": "6f3d628794c2cc1379ec2b1c5da5d4d7985490ad497121ba6359c31d5250d555",
+        "summary.json": "ec8f54cd9cd1d9cbcd37f6aae4dc4b2a520f8bc15440fffbafa6caaf6fe8f251",
+        "restart/index.json": "96ba25129dfa5b172b1efa5f68a888fb712cd124f95e73290e2049cdaa3089f3",
+        "restart/000350000-fluid.npz": "50342075ecaef1fa6a1af8264fb9380ca2041a17459dd575b042177a98436b85",
+        "restart/000350000-solid.npz": "15f7dc56933022615e08915df0303d1e39e9f8d78ece37b804aaa26a962cffc1"
+      }
+    },
+    {
+      "run": "dyn-regression-2216615-n20-u020",
+      "steps": 350000,
+      "astra_sha256": {
+        "astra_les.py": "5b91fe5d32863e6bea2185c903fa6c57abc0288d0816f6cb2f43eb5558e51d10",
+        "flow.cpp": "8231ad8afb629a1b915685eb3981190db0f9086dd72db61421d84aa4f58d3219",
+        "lattice.h": "43d71e8dbbdaea8c8f1b4abd81eef2a594fb4d5c8fcb4e3ceaa05ab2d8c8d615",
+        "build/libastra_les.so": "3986727f6be4988bc0e8b33c2f54cb414c413579766d2b07e46b298ba594eb37",
+        "radiation.h": "b0cc6536ecbb732709d7d35d9962ecf93c39de1d18d7fbafb52f06972e703eed",
+        "skin.h": "11f01d4a21bcfcbfcfd9827e91431f5a15a2677e75f91ce9315fb04d1872e74c",
+        "surface.h": "2d1f4fd296e31b70927961d7e51ee9800c7dba3ac1555d802b20af00fe0c2afb"
+      },
+      "sha256": {
+        "case.json": "001f7bb3f0d5c380d9de771cbebfa0f508160cfe0eb946e293a7062a50fc7ef5",
+        "history.csv": "7996f19e579f20bbfa53bd257ccf0d477ef539e1502fe66dd92b4d5a7c3ca037",
+        "trace.npz": "c9adebf4e74193c07391b7658fa7697540bb9af088e0d8df9db8b6353d5a9550",
+        "fields.npz": "6f3d628794c2cc1379ec2b1c5da5d4d7985490ad497121ba6359c31d5250d555",
+        "summary.json": "ec8f54cd9cd1d9cbcd37f6aae4dc4b2a520f8bc15440fffbafa6caaf6fe8f251",
+        "restart/index.json": "96ba25129dfa5b172b1efa5f68a888fb712cd124f95e73290e2049cdaa3089f3",
+        "restart/000350000-fluid.npz": "50342075ecaef1fa6a1af8264fb9380ca2041a17459dd575b042177a98436b85",
+        "restart/000350000-solid.npz": "15f7dc56933022615e08915df0303d1e39e9f8d78ece37b804aaa26a962cffc1"
+      }
+    }
+  ]
+}
